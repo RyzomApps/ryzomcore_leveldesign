@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<MAP size="1413">
+<MAP size="1412">
   <KEY>
     <S>Aaliyah</S>
   </KEY>
@@ -4852,10 +4852,6 @@
     <S>Tellyn</S>
   </KEY>
   <ELM>50025</ELM>
-  <KEY>
-    <S>Tenaka</S>
-  </KEY>
-  <ELM>76282</ELM>
   <KEY>
     <S>Tessa</S>
   </KEY>

@@ -22705,6 +22705,8 @@ uiMk_window3	[アクション]
 // INDEX 5664
 uiMk_window4	[ミッション]
 uiMk_rites	[儀式]
+uiAchievements	[実績]
+uiSkillXpTooltip	[%x / %y XP]
 
 // HASH_VALUE 6AB8F07DE1C7F88E
 // INDEX 5665
