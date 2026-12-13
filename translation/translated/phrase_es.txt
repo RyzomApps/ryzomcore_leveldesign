@@ -79503,3 +79503,15 @@ CLASSICPLUS_PROGRESS_SKILL_SP (skill s, int i, int p)
 			[&XP&Tu habilidad '$s$' ahora está en nivel $i$. Tienes $p$ puntos de habilidad para gastar.]
 
 }
+
+CLASSICPLUS_SKILL_MILESTONE (player p, skill s, int i)
+{
+			[&XP&$p$ ha alcanzado el nivel $i$ en $s$.]
+
+}
+
+CLASSICPLUS_SKILL_MASTERED (player p, skill s, int i)
+{
+			[&XP&¡$p$ ha dominado $s$ (nivel $i$)!]
+
+}

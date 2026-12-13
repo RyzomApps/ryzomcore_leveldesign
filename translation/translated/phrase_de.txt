@@ -80039,3 +80039,15 @@ CLASSICPLUS_PROGRESS_SKILL_SP (skill s, int i, int p)
 			[&XP&Deine Fähigkeit '$s$' steigt auf die Stufe $i$. Du hast $p$ Fertigkeitspunkte zum Ausgeben.]
 
 }
+
+CLASSICPLUS_SKILL_MILESTONE (player p, skill s, int i)
+{
+			[&XP&$p$ hat Stufe $i$ in $s$ erreicht.]
+
+}
+
+CLASSICPLUS_SKILL_MASTERED (player p, skill s, int i)
+{
+			[&XP&$p$ hat $s$ gemeistert (Stufe $i$)!]
+
+}

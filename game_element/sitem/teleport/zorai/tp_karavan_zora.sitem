@@ -9,6 +9,7 @@
       <ATOM Name="SpawnZone" Value="spawn_karavan_place_zora"/>
       <ATOM Name="X" Value="8680"/>
       <ATOM Name="Y" Value="-3219"/>
+      <ATOM Name="Tp Price" Value="2500"/>
     </STRUCT>
   </STRUCT>
   <STRUCT/>

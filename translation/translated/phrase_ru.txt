@@ -81152,3 +81152,15 @@ CLASSICPLUS_PROGRESS_SKILL_SP (skill s, int i, int p)
 			[&XP&Ваш навык '$s$' достиг уровня $i$. У вас $p$ очков навыков, которые можно потратить.]
 
 }
+
+CLASSICPLUS_SKILL_MILESTONE (player p, skill s, int i)
+{
+			[&XP&Игрок $p$ достиг уровня $i$ в навыке «$s$».]
+
+}
+
+CLASSICPLUS_SKILL_MASTERED (player p, skill s, int i)
+{
+			[&XP&Игрок $p$ в совершенстве овладел навыком «$s$» (уровень $i$)!]
+
+}

@@ -80917,3 +80917,15 @@ CLASSICPLUS_PROGRESS_SKILL_SP (skill s, int i, int p)
 			[&XP&Votre compétence "$s$" atteint le niveau $i$. Vous avez $p$ points de compétence à dépenser.]
 
 }
+
+CLASSICPLUS_SKILL_MILESTONE (player p, skill s, int i)
+{
+			[&XP&$p$ a atteint le niveau $i$ en $s$.]
+
+}
+
+CLASSICPLUS_SKILL_MASTERED (player p, skill s, int i)
+{
+			[&XP&$p$ maîtrise désormais $s$ (niveau $i$) !]
+
+}

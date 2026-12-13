@@ -70518,3 +70518,14 @@ R_12_18_P_BC_DEBRIEF ()
 
 }
 
+CLASSICPLUS_SKILL_MILESTONE (player p, skill s, int i)
+{
+			[&XP&$p$が$s$のレベル$i$に到達しました。]
+
+}
+
+CLASSICPLUS_SKILL_MASTERED (player p, skill s, int i)
+{
+			[&XP&$p$が$s$を極めました（レベル$i$）！]
+
+}

@@ -10,6 +10,7 @@
       <ATOM Name="X" Value="8596"/>
       <ATOM Name="Y" Value="-2763"/>
       <ATOM Name="Ecosystem" Value="Jungle"/>
+      <ATOM Name="Tp Price" Value="2500"/>
     </STRUCT>
     <STRUCT Name="3d">
       <ATOM Name="text overlay" Value="ZORA"/>

@@ -70918,3 +70918,14 @@ R_12_18_P_BC_DEBRIEF ()
 
 }
 
+CLASSICPLUS_SKILL_MILESTONE (player p, skill s, int i)
+{
+			[&XP&$p$ has reached level $i$ in $s$.]
+
+}
+
+CLASSICPLUS_SKILL_MASTERED (player p, skill s, int i)
+{
+			[&XP&$p$ has mastered $s$ (level $i$)!]
+
+}

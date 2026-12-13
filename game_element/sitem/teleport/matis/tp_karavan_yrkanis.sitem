@@ -9,6 +9,7 @@
       <ATOM Name="SpawnZone" Value="spawn_karavan_place_yrkanis"/>
       <ATOM Name="X" Value="4672"/>
       <ATOM Name="Y" Value="-3321"/>
+      <ATOM Name="Tp Price" Value="2500"/>
     </STRUCT>
   </STRUCT>
   <STRUCT/>
