@@ -44,7 +44,7 @@
         </PROPERTY>
         <PROPERTY TYPE="string">
           <NAME>run_only_once</NAME>
-          <STRING>true</STRING>
+          <STRING>false</STRING>
         </PROPERTY>
         <PROPERTY TYPE="string">
           <NAME>need_validation</NAME>
@@ -241,7 +241,7 @@
         </PROPERTY>
         <PROPERTY TYPE="string">
           <NAME>run_only_once</NAME>
-          <STRING>true</STRING>
+          <STRING>false</STRING>
         </PROPERTY>
         <PROPERTY TYPE="string">
           <NAME>need_validation</NAME>
@@ -518,7 +518,7 @@
         </PROPERTY>
         <PROPERTY TYPE="string">
           <NAME>run_only_once</NAME>
-          <STRING>true</STRING>
+          <STRING>false</STRING>
         </PROPERTY>
         <PROPERTY TYPE="string">
           <NAME>need_validation</NAME>
@@ -813,7 +813,7 @@
         </PROPERTY>
         <PROPERTY TYPE="string">
           <NAME>run_only_once</NAME>
-          <STRING>true</STRING>
+          <STRING>false</STRING>
         </PROPERTY>
         <PROPERTY TYPE="string">
           <NAME>need_validation</NAME>
@@ -1164,7 +1164,7 @@
         </PROPERTY>
         <PROPERTY TYPE="string">
           <NAME>run_only_once</NAME>
-          <STRING>true</STRING>
+          <STRING>false</STRING>
         </PROPERTY>
         <PROPERTY TYPE="string">
           <NAME>need_validation</NAME>
