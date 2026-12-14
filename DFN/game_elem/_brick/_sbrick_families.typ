@@ -460,6 +460,15 @@
   <DEFINITION Label="BTSAP" Value="BTSAP"/>
   <DEFINITION Label="BTSTA" Value="BTSTA"/>
   <DEFINITION Label="BAPA" Value="BAPA"/>
+  <DEFINITION Label="BTTR" Value="BTTR"/>
+  <DEFINITION Label="BTTL" Value="BTTL"/>
+  <DEFINITION Label="BTTOP" Value="BTTOP"/>
+  <DEFINITION Label="BTTOR" Value="BTTOR"/>
+  <DEFINITION Label="BTTOQ" Value="BTTOQ"/>
+  <DEFINITION Label="BTTOS" Value="BTTOS"/>
+  <DEFINITION Label="BTTOL" Value="BTTOL"/>
+  <DEFINITION Label="BTTOE" Value="BTTOE"/>
+  <DEFINITION Label="BTTC" Value="BTTC"/>
   <LOG>Wed Jan 14 19:26:40 2004 (fleury) Type Predef = 
 Thu Jan 15 11:28:54 2004 (fleury) Type Predef = 
 Wed Feb 11 18:21:53 2004 (fleury) Type Predef = 

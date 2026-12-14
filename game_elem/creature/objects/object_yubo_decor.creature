@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.0 $" State="modified">
+  <PARENT Filename="chdda1.creature"/>
+  <STRUCT>
+    <STRUCT Name="3d data">
+      <ATOM Name="DisplayOSD" Value="false"/>
+      <ATOM Name="DisplayName" Value="false"/>
+      <ATOM Name="DisplayBars" Value="false"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+</FORM>

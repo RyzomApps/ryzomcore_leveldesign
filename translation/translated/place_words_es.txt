@@ -1079,3 +1079,8 @@ _21DA6911ACFA50CE	uiR2_Primes24	Kitin Desolation the	in
 _66F91C1DEB1D7CE3	uiR2_Primes07	Ruins of the Past the	in
 _56003123638648DA	uiR2_Primes11	Valley of Spores the	in
 _92D80067274BA75E	uiR2_Primes12	The Hive the	in
+_0000000000000000	mission_beastlore_yubo_herd	Yubo Grazing Grounds	the
+_0000000000000000	mission_beastlore_capryni_herd	Capryni Grazing Grounds	the
+_9070CA5CE5F28661	mission_beastlore_messab_herd	Messab Grazing Grounds	the
+_5A3B24F4952DF195	mission_beastlore_yber_shore	Yber Hunting Grounds	the
+_0000000000000000	mission_beastlore_zora_herd	Grazing Grounds of Zora	the

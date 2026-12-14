@@ -352,11 +352,11 @@ ENCY_THM_TXT_05_12()
 			\n
 			Valued resources : pelvis (hammer, counterweight), skin (grip, clothes), nail (trigger, jewel setting), tooth (ammo jacket, lining), eye (jewel, magic focus), meat, skull, blood.]
 }
-ENCY_THM_05_13()
+ENCY_THM_BEASTLORE()
 {
 	[Frippo]
 }
-ENCY_THM_TXT_05_13()
+ENCY_THM_TXT_BEASTLORE()
 {
 				[This small common omnivore, liken to the yubo in size, has powerful front legs supporting a vigorous body, heavy head with a powerful muzzle. Its thick hide has allowed it to evolve into a tenacious and daring creature despite its relative slowness.\n
 			\n
@@ -1466,4 +1466,15 @@ ENCY_THM_TXT_05_50()
 			\n
 			Valued items : skull, hairs.]
 }
-
+ENCY_THM_BEASTLORE()
+{
+	[Beastlore]
+}
+ENCY_THM_TXT_BEASTLORE()
+{
+	[The stable masters of Pyr say that a tamer must know a beast long before he lays a hand on it.\n\nThe yubos that graze beyond the walls are the gentlest of the wild herds, yet even they flee from the predators that hunt the dunes. Whoever watches them, learns what they eat and what they fear, and listens to the hunters who guard the road, may follow the Way of the Tamer and carry a Taming Stick.]
+}
+ENCY_THM_TXT_BEASTLORE_TRYKER()
+{
+	[The stable masters of Fairhaven say that a tamer must know a beast long before he lays a hand on it.\n\nThe messabs that graze on the lakeshore beyond the walls are the gentlest of the wild herds, yet even they flee from the predators that circle the water. Whoever watches them, learns what they eat and what they fear, and listens to the guards who watch the road, may follow the Way of the Tamer and carry a Taming Stick.]
+}

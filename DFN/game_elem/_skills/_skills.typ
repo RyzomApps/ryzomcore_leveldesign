@@ -207,6 +207,28 @@
   <DEFINITION Label="SHFPA" Value="SHFPA"/>
   <DEFINITION Label="SHFPAE" Value="SHFPAE"/>
   <DEFINITION Label="SHFPAEM" Value="SHFPAEM"/>
+  <DEFINITION Label="ST" Value="ST"/>
+  <DEFINITION Label="STB" Value="STB"/>
+  <DEFINITION Label="STBD" Value="STBD"/>
+  <DEFINITION Label="STBDA" Value="STBDA"/>
+  <DEFINITION Label="STBDAE" Value="STBDAE"/>
+  <DEFINITION Label="STBDAEM" Value="STBDAEM"/>
+  <DEFINITION Label="STBF" Value="STBF"/>
+  <DEFINITION Label="STBFA" Value="STBFA"/>
+  <DEFINITION Label="STBFAE" Value="STBFAE"/>
+  <DEFINITION Label="STBFAEM" Value="STBFAEM"/>
+  <DEFINITION Label="STBJ" Value="STBJ"/>
+  <DEFINITION Label="STBJA" Value="STBJA"/>
+  <DEFINITION Label="STBJAE" Value="STBJAE"/>
+  <DEFINITION Label="STBJAEM" Value="STBJAEM"/>
+  <DEFINITION Label="STBL" Value="STBL"/>
+  <DEFINITION Label="STBLA" Value="STBLA"/>
+  <DEFINITION Label="STBLAE" Value="STBLAE"/>
+  <DEFINITION Label="STBLAEM" Value="STBLAEM"/>
+  <DEFINITION Label="STBP" Value="STBP"/>
+  <DEFINITION Label="STBPA" Value="STBPA"/>
+  <DEFINITION Label="STBPAE" Value="STBPAE"/>
+  <DEFINITION Label="STBPAEM" Value="STBPAEM"/>
   <DEFINITION Label="SM" Value="SM"/>
   <DEFINITION Label="SMD" Value="SMD"/>
   <DEFINITION Label="SMDA" Value="SMDA"/>

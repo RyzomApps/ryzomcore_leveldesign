@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.2 $" State="modified">
+  <PARENT Filename="_iac.sitem"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="origin"  Value="common"/>
+      <ATOM Name="quality" Value="1"/>
+    </STRUCT>
+    <STRUCT Name="pet">
+      <ATOM Name="Pet Sheet" Value="c_yubo1.creature"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+</FORM>

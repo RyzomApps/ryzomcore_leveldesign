@@ -1336,6 +1336,7 @@ _20554230FE0B5717	chcpc2	Capryni prudent	un	le	Caprynis prudents	des	les	du	au
 _D2740A7B5BB0AD54	chcpc3	Capryni glouton	un	le	Caprynis gloutons	des	les	du	au
 _5D51F27D41FA217D	chcpc4	Capryni grogneur	un	le	Caprynis grogneurs	des	les	du	au
 _C10E7506E3595C21	chdda1	Yubo allaitant	un	le	Yubos allaitants	des	les	du	au
+_0000000000000000	object_yubo_decor	Yubo allaitant	un	le	Yubos allaitants	des	les	du	au
 _82DF451523371B12	chdda2	Yubo sevré	un	le	Yubos sevrés	des	les	du	au
 _ED2F4D1126B70F40	chddb1	Yubo craintif	un	le	Yubos craintifs	des	les	du	au
 _05212505F072F2FA	chddb2	Yubo vagabondant	un	le	Yubos vagabondants	des	les	du	au
@@ -6018,3 +6019,885 @@ _7EF0BD008D3857A4	chxjf_zig	Zig Gubani	une	la	Zig Gubanis	des	les	de la	à la
 _D5F8D49B6A662373	cpegf7	Cratchakyo	un	le	Cratchakyos	des	les	du	au
 _455E0D9B68841705	chxjf2_zig	Zig Frippo	une	la	Zig Frippos	des	les	de la	à la 
 _9E38B0A0A977EB83	ckhpf7	Kipeekoo	un	le	Kipeekoos	des	les	du	au
+_73E6867F434A3CEB	c_yubo1	Yubo compagnon	un	le	Yubos compagnons	des	les	du	au
+_7AC3EC34FB5EF0BB	c_ccada1	Gingo menu compagnon	un	le	Gingos menus compagnons	des	les	du	au
+_B44C9417ED3F6717	c_ccada2	Gingo chétif compagnon	un	le	Gingos chétifs compagnons	des	les	du	au
+_13BFB4B9D1C707EC	c_ccadb1	Gingo vigoureux compagnon	un	le	Gingos vigoureux compagnons	des	les	du	au
+_BC9A030E5A7E3B63	c_ccadb2	Gingo grondeur compagnon	un	le	Gingos grondeurs compagnons	des	les	du	au
+_83ABEB2DD63E7B4D	c_ccadb3	Gingo renfrogné compagnon	un	le	Gingos renfrognés compagnons	des	les	du	au
+_58C75F0B2AFCDB22	c_ccadb4	Gingo hurlant compagnon	un	le	Gingos hurlants compagnons	des	les	du	au
+_51C5A86FAB1A9346	c_ccafa1	Gingo menu compagnon	un	le	Gingos menus compagnons	des	les	du	au
+_2550E038A4C37DD5	c_ccafa2	Gingo chétif compagnon	un	le	Gingos chétifs compagnons	des	les	du	au
+_55509CC151B73BFD	c_ccafa3	Jeune Gingo compagnon	un	le	Jeunes Gingos compagnons	des	les	du	au
+_E2C7FF0569FCE322	c_ccafb1	Gingo vigoureux compagnon	un	le	Gingos vigoureux compagnons	des	les	du	au
+_58879FFFA9FCE322	c_ccafb2	Gingo grondeur compagnon	un	le	Gingos grondeurs compagnons	des	les	du	au
+_E661F831E4D32DC0	c_ccafb3	Gingo renfrogné compagnon	un	le	Gingos renfrognés compagnons	des	les	du	au
+_58879F132AFCE322	c_ccafb4	Gingo hurlant compagnon	un	le	Gingos hurlants compagnons	des	les	du	au
+_5EE7CFFF690CE322	c_ccafc1	Gingo angoissant compagnon	un	le	Gingos angoissants compagnons	des	les	du	au
+_13408CC154676BF5	c_ccafc2	Gingo cruel compagnon	un	le	Gingos cruels compagnons	des	les	du	au
+_58E7CF13E90CE322	c_ccafc3	Gingo nuisible compagnon	un	le	Gingos nuisibles compagnons	des	les	du	au
+_7DD23835BF8D44BC	c_ccafc4	Gingo fulminant compagnon	un	le	Gingos fulminants compagnons	des	les	du	au
+_A4687076D1A3639F	c_ccafc5	Skoff compagnon	un	le	Skoffs compagnons	des	les	du	au
+_79FD1B8828364EDA	c_ccafd5	Torrius compagnon	un	le	Torrius compagnons	des	les	du	au
+_93607CC292583F03	c_ccafe4	Imposant Gingo compagnon	un	l'	Imposants Gingos compagnons	des	les	du	à l'
+_A6E76C5B09D8A88A	c_ccafe7	Ginkin compagnon	un	le	Ginkins compagnons	des	les	du	au
+_4E33DC6997689450	c_ccaib1	<GEN>ccaib1 compagnon	i						
+_4E43DC69D7689450	c_ccaib2	<GEN>ccaib2 compagnon	i						
+_4E53DC6917689450	c_ccaib3	<GEN>ccaib3 compagnon	i						
+_4E63DC6958689450	c_ccaib4	<GEN>ccaib4 compagnon	i						
+_4E33E06997789450	c_ccaic1	<GEN>ccaic1 compagnon	i						
+_4E43E069D7789450	c_ccaic2	<GEN>ccaic2 compagnon	i						
+_4E53E06917789450	c_ccaic3	<GEN>ccaic3 compagnon	i						
+_4E63E06958789450	c_ccaic4	<GEN>ccaic4 compagnon	i						
+_4E33E46997889450	c_ccaid1	<GEN>ccaid1 compagnon	i						
+_4E43E469D7889450	c_ccaid2	<GEN>ccaid2 compagnon	i						
+_4E53E46917889450	c_ccaid3	<GEN>ccaid3 compagnon	i						
+_4E63E46958889450	c_ccaid4	<GEN>ccaid4 compagnon	i						
+_4E33E86997989450	c_ccaie1	<GEN>ccaie1 compagnon	i						
+_4E43E869D7989450	c_ccaie2	<GEN>ccaie2 compagnon	i						
+_4E53E86917989450	c_ccaie3	<GEN>ccaie3 compagnon	i						
+_4E63E86958989450	c_ccaie4	<GEN>ccaie4 compagnon	i						
+_4E33EC6997A89450	c_ccaif1	<GEN>ccaif1 compagnon	i						
+_5E6544D607F51438	c_ccaif1_a	<GEN>ccaif1_a compagnon							
+_4E43EC69D7A89450	c_ccaif2	<GEN>ccaif2 compagnon	i						
+_5E6544D647F51439	c_ccaif2_a	<GEN>ccaif2_a compagnon							
+_4E53EC6917A89450	c_ccaif3	<GEN>ccaif3 compagnon	i						
+_5E6544D687F5143A	c_ccaif3_a	<GEN>ccaif3_a compagnon							
+_4E63EC6958A89450	c_ccaif4	<GEN>ccaif4 compagnon	i						
+_5E6544D6C8F5143B	c_ccaif4_a	<GEN>ccaif4_a compagnon							
+_7E82D042FF4DECC9	c_ccajd1	Gingo rugissant compagnon	un	le	Gingos rugissants compagnons	des	les	du	au
+_E9C3CDEA2FFF54AC	c_ccajd2	Gingo maraudeur compagnon	un	le	Gingos maraudeurs compagnons	des	les	du	au
+_D8879F11E91CF322	c_ccajd3	Gingo chasseur compagnon	un	le	Gingos chasseurs compagnons	des	les	du	au
+_548FA8B897F77FEB	c_ccajd4	Gingo rôdeur compagnon	un	le	Gingos rôdeurs compagnons	des	les	du	au
+_A4687076D1B377A3	c_ccajd5	Freneq compagnon	un	le	Freneqs compagnons	des	les	du	au
+_548FA8B8D6077FEB	c_ccaje1	Gingo traqueur compagnon	un	le	Gingos traqueurs compagnons	des	les	du	au
+_85EBD71E58DF6750	c_ccaje2	Gingo violent compagnon	un	le	Gingos violents compagnons	des	les	du	au
+_8EE17CC851A7FFFA	c_ccaje3	Gingo effroyable compagnon	un	le	Gingos effroyables compagnons	des	les	du	au
+_90E07CC7121727F2	c_ccaje4	Imposant Gingo compagnon	un	le	Imposants Gingos compagnons	des	les	de l'	à l'
+_A4687076D1C37BA3	c_ccaje5	Maniah compagnon	un	le	Maniahs compagnons	des	les	du	au
+_A468707692F37BA3	c_ccaje8	Gingo démolisseur compagnon	un	le	Gingos démolisseurs compagnons	des	les	du	au
+_91B1241B52D777AA	c_ccbdc1	Clopper angoissant compagnon	un	le	Cloppers angoissants compagnons	des	les	du	au
+_34D0A07BF58BA403	c_ccbdc2	Clopper cruel compagnon	un	le	Cloppers cruels compagnons	des	les	du	au
+_B1D0A880B28BAC08	c_ccbdc3	Clopper nuisible compagnon	un	le	Cloppers nuisibles compagnons	des	les	du	au
+_32B825E52CAC209D	c_ccbdc4	Clopper fulminant compagnon	un	le	Cloppers fulminants compagnons	des	les	du	au
+_E8F7785788396896	c_ccbdc7	Clopperketh compagnon	un	le	Clopperkeths compagnons	des	les	du	au
+_BAF9AA6A53DC8B00	c_ccbde5	Nekothus compagnon	un	le	Nekothus compagnons	des	les	du	au
+_E8F778574A596896	c_ccbde8	Clopper égorgeur compagnon	un	le	Cloppers égorgeurs compagnons	des	les	du	au
+_E8F7785787998896	c_ccbla1	Clopper menu compagnon	un	le	Cloppers menus compagnons	des	les	du	au
+_E8F77857C7998896	c_ccbla2	Clopper chétif compagnon	un	le	Cloppers chétifs compagnons	des	les	du	au
+_E8F77857C7A98896	c_ccblb1	Clopper vigoureux compagnon	un	le	Cloppers vigoureux compagnons	des	les	du	au
+_E8F7785707A98896	c_ccblb2	Clopper grondeur compagnon	un	le	Cloppers grondeurs compagnons	des	les	du	au
+_E8F7785747A98896	c_ccblb3	Clopper renfrogné compagnon	un	le	Cloppers renfrognés compagnons	des	les	du	au
+_E8F7785788A98896	c_ccblb4	Clopper hurlant compagnon	un	le	Cloppers hurlants compagnons	des	les	du	au
+_E8F7785789A98896	c_ccblb8	Clopper destructeur compagnon	un	le	Cloppers destructeurs compagnons	des	les	du	au
+_E8F7785707B98896	c_ccblc1	Clopper angoissant compagnon	un	le	Cloppers angoissants compagnons	des	les	du	au
+_E8F7785747B98896	c_ccblc2	Clopper cruel compagnon	un	le	Cloppers cruels compagnons	des	les	du	au
+_E8F7785787B98896	c_ccblc3	Clopper nuisible compagnon	un	le	Cloppers nuisibles compagnons	des	les	du	au
+_E8F77857C8B98896	c_ccblc4	Clopper fulminant compagnon	un	le	Cloppers fulminants compagnons	des	les	du	au
+_3723D43FB8BED8C8	c_cccda1	Goari menu compagnon	un	le	Goaris menus compagnons	des	les	du	au
+_777CAC11B06F7F13	c_cccda2	Goari chétif compagnon	un	le	Goaris chétifs compagnons	des	les	du	au
+_4FD080BFD1C7EFF9	c_cccdb1	Goari vigoureux compagnon	un	le	Goaris vigoureux compagnons	des	les	du	au
+_7FCA1B0ED92F0765	c_cccdb2	Goari grondeur compagnon	un	le	Goaris grondeurs compagnons	des	les	du	au
+_46DB032D55EF474F	c_cccdb3	Goari renfrogné compagnon	un	le	Goaris renfrognés compagnons	des	les	du	au
+_58C72F21A4BCDB24	c_cccdb4	Goari hurlant compagnon	un	le	Goaris hurlants compagnons	des	les	du	au
+_E798887651B35799	c_cccdb7	Goaketh compagnon	un	le	Goakeths compagnons	des	les	du	au
+_58C72F21E3CCDB24	c_cccdc1	Goari angoissant compagnon	un	le	Goaris angoissants compagnons	des	les	du	au
+_4F5158C754674B02	c_cccdc2	Goari cruel compagnon	un	le	Goaris cruels compagnons	des	les	du	au
+_CCD158BF15381B0F	c_cccdc3	Goari nuisible compagnon	un	le	Goaris nuisibles compagnons	des	les	du	au
+_7832F43FBAEDF8C8	c_cccdc4	Goari fulminant compagnon	un	le	Goaris fulminants compagnons	des	les	du	au
+_E798887692D35B99	c_cccdc8	Goari égorgeur compagnon	un	le	Goaris égorgeurs compagnons	des	les	du	au
+_65291842512480AF	c_cccdd4	Goari rôdeur compagnon	un	le	Goaris rôdeurs compagnons	des	les	du	au
+_A617845BC9A8A88C	c_cccdd7	Goaketh compagnon	un	le	Goakeths compagnons	des	les	du	au
+_E7988876D04373A1	c_cccla1	Goari menu compagnon	un	le	Goaris menus compagnons	des	les	du	au
+_E7988876105373A1	c_cccla2	Goari chétif compagnon	un	le	Goaris chétifs compagnons	des	les	du	au
+_E7988876D05377A1	c_ccclb1	Goari vigoureux compagnon	un	le	Goaris vigoureux compagnons	des	les	du	au
+_E7988876106377A1	c_ccclb2	Goari grondeur compagnon	un	le	Goaris grondeurs compagnons	des	les	du	au
+_E7988876507377A1	c_ccclb3	Goari renfrogné compagnon	un	le	Goaris renfrognés compagnons	des	les	du	au
+_E7988876918377A1	c_ccclb4	Goari hurlant compagnon	un	le	Goaris hurlants compagnons	des	les	du	au
+_13B8C86CDCA57B88	c_ccclf4	Grand Goari compagnon	un	le	Grands Goaris compagnons	des	les	du	au
+_E2896C7C05C4C095	c_ccclf7	Goakan compagnon	un	le	Goakans compagnons	des	les	du	au
+_8D6E0A40A4FB2760	c_ccdfa3	Jeune Torbak compagnon	un	le	Jeunes Torbaks compagnons	des	les	du	au
+_D2C85944362EAE39	c_ccdfd1	Torbak rugissant compagnon	un	le	Torbaks rugissants compagnons	des	les	du	au
+_2A32B431F0B8E98A	c_ccdfd2	Torbak maraudeur compagnon	un	le	Torbaks maraudeurs compagnons	des	les	du	au
+_2573B459263EC0E3	c_ccdfd3	Torbak chasseur compagnon	un	le	Torbaks chasseurs compagnons	des	les	du	au
+_5737694C37DEAA4D	c_ccdfd4	Torbak rôdeur compagnon	un	le	Torbaks rôdeurs compagnons	des	les	du	au
+_5737694C76EEAA4D	c_ccdfe1	Torbak traqueur compagnon	un	le	Torbaks traqueurs compagnons	des	les	du	au
+_53E030F9CA5A22F7	c_ccdfe2	Torbak violent compagnon	un	le	Torbaks violents compagnons	des	les	du	au
+_4E4D2255654B1B6D	c_ccdfe3	Torbak effroyable compagnon	un	le	Torbaks effroyables compagnons	des	les	du	au
+_CE4030F94BBBCAF3	c_ccdfe4	Imposant Torbak compagnon	un	le	Imposants Torbaks compagnons	des	les	de l'	à l'
+_A09A6C8905A48497	c_ccdfe5	Wyac compagnon	un	le	Wyacs compagnons	des	les	du	au
+_A09A6C8905A48497	c_ccdfe7	Torkin compagnon	un	le	Torkins compagnons	des	les	du	au
+_A09A6C8987A48497	c_ccdfe8	Torbak ravageur compagnon	un	le	Torbaks ravageurs compagnons	des	les	du	au
+_8C97B6C45733B944	c_ccdff5	Vispa compagnon	un	le	Vispas compagnons	des	les	du	au
+_E987BDB4FCEC272A	c_ccdfx3	Jeune Torbak compagnon	un	le	Jeunes Torbaks compagnons	des	les	du	au
+_5797694AF8CEB24D	c_ccdjc1	Torbak angoissant compagnon	un	le	Torbaks angoissants compagnons	des	les	du	au
+_12C14405CA5B0AEB	c_ccdjc2	Torbak cruel compagnon	un	le	Torbaks cruels compagnons	des	les	du	au
+_C80D3A3EA44A1F6C	c_ccdjc3	Torbak nuisible compagnon	un	le	Torbaks nuisibles compagnons	des	les	du	au
+_14975146785D9248	c_ccdjc4	Torbak fulminant compagnon	un	le	Torbaks fulminants compagnons	des	les	du	au
+_A09A6C890564A497	c_ccdjc5	Spinah compagnon	un	le	Spinahs compagnons	des	les	du	au
+_A09A6C898764A497	c_ccdjc8	Torbak démolisseur compagnon	un	le	Torbaks démolisseurs compagnons	des	les	du	au
+_14975146B76D9248	c_ccdjd1	Torbak rugissant compagnon	un	le	Torbaks rugissants compagnons	des	les	du	au
+_A98E4E95FCD635E5	c_ccdjd2	Torbak maraudeur compagnon	un	le	Torbaks maraudeurs compagnons	des	les	du	au
+_A460A43430B8F976	c_ccdjd3	Torbak chasseur compagnon	un	le	Torbaks chasseurs compagnons	des	les	du	au
+_883D164B25BA3B64	c_ccdjd4	Torbak rôdeur compagnon	un	le	Torbaks rôdeurs compagnons	des	les	du	au
+_A09A6C8905A4A497	c_ccdje5	Fylish compagnon	un	le	Fylishs compagnons	des	les	du	au
+_D5777946F22E9E3A	c_ccdle1	Torbak traqueur compagnon	un	le	Torbaks traqueurs compagnons	des	les	du	au
+_6A83A8672B5ECCF1	c_ccdle2	Torbak violent compagnon	un	le	Torbaks violents compagnons	des	les	du	au
+_A8439C69A91EC0F3	c_ccdle3	Torbak effroyable compagnon	un	le	Torbaks effroyables compagnons	des	les	du	au
+_62D19C2671C80176	c_ccdle4	Imposant Torbak compagnon	un	l'	Imposants Torbaks compagnons	des	les	de l'	à l'
+_2498C85A1A0848AB	c_ccdle5	Zaber compagnon	un	le	Zabers compagnons	des	les	du	au
+_A5E79C7E09D99094	c_ccdle7	Torkan compagnon	un	le	Torkans compagnons	des	les	du	au
+_A5E79C7E4AD99094	c_ccdle8	Torbak destructeur compagnon	un	le	Torbaks destructeurs compagnons	des	les	du	au
+_62D19C26B0D80176	c_ccdlf1	Torbak horrifiant compagnon	un	le	Torbaks horrifiants compagnons	des	les	du	au
+_4D73E1756C4ED4B6	c_ccdlf2	Torbak charismatique compagnon	un	le	Torbaks charismatiques compagnons	des	les	du	au
+_EA09B139A6567C44	c_ccdlf3	Torbak horrible compagnon	un	le	Torbaks horribles compagnons	des	les	du	au
+_A5E79C7E89E99094	c_ccdlf4	Grand Torbak compagnon	un	le	Grands Torbaks compagnons	des	les	du	au
+_A5E79C7EC9E99094	c_ccdlf5	Slucer compagnon	un	le	Slucers compagnons	des	les	du	au
+_0FD1445E2F6E54F6	c_ccefa1	Ragus menu compagnon	un	le	Ragus menus compagnons	des	les	du	au
+_E5ECB4202687068C	c_ccefa2	Ragus chétif compagnon	un	le	Ragus chétifs compagnons	des	les	du	au
+_0F21A8EA9CE237B7	c_ccefa3	Jeune Ragus compagnon	un	le	Jeunes Ragus compagnons	des	les	du	au
+_6AF20BC9606C3757	c_ccefb1	Ragus vigoureux compagnon	un	le	Ragus vigoureux compagnons	des	les	du	au
+_E0B2ABC3A06C3757	c_ccefb2	Ragus grondeur compagnon	un	le	Ragus grondeurs compagnons	des	les	du	au
+_A6FDCC196697B677	c_ccefb3	Ragus renfrogné compagnon	un	le	Ragus renfrognés compagnons	des	les	du	au
+_E0B2ABD7216C3757	c_ccefb4	Ragus hurlant compagnon	un	le	Ragus hurlants compagnons	des	les	du	au
+_1359D4725956638A	c_cceff4	Grand Ragus compagnon	un	le	Grands Ragus compagnons	des	les	du	au
+_67D8C844DAE940A3	c_cceff7	Ragukin compagnon	un	le	Ragukins compagnons	des	les	du	au
+_406E14EAB44E40FE	c_cceja1	Ragus menu compagnon	un	le	Ragus menus compagnons	des	les	du	au
+_84FE3F215BAE3B29	c_cceja2	Ragus chétif compagnon	un	le	Ragus chétifs compagnons	des	les	du	au
+_CD90C0E21CF21BA6	c_ccejb1	Ragus vigoureux compagnon	un	le	Ragus vigoureux compagnons	des	les	du	au
+_C43D6CCC1AD9EF5A	c_ccejb2	Ragus grondeur compagnon	un	le	Ragus grondeurs compagnons	des	les	du	au
+_8B4E54EB96992F44	c_ccejb3	Ragus renfrogné compagnon	un	le	Ragus renfrognés compagnons	des	les	du	au
+_E0F26BCF216C4757	c_ccejb4	Ragus hurlant compagnon	un	le	Ragus hurlants compagnons	des	les	du	au
+_29F8508114B36FAB	c_ccejb7	Rakya compagnon	un	le	Rakyas compagnons	des	les	du	au
+_E0F26BCF607C4757	c_ccejc1	Ragus angoissant compagnon	un	le	Ragus angoissants compagnons	des	les	du	au
+_CD1198EA9F9277AF	c_ccejc2	Ragus cruel compagnon	un	le	Ragus cruels compagnons	des	les	du	au
+_4A9198E2606347BC	c_ccejc3	Ragus nuisible compagnon	un	le	Ragus nuisibles compagnons	des	les	du	au
+_817D34EAB67D60FE	c_ccejc4	Ragus fulminant compagnon	un	le	Ragus fulminants compagnons	des	les	du	au
+_29F8508155D373AB	c_ccejc8	Ragus démolisseur compagnon	un	le	Ragus démolisseurs compagnons	des	les	du	au
+_E0D28BCD607C4F57	c_ccelc1	Ragus angoissant compagnon	un	le	Ragus angoissants compagnons	des	les	du	au
+_67BC9C1626A70286	c_ccelc2	Ragus cruel compagnon	un	le	Ragus cruels compagnons	des	les	du	au
+_679DA42066A7027C	c_ccelc3	Ragus nuisible compagnon	un	le	Ragus nuisibles compagnons	des	les	du	au
+_9223206C331E8CF4	c_ccelc4	Ragus fulminant compagnon	un	le	Ragus fulminants compagnons	des	les	du	au
+_29F85081D4B37BAD	c_ccelc6	Ragus compagnon	un	le	Ragus compagnons	des	les	du	au
+_29F8508114C37BAD	c_ccelc7	Rakan compagnon	un	le	Rakans compagnons	des	les	du	au
+_9223206C722E8CF4	c_cceld1	Ragus rugissant compagnon	un	le	Ragus rugissants compagnons	des	les	du	au
+_9253886CB22F98FE	c_cceld2	Ragus maraudeur compagnon	un	le	Ragus maraudeurs compagnons	des	les	du	au
+_03ADF0FBF7BD240F	c_cceld3	Ragus chasseur compagnon	un	le	Ragus chasseurs compagnons	des	les	du	au
+_C1CD34F4F6DD6808	c_cceld4	Ragus rôdeur compagnon	un	le	Ragus rôdeurs compagnons	des	les	du	au
+_29F8508155E37FAD	c_cceld8	Ragus destructeur compagnon	un	le	Ragus destructeurs compagnons	des	les	du	au
+_C92612B79683C956	c_ccele5	Toler compagnon	un	le	Tolers compagnons	des	les	du	au
+_1359D47259568B8A	c_ccepf4	Grand Ragus compagnon	un	le	Grands Ragus compagnons	des	les	du	au
+_A738508114F397AD	c_ccepf7	Rakoo compagnon	un	le	Rakoos compagnons	des	les	du	au
+_A749344251247CA1	c_ccfjd4	Najab rôdeur compagnon	un	le	Najabs rôdeurs compagnons	des	les	du	au
+_24A74C62C998E095	c_ccfjd7	Najakya compagnon	un	le	Najakyas compagnons	des	les	du	au
+_10AFB4B098074BEA	c_ccfje1	Najab traqueur compagnon	un	le	Najabs traqueurs compagnons	des	les	du	au
+_C6ABB725157F5740	c_ccfje2	Najab violent compagnon	un	le	Najabs violents compagnons	des	les	du	au
+_4A0188C013A7CBF9	c_ccfje3	Najab effroyable compagnon	un	le	Najabs effroyables compagnons	des	les	du	au
+_4C0088BFD417F3F1	c_ccfje4	Imposant Najab compagnon	un	l'	Imposants Najabs compagnons	des	les	de l'	à l'
+_4C0088BF1327F3F1	c_ccfjf1	Najab horrifiant compagnon	un	le	Najabs horrifiants compagnons	des	les	du	au
+_4F766C7EB28AAF4A	c_ccfjf2	Najab charismatique compagnon	un	le	Najabs charismatiques compagnons	des	les	du	au
+_BB33C824BC1EE4B0	c_ccfjf3	Najab horrible compagnon	un	le	Najabs horribles compagnons	des	les	du	au
+_6428507D53C37F9B	c_ccfjf4	Grand Najab compagnon	un	le	Grands Najabs compagnons	des	les	du	au
+_6428507D93D37F9B	c_ccfjf5	Bajam compagnon	un	le	Bajams compagnons	des	les	du	au
+_6428507D93B37F9D	c_ccfld5	Dgambi compagnon	un	le	Dgambis compagnons	des	les	du	au
+_611A94A787A490AC	c_ccfle8	Najab destructeur compagnon	un	le	Najabs destructeurs compagnons	des	les	du	au
+_D8E797E9673C3327	c_ccflf1	Najab horrifiant compagnon	un	le	Najabs horrifiants compagnons	des	les	du	au
+_731C980CAC5F8B11	c_ccflf2	Najab charismatique compagnon	un	le	Najabs charismatiques compagnons	des	les	du	au
+_CC145D377E3CF70A	c_ccflf3	Najab horrible compagnon	un	le	Najabs horribles compagnons	des	les	du	au
+_611A94A785C490AC	c_ccflf4	Grand Najab compagnon	un	le	Grands Najabs compagnons	des	les	du	au
+_611A94A705C490AC	c_ccflf5	Fijoo compagnon	un	le	Fijoos compagnons	des	les	du	au
+_611A94A787C490AC	c_ccflf8	Najab destructeur compagnon	un	le	Najabs destructeurs compagnons	des	les	du	au
+_9CA4807AD7A92C58	c_ccfpe4	Imposant Najab compagnon	un	l'	Imposants Najabs compagnons	des	les	de l'	à l'
+_24A74C6209E9D095	c_ccfpe7	Najakoo compagnon	un	le	Najakoos compagnons	des	les	du	au
+_A4A98885949397B8	c_ccgpf1	Vorax horrifiant compagnon	un	le	Vorax horrifiants compagnons	des	les	du	au
+_A4A98885D4A397B8	c_ccgpf2	Vorax charismatique compagnon	un	le	Vorax charismatiques compagnons	des	les	du	au
+_A4A9888514B397B8	c_ccgpf3	Vorax horrible compagnon	un	le	Vorax horribles compagnons	des	les	du	au
+_A4A9888555C397B8	c_ccgpf4	Grand Vorax compagnon	un	le	Grands Vorax compagnons	des	les	du	au
+_66F79FA99C78CC9B	c_ccgpf5	Raj compagnon	un	le	Rajs compagnons	des	les	du	au
+_66F79FA91C78CC9B	c_ccgpf7	Vorkoo compagnon	un	le	Vorkoos compagnons	des	les	du	au
+_A4A98885560397B8	c_ccgpf8	Vorax exterminateur compagnon	un	le	Vorax exterminateurs compagnons	des	les	du	au
+_1611393D71A22FED	c_cchdd1	Varinx rugissant compagnon	un	le	Varinx rugissants compagnons	des	les	du	au
+_09A0ABE5A704FB71	c_cchdd2	Varinx maraudeur compagnon	un	le	Varinx maraudeurs compagnons	des	les	du	au
+_E701C7450171C9CA	c_cchdd3	Varinx chasseur compagnon	un	le	Varinx chasseurs compagnons	des	les	du	au
+_D591292D346103FD	c_cchdd4	Varinx rôdeur compagnon	un	le	Varinx rôdeurs compagnons	des	les	du	au
+_B4B9E252534AE3FC	c_cchdd5	Blacosis compagnon	un	le	Blacosis compagnons	des	les	du	au
+_4E83E4649B476857	c_cchdd6	<GEN>cchdd6 compagnon							
+_629A348B8784A8AC	c_cchdd8	Varinx égorgeur compagnon	un	le	Varinx égorgeurs compagnons	des	les	du	au
+_D591292D737103FD	c_cchde1	Varinx traqueur compagnon	un	le	Varinx traqueurs compagnons	des	les	du	au
+_1AC12D46F3213BFF	c_cchde2	Varinx violent compagnon	un	le	Varinx violents compagnons	des	les	du	au
+_733E4C1E675E6035	c_cchde3	Varinx effroyable compagnon	un	le	Varinx effroyables compagnons	des	les	du	au
+_A801F35E8430D1D7	c_cchde4	Imposant Varinx compagnon	un	l'	Imposants Varinx compagnons	des	les	de l'	à l'
+_629A348B05A4A8AC	c_cchde5	Tennyx compagnon	un	le	Tennyx compagnons	des	les	du	au
+_629A348B05A4A8AC	c_cchde7	Varyketh compagnon	un	le	Varykeths compagnons	des	les	du	au
+_09E09FF0E714276C	c_cchpe1	Varinx rugissant compagnon	un	le	Varinx rugissants compagnons	des	les	du	au
+_8D0093EF25F4DB61	c_cchpe2	Varinx maraudeur compagnon	un	le	Varinx maraudeurs compagnons	des	les	du	au
+_E6540044683B3034	c_cchpe3	Varinx chasseur compagnon	un	le	Varinx chasseurs compagnons	des	les	du	au
+_6459FEF923E80414	c_cchpe4	Varinx rôdeur compagnon	un	le	Varinx rôdeurs compagnons	des	les	du	au
+_629A34AB05A408AC	c_cchpe5	Slyk compagnon	un	le	Slyks compagnons	des	les	du	au
+_2A284C6A09E9D897	c_cchpe7	Varykoo compagnon	un	le	Varykoos compagnons	des	les	du	au
+_629A34AB87A408AC	c_cchpe8	Varinx exterminateur compagnon	un	le	Varinx exterminateurs compagnons	des	les	du	au
+_7EC178ACE8A9B354	c_ccidd1	Zerx rugissant compagnon	un	le	Zerx rugissants compagnons	des	les	du	au
+_E92C7803D8780F85	c_ccidd2	Zerx maraudeur compagnon	un	le	Zerx maraudeurs compagnons	des	les	du	au
+_D20F2568664248FB	c_ccidd3	Zerx chasseur compagnon	un	le	Zerx chasseurs compagnons	des	les	du	au
+_7A4128A1AD59D350	c_ccidd4	Zerx rôdeur compagnon	un	le	Zerx rôdeurs compagnons	des	les	du	au
+_69D92490D8172B5C	c_ccidd5	Gullie compagnon	un	le	Gullies compagnons	des	les	du	au
+_69D924905817335C	c_ccidd7	Zerketh compagnon	un	le	Zerkeths compagnons	des	les	du	au
+_D06F6D76A5D29801	c_ccidf1	Zerx horrifiant compagnon	un	le	Zerx horrifiants compagnons	des	les	du	au
+_7C417CB2AD69D35F	c_ccidf2	Zerx charismatique compagnon	un	le	Zerx charismatiques compagnons	des	les	du	au
+_FFB198AFED9AA766	c_ccidf3	Zerx horrible compagnon	un	le	Zerx horribles compagnons	des	les	du	au
+_69D924909837275E	c_ccidf4	Grand Zerx compagnon	un	le	Grands Zerx compagnons	des	les	du	au
+_69D92490D8372B5E	c_ccidf5	Poncha compagnon	un	le	Ponchas compagnons	des	les	du	au
+_A70BD37A2815EE9C	c_ccijd5	Gar-Lo compagnon	un	le	Gar-Los compagnons	des	les	du	au
+_66EC7C1298280780	c_ccijf1	Zerx horrifiant compagnon	un	le	Zerx horrifiants compagnons	des	les	du	au
+_857D432F39AD6F47	c_ccijf2	Zerx charismatique compagnon	un	le	Zerx charismatiques compagnons	des	les	du	au
+_BB0180A2AAAACF49	c_ccijf3	Zerx horrible compagnon	un	le	Zerx horribles compagnons	des	les	du	au
+_EAD9249098373F5E	c_ccijf4	Grand Zerx compagnon	un	le	Grands Zerx compagnons	des	les	du	au
+_EAD9249058374B5E	c_ccijf7	Zerkya compagnon	un	le	Zerkyas compagnons	des	les	du	au
+_841D6F25F82DA33D	c_ccild1	Zerx rugissant compagnon	un	le	Zerx rugissants compagnons	des	les	du	au
+_841DBB2F382DEF47	c_ccild2	Zerx maraudeur compagnon	un	le	Zerx maraudeurs compagnons	des	les	du	au
+_C09154AFECAAFF51	c_ccild3	Zerx chasseur compagnon	un	le	Zerx chasseurs compagnons	des	les	du	au
+_7EB198AF6B19C75B	c_ccild4	Zerx rôdeur compagnon	un	le	Zerx rôdeurs compagnons	des	les	du	au
+_7EB198AFAA29C75B	c_ccile1	Zerx traqueur compagnon	un	le	Zerx traqueurs compagnons	des	les	du	au
+_54D0FB2E12669BA6	c_ccile2	Zerx violent compagnon	un	le	Zerx violents compagnons	des	les	du	au
+_D1B0EF3052667FA2	c_ccile3	Zerx effroyable compagnon	un	le	Zerx effroyables compagnons	des	les	du	au
+_E449F290CE252B9C	c_ccile4	Imposant Zerx compagnon	un	l'	Imposants Zerx compagnons	des	les	de l'	à l'
+_6BD924B09929575D	c_ccile8	Zerx destructeur compagnon	un	le	Zerx destructeurs compagnons	des	les	du	au
+_FBF290A3ED392762	c_ccipd1	Zerx rugissant compagnon	un	le	Zerx rugissants compagnons	des	les	du	au
+_5070EF26125677B8	c_ccipd2	Zerx maraudeur compagnon	un	le	Zerx maraudeurs compagnons	des	les	du	au
+_423C473B364C8B53	c_ccipd3	Zerx chasseur compagnon	un	le	Zerx chasseurs compagnons	des	les	du	au
+_E63C6C0359296383	c_ccipd4	Zerx rôdeur compagnon	un	le	Zerx rôdeurs compagnons	des	les	du	au
+_6CD924B0D8195B5C	c_ccipd5	Wylin compagnon	un	le	Wylins compagnons	des	les	du	au
+_E29A448F0584E4AF	c_ccipd7	Zerkoo compagnon	un	le	Zerkoos compagnons	des	les	du	au
+_26486C7F0AA9C498	c_ccipd8	Kipesta exterminateur compagnon	un	le	Kipestas exterminateurs compagnons	des	les	du	au
+_A5C65F7C1D18F0AA	c_ccjfc1	Javing angoissant compagnon	un	le	Javings angoissants compagnons	des	les	du	au
+_A5C65F7C5D18F0AA	c_ccjfc2	Javing cruel compagnon	un	le	Javings cruels compagnons	des	les	du	au
+_A5C65F7C9D18F0AA	c_ccjfc3	Javing nuisible compagnon	un	le	Javings nuisibles compagnons	des	les	du	au
+_A5C65F7CDE18F0AA	c_ccjfc4	Javing fulminant compagnon	un	le	Javings fulminants compagnons	des	les	du	au
+_A5C65F7C1D28F0AA	c_ccjfd1	Javing brutal compagnon	un	le	Javings brutaux compagnons	des	les	du	au
+_A5C65F7C5D28F0AA	c_ccjfd2	Javing malveillant compagnon	un	le	Javings malveillants compagnons	des	les	du	au
+_A5C65F7C9D28F0AA	c_ccjfd3	Javing chasseur compagnon	un	le	Javings chasseurs compagnons	des	les	du	au
+_A5C65F7CDE28F0AA	c_ccjfd4	Javing rôdeur compagnon	un	le	Javings rôdeurs compagnons	des	les	du	au
+_62DA347F058474B0	c_ccjfd5	Lerang compagnon	un	le	Lerangs compagnons	des	les	du	au
+_62DA347F058474B0	c_ccjfd7	Javkin compagnon	un	le	Javkins compagnons	des	les	du	au
+_4E333466DA887059	c_ccjfx1	<GEN>ccjfx1 compagnon							
+_B7A6818DCDF332A7	c_ccjfx2	Javing nouveau-né compagnon	un	le	Javings nouveau-nés compagnons	des	les	du	au
+_A5C65F7C1DF800AA	c_ccjja1	Javing novice compagnon	un	le	Javings novices compagnons	des	les	du	au
+_A5C65F7C5DF800AA	c_ccjja2	Javing secondaire compagnon	un	le	Javings secondaires compagnons	des	les	du	au
+_4E53D86A5A178059	c_ccjja3	<GEN>ccjja3 compagnon							
+_A5C65F7C1D0800AA	c_ccjjb1	Javing vigoureux compagnon	un	le	Javings vigoureux compagnons	des	les	du	au
+_A5C65F7C5D0800AA	c_ccjjb2	Javing commun compagnon	un	le	Javings communs compagnons	des	les	du	au
+_A5C65F7C9D0800AA	c_ccjjb3	Javing gavé compagnon	un	le	Javings gavés compagnons	des	les	du	au
+_A5C65F7CDE0800AA	c_ccjjb4	Javing intimidant compagnon	un	le	Javings intimidants compagnons	des	les	du	au
+_E9489C570A498C9B	c_cckdd8	Cuttler égorgeur compagnon	un	le	Cuttlers égorgeurs compagnons	des	les	du	au
+_669A348B03C4A8B2	c_cckdf1	Cuttler horrifiant compagnon	un	le	Cuttlers horrifiants compagnons	des	les	du	au
+_669A348B83C4A8B2	c_cckdf2	Cuttler charismatique compagnon	un	le	Cuttlers charismatiques compagnons	des	les	du	au
+_669A348B03C4A8B2	c_cckdf3	Cuttler horrible compagnon	un	le	Cuttlers horribles compagnons	des	les	du	au
+_669A348B85C4A8B2	c_cckdf4	Grand Cuttler compagnon	un	le	Grands Cuttlers compagnons	des	les	du	au
+_E9489C5749698C9B	c_cckdf7	Cuttleketh compagnon	un	le	Cuttlekeths compagnons	des	les	du	au
+_E9489C578A698C9B	c_cckdf8	Cuttler égorgeur compagnon	un	le	Cuttlers égorgeurs compagnons	des	les	du	au
+_669A348B03A4B8B2	c_cckfe1	Cuttler traqueur compagnon	un	le	Cuttlers traqueurs compagnons	des	les	du	au
+_669A348B83A4B8B2	c_cckfe2	Cuttler violent compagnon	un	le	Cuttlers violents compagnons	des	les	du	au
+_669A348B03A4B8B2	c_cckfe3	Cuttler effroyable compagnon	un	le	Cuttlers effroyables compagnons	des	les	du	au
+_669A348B85A4B8B2	c_cckfe4	Imposant Cuttler compagnon	un	l'	Imposants Cuttlers compagnons	des	les	de l'	à l'
+_E9489C578979949B	c_cckfe5	Spurlah compagnon	un	le	Spurlahs compagnons	des	les	du	au
+_E9489C570979949B	c_cckfe7	Cuttlekin compagnon	un	le	Cuttlekins compagnons	des	les	du	au
+_E9489C574A79949B	c_cckfe8	Cuttler ravageur compagnon	un	le	Cuttlers ravageurs compagnons	des	les	du	au
+_669A348B03C4B8B2	c_cckff1	Cuttler horrifiant compagnon	un	le	Cuttlers horrifiants compagnons	des	les	du	au
+_669A348B83C4B8B2	c_cckff2	Cuttler charismatique compagnon	un	le	Cuttlers charismatiques compagnons	des	les	du	au
+_669A348B03C4B8B2	c_cckff3	Cuttler horrible compagnon	un	le	Cuttlers horribles compagnons	des	les	du	au
+_669A348B85C4B8B2	c_cckff4	Grand Cuttler compagnon	un	le	Grands Cuttlers compagnons	des	les	du	au
+_E9489C57C989949B	c_cckff5	Zatchel compagnon	un	le	Zatchels compagnons	des	les	du	au
+_E9489C578A89949B	c_cckff8	Cuttler ravageur compagnon	un	le	Cuttlers ravageurs compagnons	des	les	du	au
+_FB0BE0C64A79F4B3	c_cclde1	Ocyx traqueur compagnon	un	l'	Ocyx traqueurs compagnons	des	les	de l'	à l'
+_FB0BE0C68A79F4B3	c_cclde2	Ocyx violent compagnon	un	l'	Ocyx violents compagnons	des	les	de l'	à l'
+_FB0BE0C6CA79F4B3	c_cclde3	Ocyx effroyable compagnon	un	l'	Ocyx effroyables compagnons	des	les	de l'	à l'
+_FB0BE0C60B79F4B3	c_cclde4	Imposant Ocyx compagnon	un	l'	Imposants Ocyx compagnons	des	les	de l'	à l'
+_69791C8557762B60	c_cclde5	Skellop compagnon	un	le	Skellops compagnons	des	les	du	au
+_69791C85D7763360	c_cclde7	Ocyketh compagnon	un	l'	Ocykeths compagnons	des	les	de l'	à l'
+_69791C8518763760	c_cclde8	Ocyx égorgeur compagnon	un	l'	Ocyx égorgeurs compagnons	des	les	de l'	à l'
+_E9791C8518763F60	c_cclfe8	Ocyx ravageur compagnon	un	l'	Ocyx ravageurs compagnons	des	les	de l'	à l'
+_FB0BE0C64A89FCB3	c_cclff1	Ocyx horrifiant compagnon	un	l'	Ocyx horrifiants compagnons	des	les	de l'	à l'
+_FB0BE0C68A89FCB3	c_cclff2	Ocyx charismatique compagnon	un	l'	Ocyx charismatiques compagnons	des	les	de l'	à l'
+_FB0BE0C6CA89FCB3	c_cclff3	Ocyx horrible compagnon	un	l'	Ocyx horribles compagnons	des	les	de l'	à l'
+_FB0BE0C60B89FCB3	c_cclff4	Grand Ocyx compagnon	un	le	Grands Ocyx compagnons	des	les	du	au
+_4E4334669B88705B	c_cclfx2	<GEN>cclfx2 compagnon							
+_69FF2163327DF911	c_cclfx3	Jeune Ocyx compagnon	un	l'	Jeunes Ocyx compagnons	des	les	de l'	à l'
+_D456CD441667F368	c_cclfx7	Ocyx dominant compagnon	un	l'	Ocyx dominants compagnons	des	les	de l'	à l'
+_4E53D867DB17745B	c_cclga3	<GEN>cclga3 compagnon							
+_5E4570D608F50C47	c_cclgf5_a	<GEN>cclgf5_a compagnon							
+_5E4574D608050C47	c_cclgf5_b	<GEN>cclgf5_b compagnon							
+_EB38507AD1936FB5	c_ccmff1	Jugula horrifiant compagnon	un	le	Jugulas horrifiants compagnons	des	les	du	au
+_EB38507A11A36FB5	c_ccmff2	Jugula charismatique compagnon	un	le	Jugulas charismatiques compagnons	des	les	du	au
+_EB38507A51B36FB5	c_ccmff3	Jugula horrible compagnon	un	le	Jugulas horribles compagnons	des	les	du	au
+_EB38507A92C36FB5	c_ccmff4	Grand Jugula compagnon	un	le	Grands Jugulas compagnons	des	les	du	au
+_65E9847F05C45CB4	c_ccmff7	Jukin compagnon	un	le	Jukins compagnons	des	les	du	au
+_65E9847F87C45CB4	c_ccmff8	Jugula ravageur compagnon	un	le	Jugulas ravageurs compagnons	des	les	du	au
+_EB38507AD19397BF	c_ccmpf1	Jugula horrifiant compagnon	un	le	Jugulas horrifiants compagnons	des	les	du	au
+_EB38507A11A397BF	c_ccmpf2	Jugula charismatique compagnon	un	le	Jugulas charismatiques compagnons	des	les	du	au
+_EB38507A51B397BF	c_ccmpf3	Jugula horrible compagnon	un	le	Jugulas horribles compagnons	des	les	du	au
+_EB38507A92C397BF	c_ccmpf4	Grand Jugula compagnon	un	le	Grands Jugulas compagnons	des	les	du	au
+_9094B3814DA5C382	c_ccmpf5	Vulca compagnon	un	le	Vulcas compagnons	des	les	du	au
+_1094B381CDA5C382	c_ccmpf7	Jugukoo compagnon	un	le	Jugukoos compagnons	des	les	du	au
+_65E9847F87C4ACB4	c_ccmpf8	Jugula exterminateur compagnon	un	le	Jugulas exterminateurs compagnons	des	les	du	au
+_A589003A9D784CA4	c_ccnfe8	Horncher ravageur compagnon	un	le	Hornchers ravageurs compagnons	des	les	du	au
+_4E33DC69DA68945D	c_ccnib1	<GEN>ccnib1 compagnon	i						
+_4E43DC691A68945D	c_ccnib2	<GEN>ccnib2 compagnon	i						
+_4E53DC695A68945D	c_ccnib3	<GEN>ccnib3 compagnon	i						
+_4E63DC699B68945D	c_ccnib4	<GEN>ccnib4 compagnon	i						
+_4E33E069DA78945D	c_ccnic1	<GEN>ccnic1 compagnon	i						
+_4E43E0691A78945D	c_ccnic2	<GEN>ccnic2 compagnon	i						
+_4E53E0695A78945D	c_ccnic3	<GEN>ccnic3 compagnon	i						
+_4E63E0699B78945D	c_ccnic4	<GEN>ccnic4 compagnon	i						
+_4E33E469DA88945D	c_ccnid1	<GEN>ccnid1 compagnon	i						
+_4E43E4691A88945D	c_ccnid2	<GEN>ccnid2 compagnon	i						
+_4E53E4695A88945D	c_ccnid3	<GEN>ccnid3 compagnon	i						
+_4E63E4699B88945D	c_ccnid4	<GEN>ccnid4 compagnon	i						
+_4E33E869DA98945D	c_ccnie1	<GEN>ccnie1 compagnon	i						
+_4E43E8691A98945D	c_ccnie2	<GEN>ccnie2 compagnon	i						
+_4E53E8695A98945D	c_ccnie3	<GEN>ccnie3 compagnon	i						
+_4E63E8699B98945D	c_ccnie4	<GEN>ccnie4 compagnon	i						
+_4E33EC69DAA8945D	c_ccnif1	<GEN>ccnif1 compagnon	i						
+_5E6578D607F51445	c_ccnif1_a	<GEN>ccnif1_a compagnon							
+_4E43EC691AA8945D	c_ccnif2	<GEN>ccnif2 compagnon	i						
+_5E6578D647F51446	c_ccnif2_a	<GEN>ccnif2_a compagnon							
+_4E53EC695AA8945D	c_ccnif3	<GEN>ccnif3 compagnon	i						
+_5E6578D687F51447	c_ccnif3_a	<GEN>ccnif3_a compagnon							
+_4E63EC699BA8945D	c_ccnif4	<GEN>ccnif4 compagnon	i						
+_5E6578D6C8F51448	c_ccnif4_a	<GEN>ccnif4_a compagnon							
+_5184A7820E95B783	c_ccnle8	Horncher destructeur compagnon	un	le	Hornchers destructeurs compagnons	des	les	du	au
+_E59800359E487484	c_ccnlf1	Horncher horrifiant compagnon	un	le	Hornchers horrifiants compagnons	des	les	de l'	à l'
+_E5980035DE487484	c_ccnlf2	Horncher charismatique compagnon	un	le	Hornchers charismatiques compagnons	des	les	de l'	à l'
+_E59800351E487484	c_ccnlf3	Horncher horrible compagnon	un	le	Hornchers horribles compagnons	des	les	de l'	à l'
+_E59800355F487484	c_ccnlf4	Grand Horncher compagnon	un	le	Grands Hornchers compagnons	des	les	du	au
+_1094A782CDA5B783	c_ccnlf7	Hornkan compagnon	un	le	Hornkans compagnons	des	les	du	au
+_5194A7820EA5B783	c_ccnlf8	Horncher destructeur compagnon	un	le	Hornchers destructeurs compagnons	des	les	du	au
+_E59800359F288484	c_ccnpd1	Horncher rugissant compagnon	un	le	Hornchers rugissants compagnons	des	les	de l'	à l'
+_E5980035DF288484	c_ccnpd2	Horncher maraudeur compagnon	un	le	Hornchers maraudeurs compagnons	des	les	de l'	à l'
+_E59800351F288484	c_ccnpd3	Horncher chasseur compagnon	un	le	Hornchers chasseurs compagnons	des	les	de l'	à l'
+_E598003560288484	c_ccnpd4	Horncher rôdeur compagnon	un	le	Hornchers rôdeurs compagnons	des	les	de l'	à l'
+_1074B782CD85C783	c_ccnpd7	Hornkoo compagnon	un	le	Hornkoos compagnons	des	les	du	au
+_5174B7820E85C783	c_ccnpd8	Horncher exterminateur compagnon	un	le	Hornchers exterminateurs compagnons	des	les	du	au
+_62892846D9B830B0	c_ccode8	Tyrancha égorgeur compagnon	un	le	Tyranchas égorgeurs compagnons	des	les	du	au
+_611A948703C450BE	c_ccodf1	Tyrancha horrifiant compagnon	un	le	Tyranchas horrifiants compagnons	des	les	du	au
+_611A948783C450BE	c_ccodf2	Tyrancha charismatique compagnon	un	le	Tyranchas charismatiques compagnons	des	les	du	au
+_611A948703C450BE	c_ccodf3	Tyrancha horrible compagnon	un	le	Tyranchas horribles compagnons	des	les	du	au
+_611A948785C450BE	c_ccodf4	Grand Tyrancha compagnon	un	le	Grands Tyranchas compagnons	des	les	du	au
+_611A948703A4B0BE	c_ccope1	Tyrancha traqueur compagnon	un	le	Tyranchas traqueurs compagnons	des	les	du	au
+_611A948783A4B0BE	c_ccope2	Tyrancha violent compagnon	un	le	Tyranchas violents compagnons	des	les	du	au
+_611A948703A4B0BE	c_ccope3	Tyrancha effroyable compagnon	un	le	Tyranchas effroyables compagnons	des	les	du	au
+_611A948785A4B0BE	c_ccope4	Imposant Tyrancha compagnon	un	l'	Imposants Tyranchas compagnons	des	les	de l'	à l'
+_9084BB834D95CB84	c_ccope5	Dhar-Teeh compagnon	un	le	Dhar-Teehs compagnons	des	les	du	au
+_1084BB83CD95CB84	c_ccope7	Tyrakoo compagnon	un	le	Tyrakoos compagnons	des	les	du	au
+_5184BB830E95CB84	c_ccope8	Tyrancha exterminateur compagnon	un	le	Tyranchas exterminateurs compagnons	des	les	du	au
+_611A948703C4B0BE	c_ccopf1	Tyrancha horrifiant compagnon	un	le	Tyranchas horrifiants compagnons	des	les	du	au
+_611A948783C4B0BE	c_ccopf2	Tyrancha charismatique compagnon	un	le	Tyranchas charismatiques compagnons	des	les	du	au
+_611A948703C4B0BE	c_ccopf3	Tyrancha horrible compagnon	un	le	Tyranchas horribles compagnons	des	les	du	au
+_611A948785C4B0BE	c_ccopf4	Grand Tyrancha compagnon	un	le	Grands Tyranchas compagnons	des	les	du	au
+_9094BB834DA5CB84	c_ccopf5	Ryx compagnon	un	le	Ryx compagnons	des	les	du	au
+_1094BB83CDA5CB84	c_ccopf7	Tyrakoo compagnon	un	le	Tyrakoos compagnons	des	les	du	au
+_62892846DCC860B0	c_ccopf8	Tyrancha exterminateur compagnon	un	le	Tyranchas exterminateurs compagnons	des	les	du	au
+_E9C9608817F36BAD	c_ccpfe8	Yetin ravageur compagnon	un	le	Yetins ravageurs compagnons	des	les	du	au
+_E9C9608817036FAD	c_ccpff8	Yetin ravageur compagnon	un	le	Yetins ravageurs compagnons	des	les	du	au
+_669A348B03C4D8BC	c_ccpjf1	Yetin horrifiant compagnon	un	le	Yetins horrifiants compagnons	des	les	du	au
+_669A348B83C4D8BC	c_ccpjf2	Yetin charismatique compagnon	un	le	Yetins charismatiques compagnons	des	les	du	au
+_669A348B03C4D8BC	c_ccpjf3	Yetin horrible compagnon	un	le	Yetins horribles compagnons	des	les	du	au
+_669A348B85C4D8BC	c_ccpjf4	Grand Yetin compagnon	un	le	Grands Yetins compagnons	des	les	du	au
+_E9C96088D6F37FB1	c_ccpjf7	Yetikya compagnon	un	le	Yetikyas compagnons	des	les	du	au
+_259635BD090B2384	c_chadc1	Arma robuste compagnon	un	l'	Armas robustes compagnons	des	les	de l'	à l'
+_A8B1DC09D1966EC6	c_chadc2	Arma prudent compagnon	un	l'	Armas prudents compagnons	des	les	de l'	à l'
+_25B1BC0111B6AAC5	c_chadc3	Arma glouton compagnon	un	l'	Armas gloutons compagnons	des	les	de l'	à l'
+_BE7F8BF924CE2F25	c_chadc4	Arma grogneur compagnon	un	l'	Armas grogneurs compagnons	des	les	de l'	à l'
+_FEFBCA5E519CE3E1	c_chafc5	Hisserto compagnon	un	l'	Hissertos compagnons	des	les	du	au
+_3E3F6F06E68E7F24	c_chafd1	Arma bourru compagnon	un	l'	Armas bourrus compagnons	des	les	de l'	à l'
+_6A2881CC491B2B84	c_chafd2	Arma obstiné compagnon	un	l'	Armas obstinés compagnons	des	les	de l'	à l'
+_148D3FD6CA2BE7F0	c_chafd3	Arma radical compagnon	un	l'	Armas radicaux compagnons	des	les	de l'	à l'
+_3F909B05ABEF5B28	c_chafd4	Arma parasitaire compagnon	un	l'	Armas parasitaires compagnons	des	les	de l'	à l'
+_3F909B05EAFF5B28	c_chafe1	Arma irrité compagnon	un	l'	Armas irrités compagnons	des	les	de l'	à l'
+_22E777FFAB28A9BE	c_chafe2	Arma brutal compagnon	un	l'	Armas brutaux compagnons	des	les	de l'	à l'
+_E5401C0F11D6B6D6	c_chafe3	Arma farouche compagnon	un	l'	Armas farouches compagnons	des	les	de l'	à l'
+_6A81D00A52E576D5	c_chafe4	Arma violent compagnon	un	l'	Armas violents compagnons	des	les	de l'	à l'
+_65086C771B963355	c_chafe5	Raktol compagnon	un	le	Raktols compagnons	des	les	du	au
+_61E498BD0B39BCA0	c_chaje8	Arma démolisseur compagnon	un	l'	Armas démolisseurs compagnons	des	les	de l'	à l'
+_23B0E40F91157EC5	c_chajf1	Arma furieux compagnon	un	l'	Armas furieux compagnons	des	les	de l'	à l'
+_82C1FB8201AC1709	c_chajf2	Arma fier compagnon	un	l'	Armas fiers compagnons	des	les	de l'	à l'
+_FBBF93EF25DF4B1A	c_chajf3	Arma féroce compagnon	un	l'	Armas féroces compagnons	des	les	de l'	à l'
+_66086C77DBA63F56	c_chajf4	Arma inapaisé compagnon	un	l'	Armas inapaisés compagnons	des	les	de l'	à l'
+_66086C771BA64356	c_chajf5	Manda compagnon	un	le	Mandas compagnons	des	les	du	au
+_66086C77DCA64F56	c_chajf8	Arma démolisseur compagnon	un	l'	Armas démolisseurs compagnons	des	les	de l'	à l'
+_BE6FABFC255E432C	c_chale1	Arma irrité compagnon	un	l'	Armas irrités compagnons	des	les	de l'	à l'
+_987E33E48A3B53F1	c_chale2	Arma brutal compagnon	un	l'	Armas brutaux compagnons	des	les	de l'	à l'
+_155E27E6CA3B37ED	c_chale3	Arma farouche compagnon	un	l'	Armas farouches compagnons	des	les	de l'	à l'
+_653669C6082B4384	c_chale4	Arma violent compagnon	un	l'	Armas violents compagnons	des	les	de l'	à l'
+_E7086C971B984B55	c_chale5	Tron compagnon	un	le	Trons compagnons	des	les	du	au
+_E7086C979B985355	c_chale7	Arkan compagnon	un	le	Arkans compagnons	des	les	du	au
+_653669C6473B4384	c_chalf1	Arma furieux compagnon	un	l'	Armas furieux compagnons	des	les	de l'	à l'
+_C0CDA4C59BFB9020	c_chalf2	Arma fier compagnon	un	l'	Armas fiers compagnons	des	les	de l'	à l'
+_C7BE20E1FE0113E1	c_chalf3	Arma féroce compagnon	un	l'	Armas féroces compagnons	des	les	de l'	à l'
+_E7086C77DBA64756	c_chalf4	Arma inapaisé compagnon	un	l'	Armas inapaisés compagnons	des	les	de l'	à l'
+_3BB0A3F0686EA333	c_chapd1	Arma bourru compagnon	un	l'	Armas bourrus compagnons	des	les	de l'	à l'
+_941E27DC8A2B2F03	c_chapd2	Arma obstiné compagnon	un	l'	Armas obstinés compagnons	des	les	de l'	à l'
+_3F80FF8EFE4B3315	c_chapd3	Arma radical compagnon	un	l'	Armas radicaux compagnons	des	les	de l'	à l'
+_A300D4005216DAC8	c_chapd4	Arma parasitaire compagnon	un	l'	Armas parasitaires compagnons	des	les	de l'	à l'
+_A300D4009126DAC8	c_chape1	Arma irrité compagnon	un	l'	Armas irrités compagnons	des	les	de l'	à l'
+_A2F01814D1D566BE	c_chape2	Arma brutal compagnon	un	l'	Armas brutaux compagnons	des	les	de l'	à l'
+_7D62DB3B3C3D0FC2	c_chape3	Arma farouche compagnon	un	l'	Armas farouches compagnons	des	les	de l'	à l'
+_5E34039C7C47C55C	c_chape4	Arma violent compagnon	un	l'	Armas violents compagnons	des	les	de l'	à l'
+_E8086C971B985B55	c_chape5	Smyler compagnon	un	le	Smylers compagnons	des	les	du	au
+_6649787605A4E49F	c_chape7	Armkoo compagnon	un	le	Armkoos compagnons	des	les	du	au
+_E8086C97DC986755	c_chape8	Arma exterminateur compagnon	un	l'	Armas exterminateurs compagnons	des	les	du	à l'
+_9AC7FF1B65CCB323	c_chbdc1	Bodoc robuste compagnon	un	le	Bodocs robustes compagnons	des	les	du	au
+_D02050C7136733FE	c_chbdc2	Bodoc prudent compagnon	un	le	Bodocs prudents compagnons	des	les	du	au
+_4DA050BFD438030B	c_chbdc3	Bodoc glouton compagnon	un	le	Bodocs gloutons compagnons	des	les	du	au
+_7B32C83C7BEDCCC4	c_chbdc4	Bodoc grogneur compagnon	un	le	Bodocs grogneurs compagnons	des	les	du	au
+_7AA2CC47B93DD8CF	c_chbfa1	Bodoc allaitant compagnon	un	le	Bodocs allaitants compagnons	des	les	du	au
+_3B828C4BBA1D98D3	c_chbfa2	Bodoc sevré compagnon	un	le	Bodocs sevrés compagnons	des	les	du	au
+_7EB3B44E3D4EC0D6	c_chbfa3	Bodoc docile compagnon	un	le	Bodocs dociles compagnons	des	les	du	au
+_24C79F1565BCBB23	c_chbfb1	Bodoc craintif compagnon	un	le	Bodocs craintifs compagnons	des	les	du	au
+_9A873F0FA5BCBB23	c_chbfb2	Bodoc vagabondant compagnon	un	le	Bodocs vagabondants compagnons	des	les	du	au
+_2521F02D24832DC1	c_chbfb3	Bodoc détalant compagnon	un	le	Bodocs détalants compagnons	des	les	du	au
+_A0E76F0F26BCBB23	c_chbfb4	Bodoc endiablé compagnon	un	le	Bodocs endiablés compagnons	des	les	du	au
+_28188871D0A35F94	c_chbfb6	Bodoc contagieux compagnon	un	le	Bodocs contagieux compagnons	des	les	du	au
+_2818887110B35F94	c_chbfb7	Bodokin compagnon	un	le	Bodokins compagnons	des	les	du	au
+_2818887151C35F94	c_chbfb8	Bodoc ravageur compagnon	un	le	Bodocs ravageurs compagnons	des	les	du	au
+_A0E76F0F65CCBB23	c_chbfc1	Bodoc robuste compagnon	un	le	Bodocs robustes compagnons	des	les	du	au
+_D02050C713673BFE	c_chbfc2	Bodoc prudent compagnon	un	le	Bodocs prudents compagnons	des	les	du	au
+_9AE76F23E5CCBB23	c_chbfc3	Bodoc glouton compagnon	un	le	Bodocs gloutons compagnons	des	les	du	au
+_3D32F43D3DED00C5	c_chbfc4	Bodoc grogneur compagnon	un	le	Bodocs grogneurs compagnons	des	les	du	au
+_70A6B986845F8BD7	c_chbfx2	Bodoc docile compagnon	un	le	Bodocs dociles compagnons	des	les	du	au
+_9053346658D87051	c_chbfx3	<GEN>chbfx3 compagnon							
+_116F6CBE95074FF4	c_chbje1	Bodoc irrité compagnon	un	le	Bodocs irrités compagnons	des	les	du	au
+_884BEF19555F3F4B	c_chbje2	Bodoc brutal compagnon	un	le	Bodocs brutaux compagnons	des	les	du	au
+_4BC140CE10A7CF03	c_chbje3	Bodoc farouche compagnon	un	le	Bodocs farouches compagnons	des	les	du	au
+_4DC040CDD117F7FB	c_chbje4	Bodoc violent compagnon	un	le	Bodocs violents compagnons	des	les	du	au
+_2818887190A37B9A	c_chblc5	Dabbin compagnon	un	le	Dabbins compagnons	des	les	du	au
+_94475C83AD1AEB3B	c_chbld1	Bodoc bourru compagnon	un	le	Bodocs bourrus compagnons	des	les	du	au
+_9477C483ED1BF745	c_chbld2	Bodoc obstiné compagnon	un	le	Bodocs obstinés compagnons	des	les	du	au
+_FD62844DBC2DA8D5	c_chbld3	Bodoc radical compagnon	un	le	Bodocs radicaux compagnons	des	les	du	au
+_BB82C846BB4DECCE	c_chbld4	Bodoc parasitaire compagnon	un	le	Bodocs parasitaires compagnons	des	les	du	au
+_3BC3C0437A8EF4CB	c_chbpd1	Bodoc bourru compagnon	un	le	Bodocs bourrus compagnons	des	les	du	au
+_047B331894FE8756	c_chbpd2	Bodoc obstiné compagnon	un	le	Bodocs obstinés compagnons	des	les	du	au
+_5085548EAC5A333D	c_chbpd3	Bodoc radical compagnon	un	le	Bodocs radicaux compagnons	des	les	du	au
+_116F6CBE56F767F4	c_chbpd4	Bodoc parasitaire compagnon	un	le	Bodocs parasitaires compagnons	des	les	du	au
+_1699948E5C689448	c_chbpd5	Gormac compagnon	un	le	Gormacs compagnons	des	les	du	au
+_116F6CBE950767F4	c_chbpe1	Bodoc irrité compagnon	un	le	Bodocs irrités compagnons	des	les	du	au
+_CFD060D290870BEE	c_chbpe2	Bodoc brutal compagnon	un	le	Bodocs brutaux compagnons	des	les	du	au
+_D6566B77EBEBABFA	c_chbpe3	Bodoc farouche compagnon	un	le	Bodocs farouches compagnons	des	les	du	au
+_DA75F1DDDAF885EB	c_chbpe4	Bodoc violent compagnon	un	le	Bodocs violents compagnons	des	les	du	au
+_5699948E5C789448	c_chbpe5	Glump compagnon	un	le	Glumps compagnons	des	les	du	au
+_B9F9C5EB243C50A7	c_chcda1	Capryni allaitant compagnon	un	le	Caprynis allaitants compagnons	des	les	du	au
+_30D9355DD7A81F46	c_chcda2	Capryni sevré compagnon	un	le	Caprynis sevrés compagnons	des	les	du	au
+_36EF7478759A7801	c_chcdb1	Capryni craintif compagnon	un	le	Caprynis craintifs compagnons	des	les	du	au
+_52F80D4D258EEB12	c_chcdb2	Capryni vagabondant compagnon	un	le	Caprynis vagabondants compagnons	des	les	du	au
+_55FAB568A62E6703	c_chcdb3	Capryni détalant compagnon	un	le	Caprynis détalants compagnons	des	les	du	au
+_D3614C12541753B4	c_chcdb4	Capryni endiablé compagnon	un	le	Caprynis endiablés compagnons	des	les	du	au
+_69573F775D188CA8	c_chcdb7	Capryketh compagnon	un	le	Caprykeths compagnons	des	les	du	au
+_F7CDAFABB6508A75	c_chcfa1	Capryni allaitant compagnon	un	le	Caprynis allaitants compagnons	des	les	du	au
+_F7CDAFABF6508A75	c_chcfa2	Capryni sevré compagnon	un	le	Caprynis sevrés compagnons	des	les	du	au
+_1D319C0F9317AFB4	c_chcfb1	Capryni craintif compagnon	un	le	Caprynis craintifs compagnons	des	les	du	au
+_D5E06C0CD3175BB2	c_chcfb2	Capryni vagabondant compagnon	un	le	Caprynis vagabondants compagnons	des	les	du	au
+_92FFBB00A59C425F	c_chcfb3	Capryni détalant compagnon	un	le	Caprynis détalants compagnons	des	les	du	au
+_D910840C541793B5	c_chcfb4	Capryni endiablé compagnon	un	le	Caprynis endiablés compagnons	des	les	du	au
+_328A2E86F38A2923	c_chcfx2	Capryni nauséeux compagnon	un	le	Caprynis nauséeux compagnons	des	les	du	au
+_F5D8E5E12A2C6CBB	c_chcjd1	Capryni bourru compagnon	un	le	Caprynis bourrus compagnons	des	les	du	au
+_40AB69E7E30AB584	c_chcjd2	Capryni  obstiné compagnon	un	le	Caprynis  obstinés compagnons	des	les	du	au
+_15716C1513376FB2	c_chcjd3	Capryni radical compagnon	un	le	Caprynis radicaux compagnons	des	les	du	au
+_37CFB878379AD401	c_chcjd4	Capryni parasitaire compagnon	un	le	Caprynis parasitaires compagnons	des	les	du	au
+_AA084C574918A8A5	c_chcjd5	Ferryni compagnon	un	le	Ferrynis compagnons	des	les	du	au
+_D4C15C11932773AB	c_chclc1	Capryni robuste compagnon	un	le	Caprynis robustes compagnons	des	les	du	au
+_514F97FDA8CC6E63	c_chclc2	Capryni prudent compagnon	un	le	Caprynis prudents compagnons	des	les	du	au
+_51B07707E82C865B	c_chclc3	Capryni glouton compagnon	un	le	Caprynis gloutons compagnons	des	les	du	au
+_6D02E2433D0799E0	c_chclc4	Capryni grogneur compagnon	un	le	Caprynis grogneurs compagnons	des	les	du	au
+_24DBD3E7CC6D0D84	c_chclc5	Runroy compagnon	un	le	Runroys compagnons	des	les	du	au
+_3057F1001DEAE0A8	c_chcld4	Capryni parasitaire compagnon	un	le	Caprynis parasitaires compagnons	des	les	du	au
+_E869C835DD7884AF	c_chcld7	Caprykan compagnon	un	le	Caprykans compagnons	des	les	du	au
+_3AA09B0766AEA738	c_chdda1	Yubo allaitant compagnon	un	le	Yubos allaitants compagnons	des	les	du	au
+_8C1DA8E3596B241C	c_chdda2	Yubo sevré compagnon	un	le	Yubos sevrés compagnons	des	les	du	au
+_A580C41C97B556C6	c_chddb1	Yubo craintif compagnon	un	le	Yubos craintifs compagnons	des	les	du	au
+_550E27EB488CE7FE	c_chddb2	Yubo vagabondant compagnon	un	le	Yubos vagabondants compagnons	des	les	du	au
+_56200BFC4CAB4FF0	c_chddb3	Yubo détalant compagnon	un	le	Yubos détalants compagnons	des	les	du	au
+_259635CB8A7B8F9F	c_chddb4	Yubo endiablé compagnon	un	le	Yubos endiablés compagnons	des	les	du	au
+_BF115B6FFEAC67F9	c_chdfa1	Yubo allaitant compagnon	un	le	Yubos allaitants compagnons	des	les	du	au
+_9EA77F092DEAA9D7	c_chdfa2	Yubo sevré compagnon	un	le	Yubos sevrés compagnons	des	les	du	au
+_9053D866D9677053	c_chdfa3	<GEN>chdfa3 compagnon							
+_6AE785DC097B979F	c_chdfb1	Yubo craintif compagnon	un	le	Yubos craintifs compagnons	des	les	du	au
+_25764DCD887B979F	c_chdfb2	Yubo vagabondant compagnon	un	le	Yubos vagabondants compagnons	des	les	du	au
+_1E27E7FB6DFAA9AF	c_chdfb3	Yubo détalant compagnon	un	le	Yubos détalants compagnons	des	les	du	au
+_A88771D3097B979F	c_chdfb4	Yubo endiablé compagnon	un	le	Yubos endiablés compagnons	des	les	du	au
+_06552A38A54F654D	c_chdfb5	Ora compagnon	un	l'	Oras compagnons	des	les	de l'	à l'
+_C19F1F61D507BAD2	c_chdfx1	Yubo inexpérimenté compagnon	un	le	Yubos inexpérimentés compagnons	des	les	du	au
+_9033DC6958B89453	c_chdib1	<GEN>chdib1 compagnon	i						
+_9043DC6998B89453	c_chdib2	<GEN>chdib2 compagnon	i						
+_9053DC69D8B89453	c_chdib3	<GEN>chdib3 compagnon	i						
+_9063DC6919B89453	c_chdib4	<GEN>chdib4 compagnon	i						
+_9093DC69D9B89453	c_chdib7	<GEN>chdib7 compagnon	i						
+_3AA09B0766AEBF38	c_chdja1	Yubo allaitant compagnon	un	le	Yubos allaitants compagnons	des	les	du	au
+_8C1DA8E3596B3C1C	c_chdja2	Yubo sevré compagnon	un	le	Yubos sevrés compagnons	des	les	du	au
+_A580C41C97B56EC6	c_chdjb1	Yubo craintif compagnon	un	le	Yubos craintifs compagnons	des	les	du	au
+_550E27EB488CFFFE	c_chdjb2	Yubo vagabondant compagnon	un	le	Yubos vagabondants compagnons	des	les	du	au
+_56200BFC4CAB67F0	c_chdjb3	Yubo détalant compagnon	un	le	Yubos détalants compagnons	des	les	du	au
+_259635CB8A7BA79F	c_chdjb4	Yubo endiablé compagnon	un	le	Yubos endiablés compagnons	des	les	du	au
+_A72681D0066BAF9F	c_chdla1	Yubo allaitant compagnon	un	le	Yubos allaitants compagnons	des	les	du	au
+_BCEFEF09AC3E7F59	c_chdla2	Yubo sevré compagnon	un	le	Yubos sevrés compagnons	des	les	du	au
+_A580C41C97B576C6	c_chdlb1	Yubo craintif compagnon	un	le	Yubos craintifs compagnons	des	les	du	au
+_BFA1477E3E4C6B08	c_chdlb2	Yubo vagabondant compagnon	un	le	Yubos vagabondants compagnons	des	les	du	au
+_3E912F78FD3C5302	c_chdlb3	Yubo détalant compagnon	un	le	Yubos détalants compagnons	des	les	du	au
+_250621CE4A7BAF9F	c_chdlb4	Yubo endiablé compagnon	un	le	Yubos endiablés compagnons	des	les	du	au
+_6A88788F9DE75755	c_chdlb8	Yubo destructeur compagnon	un	le	Yubos destructeurs compagnons	des	les	du	au
+_0D2B9B5BC7C204F6	c_chefx3	Jeune Cray compagnon	un	le	Jeunes Crays compagnons	des	les	du	au
+_72D8F5A7F6138445	c_chefx7	Cray dominant compagnon	un	le	Crays dominants compagnons	des	les	du	au
+_E67621D30B2B438A	c_cheja3	Cray docile compagnon	un	le	Crays dociles compagnons	des	les	du	au
+_ADF5381488072508	c_cheje5	Tin-bok-haï compagnon	un	le	Tin-bok-haïs compagnons	des	les	du	au
+_67062DC5882B4B8A	c_chela3	Cray docile compagnon	un	le	Crays dociles compagnons	des	les	du	au
+_ED886C79DC965757	c_chelc8	Cray destructeur compagnon	un	le	Crays destructeurs compagnons	des	les	du	au
+_8181876CC04CABF7	c_cheld1	Cray bourru compagnon	un	le	Crays bourrus compagnons	des	les	du	au
+_8181D376004CF701	c_cheld2	Cray obstiné compagnon	un	le	Crays obstinés compagnons	des	les	du	au
+_FD4F6FFC6D1F7B40	c_cheld3	Cray radical compagnon	un	le	Crays radicaux compagnons	des	les	du	au
+_BB6FB3FCEC8E434A	c_cheld4	Cray parasitaire compagnon	un	le	Crays parasitaires compagnons	des	les	du	au
+_ED886C791BA64B58	c_cheld5	Crimp compagnon	un	le	Crimps compagnons	des	les	du	au
+_653669DE0B6B4B8A	c_chele4	Cray violent compagnon	un	le	Crays violents compagnons	des	les	du	au
+_6C17905709988499	c_chele7	Craykan compagnon	un	le	Craykans compagnons	des	les	du	au
+_4D7602C6D353D953	c_chfjb5	Zoann compagnon	un	le	Zoanns compagnons	des	les	du	au
+_E470BC436E97DD77	c_chfjc1	Messab robuste compagnon	un	le	Messabs robustes compagnons	des	les	du	au
+_0CFEFE439E0BAB4F	c_chfjc2	Messab prudent compagnon	un	le	Messabs prudents compagnons	des	les	du	au
+_87FEFE3D212AB35C	c_chfjc3	Messab glouton compagnon	un	le	Messabs gloutons compagnons	des	les	du	au
+_53078547728D8A42	c_chfjc4	Messab grogneur compagnon	un	le	Messabs grogneurs compagnons	des	les	du	au
+_53078547B19D8A42	c_chfjd1	Messab bourru compagnon	un	le	Messabs bourrus compagnons	des	les	du	au
+_489D263620BA8363	c_chfjd2	Messab obstiné compagnon	un	le	Messabs obstinés compagnons	des	les	du	au
+_275D3E7C79C855D6	c_chfjd3	Messab radical compagnon	un	le	Messabs radicaux compagnons	des	les	du	au
+_12877537745C5E52	c_chfjd4	Messab parasitaire compagnon	un	le	Messabs parasitaires compagnons	des	les	du	au
+_68AA44828784809B	c_chfjd8	Messab démolisseur compagnon	un	le	Messabs démolisseurs compagnons	des	les	du	au
+_26A1D0346E77E581	c_chfla1	Messab allaitant compagnon	un	le	Messabs allaitants compagnons	des	les	du	au
+_5498B14AF27DD258	c_chfla2	Messab sevré compagnon	un	le	Messabs sevrés compagnons	des	les	du	au
+_88FD262E205A3F60	c_chflb1	Messab craintif compagnon	un	le	Messabs craintifs compagnons	des	les	du	au
+_B2A6F81C5C705CA6	c_chflb2	Messab vagabondant compagnon	un	le	Messabs vagabondants compagnons	des	les	du	au
+_B036F00B9C6F44B0	c_chflb3	Messab détalant compagnon	un	le	Messabs détalants compagnons	des	les	du	au
+_A220C8422F87E577	c_chflb4	Messab endiablé compagnon	un	le	Messabs endiablés compagnons	des	les	du	au
+_68AA44820544909B	c_chflb7	Messakan compagnon	un	le	Messakans compagnons	des	les	du	au
+_E06C6BD107CCD58E	c_chgdb5	Ibakus compagnon	un	l'	Ibakus compagnons	des	les	de l'	à l'
+_D6487541B58E8240	c_chgdd1	Lumper bourru compagnon	un	le	Lumpers bourrus compagnons	des	les	du	au
+_4D5D0E46E4FA5F6E	c_chgdd2	Lumper obstiné compagnon	un	le	Lumpers obstinés compagnons	des	les	du	au
+_EB4D3E8C7ED819E1	c_chgdd3	Lumper radical compagnon	un	le	Lumpers radicaux compagnons	des	les	du	au
+_95C86531784D5650	c_chgdd4	Lumper parasitaire compagnon	un	le	Lumpers parasitaires compagnons	des	les	du	au
+_95C86531B75D5650	c_chgde1	Lumper irrité compagnon	un	le	Lumpers irrités compagnons	des	les	du	au
+_DAF8694A370D8E52	c_chgde2	Lumper brutal compagnon	un	le	Lumpers brutaux compagnons	des	les	du	au
+_EFC29863AE9D9CF0	c_chgde3	Lumper farouche compagnon	un	le	Lumpers farouches compagnons	des	les	du	au
+_AC4D6AA5019721EE	c_chgde4	Lumper violent compagnon	un	le	Lumpers violents compagnons	des	les	du	au
+_A849848105A490A1	c_chgde5	Godgin compagnon	un	le	Godgins compagnons	des	les	du	au
+_1859AD3779EE8E54	c_chgpd1	Lumper bourru compagnon	un	le	Lumpers bourrus compagnons	des	les	du	au
+_ED53D05B6C1E04E8	c_chgpd2	Lumper obstiné compagnon	un	le	Lumpers obstinés compagnons	des	les	du	au
+_36354C1CA080909F	c_chgpd3	Lumper radical compagnon	un	le	Lumpers radicaux compagnons	des	les	du	au
+_4D9D0251E5FA8B69	c_chgpd4	Lumper parasitaire compagnon	un	le	Lumpers parasitaires compagnons	des	les	du	au
+_AB88509ADAB38FB9	c_chgpd5	Spyker compagnon	un	le	Spykers compagnons	des	les	du	au
+_2AD79C60C9D9D49B	c_chgpd7	Lumpkoo compagnon	un	le	Lumpkoos compagnons	des	les	du	au
+_65EF3E0465855360	c_chgpf1	Lumper furieux compagnon	un	le	Lumpers furieux compagnons	des	les	du	au
+_6A7E9AA6BEC879DA	c_chgpf2	Lumper fier compagnon	un	le	Lumpers fiers compagnons	des	les	du	au
+_5958493636CE8A45	c_chgpf3	Lumper féroce compagnon	un	le	Lumpers féroces compagnons	des	les	du	au
+_AB88509A9AC397B9	c_chgpf4	Lumper inapaisé compagnon	un	le	Lumpers inapaisés compagnons	des	les	du	au
+_AB88509ADAD397B9	c_chgpf5	Budaï compagnon	un	le	Budaïs compagnons	des	les	du	au
+_AB88509A5AF397B9	c_chgpf7		Lumpkoo	un	le compagnons	Lumpkoos	des	les	du
+_A849848187C4F0A1	c_chgpf8	Lumper exterminateur compagnon	un	le	Lumpers exterminateurs compagnons	des	les	du	au
+_E02CD7E5CCFCB589	c_chhdc5	Kussok compagnon	un	le	Kussoks compagnons	des	les	du	au
+_32883DDEEABDDCB7	c_chhdd1	Mektoub bourru compagnon	un	le	Mektoubs bourrus compagnons	des	les	du	au
+_37AF6885B67A6C13	c_chhdd2	Mektoub obstiné compagnon	un	le	Mektoubs obstinés compagnons	des	les	du	au
+_CA0B39D3A3AA8D7B	c_chhdd3	Mektoub radical compagnon	un	le	Mektoubs radicaux compagnons	des	les	du	au
+_F109D9DBA60CDCC7	c_chhdd4	Mektoub parasitaire compagnon	un	le	Mektoubs parasitaires compagnons	des	les	du	au
+_2BB75C614948C0A0	c_chhdd5	Buntah compagnon	un	le	Buntahs compagnons	des	les	du	au
+_F9202C8BB8BB3819	c_chhfa3	Mektoub docile compagnon	un	le	Mektoubs dociles compagnons	des	les	du	au
+_94A14812D4679FC1	c_chhfc1	Mektoub robuste compagnon	un	le	Mektoubs robustes compagnons	des	les	du	au
+_B810508437CB5C12	c_chhfc2	Mektoub prudent compagnon	un	le	Mektoubs prudents compagnons	des	les	du	au
+_1142481C546767C1	c_chhfc3	Mektoub glouton compagnon	un	le	Mektoubs gloutons compagnons	des	les	du	au
+_75E82DE1EC5D3CB5	c_chhfc4	Mektoub grogneur compagnon	un	le	Mektoubs grogneurs compagnons	des	les	du	au
+_2BB75C61C958C8A0	c_chhfc8	Mektoub ravageur compagnon	un	le	Mektoubs ravageurs compagnons	des	les	du	au
+_75E82DE12B6D3CB5	c_chhfd1	Mektoub bourru compagnon	un	le	Mektoubs bourrus compagnons	des	les	du	au
+_97334C181477BBC4	c_chhfd2	Mektoub obstiné compagnon	un	le	Mektoubs obstinés compagnons	des	les	du	au
+_92F8ED5C613F5B02	c_chhfd3	Mektoub radical compagnon	un	le	Mektoubs radicaux compagnons	des	les	du	au
+_339911E56B0E3CD6	c_chhfd4	Mektoub parasitaire compagnon	un	le	Mektoubs parasitaires compagnons	des	les	du	au
+_ABC8A947C7E355C2	c_chhfx2	Mektoub docile compagnon	un	le	Mektoubs dociles compagnons	des	les	du	au
+_30AAA166D284C0CE	c_chhfx3	Jeune Mektoub compagnon	un	le	Jeunes Mektoubs compagnons	des	les	du	au
+_875DA6D3C914DD97	c_chhja1	Mektoub allaitant compagnon	un	le	Mektoubs allaitants compagnons	des	les	du	au
+_C44BC113DDBCAD85	c_chhja2	Mektoub sevré compagnon	un	le	Mektoubs sevrés compagnons	des	les	du	au
+_360F448375BA6011	c_chhjb1	Mektoub craintif compagnon	un	le	Mektoubs craintifs compagnons	des	les	du	au
+_D0D1100814579BBE	c_chhjb2	Mektoub vagabondant compagnon	un	le	Mektoubs vagabondants compagnons	des	les	du	au
+_B0C9FDF0299E08C9	c_chhjb3	Mektoub détalant compagnon	un	le	Mektoubs détalants compagnons	des	les	du	au
+_33F911E96BCE4CD6	c_chhjb4	Mektoub endiablé compagnon	un	le	Mektoubs endiablés compagnons	des	les	du	au
+_F2C831DC6A7D0CC8	c_chhle1	Mektoub irrité compagnon	un	le	Mektoubs irrités compagnons	des	les	du	au
+_D708E17F611FAB02	c_chhle2	Mektoub brutal compagnon	un	le	Mektoubs brutaux compagnons	des	les	du	au
+_15C8D57AA0EEB302	c_chhle3	Mektoub farouche compagnon	un	le	Mektoubs farouches compagnons	des	les	du	au
+_D3D1600D958783B9	c_chhle4	Mektoub violent compagnon	un	le	Mektoubs violents compagnons	des	les	du	au
+_2BB75C8189D8E0A0	c_chhle5	Norse compagnon	un	le	Norses compagnons	des	les	du	au
+_4D5FAEE14B637199	c_chhpf1	Mektoub furieux compagnon	un	le	Mektoubs furieux compagnons	des	les	du	au
+_464DA1EDDDCC5D85	c_chhpf2	Mektoub fier compagnon	un	le	Mektoubs fiers compagnons	des	les	du	au
+_72980DD3680D20C6	c_chhpf3	Mektoub féroce compagnon	un	le	Mektoubs féroces compagnons	des	les	du	au
+_2BB75C618929F0A0	c_chhpf4	Mektoub inapaisé compagnon	un	le	Mektoubs inapaisés compagnons	des	les	du	au
+_2BB75C81C929F0A0	c_chhpf5	Bukah compagnon	un	le	Bukahs compagnons	des	les	du	au
+_2BB75C814929F0A0	c_chhpf7	Mekoo compagnon	un	le	Mekoos compagnons	des	les	du	au
+_2BB75C618A29F0A0	c_chhpf8	Mektoub exterminateur compagnon	un	le	Mektoubs exterminateurs compagnons	des	les	du	au
+_53D84931B44D8A45	c_chkde1	Timari irrité compagnon	un	le	Timaris irrités compagnons	des	les	du	au
+_98084D4A34FDC247	c_chkde2	Timari brutal compagnon	un	le	Timaris brutaux compagnons	des	les	du	au
+_2BC24478EA9D4809	c_chkde3	Timari farouche compagnon	un	le	Timaris farouches compagnons	des	les	du	au
+_ABCE6A9C0277E5E6	c_chkde4	Timari violent compagnon	un	le	Timaris violents compagnons	des	les	du	au
+_E449548905A46CB6	c_chkde5	Fimpon compagnon	un	le	Fimpons compagnons	des	les	du	au
+_ABCE6A9C4187E5E6	c_chkdf1	Timari furieux compagnon	un	le	Timaris furieux compagnons	des	les	du	au
+_13D88539F4ADCE47	c_chkdf2	Timari fier compagnon	un	le	Timaris fiers compagnons	des	les	du	au
+_D728A147F11EC24B	c_chkdf3	Timari féroce compagnon	un	le	Timaris féroces compagnons	des	les	du	au
+_E449548985C46CB6	c_chkdf4	Timari inapaisé compagnon	un	le	Timaris inapaisés compagnons	des	les	du	au
+_95484D41364DD64E	c_chkjd1	Timari bourru compagnon	un	le	Timaris bourrus compagnons	des	les	du	au
+_6A8E4E93C0D71DE1	c_chkjd2	Timari obstiné compagnon	un	le	Timaris obstinés compagnons	des	les	du	au
+_6651E42E6E58F97D	c_chkjd3	Timari radical compagnon	un	le	Timaris radicaux compagnons	des	les	du	au
+_8D2D0245A5CB3764	c_chkjd4	Timari parasitaire compagnon	un	le	Timaris parasitaires compagnons	des	les	du	au
+_E449548905849CB6	c_chkjd7	Timkya compagnon	un	le	Timkyas compagnons	des	les	du	au
+_8D2D0245E4DB3764	c_chkje1	Timari irrité compagnon	un	le	Timaris irrités compagnons	des	les	du	au
+_2BF3207DAACE3C0E	c_chkje2	Timari brutal compagnon	un	le	Timaris brutaux compagnons	des	les	du	au
+_8E7ED641E21B3B53	c_chkje3	Timari farouche compagnon	un	le	Timaris farouches compagnons	des	les	du	au
+_508DD642E59B075A	c_chkje4	Timari violent compagnon	un	le	Timaris violents compagnons	des	les	du	au
+_67A8388F99E7375D	c_chldb8	Yelk égorgeur compagnon	un	le	Yelks égorgeurs compagnons	des	les	du	au
+_CF94B57EE4EEF751	c_chldf1	Yelk furieux compagnon	un	le	Yelks furieux compagnons	des	les	du	au
+_7C2EEFFFAA8E1B5D	c_chldf2	Yelk fier compagnon	un	le	Yelks fiers compagnons	des	les	du	au
+_FF9E0BFCEABFEF64	c_chldf3	Yelk féroce compagnon	un	le	Yelks féroces compagnons	des	les	du	au
+_67A8388F98272761	c_chldf4	Yelk inapaisé compagnon	un	le	Yelks inapaisés compagnons	des	les	du	au
+_67A8388FD8272B61	c_chldf5	Minyon compagnon	un	le	Minyons compagnons	des	les	du	au
+_67A8388F58273361	c_chldf7	Yelketh compagnon	un	le	Yelkeths compagnons	des	les	du	au
+_BCD137FF9588F324	c_chlfa3	Yelk docile compagnon	un	le	Yelks dociles compagnons	des	les	du	au
+_05220C4F880FF63B	c_chlfe1	Yelk irrité compagnon	un	le	Yelks irrités compagnons	des	les	du	au
+_73CA242619488908	c_chlfe2	Yelk brutal compagnon	un	le	Yelks brutaux compagnons	des	les	du	au
+_7DB04F1456D8E731	c_chlfe3	Yelk farouche compagnon	un	le	Yelks farouches compagnons	des	les	du	au
+_3CD1170057D8F322	c_chlfe4	Yelk violent compagnon	un	le	Yelks violents compagnons	des	les	du	au
+_E7A8388FD8173360	c_chlfe5	Thompor compagnon	un	le	Thompors compagnons	des	les	du	au
+_E7A8388F58173B60	c_chlfe7	Yelkin compagnon	un	le	Yelkins compagnons	des	les	du	au
+_E7A8388F99173F60	c_chlfe8	Yelk ravageur compagnon	un	le	Yelks ravageurs compagnons	des	les	du	au
+_3CD1170096E8F322	c_chlff1	Yelk furieux compagnon	un	le	Yelks furieux compagnons	des	les	du	au
+_A1A62C9C8F48945C	c_chlff2	Yelk fier compagnon	un	le	Yelks fiers compagnons	des	les	du	au
+_EE2A242659B93104	c_chlff3	Yelk féroce compagnon	un	le	Yelks féroces compagnons	des	les	du	au
+_EE2A24269AB93104	c_chlff4	Yelk inapaisé compagnon	un	le	Yelks inapaisés compagnons	des	les	du	au
+_F78BAB79E7B5F2D2	c_chlff5	Sadichi compagnon	un	le	Sadichis compagnons	des	les	du	au
+_896C797543BA0414	c_chlfx2	Yelk sevré compagnon	un	le	Yelks sevrés compagnons	des	les	du	au
+_69A8388FD7073B5F	c_chlld1	Yelk bourru compagnon	un	le	Yelks bourrus compagnons	des	les	du	au
+_69A8388F17073F5F	c_chlld2	Yelk obstiné compagnon	un	le	Yelks obstinés compagnons	des	les	du	au
+_69A8388F5707435F	c_chlld3	Yelk radical compagnon	un	le	Yelks radicaux compagnons	des	les	du	au
+_69A8388F9807475F	c_chlld4	Yelk parasitaire compagnon	un	le	Yelks parasitaires compagnons	des	les	du	au
+_69A8388FD7173B60	c_chlle1	Yelk irrité compagnon	un	le	Yelks irrités compagnons	des	les	du	au
+_69A8388F17173F60	c_chlle2	Yelk brutal compagnon	un	le	Yelks brutaux compagnons	des	les	du	au
+_69A8388F57174360	c_chlle3	Yelk farouche compagnon	un	le	Yelks farouches compagnons	des	les	du	au
+_69A8388F98174760	c_chlle4	Yelk violent compagnon	un	le	Yelks violents compagnons	des	les	du	au
+_25909C0B9726DAD3	c_chlpe1	Yelk irrité compagnon	un	le	Yelks irrités compagnons	des	les	du	au
+_2480E01FD7D566C9	c_chlpe2	Yelk brutal compagnon	un	le	Yelks brutaux compagnons	des	les	du	au
+_3AE3033AF9BE37CC	c_chlpe3	Yelk farouche compagnon	un	le	Yelks farouches compagnons	des	les	du	au
+_5E3403A6BE66F17F	c_chlpe4	Yelk violent compagnon	un	le	Yelks violents compagnons	des	les	du	au
+_E9263FB0DED8ACA1	c_chlpe5	Mukah compagnon	un	le	Mukahs compagnons	des	les	du	au
+_E9263FB05ED8ACA1	c_chlpe7	Yelkoo compagnon	un	le	Yelkoos compagnons	des	les	du	au
+_5E3403A6FD76F17F	c_chlpf1	Yelk furieux compagnon	un	le	Yelks furieux compagnons	des	les	du	au
+_1514B57624CFDB45	c_chlpf2	Yelk fier compagnon	un	le	Yelks fiers compagnons	des	les	du	au
+_BBEEF3EFA7CF2F47	c_chlpf3	Yelk féroce compagnon	un	le	Yelks féroces compagnons	des	les	du	au
+_E9263FB09EE8ACA1	c_chlpf4	Yelk inapaisé compagnon	un	le	Yelks inapaisés compagnons	des	les	du	au
+_E9263FB0DEE8ACA1	c_chlpf5	Weebil compagnon	un	le	Weebils compagnons	des	les	du	au
+_E9263FB05EE8ACA1	c_chlpf7	Yelkoo compagnon	un	le	Yelkoos compagnons	des	les	du	au
+_AA084C5748B9B89F	c_chmdd1	Raspal bourru compagnon	un	le	Raspals bourrus compagnons	des	les	du	au
+_AA084C5788B9B89F	c_chmdd2	Raspal obstiné compagnon	un	le	Raspals obstinés compagnons	des	les	du	au
+_AA084C57C8B9B89F	c_chmdd3	Raspal radical compagnon	un	le	Raspals radicaux compagnons	des	les	du	au
+_AA084C5709B9B89F	c_chmdd4	Raspal parasitaire compagnon	un	le	Raspals parasitaires compagnons	des	les	du	au
+_A8AA3487058478A9	c_chmdd5	Rucca compagnon	un	le	Ruccas compagnons	des	les	du	au
+_A8AA3487058478A9	c_chmdd7	Raspaketh compagnon	un	le	Raspakeths compagnons	des	les	du	au
+_AA084C5707C9C09F	c_chmfc1	Raspal robuste compagnon	un	le	Raspals robustes compagnons	des	les	du	au
+_AA084C5747C9C09F	c_chmfc2	Raspal prudent compagnon	un	le	Raspals prudents compagnons	des	les	du	au
+_AA084C5787C9C09F	c_chmfc3	Raspal glouton compagnon	un	le	Raspals gloutons compagnons	des	les	du	au
+_AA084C57C8C9C09F	c_chmfc4	Raspal grogneur compagnon	un	le	Raspals grogneurs compagnons	des	les	du	au
+_6D88507AD17367B6	c_chnfd1	Bawaab bourru compagnon	un	le	Bawaabs bourrus compagnons	des	les	du	au
+_6D88507A118367B6	c_chnfd2	Bawaab obstiné compagnon	un	le	Bawaabs obstinés compagnons	des	les	du	au
+_6D88507A519367B6	c_chnfd3	Bawaab radical compagnon	un	le	Bawaabs radicaux compagnons	des	les	du	au
+_6D88507A92A367B6	c_chnfd4	Bawaab parasitaire compagnon	un	le	Bawaabs parasitaires compagnons	des	les	du	au
+_E4EA3477058460AB	c_chnfd5	Quadon compagnon	un	le	Quadons compagnons	des	les	du	au
+_E4EA3477878460AB	c_chnfd8	Bawaab ravageur compagnon	un	le	Bawaabs ravageurs compagnons	des	les	du	au
+_6D88507AD16373BA	c_chnjc1	Bawaab robuste compagnon	un	le	Bawaabs robustes compagnons	des	les	du	au
+_6D88507A117373BA	c_chnjc2	Bawaab prudent compagnon	un	le	Bawaabs prudents compagnons	des	les	du	au
+_6D88507A518373BA	c_chnjc3	Bawaab glouton compagnon	un	le	Bawaabs gloutons compagnons	des	les	du	au
+_6D88507A929373BA	c_chnjc4	Bawaab grogneur compagnon	un	le	Bawaabs grogneurs compagnons	des	les	du	au
+_E4EA3477056480AB	c_chnjc7	Bawakya compagnon	un	le	Bawakyas compagnons	des	les	du	au
+_D5A878701917F451	c_chofc1	Frippo robuste compagnon	un	le	Frippos robustes compagnons	des	les	du	au
+_D5A878705917F452	c_chofc2	Frippo prudent compagnon	un	le	Frippos prudents compagnons	des	les	du	au
+_D5A878709917F453	c_chofc3	Frippo glouton compagnon	un	le	Frippos gloutons compagnons	des	les	du	au
+_D5A87870DA17F454	c_chofc4	Frippo grogneur compagnon	un	le	Frippos grogneurs compagnons	des	les	du	au
+_AA084C5707A9C4A2	c_chpdc1	Rendor robuste compagnon	un	le	Rendors robustes compagnons	des	les	du	au
+_AA084C5747A9C4A2	c_chpdc2	Rendor prudent compagnon	un	le	Rendors prudents compagnons	des	les	du	au
+_AA084C5787A9C4A2	c_chpdc3	Rendor glouton compagnon	un	le	Rendors gloutons compagnons	des	les	du	au
+_AA084C57C8A9C4A2	c_chpdc4	Rendor grogneur compagnon	un	le	Rendors grogneurs compagnons	des	les	du	au
+_A809787B056484BE	c_chpdc5	Bingle compagnon	un	le	Bingles compagnons	des	les	du	au
+_A809787B876484BE	c_chpdc8	Rendor égorgeur compagnon	un	le	Rendors égorgeurs compagnons	des	les	du	au
+_A6196C7A8095B8B2	c_chpde4	Rendor violent compagnon	un	le	Rendors violents compagnons	des	les	du	au
+_E6364F86A1488CAB	c_chpde7	Rendoketh compagnon	un	le	Rendokeths compagnons	des	les	du	au
+_9053D866DC67705F	c_chpfa3	<GEN>chpfa3 compagnon							
+_AA084C5748D9CCA2	c_chpfd1	Rendor bourru compagnon	un	le	Rendors bourrus compagnons	des	les	du	au
+_AA084C5788D9CCA2	c_chpfd2	Rendor obstiné compagnon	un	le	Rendors obstinés compagnons	des	les	du	au
+_AA084C57C8D9CCA2	c_chpfd3	Rendor radical compagnon	un	le	Rendors radicaux compagnons	des	les	du	au
+_AA084C5709D9CCA2	c_chpfd4	Rendor parasitaire compagnon	un	le	Rendors parasitaires compagnons	des	les	du	au
+_6548D8445BC96CB2	c_chpfd7	Rendokin compagnon	un	le	Rendokins compagnons	des	les	du	au
+_A809787B878494BE	c_chpfd8	Rendor ravageur compagnon	un	le	Rendors ravageurs compagnons	des	les	du	au
+_2C579DB5A52BF8D3	c_chpfx1	Rendor docile compagnon	un	le	Rendors dociles compagnons	des	les	du	au
+_8FAFB1AF7C5D4344	c_chpfx2	Rendor sevré compagnon	un	le	Rendors sevrés compagnons	des	les	du	au
+_2C77CD99252BF8D3	c_chpfx3	Rendor faible compagnon	un	le	Rendors faibles compagnons	des	les	du	au
+_9053D867DC67745F	c_chpga3	<GEN>chpga3 compagnon							
+_2BB75C618878ECA9	c_chqfe1	Gnoof irrité compagnon	un	le	Gnoofs irrités compagnons	des	les	du	au
+_2BB75C61C878ECA9	c_chqfe2	Gnoof brutal compagnon	un	le	Gnoofs brutaux compagnons	des	les	du	au
+_2BB75C610878ECA9	c_chqfe3	Gnoof farouche compagnon	un	le	Gnoofs farouches compagnons	des	les	du	au
+_2BB75C614978ECA9	c_chqfe4	Gnoof violent compagnon	un	le	Gnoofs violents compagnons	des	les	du	au
+_ECC88476D1C36BA6	c_chqfe5	Filoop compagnon	un	le	Filoops compagnons	des	les	du	au
+_ECC8847651E36BA6	c_chqfe7	Gnookin compagnon	un	le	Gnookins compagnons	des	les	du	au
+_ECC8847692F36BA6	c_chqfe8	Gnoof ravageur compagnon	un	le	Gnoofs ravageurs compagnons	des	les	du	au
+_2BB75C6107B804A9	c_chqlc1	Gnoof robuste compagnon	un	le	Gnoofs robustes compagnons	des	les	du	au
+_2BB75C6147B804A9	c_chqlc2	Gnoof prudent compagnon	un	le	Gnoofs prudents compagnons	des	les	du	au
+_2BB75C6187B804A9	c_chqlc3	Gnoof glouton compagnon	un	le	Gnoofs gloutons compagnons	des	les	du	au
+_2BB75C61C8B804A9	c_chqlc4	Gnoof grogneur compagnon	un	le	Gnoofs grogneurs compagnons	des	les	du	au
+_9083E06CDD878860	c_chqlc6	<GEN>chqlc6 compagnon							
+_6E88507AD1836BBA	c_chrfe1	Bolobi irrité compagnon	un	le	Bolobis irrités compagnons	des	les	du	au
+_6E88507A11936BBA	c_chrfe2	Bolobi brutal compagnon	un	le	Bolobis brutaux compagnons	des	les	du	au
+_6E88507A51A36BBA	c_chrfe3	Bolobi farouche compagnon	un	le	Bolobis farouches compagnons	des	les	du	au
+_6E88507A92B36BBA	c_chrfe4	Bolobi violent compagnon	un	le	Bolobis violents compagnons	des	les	du	au
+_67396C7705A47CB4	c_chrfe5	Lobbin compagnon	un	le	Lobbins compagnons	des	les	du	au
+_67396C7705A47CB4	c_chrfe7	Bolkin compagnon	un	le	Bolkins compagnons	des	les	du	au
+_6E88507AD19387C0	c_chrlf1	Bolobi furieux compagnon	un	le	Bolobis furieux compagnons	des	les	du	au
+_6E88507A11A387C0	c_chrlf2	Bolobi fier compagnon	un	le	Bolobis fiers compagnons	des	les	du	au
+_6E88507A51B387C0	c_chrlf3	Bolobi féroce compagnon	un	le	Bolobis féroces compagnons	des	les	du	au
+_6E88507A92C387C0	c_chrlf4	Bolobi inapaisé compagnon	un	le	Bolobis inapaisés compagnons	des	les	du	au
+_D294AB8B8FA5BB8C	c_chrlf5	Niobi compagnon	un	le	Niobis compagnons	des	les	du	au
+_E51A948703C450C6	c_chsdf1	Shalah furieux compagnon	un	le	Shalahs furieux compagnons	des	les	du	au
+_E51A948783C450C6	c_chsdf2	Shalah fier compagnon	un	le	Shalahs fiers compagnons	des	les	du	au
+_E51A948703C450C6	c_chsdf3	Shalah féroce compagnon	un	le	Shalahs féroces compagnons	des	les	du	au
+_E51A948785C450C6	c_chsdf4	Shalah inapaisé compagnon	un	le	Shalahs inapaisés compagnons	des	les	du	au
+_A789508805C468B5	c_chsdf5	Utasha compagnon	un	le	Utashas compagnons	des	les	du	au
+_E8665B8761588CA0	c_chsdf7	Shalaketh compagnon	un	le	Shalakeths compagnons	des	les	du	au
+_E51A948703A490C6	c_chsle1	Shalah irrité compagnon	un	le	Shalahs irrités compagnons	des	les	du	au
+_E51A948783A490C6	c_chsle2	Shalah brutal compagnon	un	le	Shalahs brutaux compagnons	des	les	du	au
+_E51A948703A490C6	c_chsle3	Shalah farouche compagnon	un	le	Shalahs farouches compagnons	des	les	du	au
+_E51A948785A490C6	c_chsle4	Shalah violent compagnon	un	le	Shalahs violents compagnons	des	les	du	au
+_D284AF8C8F95BF8D	c_chsle5	Shinkah compagnon	un	le	Shinkahs compagnons	des	les	du	au
+_5284AF8C0F95BF8D	c_chsle7	Shakan compagnon	un	le	Shakans compagnons	des	les	du	au
+_E5396C771A961B68	c_chtde1	Ploderos irrité compagnon	un	le	Ploderos irrités compagnons	des	les	du	au
+_E5396C775A961F68	c_chtde2	Ploderos brutal compagnon	un	le	Ploderos brutaux compagnons	des	les	du	au
+_E5396C779A962368	c_chtde3	Ploderos farouche compagnon	un	le	Ploderos farouches compagnons	des	les	du	au
+_E5396C77DB962768	c_chtde4	Ploderos violent compagnon	un	le	Ploderos violents compagnons	des	les	du	au
+_6558F4421C7980AC	c_chtde7	Plodeketh compagnon	un	le	Plodekeths compagnons	des	les	du	au
+_6558F442DD7988AC	c_chtfe8	Ploderos ravageur compagnon	un	le	Ploderos ravageurs compagnons	des	les	du	au
+_66396C771AA63369	c_chtjf1	Ploderos furieux compagnon	un	le	Ploderos furieux compagnons	des	les	du	au
+_66396C775AA63769	c_chtjf2	Ploderos fier compagnon	un	le	Ploderos fiers compagnons	des	les	du	au
+_66396C779AA63B69	c_chtjf3	Ploderos féroce compagnon	un	le	Ploderos féroces compagnons	des	les	du	au
+_66396C77DBA63F69	c_chtjf4	Ploderos inapaisé compagnon	un	le	Ploderos inapaisés compagnons	des	les	du	au
+_6558F4421D8998AC	c_chtjf5	Dolak compagnon	un	le	Dolaks compagnons	des	les	du	au
+_6558F442192A7CAC	c_chtjf7	Plodekya compagnon	un	le	Plodekyas compagnons	des	les	du	au
+_6558F442DE8998AC	c_chtjf8	Ploderos démolisseur compagnon	un	le	Ploderos démolisseurs compagnons	des	les	du	au
+_2F88507AD1837BC1	c_chuje1	Wombaï irrité compagnon	un	le	Wombaïs irrités compagnons	des	les	du	au
+_2F88507A11937BC1	c_chuje2	Wombaï brutal compagnon	un	le	Wombaïs brutaux compagnons	des	les	du	au
+_2F88507A51A37BC1	c_chuje3	Wombaï farouche compagnon	un	le	Wombaïs farouches compagnons	des	les	du	au
+_2F88507A92B37BC1	c_chuje4	Wombaï violent compagnon	un	le	Wombaïs violents compagnons	des	les	du	au
+_24496C8C05A49CB9	c_chuje5	Mombi compagnon	un	le	Mombis compagnons	des	les	du	au
+_E4380049192A7CA9	c_chuje7	Wombakya compagnon	un	le	Wombakyas compagnons	des	les	du	au
+_2F88507AD19387C3	c_chulf1	Wombaï furieux compagnon	un	le	Wombaïs furieux compagnons	des	les	du	au
+_2F88507A11A387C3	c_chulf2	Wombaï fier compagnon	un	le	Wombaïs fiers compagnons	des	les	du	au
+_2F88507A51B387C3	c_chulf3	Wombaï féroce compagnon	un	le	Wombaïs féroces compagnons	des	les	du	au
+_2F88507A92C387C3	c_chulf4	Wombaï inapaisé compagnon	un	le	Wombaïs inapaisés compagnons	des	les	du	au
+_5294B78E0FA5C78F	c_chulf7	Womkan compagnon	un	le	Womkans compagnons	des	les	du	au
+_9394B78E50A5C78F	c_chulf8	Wombaï destructeur compagnon	un	le	Wombaïs destructeurs compagnons	des	les	du	au
+_A94864B7F80990A7	c_chvfe4	Madakam violent compagnon	un	le	Madakams violents compagnons	des	les	du	au
+_A4A8C83FDAEA54B4	c_chvfe7	Madakin compagnon	un	le	Madakins compagnons	des	les	du	au
+_65596C771AA6236B	c_chvff1	Madakam furieux compagnon	un	le	Madakams furieux compagnons	des	les	du	au
+_65596C775AA6276B	c_chvff2	Madakam fier compagnon	un	le	Madakams fiers compagnons	des	les	du	au
+_65596C779AA62B6B	c_chvff3	Madakam féroce compagnon	un	le	Madakams féroces compagnons	des	les	du	au
+_65596C77DBA62F6B	c_chvff4	Madakam vorace compagnon	un	le	Madakams voraces compagnons	des	les	du	au
+_66474C61C938B0AA	c_chvff5	Muncham compagnon	un	le	Munchams compagnons	des	les	du	au
+_66596C771A96336A	c_chvje1	Madakam irrité compagnon	un	le	Madakams irrités compagnons	des	les	du	au
+_66596C775A96376A	c_chvje2	Madakam brutal compagnon	un	le	Madakams brutaux compagnons	des	les	du	au
+_66596C779A963B6A	c_chvje3	Madakam farouche compagnon	un	le	Madakams farouches compagnons	des	les	du	au
+_66596C77DB963F6A	c_chvje4	Madakam violent compagnon	un	le	Madakams violents compagnons	des	les	du	au
+_66474C610968C0AA	c_chvje7	Madakya compagnon	un	le	Madakyas compagnons	des	les	du	au
+_66474C614A68C0AA	c_chvje8	Madakam démolisseur compagnon	un	le	Madakams démolisseurs compagnons	des	les	du	au
+_A94864B7F819B8A7	c_chvpf4	Madakam violent compagnon	un	le	Madakams violents compagnons	des	les	du	au
+_66474C6149F910AA	c_chvpf7	Madakoo compagnon	un	le	Madakoos compagnons	des	les	du	au
+_E51A948703A450CE	c_chwde1	Arana irrité compagnon	un	l'	Aranas irrités compagnons	des	les	de l'	à l'
+_E51A948783A450CE	c_chwde2	Arana brutal compagnon	un	l'	Aranas brutaux compagnons	des	les	de l'	à l'
+_E51A948703A450CE	c_chwde3	Arana farouche compagnon	un	l'	Aranas farouches compagnons	des	les	de l'	à l'
+_E51A948785A450CE	c_chwde4	Arana violent compagnon	un	l'	Aranas violents compagnons	des	les	de l'	à l'
+_2DE8947050C363A5	c_chwde5	Tarron compagnon	un	le	Tarrons compagnons	des	les	du	au
+_2DE89470D0E363A5	c_chwde7	Aranaketh compagnon	un	l'	Aranakeths compagnons	des	les	de l'	à l'
+_E51A948703C460CE	c_chwff1	Arana furieux compagnon	un	l'	Aranas furieux compagnons	des	les	de l'	à l'
+_E51A948783C460CE	c_chwff2	Arana fier compagnon	un	l'	Aranas fiers compagnons	des	les	de l'	à l'
+_E51A948703C460CE	c_chwff3	Arana féroce compagnon	un	l'	Aranas féroces compagnons	des	les	de l'	à l'
+_E51A948785C460CE	c_chwff4	Arana inapaisé compagnon	un	l'	Aranas inapaisés compagnons	des	les	de l'	à l'
+_2DE89470D0F36FA7	c_chwff7	Aranakin compagnon	un	l'	Aranakins compagnons	des	les	de l'	à l'
+_2BB75C61C8C818B0	c_chxjf1	Gubani furieux compagnon	un	le	Gubanis furieux compagnons	des	les	du	au
+_2BB75C6108C818B0	c_chxjf2	Gubani fier compagnon	un	le	Gubanis fiers compagnons	des	les	du	au
+_2BB75C6148C818B0	c_chxjf3	Gubani féroce compagnon	un	le	Gubanis féroces compagnons	des	les	du	au
+_2BB75C6189C818B0	c_chxjf4	Gubani inapaisé compagnon	un	le	Gubanis inapaisés compagnons	des	les	du	au
+_E499847C05C49CCC	c_chxjf7	Gubakya compagnon	un	le	Gubakyas compagnons	des	les	du	au
+_E499847C87C49CCC	c_chxjf8	Gubani démolisseur compagnon	un	le	Gubanis démolisseurs compagnons	des	les	du	au
+_2BB75C61881930B0	c_chxpe1	Gubani irrité compagnon	un	le	Gubanis irrités compagnons	des	les	du	au
+_2BB75C61C81930B0	c_chxpe2	Gubani brutal compagnon	un	le	Gubanis brutaux compagnons	des	les	du	au
+_2BB75C61081930B0	c_chxpe3	Gubani farouche compagnon	un	le	Gubanis farouches compagnons	des	les	du	au
+_2BB75C61491930B0	c_chxpe4	Gubani violent compagnon	un	le	Gubanis violents compagnons	des	les	du	au
+_56F6DB74CD342C5E	c_chxpe5	Harini compagnon	un	le	Harinis compagnons	des	les	du	au
+_56F6DB744D342C60	c_chxpe7	Gubakoo compagnon	un	le	Gubakoos compagnons	des	les	du	au
+_56F6DB748E342C61	c_chxpe8	Gubani exterminateur compagnon	un	le	Gubanis exterminateurs compagnons	des	les	du	au
+_E499847C87C4CCCC	c_chxpf8	Gubani exterminateur compagnon	un	le	Gubanis exterminateurs compagnons	des	les	du	au
+_18C7EF21E3CCEB22	c_cbadc1	Igara vigilant compagnon	un	l'	Igaras vigilants compagnons	des	les	de l'	à l'
+_0DD160BFD5672B00	c_cbadc2	Igara vorace compagnon	un	l'	Igaras voraces compagnons	des	les	de l'	à l'
+_8A5160B79638FB0D	c_cbadc3	Igara pilleur compagnon	un	l'	Igaras pilleurs compagnons	des	les	de l'	à l'
+_38B2DC3FBA6DE0C6	c_cbadc4	Igara pénétrant compagnon	un	l'	Igaras pénétrants compagnons	des	les	de l'	à l'
+_38B2DC3FF97DE0C6	c_cbadd1	Igara brutal compagnon	un	l'	Igaras brutaux compagnons	des	les	de l'	à l'
+_0EE088B6D4170304	c_cbadd2	Igara malveillant compagnon	un	l'	Igaras malveillants compagnons	des	les	de l'	à l'
+_EAA3FDD4F0D0089D	c_cbadd3	Igara moqueur compagnon	un	l'	Igaras moqueurs compagnons	des	les	de l'	à l'
+_F7328C4479FD90CB	c_cbadd4	Igara charognard compagnon	un	l'	Igaras charognards compagnons	des	les	de l'	à l'
+_3B33C851BDDEE4D8	c_cbajb4	Igara intimidant compagnon	un	l'	Igaras intimidants compagnons	des	les	de l'	à l'
+_62894C7E05447CA9	c_cbajb7	Igakya compagnon	un	l'	Igakyas compagnons	des	les	de l'	à l'
+_FB62A04DBC2DBCD4	c_cbajd1	Igara brutal compagnon	un	l'	Igaras brutaux compagnons	des	les	de l'	à l'
+_E7A3D5EAACB0E8B5	c_cbajd2	Igara malveillant compagnon	un	l'	Igaras malveillants compagnons	des	les	de l'	à l'
+_98872F2763DC0322	c_cbajd3	Igara moqueur compagnon	un	l'	Igaras moqueurs compagnons	des	les	de l'	à l'
+_4E207CB618F747F6	c_cbajd4	Igara charognard compagnon	un	l'	Igaras charognards compagnons	des	les	de l'	à l'
+_6857EF79E5E52AD6	c_cbajf5	Kim-kol compagnon	un	le	Kim-kols compagnons	des	les	du	au
+_78F05B07E69EBB24	c_cbbda1	Izam novice compagnon	un	l'	Izams novices compagnons	des	les	de l'	à l'
+_860DBCD3594B201F	c_cbbda2	Izam secondaire compagnon	un	l'	Izams secondaires compagnons	des	les	de l'	à l'
+_A350D41193B556C4	c_cbbdb1	Izam repu compagnon	un	l'	Izams repus compagnons	des	les	de l'	à l'
+_94FD3BDB488CDFFB	c_cbbdb2	Izam commun compagnon	un	l'	Izams communs compagnons	des	les	de l'	à l'
+_950F1FEC4CAB47ED	c_cbbdb3	Izam gavé compagnon	un	l'	Izams gavés compagnons	des	les	de l'	à l'
+_A39635C9CABB638D	c_cbbdb4	Izam intimidant compagnon	un	l'	Izams intimidants compagnons	des	les	de l'	à l'
+_E959705F4758145A	c_cbbdd4	Izam charognard compagnon	un	l'	Izams charognards compagnons	des	les	de l'	à l'
+_6617B05DC9A8A48A	c_cbbdd7	Izaketh compagnon	un	l'	Izakeths compagnons	des	les	de l'	à l'
+_9DBBBFD7CDACC183	c_cbbde5	Dylion compagnon	un	le	Dylions compagnons	des	les	du	au
+_D832CF9D7677F174	c_cbbja1	Izam novice compagnon	un	l'	Izams novices compagnons	des	les	de l'	à l'
+_4D34197420801750	c_cbbja2	Izam secondaire compagnon	un	l'	Izams secondaires compagnons	des	les	de l'	à l'
+_A350D41193B56EC4	c_cbbjb1	Izam repu compagnon	un	l'	Izams repus compagnons	des	les	de l'	à l'
+_E5062DB945BB7B8D	c_cbbjb2	Izam commun compagnon	un	l'	Izams communs compagnons	des	les	de l'	à l'
+_F740BFFCE86FAB35	c_cbbjb3	Izam gavé compagnon	un	l'	Izams gavés compagnons	des	les	de l'	à l'
+_3A70BB03AE0FA33D	c_cbbjb4	Izam intimidant compagnon	un	l'	Izams intimidants compagnons	des	les	de l'	à l'
+_3A70BB03ED1FA33D	c_cbbjc1	Izam vigilant compagnon	un	l'	Izams vigilants compagnons	des	les	de l'	à l'
+_9C27FFFFAF08B9C3	c_cbbjc2	Izam vorace compagnon	un	l'	Izams voraces compagnons		les	de l'	à l'
+_E561041713C56EC2	c_cbbjc3	Izam pilleur compagnon	un	l'	Izams pilleurs compagnons	des	les	de l'	à l'
+_39209FFB6E4E6337	c_cbbjc4	Izam pénétrant compagnon	un	l'	Izams pénétrants compagnons	des	les	de l'	à l'
+_0E83E06A19278051	c_cbbjc6	<GEN>cbbjc6 compagnon							
+_A30621CCC9CB838D	c_cbblc1	Izam vigilant compagnon	un	l'	Izams vigilants compagnons	des	les	de l'	à l'
+_9CC78FF3AF08C1C7	c_cbblc2	Izam vorace compagnon	un	l'	Izams voraces compagnons	des	les	de l'	à l'
+_98894F07EF08C1C7	c_cbblc3	Izam pilleur compagnon	un	l'	Izams pilleurs compagnons	des	les	de l'	à l'
+_01E1576C839C7BF4	c_cbblc4	Izam pénétrant compagnon	un	l'	Izams pénétrants compagnons	des	les	de l'	à l'
+_6858747FDEF65754	c_cbblc8	Izam destructeur compagnon	un	l'	Izams destructeurs compagnons	des	les	de l'	à l'
+_01E1576CC2AC7BF4	c_cbbld1	Izam brutal compagnon	un	l'	Izams brutaux compagnons	des	les	de l'	à l'
+_01E1A37602ACC7FE	c_cbbld2	Izam malveillant compagnon	un	l'	Izams malveillants compagnons	des	les	de l'	à l'
+_7BCF87FC6A1F9B37	c_cbbld3	Izam moqueur compagnon	un	l'	Izams moqueurs compagnons	des	les	de l'	à l'
+_39EFCBFCE98E6341	c_cbbld4	Izam charognard compagnon	un	l'	Izams charognards compagnons	des	les	de l'	à l'
+_B630C3F06BAEC348	c_cbbpd1	Izam brutal compagnon	un	l'	Izams brutaux compagnons	des	les	de l'	à l'
+_17DE47E48A2B5FF8	c_cbbpd2	Izam malveillant compagnon	un	l'	Izams malveillants compagnons	des	les	de l'	à l'
+_BF002F8200CB630A	c_cbbpd3	Izam moqueur compagnon	un	l'	Izams moqueurs compagnons	des	les	de l'	à l'
+_2400C4105416DAC9	c_cbbpd4	Izam charognard compagnon	un	l'	Izams charognards compagnons	des	les	de l'	à l'
+_E6D83797D544C094	c_cbbpe4	Izam avide compagnon	un	l'	Izams avides compagnons	des	les	de l'	à l'
+_6289987E05A4E4A1	c_cbbpe7	Izakoo compagnon	un	l'	Izakoos compagnons	des	les	de l'	à l'
+_3BEFFB032E5F4353	c_cbcjc1	Yber vigilant compagnon	un	l'	Ybers vigilants compagnons	des	les	de l'	à l'
+_9C272707A30AB9C4	c_cbcjc2	Yber vorace compagnon	un	l'	Ybers voraces compagnons	des	les	de l'	à l'
+_26F2B40F17C56EC3	c_cbcjc3	Yber pilleur compagnon	un	l'	Ybers pilleurs compagnons	des	les	de l'	à l'
+_3A9FDFFBAF8E034D	c_cbcjc4	Yber pénétrant compagnon	un	l'	Ybers pénétrants compagnons	des	les	de l'	à l'
+_252681D3886A639E	c_cbcla1	Yber novice compagnon	un	l'	Ybers novices compagnons	des	les	de l'	à l'
+_FBBEEF096D6E335B	c_cbcla2	Yber secondaire compagnon	un	l'	Ybers secondaires compagnons	des	les	de l'	à l'
+_E4E1840997B576C5	c_cbclb1	Yber repu compagnon	un	l'	Ybers repus compagnons	des	les	de l'	à l'
+_78A15381794C770A	c_cbclb2	Yber commun compagnon	un	l'	Ybers communs compagnons	des	les	de l'	à l'
+_F7913B7B383C5F04	c_cbclb3	Yber gavé compagnon	un	l'	Ybers gavés compagnons	des	les	de l'	à l'
+_A30621D1CC7A639E	c_cbclb4	Yber intimidant compagnon	un	l'	Ybers intimidants compagnons	des	les	de l'	à l'
+_A30621D10B8A639E	c_cbclc1	Yber vigilant compagnon	un	l'	Ybers vigilants compagnons	des	les	de l'	à l'
+_9CC7B7FBA30AC1C8	c_cbclc2	Yber vorace compagnon	un	l'	Ybers voraces compagnons	des	les	de l'	à l'
+_9889770FE30AC1C8	c_cbclc3	Yber pilleur compagnon	un	l'	Ybers pilleurs compagnons	des	les	de l'	à l'
+_FBE26B707D9D8FF9	c_cbclc4	Yber pénétrant compagnon	un	l'	Ybers pénétrants compagnons	des	les	de l'	à l'
+_2857506D88787C91	c_cbclc7	Yberkan compagnon	un	l'	Yberkans compagnons	des	les	de l'	au
+_A9A8148F17074B56	c_cbcld5	Corrah compagnon	un	le	Corrahs compagnons	des	les	du	au

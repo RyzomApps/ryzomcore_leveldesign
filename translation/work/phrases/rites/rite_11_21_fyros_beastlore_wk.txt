@@ -1,0 +1,129 @@
+﻿FYROS_BEASTLORE_T1_MIS_TITLE (bot giver)
+{
+	fyros_beastlore_t1_mis_title	[Beastlore: Wild Beasts]
+}
+
+FYROS_BEASTLORE_T1_MIS_DESC (bot giver)
+{
+	fyros_beastlore_t1_mis_desc	[Ulyton Abygrian, the stable master of Pyr, offers to teach you how the wild beasts of the desert live.]
+}
+
+FYROS_BEASTLORE_T1_P_LDF_INTRO ()
+{
+	fyros_beastlore_t1_p_ldf_intro	[Welcome, traveler. Anyone can buy a mount, but taming a beast is another matter. A tamer first learns to know the wild ones, and the stable masters of Pyr pass that lore on to those who ask.{break}Come and speak with me when you are ready, and I will tell you what every young herder learns.]
+}
+
+FYROS_BEASTLORE_T1_M_T1_TALK (bot givervar)
+{
+	fyros_beastlore_t1_m_t1_talk	[Tell me about the wild beasts.]
+}
+
+FYROS_BEASTLORE_T1_P_BC_LORE ()
+{
+	fyros_beastlore_t1_p_bc_lore	[Wild beasts are not cruel, they are hungry. The yubos graze in herds in the dunes north of the city and trust their numbers to protect them. The great predators hunt the stragglers.\n
+A tamer never forgets that every beast, however gentle, fights when it is cornered.\n
+You have listened well. Come back when you wish to learn more: the herd north of the city has much to teach.]
+}
+
+FYROS_BEASTLORE_T2_MIS_TITLE (bot giver)
+{
+	fyros_beastlore_t2_mis_title	[Beastlore: Watching the Herd]
+}
+
+FYROS_BEASTLORE_T2_MIS_DESC (bot giver)
+{
+	fyros_beastlore_t2_mis_desc	[Watch the yubo herd grazing north of Pyr, close to the stables, then tell Ulyton Abygrian what you saw.]
+}
+
+FYROS_BEASTLORE_T2_P_LDF_INTRO ()
+{
+	fyros_beastlore_t2_p_ldf_intro	[The best teacher of a tamer is the herd itself. A herd of yubos grazes in the dunes just north of the city. Walk close enough to watch them, but do not hunt them. See how they move, then come back and tell me what you saw.]
+}
+
+FYROS_BEASTLORE_T2_M_T2_REPORT (bot givervar)
+{
+	fyros_beastlore_t2_m_t2_report	[I watched the yubos.]
+}
+
+FYROS_BEASTLORE_T2_P_BC_REPORT ()
+{
+	fyros_beastlore_t2_p_bc_report	[Then you saw how they keep to the herd, how the young stay in the middle and how the elders watch the dunes. A beast that feels safe lets you come near. Remember that.]
+}
+
+FYROS_BEASTLORE_T3_MIS_TITLE (bot giver)
+{
+	fyros_beastlore_t3_mis_title	[Beastlore: Yubo Hide]
+}
+
+FYROS_BEASTLORE_T3_MIS_DESC (bot giver)
+{
+	fyros_beastlore_t3_mis_desc	[Bring Ulyton Abygrian three fragments of yubo skin, so that he can show you how a herder judges a beast by its hide.]
+}
+
+FYROS_BEASTLORE_T3_P_LDF_INTRO ()
+{
+	fyros_beastlore_t3_p_ldf_intro	[A herder learns a great deal from the skin of a beast: its age, its health, how it was fed. Bring me three fragments of yubo skin from the herds near the city and I will show you what to look for.]
+}
+
+FYROS_BEASTLORE_T3_P_BC_SKIN ()
+{
+	fyros_beastlore_t3_p_bc_skin	[Good, thick skin. See how dense the hair is, with no scars from the claws of predators? The herd that lives here is healthy.\n
+Gather one more fragment for later: when you are ready for the Way of the Tamer, I will ask you for it.]
+}
+
+FYROS_BEASTLORE_T4_MIS_TITLE (bot giver)
+{
+	fyros_beastlore_t4_mis_title	[Beastlore: Predators]
+}
+
+FYROS_BEASTLORE_T4_MIS_DESC (bot giver)
+{
+	fyros_beastlore_t4_mis_desc	[Ask Abytheus Apocaps, the guard chief of Pyr, about the predators that hunt the yubos.]
+}
+
+FYROS_BEASTLORE_T4_P_LDF_INTRO ()
+{
+	fyros_beastlore_t4_p_ldf_intro	[Whoever studies the herds must also know what hunts them. The guard chief of Pyr, Abytheus Apocaps, patrols the road and has seen every predator of the dunes. Go and ask him what he has learned.]
+}
+
+FYROS_BEASTLORE_T4_M_T4_ASK (bot guard_chief)
+{
+	fyros_beastlore_t4_m_t4_ask	[The stable master sent me to ask about the predators.]
+}
+
+FYROS_BEASTLORE_T4_P_BC_PREDATORS ()
+{
+	fyros_beastlore_t4_p_bc_predators	[So Ulyton sent you. Know this: the enemies of the yubos hunt in the open sand and strike the weakest. Learn to read their tracks, their bite and their habits, and you will learn to avoid them.\n
+The hunters keep a Predator Lore for those who wish to follow it. Come back to me once you have learned the Way of the Tamer.]
+}
+
+R_11_21_MIS_TITLE (bot giver)
+{
+	r_11_21_mis_title	[The Way of the Tamer]
+}
+
+R_11_21_MIS_DESC (bot giver)
+{
+	r_11_21_mis_desc	[Show Ulyton Abygrian that you can walk among wild yubos without a fight, and present him a fragment of yubo skin.]
+}
+
+R_11_21_P_LDF_INTRO ()
+{
+	r_11_21_p_ldf_intro	[You have watched the herd, handled the skin and heard the guard chief speak of predators. Now comes the last lesson: a tamer does not fight the beast he wants to befriend.{break}Walk up to the herd north of the city, close enough to touch a yubo if you wished, and keep your weapon sheathed. Then bring me a fragment of yubo skin as proof that you know the beast, and I will give you the tools of a tamer.]
+}
+
+R_11_21_M_RITE_REPORT (bot givervar)
+{
+	r_11_21_m_rite_report	[I walked among the yubos.]
+}
+
+R_11_21_P_BC_ENDRITE ()
+{
+	r_11_21_p_bc_endrite	[You walked among the beasts and came back unmarked: that is the sign of a tamer. Take this Taming Stick. It commands the beasts that follow you, and with it come the first words of taming.\n
+Use it with respect. The Way of the Tamer is yours.]
+}
+
+R_11_21_UNLOCK_P_AUTO ()
+{
+	r_11_21_unlock_p_auto	[Please teach me the ways of the beast master.]
+}

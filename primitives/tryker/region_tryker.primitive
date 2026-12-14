@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <PRIMITIVES VERSION="1">
   <ROOT_PRIMITIVE TYPE="CPrimNode">
-    <ALIAS LAST_GENERATED="328"/>
+    <ALIAS LAST_GENERATED="331"/>
 <!--@expanded-->
     <CHILD TYPE="CPrimZone">
       <PT X="13577.600586" Y="-29242.000000" Z="0.000000"/>
@@ -4574,6 +4574,80 @@
           </PROPERTY>
           <CHILD TYPE="CPrimAlias">
             <ALIAS VALUE="324"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimZone">
+          <PT X="17200.000000" Y="-32920.000000" Z="0.000000"/>
+          <PT X="17310.000000" Y="-32920.000000" Z="0.000000"/>
+          <PT X="17310.000000" Y="-32830.000000" Z="0.000000"/>
+          <PT X="17200.000000" Y="-32830.000000" Z="0.000000"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>place</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>displayed</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>main place</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>mission_beastlore_messab_herd</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>reported</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="330"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimZone">
+          <PT X="17350.000000" Y="-33095.000000" Z="0.000000"/>
+          <PT X="17465.000000" Y="-33095.000000" Z="0.000000"/>
+          <PT X="17465.000000" Y="-32990.000000" Z="0.000000"/>
+          <PT X="17350.000000" Y="-32990.000000" Z="0.000000"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>place</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>displayed</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>main place</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>mission_beastlore_yber_shore</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>reported</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="331"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>alias</STRING>

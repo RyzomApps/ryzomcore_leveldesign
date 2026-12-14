@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<FORM Version="4.0" State="modified">
+  <PARENT Filename="_bttoq.sbrick"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="IndexInFamily" Value="1"/>
+      <ATOM Name="SabrinaCost" Value="8"/>
+      <ATOM Name="SPCost" Value="12"/>
+      <ATOM Name="Property 0" Value="TAME_MOD: quick:1"/>
+      <ATOM Name="Skill" Value="STB"/>
+      <ATOM Name="LearnRequiresOneOfSkills" Value="STB 40"/>
+      <ATOM Name="LearnRequiresBricks" Value="BTTR01"/>
+    </STRUCT>
+    <STRUCT Name="Client">
+      <ATOM Name="Icon" Value="ico_tame_quick.tga"/>
+    </STRUCT>
+  </STRUCT>
+</FORM>

@@ -4445,3 +4445,63 @@ bctaea22	Tryker Light Panties Craft Pattern		a	the				Brick Craftman's plan for 
 bctaea23	Tryker Light Bra Craft Pattern		a	the				Brick Craftman's plan for tryker light bra		
 bczaea22	Zorai Light Panties Craft Pattern		a	the				Brick Craftman's plan for zorai light panties		
 bczaea23	Zorai Light Bra Craft Pattern		a	the				Brick Craftman's plan for zorai light bra		
+BTTR01	Tame		a	the				Calm a wild beast of the fauna and make it your companion. You need a taming stick in your hand, a beast stanza and a focus credit.		
+BTTL01	Tame Beast lv 10		a	the				Tames beasts up to level 10.		
+BTTL02	Tame Beast lv 20		a	the				Tames beasts up to level 20.		
+BTTL03	Tame Beast lv 30		a	the				Tames beasts up to level 30.		
+BTTL04	Tame Beast lv 40		a	the				Tames beasts up to level 40.		
+BTTL05	Tame Beast lv 50		a	the				Tames beasts up to level 50.		
+BTTL06	Tame Beast lv 60		a	the				Tames beasts up to level 60.		
+BTTL07	Tame Beast lv 70		a	the				Tames beasts up to level 70.		
+BTTL08	Tame Beast lv 80		a	the				Tames beasts up to level 80.		
+BTTL09	Tame Beast lv 90		a	the				Tames beasts up to level 90.		
+BTTL10	Tame Beast lv 100		a	the				Tames beasts up to level 100.		
+BTTL11	Tame Beast lv 110		a	the				Tames beasts up to level 110.		
+BTTL12	Tame Beast lv 120		a	the				Tames beasts up to level 120.		
+BTTL13	Tame Beast lv 130		a	the				Tames beasts up to level 130.		
+BTTL14	Tame Beast lv 140		a	the				Tames beasts up to level 140.		
+BTTL15	Tame Beast lv 150		a	the				Tames beasts up to level 150.		
+BTTL16	Tame Beast lv 160		a	the				Tames beasts up to level 160.		
+BTTL17	Tame Beast lv 170		a	the				Tames beasts up to level 170.		
+BTTL18	Tame Beast lv 180		a	the				Tames beasts up to level 180.		
+BTTL19	Tame Beast lv 190		a	the				Tames beasts up to level 190.		
+BTTL20	Tame Beast lv 200		a	the				Tames beasts up to level 200.		
+BTTL21	Tame Beast lv 210		a	the				Tames beasts up to level 210.		
+BTTL22	Tame Beast lv 220		a	the				Tames beasts up to level 220.		
+BTTL23	Tame Beast lv 230		a	the				Tames beasts up to level 230.		
+BTTL24	Tame Beast lv 240		a	the				Tames beasts up to level 240.		
+BTTL25	Tame Beast lv 250		a	the				Tames beasts up to level 250.		
+BTTC01	Focus Credit 1		a	the				Pays the cost of a Tame stanza with 10 focus.		
+BTTC02	Focus Credit 2		a	the				Pays the cost of a Tame stanza with 20 focus.		
+BTTC03	Focus Credit 3		a	the				Pays the cost of a Tame stanza with 30 focus.		
+BTTC04	Focus Credit 4		a	the				Pays the cost of a Tame stanza with 40 focus.		
+BTTC05	Focus Credit 5		a	the				Pays the cost of a Tame stanza with 50 focus.		
+BTTC06	Focus Credit 6		a	the				Pays the cost of a Tame stanza with 60 focus.		
+BTTC07	Focus Credit 7		a	the				Pays the cost of a Tame stanza with 70 focus.		
+BTTC08	Focus Credit 8		a	the				Pays the cost of a Tame stanza with 80 focus.		
+BTTC09	Focus Credit 9		a	the				Pays the cost of a Tame stanza with 90 focus.		
+BTTC10	Focus Credit 10		a	the				Pays the cost of a Tame stanza with 100 focus.		
+BTTC11	Focus Credit 11		a	the				Pays the cost of a Tame stanza with 110 focus.		
+BTTC12	Focus Credit 12		a	the				Pays the cost of a Tame stanza with 120 focus.		
+BTTC13	Focus Credit 13		a	the				Pays the cost of a Tame stanza with 130 focus.		
+BTTC14	Focus Credit 14		a	the				Pays the cost of a Tame stanza with 140 focus.		
+BTTC15	Focus Credit 15		a	the				Pays the cost of a Tame stanza with 150 focus.		
+BTTOP01	Patience 1		a	the				Waits 2 s longer before the beast is tamed, and gives credit.		
+BTTOP02	Patience 2		a	the				Waits 4 s longer before the beast is tamed, and gives credit.		
+BTTOP03	Patience 3		a	the				Waits 6 s longer before the beast is tamed, and gives credit.		
+BTTOR01	Reach 1		a	the				Tames beasts up to 5 m further away (at most 30 m).		
+BTTOR02	Reach 2		a	the				Tames beasts up to 10 m further away (at most 30 m).		
+BTTOR03	Reach 3		a	the				Tames beasts up to 15 m further away (at most 30 m).		
+BTTOR04	Reach 4		a	the				Tames beasts up to 20 m further away (at most 30 m).		
+BTTOR05	Reach 5		a	the				Tames beasts up to 25 m further away (at most 30 m).		
+BTTOQ01	Quick Hands 1		a	the				Shortens the taming by 1 s.		
+BTTOQ02	Quick Hands 2		a	the				Shortens the taming by 2 s.		
+BTTOS01	Steady Hand 1		a	the				Adds 5% to the chance of taming the beast.		
+BTTOS02	Steady Hand 2		a	the				Adds 10% to the chance of taming the beast.		
+BTTOS03	Steady Hand 3		a	the				Adds 15% to the chance of taming the beast.		
+BTTOL01	Predator Lore		a	the				Lets you tame carnivores. Without it only herbivores can be tamed.		
+BTTOE01	Ecosystem Lore: Desert		a	the				Adds 15% to the chance of taming beasts of the Desert.		
+BTTOE02	Ecosystem Lore: Forest		a	the				Adds 15% to the chance of taming beasts of the Forest.		
+BTTOE03	Ecosystem Lore: Lakes		a	the				Adds 15% to the chance of taming beasts of the Lakes.		
+BTTOE04	Ecosystem Lore: Jungle		a	the				Adds 15% to the chance of taming beasts of the Jungle.		
+BTTOE05	Ecosystem Lore: Prime Roots		a	the				Adds 15% to the chance of taming beasts of the Prime Roots.		

@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <PRIMITIVES VERSION="1">
   <ROOT_PRIMITIVE TYPE="CPrimNode">
-    <ALIAS LAST_GENERATED="391"/>
+    <ALIAS LAST_GENERATED="392"/>
 <!--@expanded-->
     <CHILD TYPE="CPrimZone">
       <PT X="6638.899902" Y="-1266.300049" Z="0.000000"/>
@@ -2592,6 +2592,43 @@
           </PROPERTY>
           <CHILD TYPE="CPrimAlias">
             <ALIAS VALUE="386"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimZone">
+          <PT X="8830.000000" Y="-3070.000000" Z="0.000000"/>
+          <PT X="8930.000000" Y="-3070.000000" Z="0.000000"/>
+          <PT X="8930.000000" Y="-2920.000000" Z="0.000000"/>
+          <PT X="8830.000000" Y="-2920.000000" Z="0.000000"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>place</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>displayed</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>main place</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>mission_beastlore_zora_herd</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>reported</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="392"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>alias</STRING>

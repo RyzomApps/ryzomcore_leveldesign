@@ -1336,6 +1336,7 @@ _20554230FE0B5717	chcpc2	Capryni Cauteloso	un	el	Caprynis Cuatelosos		los
 _D2740A7B5BB0AD54	chcpc3	Capryni Glotón	un	el	Caprynis Glotones		los
 _5D51F27D41FA217D	chcpc4	Capryni Gruñón	un	el	Caprynis Gruñones	unos	los
 _C10E7506E3595C21	chdda1	Yubo Lactante	un	el	Yubos Lactantes		los
+_0000000000000000	object_yubo_decor	Yubo Lactante	un	el	Yubos Lactantes		los
 _82DF451523371B12	chdda2	Yubos Destetados	un	el	Yubos Destetados		los
 _ED2F4D1126B70F40	chddb1	Yubo Timorato	un	el	Yubos Destetados		los
 _05212505F072F2FA	chddb2	Yubo Vagabundo	un	el	Yubos Vagabundos	unos	los
@@ -6018,3 +6019,885 @@ _7EF0BD008D3857A4	chxjf_zig	Gubani de Zigzag	un	el	Gubanis de Zigzag		los
 _D5F8D49B6A662373	cpegf7	Cratchakyo					
 _455E0D9B68841705	chxjf2_zig	Frippo de Zigzag	un	el	Frippos de Zigzag		los
 _9E38B0A0A977EB83	ckhpf7	Kipeekoo					
+_73E6867F434A3CEB	c_yubo1	Yubo Compañero	un	el	Yubos Compañeros		los
+_7AC3EC34FB5EF0BB	c_ccada1	Gingo Diminuto Compañero	un	el	Gingos Diminutos Compañeros	unos	los
+_B44C9417ED3F6717	c_ccada2	Gingo Enclenque Compañero	un	el	Gingos Enclenques Compañeros	unos	los
+_13BFB4B9D1C707EC	c_ccadb1	Gingo Vigoroso Compañero	un	el	Gingos Vigorosos Compañeros		los
+_BC9A030E5A7E3B63	c_ccadb2	Gingo Gruñón Compañero	un	el	Gingos Gruñones Compañeros	unos	los
+_83ABEB2DD63E7B4D	c_ccadb3	Gingo Ceñudo Compañero	un	el	Gingos Ceñudos Compañeros		los
+_58C75F0B2AFCDB22	c_ccadb4	Gingo Aullando Compañero	un	el	Gingos Aullando Compañeros		los
+_51C5A86FAB1A9346	c_ccafa1	Gingo Diminuto Compañero	un	el	Gingos Diminutos Compañeros	unos	los
+_2550E038A4C37DD5	c_ccafa2	Gingo Enclenque Compañero	un	el	Gingos Enclenques Compañeros	unos	los
+_55509CC151B73BFD	c_ccafa3	Gingo Joven Compañero	un	el	Gingos Jóvenes Compañeros		los
+_E2C7FF0569FCE322	c_ccafb1	Gingo Vigoroso Compañero	un	el 	Gingos Vigorosos Compañeros		los
+_58879FFFA9FCE322	c_ccafb2	Gingo Gruñón Compañero	un	el	Gingos Gruñones Compañeros	unos	los
+_E661F831E4D32DC0	c_ccafb3	Gingo Ceñudo Compañero	un	el	Gingos Ceñudos Compañeros	unos	los
+_58879F132AFCE322	c_ccafb4	Gingo Aullando Compañero	un	el 	Gingos Aullando Compañeros		los
+_5EE7CFFF690CE322	c_ccafc1	Gingo Asustador Compañero	un	el	Gingos Asustadores Compañeros	unos	los
+_13408CC154676BF5	c_ccafc2	Gingo Malicioso Compañero	un	el 	Gingos Maliciosos Compañeros		los
+_58E7CF13E90CE322	c_ccafc3	Gingo Peligroso Compañero	un	el 	Gingos Peligrosos Compañeros		los
+_7DD23835BF8D44BC	c_ccafc4	Gingo Amenazante Compañero	un	el	Gingos Amenazantes Compañeros	unos	los
+_A4687076D1A3639F	c_ccafc5	Skoff Compañero					
+_79FD1B8828364EDA	c_ccafd5	Torrius Compañero					
+_93607CC292583F03	c_ccafe4	Gingo Gigante Compañero	un	la	Gingos Gigantes Compañeros		los
+_A6E76C5B09D8A88A	c_ccafe7	Ginkin Compañero					
+_4E33DC6997689450	c_ccaib1	<GEN>ccaib1 Compañero	i				
+_4E43DC69D7689450	c_ccaib2	<GEN>ccaib2 Compañero	i				
+_4E53DC6917689450	c_ccaib3	<GEN>ccaib3 Compañero	i				
+_4E63DC6958689450	c_ccaib4	<GEN>ccaib4 Compañero	i				
+_4E33E06997789450	c_ccaic1	<GEN>ccaic1 Compañero	i				
+_4E43E069D7789450	c_ccaic2	<GEN>ccaic2 Compañero	i				
+_4E53E06917789450	c_ccaic3	<GEN>ccaic3 Compañero	i				
+_4E63E06958789450	c_ccaic4	<GEN>ccaic4 Compañero	i				
+_4E33E46997889450	c_ccaid1	<GEN>ccaid1 Compañero	i				
+_4E43E469D7889450	c_ccaid2	<GEN>ccaid2 Compañero	i				
+_4E53E46917889450	c_ccaid3	<GEN>ccaid3 Compañero	i				
+_4E63E46958889450	c_ccaid4	<GEN>ccaid4 Compañero	i				
+_4E33E86997989450	c_ccaie1	<GEN>ccaie1 Compañero	i				
+_4E43E869D7989450	c_ccaie2	<GEN>ccaie2 Compañero	i				
+_4E53E86917989450	c_ccaie3	<GEN>ccaie3 Compañero	i				
+_4E63E86958989450	c_ccaie4	<GEN>ccaie4 Compañero	i				
+_4E33EC6997A89450	c_ccaif1	<GEN>ccaif1 Compañero	i				
+_5E6544D607F51438	c_ccaif1_a	<GEN>ccaif1_a Compañero					
+_4E43EC69D7A89450	c_ccaif2	<GEN>ccaif2 Compañero	i				
+_5E6544D647F51439	c_ccaif2_a	<GEN>ccaif2_a Compañero					
+_4E53EC6917A89450	c_ccaif3	<GEN>ccaif3 Compañero	i				
+_5E6544D687F5143A	c_ccaif3_a	<GEN>ccaif3_a Compañero					
+_4E63EC6958A89450	c_ccaif4	<GEN>ccaif4 Compañero	i				
+_5E6544D6C8F5143B	c_ccaif4_a	<GEN>ccaif4_a Compañero					
+_7E82D042FF4DECC9	c_ccajd1	Gingo Rugiente Compañero	un	el	Gingos Rugientes Compañeros		los
+_E9C3CDEA2FFF54AC	c_ccajd2	Gingo Merodeador Compañero	un	el	Gingos Merodeadores Compañeros		los
+_D8879F11E91CF322	c_ccajd3	Gingo de Caza Compañero	un	el	Gingos de Caza Compañeros		los
+_548FA8B897F77FEB	c_ccajd4	Gingo Merodeando Compañero	un	el	Gingos Merodeando Compañeros		los
+_A4687076D1B377A3	c_ccajd5	Freneq Compañero					
+_548FA8B8D6077FEB	c_ccaje1	Gingo Depretador Compañero	un	el	Gingos Depredadores Compañeros		los
+_85EBD71E58DF6750	c_ccaje2	Gingo Furioso Compañero	un	el	Gignos Furiosos Compañeros		los
+_8EE17CC851A7FFFA	c_ccaje3	Gingo Temible Compañero	un	el	Gingos Temibles Compañeros		los
+_90E07CC7121727F2	c_ccaje4	Gingo Gigante Compañero	un	el	Gingos Gigantes Compañeros		los
+_A4687076D1C37BA3	c_ccaje5	Maniah Compañero					
+_A468707692F37BA3	c_ccaje8	Gingo Demoledor Compañero	un	el	Gingos Demoledores Compañeros		los
+_91B1241B52D777AA	c_ccbdc1	Clopper Asustador Compañero	un	el	Cloppers Asustadores Compañeros	unos	los
+_34D0A07BF58BA403	c_ccbdc2	Clopper Malicioso Compañero	un	el	Cloppers Maliciosos Compañeros		los
+_B1D0A880B28BAC08	c_ccbdc3	Clopper Peligroso Compañero	un	el	Cloppers Peligrosos Compañeros		los
+_32B825E52CAC209D	c_ccbdc4	Clopper Amenazante Compañero	un	el	Cloppers Amenazantes Compañeros		los
+_E8F7785788396896	c_ccbdc7	Clopperketh Compañero					
+_BAF9AA6A53DC8B00	c_ccbde5	Nekothus Compañero					
+_E8F778574A596896	c_ccbde8	Clopper Asesino Compañero	un	el	Cloppers Asesinos Compañeros		los
+_E8F7785787998896	c_ccbla1	Clopper Diminuto Compañero	un	el	Cloopers Diminutos Compañeros	unos	los
+_E8F77857C7998896	c_ccbla2	Clopper Enclenque Compañero	un	el	Cloppers Enclenques Compañeros	unos	los
+_E8F77857C7A98896	c_ccblb1	Clopper Vigoroso Compañero	un	el	Cloppers Vigorosos Compañeros		los
+_E8F7785707A98896	c_ccblb2	Clopper Gruñón Compañero	un	el	Cloppers Gruñones Compañeros	unos	los
+_E8F7785747A98896	c_ccblb3	Clopper Ceñudo Compañero	un	el	Cloppers Ceñudos Compañeros		los
+_E8F7785788A98896	c_ccblb4	Clopper Aullando Compañero	un	el	Cloppers Aullando Compañeros		los
+_E8F7785789A98896	c_ccblb8	Clopper Mortífero Compañero	un	el	Cloppers Mortíferos Compañeros	unos	los
+_E8F7785707B98896	c_ccblc1	Clopper Asustador Compañero	un	el	Cloppers Asustadores Compañeros	unos	los
+_E8F7785747B98896	c_ccblc2	Clopper Malicioso Compañero	un	el	Cloppers Maliciosos Compañeros		los
+_E8F7785787B98896	c_ccblc3	Clopper Peligroso Compañero	un	el	Cloppers Peligrosos Compañeros		los
+_E8F77857C8B98896	c_ccblc4	Clopper Amenazante Compañero	un	el	Cloppers Amenazantes Compañeros		los
+_3723D43FB8BED8C8	c_cccda1	Goari Diminuto Compañero	un	el	Goaris Diminutos Compañeros	unos	los
+_777CAC11B06F7F13	c_cccda2	Goari Enclenque Compañero	un	el	Goaris Enclenques Compañeros	unos	los
+_4FD080BFD1C7EFF9	c_cccdb1	Goari Vigoroso Compañero	un	el	Goaris Vigorosos Compañeros		los
+_7FCA1B0ED92F0765	c_cccdb2	Goari Gruñón Compañero	un	el	Goaris Gruñones Compañeros	unos	los
+_46DB032D55EF474F	c_cccdb3	Goari Ceñudo Compañero	un	el	Goaris Ceñudo Compañeros		los
+_58C72F21A4BCDB24	c_cccdb4	Goari Aullador Compañero	un	el	Goaris Aulladores Compañeros	unos	los
+_E798887651B35799	c_cccdb7	Goaketh Compañero					
+_58C72F21E3CCDB24	c_cccdc1	Goari Asustador Compañero	un	el	Goaris Asustadores Compañeros	unos	los
+_4F5158C754674B02	c_cccdc2	Goari Malicioso Compañero	un	el	Goaris Asustadizos Compañeros		los
+_CCD158BF15381B0F	c_cccdc3	Goari Peligroso  Compañero	un	el	Goaris Peligroso Compañeros		los
+_7832F43FBAEDF8C8	c_cccdc4	Goari Amenazante Compañero	un	el	Goaris Amenazantes Compañeros		los
+_E798887692D35B99	c_cccdc8	Goari Asesino Compañero	un	el	Goaris Asesinos Compañeros		los
+_65291842512480AF	c_cccdd4	Goari Merodeador Compañero	un	el	Goaris Merodeadores Compañeros	unos	los
+_A617845BC9A8A88C	c_cccdd7	Goaketh Compañero					
+_E7988876D04373A1	c_cccla1	Goari Diminuto Compañero	un	el	Goaris Diminutos Compañeros	unos	los
+_E7988876105373A1	c_cccla2	Goari Enclenque Compañero	un	el	Goaris Enclenques Compañeros	unos	los
+_E7988876D05377A1	c_ccclb1	Goari Vigoroso Compañero	un	el	Goaris Vigorosos Compañeros		los
+_E7988876106377A1	c_ccclb2	Goari Gruñón Compañero	un	el	Goaris Gruñones Compañeros	unos	los
+_E7988876507377A1	c_ccclb3	Goari Ceñudo Compañero	un	el	Goaris Ceñudos Compañeros		los
+_E7988876918377A1	c_ccclb4	Goari Aullador Compañero	un	el	Goaris Aulladores Compañeros	unos	los
+_13B8C86CDCA57B88	c_ccclf4	Goari Grande Compañero	un	el	Goaris Grandes Compañeros		los
+_E2896C7C05C4C095	c_ccclf7	Goakan Compañero					
+_8D6E0A40A4FB2760	c_ccdfa3	Torbak Joven Compañero	un	el	Torbaks Jóvenes Compañeros		los
+_D2C85944362EAE39	c_ccdfd1	Torbak Rugiendo Compañero	un	el	Torbaks Rugiendo Compañeros		los
+_2A32B431F0B8E98A	c_ccdfd2	Torbak Merodeando Compañero	un	el	Torbaks Merodeando Compañeros		los
+_2573B459263EC0E3	c_ccdfd3	Torbak de Caza Compañero	un	el	Torbaks de Caza Compañeros		los
+_5737694C37DEAA4D	c_ccdfd4	Torbak Rondando Compañero	un	el	Torbaks Rondando Compañeros		los
+_5737694C76EEAA4D	c_ccdfe1	Torbak Depredador Compañero	un	el	Torbaks Depredadores Compañeros		los
+_53E030F9CA5A22F7	c_ccdfe2	Torbak Furioso Compañero	un	el	Torbaks Furiosos Compañeros		los
+_4E4D2255654B1B6D	c_ccdfe3	Torbak Temible Compañero	un	el	Torbaks Temibles Compañeros		los
+_CE4030F94BBBCAF3	c_ccdfe4	Torbak Gigante Compañero	un	el	Torbaks Gigantes Compañeros		los
+_A09A6C8905A48497	c_ccdfe5	Wyac Compañero					
+_A09A6C8905A48497	c_ccdfe7	Torkin Compañero					
+_A09A6C8987A48497	c_ccdfe8	Torbak Destructor Compañero	un	el	Torbaks Destructores Compañeros		los
+_8C97B6C45733B944	c_ccdff5	Vispa Compañero					
+_E987BDB4FCEC272A	c_ccdfx3	Torbak Joven Compañero	un	el	Torbaks Jóvenes Compañeros		los
+_5797694AF8CEB24D	c_ccdjc1	Torbak Asustador Compañero	un	el	Torbaks Asustadores Compañeros	unos	los
+_12C14405CA5B0AEB	c_ccdjc2	Torbak Malicioso Compañero	un	el	Torbaks Maliciosos Compañeros		los
+_C80D3A3EA44A1F6C	c_ccdjc3	Torbak Peligroso Compañero	un	el	Torbaks Peligrosos Compañeros		los
+_14975146785D9248	c_ccdjc4	Torbak Amenazante Compañero	un	el	Torbaks Amenazantes Compañeros		los
+_A09A6C890564A497	c_ccdjc5	Spinah Compañero					
+_A09A6C898764A497	c_ccdjc8	Torbak Demoledor Compañero	un	el	Torbaks Demoledores Compañeros		los
+_14975146B76D9248	c_ccdjd1	Torbak Rugiendo Compañero	un	el	Torbaks Rugiendo Compañeros		los
+_A98E4E95FCD635E5	c_ccdjd2	Torbak Merodeando Compañero	un	el	Torbaks Merodeando Compañeros		los
+_A460A43430B8F976	c_ccdjd3	Torbak de Caza Compañero	un	el	Torbaks de Caza Compañeros		los
+_883D164B25BA3B64	c_ccdjd4	Torbak Merodeando Compañero	un	el	Torbaks Merodeando Compañeros		los
+_A09A6C8905A4A497	c_ccdje5	Fylish Compañero					
+_D5777946F22E9E3A	c_ccdle1	Torbak Depredador Compañero	un	el	Torbaks Depredadores Compañeros		los
+_6A83A8672B5ECCF1	c_ccdle2	Torbak Furioso Compañero	un	el	Torbaks Furiosos Compañeros		los
+_A8439C69A91EC0F3	c_ccdle3	Torbak Temible Compañero	un	el	Torbaks Temibles Compañeros		los
+_62D19C2671C80176	c_ccdle4	Torbak Gigante Compañero	un	el	Torbaks Gigantes Compañeros		los
+_2498C85A1A0848AB	c_ccdle5	Zaber Compañero					
+_A5E79C7E09D99094	c_ccdle7	Torkan Compañero					
+_A5E79C7E4AD99094	c_ccdle8	Torbak Mortífero Compañero	uno	el	Torbaks Mortíferos Compañeros	unos	los
+_62D19C26B0D80176	c_ccdlf1	Torbak Espantoso Compañero	un	el	Torbaks Espantosos Compañeros		los
+_4D73E1756C4ED4B6	c_ccdlf2	Torbak Impresionante Compañero	un	el	Torbaks Impresionantes Compañeros		los
+_EA09B139A6567C44	c_ccdlf3	Torbak Horrendo Compañero	un	el	Torbaks Horrendo Compañeros		los
+_A5E79C7E89E99094	c_ccdlf4	Torkbak Grandioso Compañero	un	el	Torbaks Grandiosos Compañeros		los
+_A5E79C7EC9E99094	c_ccdlf5	Slucer Compañero					
+_0FD1445E2F6E54F6	c_ccefa1	Ragus Diminuto Compañero	un	el	Raguses Diminutos Compañeros	unos	los
+_E5ECB4202687068C	c_ccefa2	Ragus Enclenque Compañero	un	el	Raguses Enclenques Compañeros	unos	los
+_0F21A8EA9CE237B7	c_ccefa3	Ragus Joven Compañero	un	el	Raguseas Jóvenes Compañeros		los
+_6AF20BC9606C3757	c_ccefb1	Ragús Vigoroso Compañero	un	el	Raguseas Vigorosos Compañeros		los
+_E0B2ABC3A06C3757	c_ccefb2	Ragus Gruñón Compañero	un	el	Raguses Gruñones Compañeros	unos	los
+_A6FDCC196697B677	c_ccefb3	Ragus Ceñudo Compañero	un	el	Raguses Ceñudos Compañeros	unos	los
+_E0B2ABD7216C3757	c_ccefb4	Ragús Aullando Compañero	un	el	Raguseas Aullando Compañeros		los
+_1359D4725956638A	c_cceff4	Ragus Grande Compañero	un	el	Raguses Grandes Compañeros		los
+_67D8C844DAE940A3	c_cceff7	Ragukin Compañero					
+_406E14EAB44E40FE	c_cceja1	Ragus Diminuto Compañero	un	el	Raguses Diminutos Compañeros	unos	los
+_84FE3F215BAE3B29	c_cceja2	Ragus Enclenque Compañero	un	el	Raguses Enclenques Compañeros	unos	los
+_CD90C0E21CF21BA6	c_ccejb1	Ragús Vigoroso Compañero	un	el	Raguseas Vigorosos Compañeros		los
+_C43D6CCC1AD9EF5A	c_ccejb2	Ragus Gruñón Compañero	un	el	Raguses Gruñones Compañeros	unos	los
+_8B4E54EB96992F44	c_ccejb3	Ragus Ceñudo Compañero	un	el	Raguses Ceñudos Compañeros	unos	los
+_E0F26BCF216C4757	c_ccejb4	Ragús Aullando Compañero	un	el	Raguseas Aullando Compañeros		los
+_29F8508114B36FAB	c_ccejb7	Rakya Compañero					
+_E0F26BCF607C4757	c_ccejc1	Ragus Asustador Compañero	un	el	Raguses Asustadores Compañeros	unos	los
+_CD1198EA9F9277AF	c_ccejc2	Ragus Malicioso Compañero	un	el	Raguses Maliciosos Compañeros	unos	los
+_4A9198E2606347BC	c_ccejc3	Ragús Peligroso Compañero	un	el	Raguseas Peligrosos Compañeros		los
+_817D34EAB67D60FE	c_ccejc4	Ragus Amenazante Compañero	un	el	Raguses Amenazantes Compañeros	unos	los
+_29F8508155D373AB	c_ccejc8	Ragus Demoledor Compañero	un	el	Raguses Demoledores Compañeros		los
+_E0D28BCD607C4F57	c_ccelc1	Ragus Asustador Compañero	un	el	Raguses Asustadores Compañeros	unos	los
+_67BC9C1626A70286	c_ccelc2	Ragus Malicioso Compañero	un	el	Raguses Maliciosos Compañeros	unos	los
+_679DA42066A7027C	c_ccelc3	Ragús Peligroso Compañero	un	el	Raguseas Peligrosos Compañeros		los
+_9223206C331E8CF4	c_ccelc4	Ragus Amenazante Compañero	un	el	Raguses Amenazantes Compañeros	unos	los
+_29F85081D4B37BAD	c_ccelc6	Ragús Compañero	un	el	Raguseas Compañeros		los
+_29F8508114C37BAD	c_ccelc7	Rakan Compañero					
+_9223206C722E8CF4	c_cceld1	Ragús Rugiendo Compañero	un	el	Raguseas Rugiendo Compañeros		los
+_9253886CB22F98FE	c_cceld2	Ragús Merodeador Compañero	un	el	Raguseas Merodeadores Compañeros		los
+_03ADF0FBF7BD240F	c_cceld3	Ragús de Caza Compañero	un	el	Ragueseas de Caza Compañeros		los
+_C1CD34F4F6DD6808	c_cceld4	Ragús Rondando Compañero	un	el	Raguseas Rondando Compañeros		los
+_29F8508155E37FAD	c_cceld8	Ragus Mortífero Compañero	un	el	Raguses Mortíferos Compañeros	unos	los
+_C92612B79683C956	c_ccele5	Tolero Compañero					
+_1359D47259568B8A	c_ccepf4	Ragus Grandes Compañero	un	el	Ragus Grandes Compañeros		los
+_A738508114F397AD	c_ccepf7	Rakoo Compañero					
+_A749344251247CA1	c_ccfjd4	Najab Merodeando Compañero	un	e	Najabas Merodenado Compañeros		los
+_24A74C62C998E095	c_ccfjd7	Najakya Compañero					
+_10AFB4B098074BEA	c_ccfje1	Najab Depredadora Compañero	una	la	Najabs Depredadoras Compañeros		las
+_C6ABB725157F5740	c_ccfje2	Najab Furiosa Compañero	una	la	Najabas Furiosas Compañeros		las
+_4A0188C013A7CBF9	c_ccfje3	Najab Temible Compañero	una	la	Najabs Temibles Compañeros		las
+_4C0088BFD417F3F1	c_ccfje4	Najab Gigante Compañero	una	la	Najabs Gigantes Compañeros		las
+_4C0088BF1327F3F1	c_ccfjf1	Najab Espantosas Compañero	una	la	Najabas Espantosas Compañeros		las
+_4F766C7EB28AAF4A	c_ccfjf2	Najab Impresionante Compañero	una	la	Najabs Impresionantes Compañeros		las
+_BB33C824BC1EE4B0	c_ccfjf3	Najab Horrenda Compañero	una	la	Najabs Horrendas Compañeros		las
+_6428507D53C37F9B	c_ccfjf4	Najab Grande Compañero	un	el	Najabs Grandes Compañeros		los
+_6428507D93D37F9B	c_ccfjf5	Bajam Compañero					
+_6428507D93B37F9D	c_ccfld5	Dgambi Compañero					
+_611A94A787A490AC	c_ccfle8	Najab Mortífera Compañero	una	la	Najbas Mortíferas Compañeros	unas	las
+_D8E797E9673C3327	c_ccflf1	Najab Espantosas Compañero	una	la	Najabs Espantosas Compañeros		las
+_731C980CAC5F8B11	c_ccflf2	Najab Impresionante Compañero	una	la	Najabs Impresionantes Compañeros		las
+_CC145D377E3CF70A	c_ccflf3	Najab Horrenda Compañero	una	la	Najabs Horrendas Compañeros		las
+_611A94A785C490AC	c_ccflf4	Najab Grandioso Compañero	un	el	Najabs Grandiosos Compañeros		los
+_611A94A705C490AC	c_ccflf5	Fijoo Compañero					
+_611A94A787C490AC	c_ccflf8	Najab Mortífera Compañero	una	la	Najabs Mortíferas Compañeros	unas	las
+_9CA4807AD7A92C58	c_ccfpe4	Najab Gigante Compañero	un	el	Najabas Gigantes Compañeros		los
+_24A74C6209E9D095	c_ccfpe7	Najakoo Compañero					
+_A4A98885949397B8	c_ccgpf1	Vorax Espantoso Compañero	un	el	Voraxes Espantosos Compañeros		los
+_A4A98885D4A397B8	c_ccgpf2	Vorax Impresionante Compañero	un	el	Voraxes Impresionantes Compañeros		los
+_A4A9888514B397B8	c_ccgpf3	Vorax Horrendo Compañero	un	el	Voraxes Horrandos Compañeros		los
+_A4A9888555C397B8	c_ccgpf4	Vorax Grandioso Compañero	un	el 	Voraxes Grandiosos Compañeros		los
+_66F79FA99C78CC9B	c_ccgpf5	Raj Compañero					
+_66F79FA91C78CC9B	c_ccgpf7	Vorkoo Compañero					
+_A4A98885560397B8	c_ccgpf8	Vorax Terminador Compañero	un	el	Voraxes Terminadores Compañeros		los
+_1611393D71A22FED	c_cchdd1	Varinx Rugiendo Compañero	un	el	Varinxes Rugiendo Compañeros		los
+_09A0ABE5A704FB71	c_cchdd2	Varinx Merodeando Compañero	un	el	Varinxes Merodeando Compañeros		los
+_E701C7450171C9CA	c_cchdd3	Varinx de Caza Compañero	un	el 	Varinxes de Caza Compañeros		los
+_D591292D346103FD	c_cchdd4	Varinx Rondando Compañero	un	el 	Varinxes Rondando Compañeros		los
+_B4B9E252534AE3FC	c_cchdd5	Blacosis Compañero					
+_4E83E4649B476857	c_cchdd6	<GEN>cchdd6 Compañero					
+_629A348B8784A8AC	c_cchdd8	Varinx Asesino Compañero	un 	el	Varinxes Asesinos Compañeros		los
+_D591292D737103FD	c_cchde1	Varinx Depredador Compañero	un	el	Varinxes Depredadores Compañeros		los
+_1AC12D46F3213BFF	c_cchde2	Varinx Furioso Compañero	un	el	Varinxes Furiosos Compañeros		los
+_733E4C1E675E6035	c_cchde3	Varinx Temible Compañero	un	el	Varinxes Temibles Compañeros		los
+_A801F35E8430D1D7	c_cchde4	Varinx Gigante Compañero	un	el	Varinxes Gigantes Compañeros		los
+_629A348B05A4A8AC	c_cchde5	Tennyx Compañero					
+_629A348B05A4A8AC	c_cchde7	Varyketh Compañero					
+_09E09FF0E714276C	c_cchpe1	Varinx Rugiendo Compañero	un	el	Varinxes Rugiendo Compañeros		los
+_8D0093EF25F4DB61	c_cchpe2	Varinx Merodeando Compañero	un	el	Varinxes Merodeando Compañeros		los
+_E6540044683B3034	c_cchpe3	Varinx de Caza Compañero	un	el	Varinxes de Caza Compañeros		los
+_6459FEF923E80414	c_cchpe4	Varinx Rondando Compañero	un	el	Varinxes Rondando Compañeros		los
+_629A34AB05A408AC	c_cchpe5	Slyk Compañero					
+_2A284C6A09E9D897	c_cchpe7	Varykoo Compañero					
+_629A34AB87A408AC	c_cchpe8	Varinx Terminador Compañero	un	el	Varinxes Terminadores Compañeros		los
+_7EC178ACE8A9B354	c_ccidd1	Zerx Rugiendo Compañero	un	el	Zerxes Rugiendo Compañeros		los
+_E92C7803D8780F85	c_ccidd2	Zerx Merodeando Compañero	un	el	Zerxes Merodeando Compañeros		los
+_D20F2568664248FB	c_ccidd3	Zerx de Caza Compañero	un	el	Zerxes de Caza Compañeros		los
+_7A4128A1AD59D350	c_ccidd4	Zerx Rondando Compañero	un	el	Zerxes Rondando Compañeros		los
+_69D92490D8172B5C	c_ccidd5	Gullie Compañero					
+_69D924905817335C	c_ccidd7	Zerketh Compañero					
+_D06F6D76A5D29801	c_ccidf1	Zerx Espantoso Compañero	un	el	Zerxes Espantosos Compañeros		los
+_7C417CB2AD69D35F	c_ccidf2	Zerx Increible Compañero	un	el	Zerxes Increibles Compañeros		los
+_FFB198AFED9AA766	c_ccidf3	Zerx Horrendo Compañero	un	el	Zerxes Horrendos Compañeros		los
+_69D924909837275E	c_ccidf4	Zerx Grande Compañero	un	el	Zerxes Grandes Compañeros		los
+_69D92490D8372B5E	c_ccidf5	Poncha Compañero					
+_A70BD37A2815EE9C	c_ccijd5	Gar-Lo Compañero					
+_66EC7C1298280780	c_ccijf1	Zerx Espantoso Compañero	un	el	Zerxes Espantosos Compañeros		los
+_857D432F39AD6F47	c_ccijf2	Zerx Increíble Compañero	un	el	Zerxes Increíbles Compañeros		los
+_BB0180A2AAAACF49	c_ccijf3	Zerx Horrendo Compañero	un	el	Zerxes Horrendos Compañeros		los
+_EAD9249098373F5E	c_ccijf4	Zerx Grande Compañero	un	el	Zerxes Grandes Compañeros		los
+_EAD9249058374B5E	c_ccijf7	Zerkya Compañero					
+_841D6F25F82DA33D	c_ccild1	Zerx Rugiendo Compañero	un	el	Zerxes Rugiendo Compañeros		los
+_841DBB2F382DEF47	c_ccild2	Zerx Merodeando Compañero	un	el	Zerxes Merodeando Compañeros		los
+_C09154AFECAAFF51	c_ccild3	Zerx de Caza Compañero	un	el	Zerxes de Caza Compañeros		los
+_7EB198AF6B19C75B	c_ccild4	Zerx Rondando Compañero	un	el	Zerxes Rondando Compañeros		los
+_7EB198AFAA29C75B	c_ccile1	Zerx Depredador Compañero	un	el	Zerxes Depredadores Compañeros		los
+_54D0FB2E12669BA6	c_ccile2	Zerx Furioso Compañero	un	el	Zerxes Furiosos Compañeros		los
+_D1B0EF3052667FA2	c_ccile3	Zerx Temible Compañero	un	el	Zerxes Temibles Compañeros		los
+_E449F290CE252B9C	c_ccile4	Zerx Gigante Compañero	un	el	Zerxes Gigantes Compañeros		los
+_6BD924B09929575D	c_ccile8	Zerx Mortífero Compañero	uno	el	Zerxes Mortíferos Compañeros	unos	los
+_FBF290A3ED392762	c_ccipd1	Zerx Rugiendo Compañero	un	el	Zerxes Rugiendo Compañeros		los
+_5070EF26125677B8	c_ccipd2	Zerx Merodeando Compañero	un	el	Zerxes Merodeando Compañeros		los
+_423C473B364C8B53	c_ccipd3	Zerx de Caza Compañero	un	el	Zerxes de Caza Compañeros		los
+_E63C6C0359296383	c_ccipd4	Zerx Rondando Compañero	un	el	Zerxes Rondando Compañeros		los
+_6CD924B0D8195B5C	c_ccipd5	Wylin Compañero					
+_E29A448F0584E4AF	c_ccipd7	Zerkoo Compañero					
+_26486C7F0AA9C498	c_ccipd8	Kipesta Terminadora Compañero	una	la	Kipestas Terminadoras Compañeros		las
+_A5C65F7C1D18F0AA	c_ccjfc1	Javing Asustador Compañero	un	el	Javings Asustadores Compañeros	unos	los
+_A5C65F7C5D18F0AA	c_ccjfc2	Javing Malicioso Compañero	un	el	Javings Maliciosos Compañeros		los
+_A5C65F7C9D18F0AA	c_ccjfc3	Javing Peligroso Compañero	un	el	Javings Peligrosos Compañeros		los
+_A5C65F7CDE18F0AA	c_ccjfc4	Javing Amenazante Compañero	un	el	Javings Amenazante Compañeros		los
+_A5C65F7C1D28F0AA	c_ccjfd1	Javing Vicioso Compañero	un	el	Javings Viciososo Compañeros		los
+_A5C65F7C5D28F0AA	c_ccjfd2	Javing Maligno Compañero	un	el	Javings Malignos Compañeros		los
+_A5C65F7C9D28F0AA	c_ccjfd3	Javing de Caza Compañero	un	el	Javings de Caza Compañeros		los
+_A5C65F7CDE28F0AA	c_ccjfd4	Javing Rondando Compañero	un	el	Javings Rondando Compañeros		los
+_62DA347F058474B0	c_ccjfd5	Lerang Compañero					
+_62DA347F058474B0	c_ccjfd7	Javkin Compañero					
+_4E333466DA887059	c_ccjfx1	<GEN>ccjfx1 Compañero					
+_B7A6818DCDF332A7	c_ccjfx2	Javin Recién-nacido Compañero	un	el	Javins Recién-nacidos Compañeros		los
+_A5C65F7C1DF800AA	c_ccjja1	Javing Pichón Compañero	un	el	Javings Pichones Compañeros	unos	los
+_A5C65F7C5DF800AA	c_ccjja2	Javing Menor Compañero	un	el	Javings Menores Compañeros		los
+_4E53D86A5A178059	c_ccjja3	<GEN>ccjja3 Compañero					
+_A5C65F7C1D0800AA	c_ccjjb1	Javing Vigoroso Compañero	un	el	Javings Vigorosos Compañeros		los
+_A5C65F7C5D0800AA	c_ccjjb2	Javing Vulgar Compañero	un	el	Javings Vulgares Compañeros		los
+_A5C65F7C9D0800AA	c_ccjjb3	Javing Hinchado Compañero	un	el	Javings Hinchados Compañeros		los
+_A5C65F7CDE0800AA	c_ccjjb4	Javing Principal Compañero	un	el	Javings Principales Compañeros		los
+_E9489C570A498C9B	c_cckdd8	Cuttler Asesino Compañero	un	el	Cuttlers Asesinos Compañeros		los
+_669A348B03C4A8B2	c_cckdf1	Cuttler Espantoso Compañero	un	el	Cuttlers Espantosos Compañeros		los
+_669A348B83C4A8B2	c_cckdf2	Cuttler Increible Compañero	un	el	Clutters Increibles Compañeros		los
+_669A348B03C4A8B2	c_cckdf3	Cuttler Horrendo Compañero	un	el	Cuttlers Horrendos Compañeros		los
+_669A348B85C4A8B2	c_cckdf4	Cuttler Grandioso Compañero	un	el	Cuttlers Grandiosos Compañeros		los
+_E9489C5749698C9B	c_cckdf7	Cuttleketh Compañero					
+_E9489C578A698C9B	c_cckdf8	Cuttler Asesino Compañero	un	el	Cuttlers Asesinos Compañeros		los
+_669A348B03A4B8B2	c_cckfe1	Cuttler Depredador Compañero	un	el	Cuttlers Depredadores Compañeros		los
+_669A348B83A4B8B2	c_cckfe2	Cuttler Furioso Compañero	un	el	Cuttlers Furiosos Compañeros		los
+_669A348B03A4B8B2	c_cckfe3	Cuttler Temible Compañero	un	el	Cuttlers Temibles Compañeros		los
+_669A348B85A4B8B2	c_cckfe4	Cuttler Gigante Compañero	un	el	Cuttlers Gigantes Compañeros		los
+_E9489C578979949B	c_cckfe5	Spurlah Compañero					
+_E9489C570979949B	c_cckfe7	Cuttlekin Compañero					
+_E9489C574A79949B	c_cckfe8	Cuttler Destructor Compañero	un	el	Cuttlers Destructores Compañeros		los
+_669A348B03C4B8B2	c_cckff1	Cuttlers Espantoso Compañero	un	el	Cuttlers Espantosos Compañeros		los
+_669A348B83C4B8B2	c_cckff2	Cuttler Increible Compañero	un	el	Cuttlers Increibles Compañeros		los
+_669A348B03C4B8B2	c_cckff3	Cuttler Horrendo Compañero	un	el	Cuttlers Horrendos Compañeros		los
+_669A348B85C4B8B2	c_cckff4	Cuttler Grandioso Compañero	un	el	Cuttlers Grandiosos Compañeros		los
+_E9489C57C989949B	c_cckff5	Zatchel Compañero					
+_E9489C578A89949B	c_cckff8	Cuttler Destructor Compañero	un	el	Cuttlers Destructores Compañeros		los
+_FB0BE0C64A79F4B3	c_cclde1	Ocyx Depredador Compañero	un	el	Ocyxes Depredadores Compañeros		los
+_FB0BE0C68A79F4B3	c_cclde2	Ocyx Furioso Compañero	un	el	Ocyxes Furiosos Compañeros		los
+_FB0BE0C6CA79F4B3	c_cclde3	Ocyx Temible Compañero	un	el	Ocyxes Temibles Compañeros		los
+_FB0BE0C60B79F4B3	c_cclde4	Ocyx Gigante Compañero	un	el	Ocyxes Gigantes Compañeros		los
+_69791C8557762B60	c_cclde5	Skellop Compañero					
+_69791C85D7763360	c_cclde7	Ocyketh Compañero					
+_69791C8518763760	c_cclde8	Ocyx Asesino Compañero	un	el	Ocyxes Asesinos Compañeros		los
+_E9791C8518763F60	c_cclfe8	Ocyx Destructor Compañero	un	el	Ocyxes Destructores Compañeros		los
+_FB0BE0C64A89FCB3	c_cclff1	Ocyx Espantoso Compañero	un	el	Ocyxes Espantosos Compañeros		los
+_FB0BE0C68A89FCB3	c_cclff2	Ocyx Increible Compañero	un	el	Ocyxes Increibles Compañeros		los
+_FB0BE0C6CA89FCB3	c_cclff3	Ocyx Horrendo Compañero	un	el	Ocyxes Horrendos Compañeros		los
+_FB0BE0C60B89FCB3	c_cclff4	Ocyx Grandioso Compañero	un	el	Ocyxes Grandiosos Compañeros		los
+_4E4334669B88705B	c_cclfx2	<GEN>cclfx2 Compañero					
+_69FF2163327DF911	c_cclfx3	Ocyx Jóvenes Compañero	un	el	Ocyxes Jóvenes Compañeros		los
+_D456CD441667F368	c_cclfx7	Ocys Dominante Compañero	un	el	Ocyxes Dominantes Compañeros		los
+_4E53D867DB17745B	c_cclga3	<GEN>cclga3 Compañero					
+_5E4570D608F50C47	c_cclgf5_a	<GEN>cclgf5_a Compañero					
+_5E4574D608050C47	c_cclgf5_b	<GEN>cclgf5_b Compañero					
+_EB38507AD1936FB5	c_ccmff1	Jugula Espantosa Compañero	una	la	Jugulas Espantosas Compañeros		las
+_EB38507A11A36FB5	c_ccmff2	Jugula Increible Compañero	una	la	Jugulas Increibles Compañeros		las
+_EB38507A51B36FB5	c_ccmff3	Jugula Horrenda Compañero	una	la	Jugulas Horrendas Compañeros		las
+_EB38507A92C36FB5	c_ccmff4	Jugula Grandiosa Compañero	una	la	Jugula Grandiosas Compañeros		las
+_65E9847F05C45CB4	c_ccmff7	Jugukin Compañero			Jugukin Compañeros		
+_65E9847F87C45CB4	c_ccmff8	Jugula Destructora Compañero	una	la	Jugulas Destructoras Compañeros		las
+_EB38507AD19397BF	c_ccmpf1	Jugula Espantosa Compañero	una	la	Jugulas Espantosas Compañeros		las
+_EB38507A11A397BF	c_ccmpf2	Jugula Increíble Compañero	una	la	Jugulas Increíbles Compañeros		las
+_EB38507A51B397BF	c_ccmpf3	Jugula Horrenda Compañero	una	la	Jugulas Horrendas Compañeros		las
+_EB38507A92C397BF	c_ccmpf4	Jugula Grandiosa Compañero	una	la	Jugulas Grandiosas Compañeros		las
+_9094B3814DA5C382	c_ccmpf5	Vulca Compañero					
+_1094B381CDA5C382	c_ccmpf7	Jugukoo Compañero					
+_65E9847F87C4ACB4	c_ccmpf8	Jugula Terminadora Compañero	una	la	Jugulas Terminadoras Compañeros		las
+_A589003A9D784CA4	c_ccnfe8	Horncher Destructor Compañero	un	el	Hornchers Destructores Compañeros		los
+_4E33DC69DA68945D	c_ccnib1	<GEN>ccnib1 Compañero	i				
+_4E43DC691A68945D	c_ccnib2	<GEN>ccnib2 Compañero	i				
+_4E53DC695A68945D	c_ccnib3	<GEN>ccnib3 Compañero	i				
+_4E63DC699B68945D	c_ccnib4	<GEN>ccnib4 Compañero	i				
+_4E33E069DA78945D	c_ccnic1	<GEN>ccnic1 Compañero	i				
+_4E43E0691A78945D	c_ccnic2	<GEN>ccnic2 Compañero	i				
+_4E53E0695A78945D	c_ccnic3	<GEN>ccnic3 Compañero	i				
+_4E63E0699B78945D	c_ccnic4	<GEN>ccnic4 Compañero	i				
+_4E33E469DA88945D	c_ccnid1	<GEN>ccnid1 Compañero	i				
+_4E43E4691A88945D	c_ccnid2	<GEN>ccnid2 Compañero	i				
+_4E53E4695A88945D	c_ccnid3	<GEN>ccnid3 Compañero	i				
+_4E63E4699B88945D	c_ccnid4	<GEN>ccnid4 Compañero	i				
+_4E33E869DA98945D	c_ccnie1	<GEN>ccnie1 Compañero	i				
+_4E43E8691A98945D	c_ccnie2	<GEN>ccnie2 Compañero	i				
+_4E53E8695A98945D	c_ccnie3	<GEN>ccnie3 Compañero	i				
+_4E63E8699B98945D	c_ccnie4	<GEN>ccnie4 Compañero	i				
+_4E33EC69DAA8945D	c_ccnif1	<GEN>ccnif1 Compañero	i				
+_5E6578D607F51445	c_ccnif1_a	<GEN>ccnif1_a Compañero					
+_4E43EC691AA8945D	c_ccnif2	<GEN>ccnif2 Compañero	i				
+_5E6578D647F51446	c_ccnif2_a	<GEN>ccnif2_a Compañero					
+_4E53EC695AA8945D	c_ccnif3	<GEN>ccnif3 Compañero	i				
+_5E6578D687F51447	c_ccnif3_a	<GEN>ccnif3_a Compañero					
+_4E63EC699BA8945D	c_ccnif4	<GEN>ccnif4 Compañero	i				
+_5E6578D6C8F51448	c_ccnif4_a	<GEN>ccnif4_a Compañero					
+_5184A7820E95B783	c_ccnle8	Horncher Mortífero Compañero	uno	el	Hornchers Mortíferos Compañeros	unos	los
+_E59800359E487484	c_ccnlf1	Horncher Espantoso Compañero	un	el	Hornchers Espantosos Compañeros		los
+_E5980035DE487484	c_ccnlf2	Horncher Increíble Compañero	un	el	Hornchers Increíbles Compañeros		los
+_E59800351E487484	c_ccnlf3	Horncher Horrendo Compañero	un	el	Hornchers Horrendos Compañeros		los
+_E59800355F487484	c_ccnlf4	Horncher Grandioso Compañero	un	el	Horncher Grandioso Compañeros		los
+_1094A782CDA5B783	c_ccnlf7	Hornkan Compañero					
+_5194A7820EA5B783	c_ccnlf8	Horncher Mortífero Compañero	uno	el	Hornchers Mortíferos Compañeros	unos	los
+_E59800359F288484	c_ccnpd1	Horncher Rugiendo Compañero	un	el	Hornchers Rugiendo Compañeros		los
+_E5980035DF288484	c_ccnpd2	Horncher Merodeando Compañero	un	el	Hornchers Merodeando Compañeros		los
+_E59800351F288484	c_ccnpd3	Horncher de Caza Compañero	un	el	Hornchers de Caza Compañeros		los
+_E598003560288484	c_ccnpd4	Horncher Rondando Compañero	un	el	Honrchers Rondando Compañeros		los
+_1074B782CD85C783	c_ccnpd7	Hornkoo Compañero					
+_5174B7820E85C783	c_ccnpd8	Horncher Terminador Compañero	un	el	Hornchers Terminadores Compañeros		los
+_62892846D9B830B0	c_ccode8	Tyrancha Asesina Compañero	una	la	Tyranchas Asesinas Compañeros		las
+_611A948703C450BE	c_ccodf1	Tyrancha Espantosa Compañero	una	la	Tyranchas Espantosas Compañeros		las
+_611A948783C450BE	c_ccodf2	Tyrancha Increíble Compañero	una	la	Tyranchas Increíbles Compañeros		las
+_611A948703C450BE	c_ccodf3	Tyrancha Horrenda Compañero	una	la	Tyranchas Horrendas Compañeros		las
+_611A948785C450BE	c_ccodf4	Tyrancha Grandiosa Compañero	una	la	Tyranchas Grandiosas Compañeros		las
+_611A948703A4B0BE	c_ccope1	Tyrancha Depredadora Compañero	una	la	Tyranchas Depredadoras Compañeros		las
+_611A948783A4B0BE	c_ccope2	Tyrancha Furiosa Compañero	una	la	Tyranchas Furiosas Compañeros		las
+_611A948703A4B0BE	c_ccope3	Tyrancha Temible Compañero	una	la	Tyranchas Temibles Compañeros		las
+_611A948785A4B0BE	c_ccope4	Tyrancha Gigante Compañero	una	el 	Tyranchas Gigantes Compañeros		las
+_9084BB834D95CB84	c_ccope5	Dhar-Teeh Compañero					
+_1084BB83CD95CB84	c_ccope7	Tyrakoo Compañero					
+_5184BB830E95CB84	c_ccope8	Tyrancha Terminadora Compañero	una	la	Tyranchas Terminadoras Compañeros		las
+_611A948703C4B0BE	c_ccopf1	Tyrancha Espantosa Compañero	una	la	Tyranchas Espantosas Compañeros		las
+_611A948783C4B0BE	c_ccopf2	Tyrancha Increíble Compañero	una	el	Tyranchas Increíbles Compañeros		las
+_611A948703C4B0BE	c_ccopf3	Tyrancha Horrenda Compañero	una	la	Tyranchas Horrendas Compañeros		las
+_611A948785C4B0BE	c_ccopf4	Tyrancha Grandiosa Compañero	una	la	Tyranchas Grandiosas Compañeros		las
+_9094BB834DA5CB84	c_ccopf5	Ryx Compañero					
+_1094BB83CDA5CB84	c_ccopf7	Tyrakoo Compañero					
+_62892846DCC860B0	c_ccopf8	Tyrancha Terminadora Compañero	una	la	Tyranchas Terminadoras Compañeros		las
+_E9C9608817F36BAD	c_ccpfe8	Yetin Destructor Compañero	un	el	Yetins Destructores Compañeros		los
+_E9C9608817036FAD	c_ccpff8	Yetin Destructor Compañero	un	el	Yetins Destructores Compañeros		los
+_669A348B03C4D8BC	c_ccpjf1	Yetin Espantoso Compañero	un	el	Yetins Espantosos Compañeros		los
+_669A348B83C4D8BC	c_ccpjf2	Yetin Increíble Compañero	un	el	Yetins Increíbles Compañeros		los
+_669A348B03C4D8BC	c_ccpjf3	Yetin Horrendo Compañero	un	el	Yetins Horrendos Compañeros		los
+_669A348B85C4D8BC	c_ccpjf4	Yetin Grandioso Compañero	un	el	Yetins Grandiosos Compañeros		los
+_E9C96088D6F37FB1	c_ccpjf7	Yetikya Compañero					
+_259635BD090B2384	c_chadc1	Arma Robusta Compañero	un	el	Armas Robustas Compañeros		las
+_A8B1DC09D1966EC6	c_chadc2	Arma Cautelosa Compañero	un	el	Armas Cautelosas Compañeros		las
+_25B1BC0111B6AAC5	c_chadc3	Arma Glotona Compañero	un	el	Armas Glotonas Compañeros		las
+_BE7F8BF924CE2F25	c_chadc4	Arma Gruñón Compañero	un	el	Armas Gruñonas Compañeros	unas	las
+_FEFBCA5E519CE3E1	c_chafc5	Brusco Compañero					
+_3E3F6F06E68E7F24	c_chafd1	Arma Brusca Compañero	un	el	Armas Bruscas Compañeros		las
+_6A2881CC491B2B84	c_chafd2	Arma Obstinada Compañero	un	el	Armas Obstinadas Compañeros		las
+_148D3FD6CA2BE7F0	c_chafd3	Arma Enraizada Compañero	un	el	Armas Enraizadas Compañeros		las
+_3F909B05ABEF5B28	c_chafd4	Arma Gorrón Compañero	un	el	Armas Gorronas Compañeros	unas	las
+_3F909B05EAFF5B28	c_chafe1	Arma Irritada Compañero	un	el	Armas Irritadas Compañeros		las
+_22E777FFAB28A9BE	c_chafe2	Arma Viciosa Compañero	un	el	Armas Viciosas Compañeros		las
+_E5401C0F11D6B6D6	c_chafe3	Arma Salvaje Compañero	un	el	Armas Salvajes Compañeros		las
+_6A81D00A52E576D5	c_chafe4	Arma Violenta Compañero	un	el	Armas Violentas Compañeros		las
+_65086C771B963355	c_chafe5	Raktol Compañero					
+_61E498BD0B39BCA0	c_chaje8	Arma Demoledora Compañero	un	el	Armas Demoledoras Compañeros		las
+_23B0E40F91157EC5	c_chajf1	Arma Furiosa Compañero	un	el	Armas Furiosas Compañeros		las
+_82C1FB8201AC1709	c_chajf2	Arma Violenta Compañero	un	the	Armas Violentas Compañeros		las
+_FBBF93EF25DF4B1A	c_chajf3	Arma Feroz Compañero	un	el	Armas Feroces Compañeros		las
+_66086C77DBA63F56	c_chajf4	Arma Voraz Compañero	un	el	Armas Voraces Compañeros		las
+_66086C771BA64356	c_chajf5	Manda Compañero					
+_66086C77DCA64F56	c_chajf8	Arma Demoledora Compañero	un	el	Armas Demoledoras Compañeros		las
+_BE6FABFC255E432C	c_chale1	Arma Irritada Compañero	un	el	Armas Irritadas Compañeros		las
+_987E33E48A3B53F1	c_chale2	Arma Viciosa Compañero	un	el	Armas Viciosas Compañeros		las
+_155E27E6CA3B37ED	c_chale3	Arma Salvaje Compañero	un	el	Armas Salvajes Compañeros		las
+_653669C6082B4384	c_chale4	Arma Violenta Compañero	un	el	Armas Violentas Compañeros		las
+_E7086C971B984B55	c_chale5	Tron Compañero					
+_E7086C979B985355	c_chale7	Arkan Compañero					
+_653669C6473B4384	c_chalf1	Arma Furiosa Compañero	un	el	Armas Furiosas Compañeros		las
+_C0CDA4C59BFB9020	c_chalf2	Arma Violenta Compañero	un	el	Armas Furiosas Compañeros		las
+_C7BE20E1FE0113E1	c_chalf3	Arma Feroz Compañero	un	el	Armas Feroces Compañeros		las
+_E7086C77DBA64756	c_chalf4	Arma Voraz Compañero	un	el	Armas Voraces Compañeros		las
+_3BB0A3F0686EA333	c_chapd1	Arma Brusca Compañero	un	el	Armas Bruscas Compañeros		las
+_941E27DC8A2B2F03	c_chapd2	Armas Obstinadas Compañero	un	el	Armas Obstinadas Compañeros		las
+_3F80FF8EFE4B3315	c_chapd3	Arma Enraizada Compañero	un	el	Armas Enraizadas Compañeros		las
+_A300D4005216DAC8	c_chapd4	Arma Gorrón Compañero	un	el	Armas Gorronas Compañeros	unas	las
+_A300D4009126DAC8	c_chape1	Arma Irritada Compañero	un	el	Armas Irritadas Compañeros		las
+_A2F01814D1D566BE	c_chape2	Arma Viciosa Compañero	un	el	Armas Viciosas Compañeros		las
+_7D62DB3B3C3D0FC2	c_chape3	Arma Salvaje Compañero	un	el	Arma Salvaje Compañeros		las
+_5E34039C7C47C55C	c_chape4	Arma Violenta Compañero	un	el	Armas Violentas Compañeros		las
+_E8086C971B985B55	c_chape5	Smyler Compañero					
+_6649787605A4E49F	c_chape7	Armkoo Compañero			Armkoo Compañeros		
+_E8086C97DC986755	c_chape8	Arma Terminadora Compañero	una	la	Armas Terminadoras Compañeros		las
+_9AC7FF1B65CCB323	c_chbdc1	Bodoc Robusto Compañero	un	el	Bodocs Robustos Compañeros		los
+_D02050C7136733FE	c_chbdc2	Bodoc Cauteloso Compañero	un	el	Bodocs Cautelosos Compañeros		los
+_4DA050BFD438030B	c_chbdc3	Bodoc Glotón Compañero	un	el	Bodocs Glotones Compañeros		los
+_7B32C83C7BEDCCC4	c_chbdc4	Bodoc Gruñón Compañero	un	el	Bodocs Gruñones Compañeros	unos	los
+_7AA2CC47B93DD8CF	c_chbfa1	Bodoc Lactante Compañero	un	el	Bodocs Lactantes Compañeros		los
+_3B828C4BBA1D98D3	c_chbfa2	Bodoc Destetado Compañero	un	el	Bodocs Destetados Compañeros		los
+_7EB3B44E3D4EC0D6	c_chbfa3	Bodoc Dócil Compañero	un	el	Bodocs Dóciles Compañeros		los
+_24C79F1565BCBB23	c_chbfb1	Bodoc Timorato Compañero	un	el	Bodocs Timoratos Compañeros		los
+_9A873F0FA5BCBB23	c_chbfb2	Bodoc Vagabundo Compañero	un	el	Bodocs Vagabundos Compañeros	unos	los
+_2521F02D24832DC1	c_chbfb3	Bodoc Escurridizo Compañero	un	el	Bodocs Escurridizos Compañeros	unos	los
+_A0E76F0F26BCBB23	c_chbfb4	Bodoc Enérgico Compañero	un	el	Bodocs Enérgicos Compañeros		los
+_28188871D0A35F94	c_chbfb6	Bodoc Contagioso Compañero	un	el	Bodocs Contagiosos Compañeros		los
+_2818887110B35F94	c_chbfb7	Bodokin Compañero					
+_2818887151C35F94	c_chbfb8	Bodoc Destructor Compañero	un	el	Bodocs Destructores Compañeros		los
+_A0E76F0F65CCBB23	c_chbfc1	Bodoc Robusto Compañero	un	el	Bodocs Robustos Compañeros		los
+_D02050C713673BFE	c_chbfc2	Bodoc Cauteloso Compañero	un	el	Bodocs Cautelosos Compañeros		los
+_9AE76F23E5CCBB23	c_chbfc3	Bodoc Glotón Compañero	un	el	Bodocs Glotones Compañeros		los
+_3D32F43D3DED00C5	c_chbfc4	Bodoc Gruñón Compañero	un	el	Bodocs Gruñones Compañeros	unos	los
+_70A6B986845F8BD7	c_chbfx2	Bodoc Dócil Compañero	un	el	Bodocs Dóciles Compañeros		los
+_9053346658D87051	c_chbfx3	<GEN>chbfx3 Compañero					
+_116F6CBE95074FF4	c_chbje1	Bodoc Irritado Compañero	un	el	Bodocs Irritados Compañeros		los
+_884BEF19555F3F4B	c_chbje2	Bodoc Vicioso Compañero	un	el	Bodocs Viciosos Compañeros		los
+_4BC140CE10A7CF03	c_chbje3	Bodoc Salvaje Compañero	un	el	Bodocs Salvajes Compañeros		los
+_4DC040CDD117F7FB	c_chbje4	Bodoc Violento Compañero	un	el	Bodocs Violentos Compañeros		los
+_2818887190A37B9A	c_chblc5	Dabbin Compañero					
+_94475C83AD1AEB3B	c_chbld1	Bodoc Brusco Compañero	un	el	Bodocs Bruscos Compañeros		los
+_9477C483ED1BF745	c_chbld2	Bodoc Obstinado Compañero	un	el	Bodocs Obstinados Compañeros		los
+_FD62844DBC2DA8D5	c_chbld3	Bodoc Enraizado Compañero	un	el	Bodocs Enraizados Compañeros		los
+_BB82C846BB4DECCE	c_chbld4	Bodoc Gorrón Compañero	un	el	Bodocs Gorrones Compañeros	unos	los
+_3BC3C0437A8EF4CB	c_chbpd1	Bodoc Brusco Compañero	un	el	Bodocs Bruscos Compañeros		los
+_047B331894FE8756	c_chbpd2	Bodoc Obstinado Compañero	un	el	Bodocs Obstinados Compañeros		los
+_5085548EAC5A333D	c_chbpd3	Bodoc Enraizado Compañero	un	el	Bodocs Enraizados Compañeros		los
+_116F6CBE56F767F4	c_chbpd4	Bodoc Gorrón Compañero	un	el	Bodocs Gorrones Compañeros	unos	los
+_1699948E5C689448	c_chbpd5	Gormac Compañero					
+_116F6CBE950767F4	c_chbpe1	Bodoc Irritado Compañero	un	el	Bodocs Irritados Compañeros		los
+_CFD060D290870BEE	c_chbpe2	Bodoc Vicioso Compañero	un	el	Bodocs Viciosos Compañeros		los
+_D6566B77EBEBABFA	c_chbpe3	Bodoc Salvaje Compañero	un	el	Bodocs Salvajes Compañeros		los
+_DA75F1DDDAF885EB	c_chbpe4	Bodoc Violento Compañero	un	el	Bodocs Violentos Compañeros		los
+_5699948E5C789448	c_chbpe5	Glump Compañero					
+_B9F9C5EB243C50A7	c_chcda1	Capryni Lactante Compañero	un	el	Caprynis Lactantes Compañeros		los
+_30D9355DD7A81F46	c_chcda2	Capryni Destetado Compañero	un	el	Caprynis Destetados Compañeros		los
+_36EF7478759A7801	c_chcdb1	Capryni Timorato Compañero	un	el	Caprynis Timoratos Compañeros		los
+_52F80D4D258EEB12	c_chcdb2	Capryni Vagabundo Compañero	un	el	Caprynis Vagabundos Compañeros	unos	los
+_55FAB568A62E6703	c_chcdb3	Capryni Escurridizo Compañero	un	el	Caprynis Escurridizos Compañeros	unos	los
+_D3614C12541753B4	c_chcdb4	Capryni Energico Compañero	un	el	Caprynis Energico Compañeros		los
+_69573F775D188CA8	c_chcdb7	Capryketh Compañero					
+_F7CDAFABB6508A75	c_chcfa1	Capryni Lactante Compañero	un	el	Caprynis Lactantes Compañeros		los
+_F7CDAFABF6508A75	c_chcfa2	Capryni Destetado Compañero	un	el	Caprynis Destetados Compañeros		los
+_1D319C0F9317AFB4	c_chcfb1	Capryni Timorato Compañero	un	el	Caprynis Timoratos Compañeros		los
+_D5E06C0CD3175BB2	c_chcfb2	Capryni Vagabundo Compañero	un	el	Caprynis Vagabundos Compañeros		los
+_92FFBB00A59C425F	c_chcfb3	Capryni Escurridizo Compañero	un	el	Caprynis Escurridizos Compañeros	unos	los
+_D910840C541793B5	c_chcfb4	Capryni Enérgico Compañero	un	el	Caprynis Enérgicos Compañeros		los
+_328A2E86F38A2923	c_chcfx2	Capryni Nauseabundo Compañero	un	el	Caprynis Nauseabundos Compañeros		los
+_F5D8E5E12A2C6CBB	c_chcjd1	Capryni Brusco Compañero	un	el	Caprynis Bruscos Compañeros		los
+_40AB69E7E30AB584	c_chcjd2	Capryni Obstinado Compañero	un	el	Caprynis Obstinados Compañeros		los
+_15716C1513376FB2	c_chcjd3	Capryni Enraizado Compañero	un	el	Caprynis Enraizados Compañeros		los
+_37CFB878379AD401	c_chcjd4	Capryni Gorrón Compañero	un	el	Caprynis Gorrones Compañeros	unos	los
+_AA084C574918A8A5	c_chcjd5	Ferryni Compañero					
+_D4C15C11932773AB	c_chclc1	Capryni Robusto Compañero	un	el	Caprynis Robustos Compañeros		los
+_514F97FDA8CC6E63	c_chclc2	Capryni Cauteloso Compañero	un	el	Caprynis Cuatelosos Compañeros		los
+_51B07707E82C865B	c_chclc3	Capryni Glotón Compañero	un	el	Caprynis Glotones Compañeros		los
+_6D02E2433D0799E0	c_chclc4	Capryni Gruñón Compañero	un	el	Caprynis Gruñones Compañeros	unos	los
+_24DBD3E7CC6D0D84	c_chclc5	Runroy Compañero					
+_3057F1001DEAE0A8	c_chcld4	Capryni Gorrón Compañero	un	el	Caprynis Gorrones Compañeros	unos	los
+_E869C835DD7884AF	c_chcld7	Caprykan Compañero					
+_3AA09B0766AEA738	c_chdda1	Yubo Lactante Compañero	un	el	Yubos Lactantes Compañeros		los
+_8C1DA8E3596B241C	c_chdda2	Yubos Destetados Compañero	un	el	Yubos Destetados Compañeros		los
+_A580C41C97B556C6	c_chddb1	Yubo Timorato Compañero	un	el	Yubos Destetados Compañeros		los
+_550E27EB488CE7FE	c_chddb2	Yubo Vagabundo Compañero	un	el	Yubos Vagabundos Compañeros	unos	los
+_56200BFC4CAB4FF0	c_chddb3	Yubo Escurridizo Compañero	un	el	Yubos Escurridizos Compañeros	unos	los
+_259635CB8A7B8F9F	c_chddb4	Yubo Enérgico Compañero	un	el	Yubo Enérgico Compañeros		los
+_BF115B6FFEAC67F9	c_chdfa1	Yubo Lactante Compañero	un	el	Yubos Lactantes Compañeros		los
+_9EA77F092DEAA9D7	c_chdfa2	Yubo Destetado Compañero	un	el	Yubos Destetados Compañeros		los
+_9053D866D9677053	c_chdfa3	<GEN>chdfa3 Compañero					
+_6AE785DC097B979F	c_chdfb1	Yubo Timorato Compañero	un	el	Yubos Timoratos Compañeros		los
+_25764DCD887B979F	c_chdfb2	Yubo Vagabundo Compañero	un	el	Yubos Vagabundos Compañeros	unos	los
+_1E27E7FB6DFAA9AF	c_chdfb3	Yubo Escurridizo Compañero	un	el	Yubos Escurridizos Compañeros	unos	los
+_A88771D3097B979F	c_chdfb4	Yubo Enérgico Compañero	un	el	Yubos Enérgicos Compañeros		los
+_06552A38A54F654D	c_chdfb5	Ora Compañero					
+_C19F1F61D507BAD2	c_chdfx1	Yubo Inexperto Compañero	un	the	Yubos Inexpertos Compañeros	unos	los
+_9033DC6958B89453	c_chdib1	<GEN>chdib1 Compañero	i				
+_9043DC6998B89453	c_chdib2	<GEN>chdib2 Compañero	i				
+_9053DC69D8B89453	c_chdib3	<GEN>chdib3 Compañero	i				
+_9063DC6919B89453	c_chdib4	<GEN>chdib4 Compañero	i				
+_9093DC69D9B89453	c_chdib7	<GEN>chdib7 Compañero	i				
+_3AA09B0766AEBF38	c_chdja1	Yubo Lactante Compañero	un	el	Yubos Lactantes Compañeros		los
+_8C1DA8E3596B3C1C	c_chdja2	Yubo Destetado Compañero	un	el	Yubos Destetados Compañeros		los
+_A580C41C97B56EC6	c_chdjb1	Yubo Timorato Compañero	un	el	Yubos Timoratos Compañeros		los
+_550E27EB488CFFFE	c_chdjb2	Yubo Vagabundo Compañero	un	el	Yubos Vagabundos Compañeros	unos	los
+_56200BFC4CAB67F0	c_chdjb3	Yubo Escurridizo Compañero	un	el	Yubos Escurridizos Compañeros	unos	los
+_259635CB8A7BA79F	c_chdjb4	Yubo Enérgico Compañero	un	el	Yubos Enérgicos Compañeros		los
+_A72681D0066BAF9F	c_chdla1	Yubo Lactante Compañero	un	el	Yubos Lactantes Compañeros		los
+_BCEFEF09AC3E7F59	c_chdla2	Yubo Destetado Compañero	un	el	Yubos Destetados Compañeros		los
+_A580C41C97B576C6	c_chdlb1	Yubo Timorato Compañero	un	el	Yubos Timoratos Compañeros		los
+_BFA1477E3E4C6B08	c_chdlb2	Yubo Vagabundo Compañero	un	el	Yubos Vagabundos Compañeros	unos	los
+_3E912F78FD3C5302	c_chdlb3	Yubo Escurridizo Compañero	un	el	Yubos Escurridizo Compañeros	unos	los
+_250621CE4A7BAF9F	c_chdlb4	Yubo Enérgico Compañero	un	el	Yubos Enérgicos Compañeros		los
+_6A88788F9DE75755	c_chdlb8	Yubo Mortifero Compañero	un	el	Yubos Mortíferos Compañeros	unos	los
+_0D2B9B5BC7C204F6	c_chefx3	Cray Joven Compañero	un	el	Crays Jóvenes Compañeros		los
+_72D8F5A7F6138445	c_chefx7	Cray Dominante Compañero	un	el	Crays Dominantes Compañeros		los
+_E67621D30B2B438A	c_cheja3	Cray Dócil Compañero	un	el	Crays Dóciles Compañeros		los
+_ADF5381488072508	c_cheje5	Tin-Bok-Haï Compañero	un	el	Tin-Bok-Haïs Compañeros		los
+_67062DC5882B4B8A	c_chela3	Cray Dócil Compañero	un	el	Crays Dóciles Compañeros		los
+_ED886C79DC965757	c_chelc8	Cray Mortífero Compañero	un	el	Crays Mortíferos Compañeros	unos	los
+_8181876CC04CABF7	c_cheld1	Cray Brusco Compañero	un	el	Crays Brusco Compañeros		los
+_8181D376004CF701	c_cheld2	Cray Obstinado Compañero	un	el	Crays Obstinados Compañeros		los
+_FD4F6FFC6D1F7B40	c_cheld3	Cray Enraizado Compañero	un	el 	Crays Enraizados Compañeros		los
+_BB6FB3FCEC8E434A	c_cheld4	Cray Gorrón Compañero	un	el	Crays Gorrones Compañeros	unos	los
+_ED886C791BA64B58	c_cheld5	Crimp Compañero					
+_653669DE0B6B4B8A	c_chele4	Cray Violento Compañero	un	el	Crays Violentos Compañeros		los
+_6C17905709988499	c_chele7	Craykan Compañero					
+_4D7602C6D353D953	c_chfjb5	Zoann Compañero					
+_E470BC436E97DD77	c_chfjc1	Messab Robusto Compañero	un	el	Messabs Robustos Compañeros		los
+_0CFEFE439E0BAB4F	c_chfjc2	Messab Cauteloso Compañero	un	el	Messabs Cuatelosos Compañeros		los
+_87FEFE3D212AB35C	c_chfjc3	Messab Glotón Compañero	un	el 	Messabs Glotones Compañeros		los
+_53078547728D8A42	c_chfjc4	Messab Gruñón Compañero	un	el	Messabs Gruñones Compañeros	unos	los
+_53078547B19D8A42	c_chfjd1	Messab Brusco Compañero	un	el	Messabs Bruscos Compañeros		los
+_489D263620BA8363	c_chfjd2	Messab Obstinado Compañero	un	el	Messabs Obstinados Compañeros		los
+_275D3E7C79C855D6	c_chfjd3	Messab Enraizado Compañero	un	el	Messabs Enraizados Compañeros		los
+_12877537745C5E52	c_chfjd4	Messab Gorrón Compañero	un	el	Messabs Gorrones Compañeros	unos	los
+_68AA44828784809B	c_chfjd8	Messab Demoledor Compañero	un	el	Messabs Demoledores Compañeros		los
+_26A1D0346E77E581	c_chfla1	Messab Lactante Compañero	un	el	Messabs Lactantes Compañeros		los
+_5498B14AF27DD258	c_chfla2	Messab Destetado Compañero	un	el	Messabs Destetados Compañeros		los
+_88FD262E205A3F60	c_chflb1	Messab Timorato Compañero	un	el	Messabs Timoratos Compañeros		los
+_B2A6F81C5C705CA6	c_chflb2	Messab Vagabundo Compañero	un	el	Messabs Vagabundos Compañeros	unos	los
+_B036F00B9C6F44B0	c_chflb3	Messab Escurridizo Compañero	un	el	Messabs Escurridizos Compañeros	unos	los
+_A220C8422F87E577	c_chflb4	Messab Enérgico Compañero	un	el	Messabs Enérgicos Compañeros		los
+_68AA44820544909B	c_chflb7	Messakan Compañero					
+_E06C6BD107CCD58E	c_chgdb5	Ibakus Compañero					
+_D6487541B58E8240	c_chgdd1	Lumper Brusco Compañero	un	el	Lumpers Bruscos Compañeros		los
+_4D5D0E46E4FA5F6E	c_chgdd2	Lumper Obstinado Compañero	un	el	Lumpers Obstinados Compañeros		los
+_EB4D3E8C7ED819E1	c_chgdd3	Lumper Enraizado Compañero	un	el	Lumpers Enraizados Compañeros		los
+_95C86531784D5650	c_chgdd4	Lumper Gorrón Compañero	un	el	Lumpers Gorrones Compañeros	unos	los
+_95C86531B75D5650	c_chgde1	Lumper Irritado Compañero	un	el	Lumpers Irritados Compañeros		los
+_DAF8694A370D8E52	c_chgde2	Lumper Vicioso Compañero	un	el	Lumpers Viciosos Compañeros		los
+_EFC29863AE9D9CF0	c_chgde3	Lumper Salvaje Compañero	un	el	Lumpers Salvajes Compañeros		los
+_AC4D6AA5019721EE	c_chgde4	Lumper Violento Compañero	un	el	Lumpers Violentos Compañeros		los
+_A849848105A490A1	c_chgde5	Godgin Compañero					
+_1859AD3779EE8E54	c_chgpd1	Lumper Brusco Compañero	un	el	Lumpers Bruscos Compañeros		los
+_ED53D05B6C1E04E8	c_chgpd2	Lumper Obstinado Compañero	un	el	Lumpers Obstinados Compañeros		los
+_36354C1CA080909F	c_chgpd3	Lumper Enraizado Compañero	un	el	Lumpers Enraizados Compañeros		los
+_4D9D0251E5FA8B69	c_chgpd4	Lumper Gorrón Compañero	un	el	Lumpers Gorrones Compañeros	unos	los
+_AB88509ADAB38FB9	c_chgpd5	Spyker Compañero					
+_2AD79C60C9D9D49B	c_chgpd7	Lumkoo Compañero					
+_65EF3E0465855360	c_chgpf1	Lumper Furioso Compañero	un	el	Lumpers Furiosos Compañeros		los
+_6A7E9AA6BEC879DA	c_chgpf2	Lumper Violento Compañero	un	el	Lumpers Violentos Compañeros		los
+_5958493636CE8A45	c_chgpf3	Lumper Feroz Compañero	un	el	Lumpers Feroces Compañeros		los
+_AB88509A9AC397B9	c_chgpf4	Lumper Voraz Compañero	un	el	Lumpes Voraces Compañeros		los
+_AB88509ADAD397B9	c_chgpf5	Budaï Compañero					
+_AB88509A5AF397B9	c_chgpf7	Lumpkoo Compañero					
+_A849848187C4F0A1	c_chgpf8	Lumper Terminador Compañero	un	el	Lumpers Terminadores Compañeros		los
+_E02CD7E5CCFCB589	c_chhdc5	Kussok Compañero					
+_32883DDEEABDDCB7	c_chhdd1	Mektoub Brusco Compañero	un	el	Mektoubs Bruscos Compañeros		los
+_37AF6885B67A6C13	c_chhdd2	Mektoub Obstinado Compañero	un	el	Mektoubs Obstinados Compañeros	unos	los
+_CA0B39D3A3AA8D7B	c_chhdd3	Mektoub Enraizado Compañero	un	el	Mektoubs Enraizados Compañeros		los
+_F109D9DBA60CDCC7	c_chhdd4	Mektoub Gorrón Compañero	un	el	Mektoubs Gorrones Compañeros	unos	los
+_2BB75C614948C0A0	c_chhdd5	Buntah Compañero					
+_F9202C8BB8BB3819	c_chhfa3	Mektoub Dócil Compañero	un	el	Mektoubs Dóciles Compañeros	unos	los
+_94A14812D4679FC1	c_chhfc1	Mektoub Robusto Compañero	un	el	Mektoubs Robustos Compañeros		los
+_B810508437CB5C12	c_chhfc2	Mektoub Cauteloso Compañero	un	el	Mektoubs Cautelosos Compañeros		los
+_1142481C546767C1	c_chhfc3	Mektoub Glotón Compañero	un	el	Mektoubs Glotones Compañeros	unos	los
+_75E82DE1EC5D3CB5	c_chhfc4	Mektoub Gruñón Compañero	un	el	Mektoubs Gruñones Compañeros	unos	los
+_2BB75C61C958C8A0	c_chhfc8	Mektoub Destructor Compañero	un	el	Mektoubs Destructores Compañeros		los
+_75E82DE12B6D3CB5	c_chhfd1	Mektoub Brusco Compañero	un	el	Mektoubs Bruscos Compañeros		los
+_97334C181477BBC4	c_chhfd2	Mektoub Obstinado Compañero	un	el	Mektoubs Obstinados Compañeros		los
+_92F8ED5C613F5B02	c_chhfd3	Mektoub Enraizado Compañero	un	el	Mektoubs Enraizados Compañeros		los
+_339911E56B0E3CD6	c_chhfd4	Mektoub Gorrón Compañero	un	el	Mektoubs Gorrones Compañeros	unos	los
+_ABC8A947C7E355C2	c_chhfx2	Mektoub Dócil Compañero	un	el	Mektoubs Dóciles Compañeros		los
+_30AAA166D284C0CE	c_chhfx3	Mektoub Joven Compañero	un	el	Mektoubs Jóvenes Compañeros		los
+_875DA6D3C914DD97	c_chhja1	Mektoub Lactante Compañero	un	el	Mektoubs Lactances Compañeros		los
+_C44BC113DDBCAD85	c_chhja2	Mektoub Destetado Compañero	un	el	Mektoubs Lactances Compañeros		los
+_360F448375BA6011	c_chhjb1	Mektoub Timorato Compañero	un	el	Mektoubs Timoratos Compañeros		los
+_D0D1100814579BBE	c_chhjb2	Mektoub Vagabundo Compañero	un	el	Mektoubs Vagabundos Compañeros	unos	los
+_B0C9FDF0299E08C9	c_chhjb3	Mektoub Escurridizo Compañero	un	el	Mektoubs Escurridizos Compañeros	unos	los
+_33F911E96BCE4CD6	c_chhjb4	Mektoub Enérgico Compañero	un	el	Mektoubs Enérgicos Compañeros		los
+_F2C831DC6A7D0CC8	c_chhle1	Mektoub Irritado Compañero	un	el	Mektoubs Irritados Compañeros		los
+_D708E17F611FAB02	c_chhle2	Mektoub Vicioso Compañero	un	el	Mektoubs Viciosos Compañeros		los
+_15C8D57AA0EEB302	c_chhle3	Mektoub Salvaje Compañero	un	el	Mektoubs Salvajes Compañeros		los
+_D3D1600D958783B9	c_chhle4	Mektoub Violento Compañero	un	el	Mektoubs Violentos Compañeros		los
+_2BB75C8189D8E0A0	c_chhle5	Norse Compañero					
+_4D5FAEE14B637199	c_chhpf1	Mektoub Furioso Compañero	un	el	Mektoubs Furiosos Compañeros		los
+_464DA1EDDDCC5D85	c_chhpf2	Mektoub Violento Compañero	un	el	Mektoubs Violentos Compañeros		los
+_72980DD3680D20C6	c_chhpf3	Mektoub Feroz Compañero	un	el	Mektoubs Feroces Compañeros		los
+_2BB75C618929F0A0	c_chhpf4	Mektoub Voraz Compañero	un	el	Mektoubs Voraces Compañeros		los
+_2BB75C81C929F0A0	c_chhpf5	Bukah Compañero					
+_2BB75C814929F0A0	c_chhpf7	Mekoo Compañero					
+_2BB75C618A29F0A0	c_chhpf8	Mektoub Terminador Compañero	un	el	Mektoubs Terminadores Compañeros		los
+_53D84931B44D8A45	c_chkde1	Timari Irritado Compañero	un	e	Timaris Irritados Compañeros		los
+_98084D4A34FDC247	c_chkde2	Timari Vicioso Compañero	un	e	Timaris Viciosos Compañeros		los
+_2BC24478EA9D4809	c_chkde3	Timari Salvaje Compañero	un	e	Timaris Salvajes Compañeros		los
+_ABCE6A9C0277E5E6	c_chkde4	Timari Violento Compañero	un	el	Timaris Violentos Compañeros		los
+_E449548905A46CB6	c_chkde5	Fimpon Compañero					
+_ABCE6A9C4187E5E6	c_chkdf1	Timari Furioso Compañero	un	el	Timaris Furiosos Compañeros		los
+_13D88539F4ADCE47	c_chkdf2	Timari Violento Compañero	un	el	Timaris Violentos Compañeros		los
+_D728A147F11EC24B	c_chkdf3	Timari Feroz Compañero	un	el	Timaris Feroces Compañeros		los
+_E449548985C46CB6	c_chkdf4	Timari Voraz Compañero	un	el	Timaris Voraces Compañeros		los
+_95484D41364DD64E	c_chkjd1	Timari Brusco Compañero	un	el	Timaris Bruscos Compañeros		los
+_6A8E4E93C0D71DE1	c_chkjd2	Timari Obstinado Compañero	an	el	Timaris Obstiandos Compañeros		los
+_6651E42E6E58F97D	c_chkjd3	Timari Enraizado Compañero	un	el	Timaris Enraizados Compañeros		los
+_8D2D0245A5CB3764	c_chkjd4	Timari Gorrón Compañero	un	el	Timaris Gorrones Compañeros	unos	los
+_E449548905849CB6	c_chkjd7	Timkya Compañero					
+_8D2D0245E4DB3764	c_chkje1	Timari Irritado Compañero	un	el	Timaris Irritados Compañeros		los
+_2BF3207DAACE3C0E	c_chkje2	Timari Vicioso Compañero	un	el	Timaris Viciosos Compañeros		los
+_8E7ED641E21B3B53	c_chkje3	Timari Salvaje Compañero	un	el	Timaris Salvajes Compañeros		los
+_508DD642E59B075A	c_chkje4	Timaris Violento Compañero	un	el	Timaris Violentos Compañeros		los
+_67A8388F99E7375D	c_chldb8	Yelk Asesino Compañero	un	el	Yelks Asesinos Compañeros		los
+_CF94B57EE4EEF751	c_chldf1	Yelk Furioso Compañero	un	el	Yelks Furiosos Compañeros		los
+_7C2EEFFFAA8E1B5D	c_chldf2	Yelk Violento Compañero	un	el	Yelks Violentos Compañeros		los
+_FF9E0BFCEABFEF64	c_chldf3	Yelk Feroz Compañero	un	el	Yelks Feroces Compañeros		los
+_67A8388F98272761	c_chldf4	Yelk Voraz Compañero	un	el	Yelks Voraces Compañeros		los
+_67A8388FD8272B61	c_chldf5	Minyon Compañero					
+_67A8388F58273361	c_chldf7	Yelketh Compañero					
+_BCD137FF9588F324	c_chlfa3	Yelk Dócil Compañero	un	el	Yelks Dóciles Compañeros	unos	los
+_05220C4F880FF63B	c_chlfe1	Yelk Irritado Compañero	un	el	Yelks Irritados Compañeros		los
+_73CA242619488908	c_chlfe2	Yelk Vicioso Compañero	un	el	Yelks Viciosos Compañeros		los
+_7DB04F1456D8E731	c_chlfe3	Yelk Salvaje Compañero	un	el	Yelks Salvajes Compañeros		los
+_3CD1170057D8F322	c_chlfe4	Yelk Violento Compañero	un	el	Yelks Violentos Compañeros		los
+_E7A8388FD8173360	c_chlfe5	Thompor Compañero					
+_E7A8388F58173B60	c_chlfe7	Yelkin Compañero					
+_E7A8388F99173F60	c_chlfe8	Yelk Destructor Compañero	un	el	Yelks Destructores Compañeros		los
+_3CD1170096E8F322	c_chlff1	Yelk Furioso Compañero	un	el	Yelks Furiosos Compañeros		los
+_A1A62C9C8F48945C	c_chlff2	Yelk Violento Compañero	un	el	Yelks Violentos Compañeros		los
+_EE2A242659B93104	c_chlff3	Yelk Feroz Compañero	un	el	Yelks Feroces Compañeros		los
+_EE2A24269AB93104	c_chlff4	Yelk Voraz Compañero	un	el	Yelk Voraz Compañeros		los
+_F78BAB79E7B5F2D2	c_chlff5	Sadichi Compañero					
+_896C797543BA0414	c_chlfx2	Yelk Destetado Compañero	un	el	Yelks Destetados Compañeros		los
+_69A8388FD7073B5F	c_chlld1	Yelk Brusco Compañero	un	el	Yelks Bruscos Compañeros		los
+_69A8388F17073F5F	c_chlld2	Yelk Obstinado Compañero	un	el	Yelks Obstinados Compañeros		los
+_69A8388F5707435F	c_chlld3	Yelk Enraizado Compañero	un	el	Yelks Enraizados Compañeros		los
+_69A8388F9807475F	c_chlld4	Yelk Gorrón Compañero	un	el	Yelks Gorrones Compañeros	unos	los
+_69A8388FD7173B60	c_chlle1	Yelk Irritado Compañero	un	el	Yelks Irritados Compañeros		los
+_69A8388F17173F60	c_chlle2	Yelk Vicioso Compañero	un	el	Yelks Viciosos Compañeros		los
+_69A8388F57174360	c_chlle3	Yelk Salvaje Compañero	un	el	Yelks Salvajes Compañeros		los
+_69A8388F98174760	c_chlle4	Yelk Violento Compañero	un	el	Yelks Violentos Compañeros		los
+_25909C0B9726DAD3	c_chlpe1	Yelk Irritado Compañero	un	el	Yelks Irritados Compañeros		los
+_2480E01FD7D566C9	c_chlpe2	Yelk Vicioso Compañero	un	el	Yelks Viciosos Compañeros		los
+_3AE3033AF9BE37CC	c_chlpe3	Yelk Salvaje Compañero	un	el	Yelks Salvajes Compañeros		los
+_5E3403A6BE66F17F	c_chlpe4	Yelk Violento Compañero	un	el	Yelks Violentos Compañeros		los
+_E9263FB0DED8ACA1	c_chlpe5	Mukah Compañero					
+_E9263FB05ED8ACA1	c_chlpe7	Yelkoo Compañero					
+_5E3403A6FD76F17F	c_chlpf1	Yelk Furioso Compañero	un	el	Yelks Furiosos Compañeros		los
+_1514B57624CFDB45	c_chlpf2	Yelk Violento Compañero	un	el	Yelks Violentos Compañeros		los
+_BBEEF3EFA7CF2F47	c_chlpf3	Yelk Feroz Compañero	un	el	Yelks Feroces Compañeros		los
+_E9263FB09EE8ACA1	c_chlpf4	Yelk Voraz Compañero	un	el	Yelks Voraces Compañeros		los
+_E9263FB0DEE8ACA1	c_chlpf5	Weebil Compañero					
+_E9263FB05EE8ACA1	c_chlpf7	Yelkoo Compañero					
+_AA084C5748B9B89F	c_chmdd1	Raspal Brusco Compañero	un	el	Raspals Bruscos Compañeros		los
+_AA084C5788B9B89F	c_chmdd2	Raspal Obstinado Compañero	an	el	Raspales Obstiandos Compañeros		los
+_AA084C57C8B9B89F	c_chmdd3	Raspal Enraizado Compañero	un	el	Raspals Enraizados Compañeros		los
+_AA084C5709B9B89F	c_chmdd4	Raspal Gorrón Compañero	un	el	Raspals Gorrones Compañeros	unos	los
+_A8AA3487058478A9	c_chmdd5	Rucca Compañero					
+_A8AA3487058478A9	c_chmdd7	Raspaketh Compañero					
+_AA084C5707C9C09F	c_chmfc1	Raspal Robusto Compañero	un	el	Raspal Robustos Compañeros		los
+_AA084C5747C9C09F	c_chmfc2	Raspal Cauteloso Compañero	un	el	Raspals Cautelosos Compañeros		los
+_AA084C5787C9C09F	c_chmfc3	Raspal Glotón Compañero	un	el	Raspals Glotones Compañeros		los
+_AA084C57C8C9C09F	c_chmfc4	Raspal Gruñón Compañero	un	el	Raspals Gruñones Compañeros	unos	los
+_6D88507AD17367B6	c_chnfd1	Bawaab Brusco Compañero	un	el	Bawaabs Bruscos Compañeros	unos	los
+_6D88507A118367B6	c_chnfd2	Bawaab Obstinado Compañero	un	el	Bawaabs Obstinados Compañeros	unos	los
+_6D88507A519367B6	c_chnfd3	Bawaab Enraizado Compañero	un	el	Bawaabs Enraizados Compañeros	unos	los
+_6D88507A92A367B6	c_chnfd4	Bawaab Gorrón Compañero	un	el	Bawaabs Gorrones Compañeros	unos	los
+_E4EA3477058460AB	c_chnfd5	Quadon Compañero					
+_E4EA3477878460AB	c_chnfd8	Bawaabs Destructor Compañero	un	el	Bawaabs Destructores Compañeros	unos	los
+_6D88507AD16373BA	c_chnjc1	Bawaab Robusto Compañero	un	el	Bawaabs Robustos Compañeros	unos	los
+_6D88507A117373BA	c_chnjc2	Bawaad Cauteloso Compañero	un	el	Bawaads Cautelosos Compañeros		los
+_6D88507A518373BA	c_chnjc3	Bawaab Glotón Compañero	un	el	Bawaabs Glotones Compañeros	unos	los
+_6D88507A929373BA	c_chnjc4	Bawaab Gruñón Compañero	un	el	Bawaabs Gruñones Compañeros	unos	los
+_E4EA3477056480AB	c_chnjc7	Bawakya Compañero					
+_D5A878701917F451	c_chofc1	Frippo Robusto Compañero	un	el	Frippos Robustos Compañeros		los
+_D5A878705917F452	c_chofc2	Frippo Cauteloso Compañero	un	el	Frippos Cautelosos Compañeros		los
+_D5A878709917F453	c_chofc3	Frippo Glotón Compañero	un	el	Frippos Glotones Compañeros		los
+_D5A87870DA17F454	c_chofc4	Frippo Gruñón Compañero	un	el	Frippos Gruñones Compañeros	unos	los
+_AA084C5707A9C4A2	c_chpdc1	Rendor Robusto Compañero	un	el	Rendors Robustos Compañeros		los
+_AA084C5747A9C4A2	c_chpdc2	Rendor Cauteloso Compañero	un	el	Rendors Cautelosos Compañeros	unos	los
+_AA084C5787A9C4A2	c_chpdc3	Rendor Glotón Compañero	un	el	Rendors Glotones Compañeros		los
+_AA084C57C8A9C4A2	c_chpdc4	Rendor Gruñón Compañero	un	el	Rendors Gruñones Compañeros	unos	los
+_A809787B056484BE	c_chpdc5	Bingle Compañero					
+_A809787B876484BE	c_chpdc8	Rendor Asesino Compañero	un	el	Rendors Asesinos Compañeros		los
+_A6196C7A8095B8B2	c_chpde4	Rendor Violento Compañero	un	el	Rendors Violentos Compañeros		los
+_E6364F86A1488CAB	c_chpde7	Rendoketh Compañero					
+_9053D866DC67705F	c_chpfa3	<GEN>chpfa3 Compañero					
+_AA084C5748D9CCA2	c_chpfd1	Rendor Brusco Compañero	un	el 	Rendors Bruscos Compañeros		los
+_AA084C5788D9CCA2	c_chpfd2	Rendor Obstinado Compañero	un	el	Rendors Obstinados Compañeros		los
+_AA084C57C8D9CCA2	c_chpfd3	Rendor Enraizado Compañero	un	el	Rendors Enraizados Compañeros		los
+_AA084C5709D9CCA2	c_chpfd4	Rendor Gorrón Compañero	un	el	Rendors Gorrones Compañeros	unos	los
+_6548D8445BC96CB2	c_chpfd7	Rendokin Compañero					
+_A809787B878494BE	c_chpfd8	Rendor Destructor Compañero	un	el	Rendors Destructores Compañeros		los
+_2C579DB5A52BF8D3	c_chpfx1	Rendir Dócil Compañero	un	el	Rendors Dóciles Compañeros		los
+_8FAFB1AF7C5D4344	c_chpfx2	Rendor Destetado Compañero	un	el	Rendors Desteados Compañeros		los
+_2C77CD99252BF8D3	c_chpfx3	Rendor Débil Compañero	un	el	Rendors Débiles Compañeros		los
+_9053D867DC67745F	c_chpga3	<GEN>chpga3 Compañero					
+_2BB75C618878ECA9	c_chqfe1	Gnoof Irritado Compañero	un	el	Gnoofs Irritados Compañeros		los
+_2BB75C61C878ECA9	c_chqfe2	Gnoof Vicioso Compañero	un	el	Gnoofs Viciosos Compañeros		los
+_2BB75C610878ECA9	c_chqfe3	Gnoof Salvaje Compañero	un	el	Gnoofs Salvajes Compañeros		los
+_2BB75C614978ECA9	c_chqfe4	Gnoof Violento Compañero	un	el	Gnoof Violentos Compañeros		los
+_ECC88476D1C36BA6	c_chqfe5	Filoop Compañero					
+_ECC8847651E36BA6	c_chqfe7	Gnookin Compañero					
+_ECC8847692F36BA6	c_chqfe8	Gnoof Destructor Compañero	un	el	Gnoofs Destructores Compañeros		los
+_2BB75C6107B804A9	c_chqlc1	Gnoof Robusto Compañero	un	el	Gnoof Robustos Compañeros		los
+_2BB75C6147B804A9	c_chqlc2	Gnoof Cauteloso Compañero	un	el	Gnoofs Cautelosos Compañeros		los
+_2BB75C6187B804A9	c_chqlc3	Gnoof Glotón  Compañero	un	el	Gnoofs Glotones Compañeros		los
+_2BB75C61C8B804A9	c_chqlc4	Gnoof Gruñón Compañero	un	el	Gnoofs Gruñones Compañeros	unos	los
+_9083E06CDD878860	c_chqlc6	<GEN>chqlc6 Compañero					
+_6E88507AD1836BBA	c_chrfe1	Bolobi Irritado Compañero	un	el	Bolobis Irritados Compañeros		los
+_6E88507A11936BBA	c_chrfe2	Bolobi Vicioso Compañero	un	el	Bolobis Viciosos Compañeros		los
+_6E88507A51A36BBA	c_chrfe3	Bolobi Salvaje Compañero	un	el	Bolobis Salvajes Compañeros		los
+_6E88507A92B36BBA	c_chrfe4	Bolobi Violento Compañero	un	el	Bolobis Violentos Compañeros		los
+_67396C7705A47CB4	c_chrfe5	Lobbin Compañero					
+_67396C7705A47CB4	c_chrfe7	Bolkin Compañero					
+_6E88507AD19387C0	c_chrlf1	Bolobi Furioso Compañero	un	el	Bolobis Furiosos Compañeros		los
+_6E88507A11A387C0	c_chrlf2	Bolobi Violento Compañero	un	el	Bolobis Violentos Compañeros		los
+_6E88507A51B387C0	c_chrlf3	Bolobi Feroz Compañero	un	el	Bolobis Feroces Compañeros		los
+_6E88507A92C387C0	c_chrlf4	Bolobi Voraz Compañero	un	el	Bolobis Voraz Compañeros		los
+_D294AB8B8FA5BB8C	c_chrlf5	Niobi Compañero					
+_E51A948703C450C6	c_chsdf1	Shalah Furioso Compañero	un	el	Shalahs Furiosos Compañeros		los
+_E51A948783C450C6	c_chsdf2	Shalah Violento Compañero	un	el	Shalahs Violentos Compañeros		los
+_E51A948703C450C6	c_chsdf3	Shalah Feroz Compañero	un	el	Shalahs Feroces Compañeros		los
+_E51A948785C450C6	c_chsdf4	Shalah Voraz Compañero	un	el	Shalahs Voraces Compañeros		los
+_A789508805C468B5	c_chsdf5	Utasha Compañero					
+_E8665B8761588CA0	c_chsdf7	Shaketh Compañero			Shaketh Compañeros		
+_E51A948703A490C6	c_chsle1	Shalah Irritado Compañero	un	el	Shalahs Irritados Compañeros		los
+_E51A948783A490C6	c_chsle2	Shalah Vicioso Compañero	un	el	Shalahs Viciosos Compañeros	unos	los
+_E51A948703A490C6	c_chsle3	Shalah Salvaje Compañero	un	el	Shalahs Salvajes Compañeros		los
+_E51A948785A490C6	c_chsle4	Shalah Violento Compañero	un	el	Shalahas Violentos Compañeros		los
+_D284AF8C8F95BF8D	c_chsle5	Shinkah Compañero					
+_5284AF8C0F95BF8D	c_chsle7	Shakan Compañero					
+_E5396C771A961B68	c_chtde1	Ploderos Irritados Compañero	un	el 	Ploderoses Irritados Compañeros		los
+_E5396C775A961F68	c_chtde2	Ploderos Vicioso Compañero	un	el	Ploderoses Viciosos Compañeros		los
+_E5396C779A962368	c_chtde3	Ploderos Salvaje Compañero	un	el	Ploderoses Salvajes Compañeros		los
+_E5396C77DB962768	c_chtde4	Ploderos Violento Compañero	un	el	Ploderoses Violentos Compañeros		los
+_6558F4421C7980AC	c_chtde7	Plodeketh Compañero					
+_6558F442DD7988AC	c_chtfe8	Ploderos Destructor Compañero	un	el	Ploderoses Destructores Compañeros		los
+_66396C771AA63369	c_chtjf1	Ploderos Furioso Compañero	un	el	Ploderoses Furiosos Compañeros		los
+_66396C775AA63769	c_chtjf2	Ploderos Violento Compañero	un	el	Ploderoses Violentos Compañeros		los
+_66396C779AA63B69	c_chtjf3	Ploderos Feroz Compañero	un	el	Ploderoses Feroces Compañeros		los
+_66396C77DBA63F69	c_chtjf4	Ploderos Voraz Compañero	un	el	Ploderoses Voraces Compañeros		los
+_6558F4421D8998AC	c_chtjf5	Dolak Compañero					
+_6558F442192A7CAC	c_chtjf7	Plodekya Compañero					
+_6558F442DE8998AC	c_chtjf8	Ploderos Demoledor Compañero	un	el	Ploderoses Demoledores Compañeros		los
+_2F88507AD1837BC1	c_chuje1	Wombaï Irritado Compañero	un	el	Wombaïs Irritados Compañeros		los
+_2F88507A11937BC1	c_chuje2	Wombaï Vicioso Compañero	un	el	Wombaïs Viciosos Compañeros		los
+_2F88507A51A37BC1	c_chuje3	Wombaï Salvaje Compañero	un	el	Wombaïs Salvajes Compañeros		los
+_2F88507A92B37BC1	c_chuje4	Wombaï Violento Compañero	un	el	Wombaïs Violentos Compañeros		los
+_24496C8C05A49CB9	c_chuje5	Mombi Compañero					
+_E4380049192A7CA9	c_chuje7	Womkya Compañero			Womkya Compañeros		
+_2F88507AD19387C3	c_chulf1	Wombaï Furioso Compañero	un	el	Wombaïs Furioso Compañeros		los
+_2F88507A11A387C3	c_chulf2	Wombaï Violento Compañero	un	el	Wombaïs Violentos Compañeros		los
+_2F88507A51B387C3	c_chulf3	Wombaï Feroz Compañero	un	el	Wombaïs Feroz Compañeros		los
+_2F88507A92C387C3	c_chulf4	Wombaï Voraz Compañero	un	el	Wombaïs Voraces Compañeros		los
+_5294B78E0FA5C78F	c_chulf7	Womkan Compañero					
+_9394B78E50A5C78F	c_chulf8	Wombaï Mortífero Compañero	uno	el	Wombaïs Mortíferos Compañeros	unos	los
+_A94864B7F80990A7	c_chvfe4	Madakam Violento Compañero	un	el	Madakams Violentos Compañeros		los
+_A4A8C83FDAEA54B4	c_chvfe7	Madakin Compañero					
+_65596C771AA6236B	c_chvff1	Madakam Furioso Compañero	un	el	Madakams Furiosos Compañeros		los
+_65596C775AA6276B	c_chvff2	Fierce Madakam Compañero	un	el	Fierce Madakams Compañeros		los
+_65596C779AA62B6B	c_chvff3	Madakam Violento Compañero	un	el	Madakams Violentos Compañeros		los
+_65596C77DBA62F6B	c_chvff4	Madakam Voraz Compañero	un	el	Madakams Voraces Compañeros		los
+_66474C61C938B0AA	c_chvff5	Muncham Compañero					
+_66596C771A96336A	c_chvje1	Madakam Irritado Compañero	un	el	Madakams Irritados Compañeros		los
+_66596C775A96376A	c_chvje2	Madakam Vicioso Compañero	un	el	Madakams Viciosos Compañeros		los
+_66596C779A963B6A	c_chvje3	Madakam Salvaje Compañero	un	el	Madakams Salvajes Compañeros		los
+_66596C77DB963F6A	c_chvje4	Madakam Violento Compañero	un	el	Madakams Violentos Compañeros		los
+_66474C610968C0AA	c_chvje7	Madakya Compañero					
+_66474C614A68C0AA	c_chvje8	Madakam Demoledora Compañero	un	el	Madakams Demoledores Compañeros		los
+_A94864B7F819B8A7	c_chvpf4	Madakam Violento Compañero	un	el	Madakams Violentos Compañeros		los
+_66474C6149F910AA	c_chvpf7	Madakoo Compañero					
+_E51A948703A450CE	c_chwde1	Arana Irritada Compañero	una	el	Aranas Irritadas Compañeros		las
+_E51A948783A450CE	c_chwde2	Arana Viciosa Compañero	una	la	Aranas Viciosas  Compañeros		las
+_E51A948703A450CE	c_chwde3	Arana Salvaje Compañero	una	la	Aranas Salvajes Compañeros		las
+_E51A948785A450CE	c_chwde4	Arana Violenta Compañero	una	la	Aranas Violentas Compañeros		las
+_2DE8947050C363A5	c_chwde5	Tarron Compañero					
+_2DE89470D0E363A5	c_chwde7	Aranaketh Compañero					
+_E51A948703C460CE	c_chwff1	Arana Furiosa Compañero	una	la	Aranas Furiosas Compañeros		las
+_E51A948783C460CE	c_chwff2	Arana Violenta Compañero	una	la	Aranas Violentas Compañeros		las
+_E51A948703C460CE	c_chwff3	Arana Feroz Compañero	una	la	Aranas Feroces Compañeros		las
+_E51A948785C460CE	c_chwff4	Arana Voraz Compañero	una	la	Aranas Voraces Compañeros		las
+_2DE89470D0F36FA7	c_chwff7	Aranakin Compañero					
+_2BB75C61C8C818B0	c_chxjf1	Gubani Furioso Compañero	un	el 	Gubanis Furiosos Compañeros		los
+_2BB75C6108C818B0	c_chxjf2	Gubani Violento Compañero	un	el	Gubanis Violentos Compañeros		los
+_2BB75C6148C818B0	c_chxjf3	Gubani Feroz Compañero	un	el	Gubanis Feroces Compañeros		los
+_2BB75C6189C818B0	c_chxjf4	Gubani Voraz Compañero	un	el	Gubanis Voraces Compañeros		los
+_E499847C05C49CCC	c_chxjf7	Gubakya Compañero					
+_E499847C87C49CCC	c_chxjf8	Gubani Demoledor Compañero	un	el	Gubanis Demoledores Compañeros		los
+_2BB75C61881930B0	c_chxpe1	Gubani Irritado Compañero	un	el	Gubanis Irritados Compañeros		los
+_2BB75C61C81930B0	c_chxpe2	Gubani Vicioso Compañero	un	el	Gubanis Viciosos Compañeros		los
+_2BB75C61081930B0	c_chxpe3	Gubani Salvaje Compañero	un	el	Gubanis Salvajes Compañeros		los
+_2BB75C61491930B0	c_chxpe4	Gubani Violento Compañero	un	el	Gubanis Violentos Compañeros		los
+_56F6DB74CD342C5E	c_chxpe5	Harini Compañero					
+_56F6DB744D342C60	c_chxpe7	Gubakoo Compañero					
+_56F6DB748E342C61	c_chxpe8	Gubanis Terminador Compañero	un	el	Gubanis Terminadores Compañeros		los
+_E499847C87C4CCCC	c_chxpf8	Gubani Terminador Compañero	un	el	Gubanis Terminadores Compañeros		los
+_18C7EF21E3CCEB22	c_cbadc1	Igara Vigilante Compañero	una	la	Igaras Vigilantes Compañeros		las
+_0DD160BFD5672B00	c_cbadc2	Igara Hambrienta Compañero	una	la	Igaras Hambrientas Compañeros		las
+_8A5160B79638FB0D	c_cbadc3	Igara Hurgadora Compañero	una	la	Igaras Hurgadoras Compañeros	unas	las
+_38B2DC3FBA6DE0C6	c_cbadc4	Igara Lasciva Compañero	una	la	Igaras Lascivas Compañeros	unas	las
+_38B2DC3FF97DE0C6	c_cbadd1	Igara Viciosa Compañero	una	la	Igaras Viciosas Compañeros		las
+_0EE088B6D4170304	c_cbadd2	Igara Maligna Compañero	una	la	Igaras Malignas Compañeros		las
+_EAA3FDD4F0D0089D	c_cbadd3	Igara Burlona Compañero	una	la	Igaras Burlonas Compañeros		las
+_F7328C4479FD90CB	c_cbadd4	Igara Carroñera Compañero	una	la	Igaras Carroñeras Compañeros	unas	las
+_3B33C851BDDEE4D8	c_cbajb4	Igara Principal Compañero	una	la	Igaras Principales Compañeros		las
+_62894C7E05447CA9	c_cbajb7	Igakya Compañero					
+_FB62A04DBC2DBCD4	c_cbajd1	Igara Viciosa Compañero	una	la	Igaras Viciosas Compañeros		las
+_E7A3D5EAACB0E8B5	c_cbajd2	Igara Maligna Compañero	una	la	Igaras Malignas Compañeros		las
+_98872F2763DC0322	c_cbajd3	Igara Burlona Compañero	una	la	Igaras Burlonas Compañeros		las
+_4E207CB618F747F6	c_cbajd4	Igara Carroñera Compañero	una	la	Igaras Carroñeras Compañeros	unas	las
+_6857EF79E5E52AD6	c_cbajf5	Kim-Kol Compañero					
+_78F05B07E69EBB24	c_cbbda1	Izam Pichón Compañero	un	el	Izams Pichones Compañeros	unos	los
+_860DBCD3594B201F	c_cbbda2	Izam Menor Compañero	un	el	Izams Menores Compañeros		los
+_A350D41193B556C4	c_cbbdb1	Izam Hartado Compañero	un	el	Izams Hartados Compañeros	unos	los
+_94FD3BDB488CDFFB	c_cbbdb2	Izam Vulgar Compañero	un	el	Izams Vulgares Compañeros		los
+_950F1FEC4CAB47ED	c_cbbdb3	Izam Hinchado Compañero	un	el	Izams Hinchados Compañeros		los
+_A39635C9CABB638D	c_cbbdb4	Izam Principal Compañero	un	el	Izams Principales Compañeros		los
+_E959705F4758145A	c_cbbdd4	Izam Carronero Compañero	un	el	Izams Carroneros Compañeros		los
+_6617B05DC9A8A48A	c_cbbdd7	Izaketh Compañero					
+_9DBBBFD7CDACC183	c_cbbde5	Dylion Compañero					
+_D832CF9D7677F174	c_cbbja1	IzamPichón Compañero	un	el	Izams Pichones Compañeros	unos	los
+_4D34197420801750	c_cbbja2	Izam Menor Compañero	un	el	Izams Menores Compañeros		los
+_A350D41193B56EC4	c_cbbjb1	Izam Hartado Compañero	un	el	Izams Hartados Compañeros	unos	los
+_E5062DB945BB7B8D	c_cbbjb2	Izam Vulgar Compañero	un	el	Izams Vulgares Compañeros		los
+_F740BFFCE86FAB35	c_cbbjb3	Izam Hinchado Compañero	un	el	Izams Hinchados Compañeros		los
+_3A70BB03AE0FA33D	c_cbbjb4	Izam Principal Compañero	un	el	Izams Principales Compañeros		los
+_3A70BB03ED1FA33D	c_cbbjc1	Izam Vigilante Compañero	un	el	Izams Vigilantes Compañeros		los
+_9C27FFFFAF08B9C3	c_cbbjc2	Izam Hambriento Compañero	un	el	Izams Hambrientos Compañeros		los
+_E561041713C56EC2	c_cbbjc3	Izam Hurgador Compañero	un	el	Izams Hurgadores Compañeros	unos	los
+_39209FFB6E4E6337	c_cbbjc4	Izam Lascivo Compañero	un	el	Izams Lascivos Compañeros	unos	los
+_0E83E06A19278051	c_cbbjc6	<GEN>cbbjc6 Compañero					
+_A30621CCC9CB838D	c_cbblc1	Izam Vigilante Compañero	un	el	Izams Vigilantes Compañeros		los
+_9CC78FF3AF08C1C7	c_cbblc2	Izam Hambriento Compañero	un	el	Izams Hambrientos Compañeros		los
+_98894F07EF08C1C7	c_cbblc3	Izam Hurgador Compañero	un	el	Izams Hurgadores Compañeros	unos	los
+_01E1576C839C7BF4	c_cbblc4	Izam Lascivo Compañero	un	el	Izams Lascivos Compañeros	unos	los
+_6858747FDEF65754	c_cbblc8	Izam Mortífero Compañero	un	el	Izams Mortíferos Compañeros	unos	los
+_01E1576CC2AC7BF4	c_cbbld1	Izam Vicioso Compañero	un	el	Izams Viciosos Compañeros		los
+_01E1A37602ACC7FE	c_cbbld2	Izam Maligno Compañero	un	el	Izams Malignos Compañeros		los
+_7BCF87FC6A1F9B37	c_cbbld3	Izam Burlon Compañero	un	el	Izams Burlones Compañeros		los
+_39EFCBFCE98E6341	c_cbbld4	Izam Carroñero Compañero	un	el	Izams Carroñeros Compañeros	unos	los
+_B630C3F06BAEC348	c_cbbpd1	Izam Vicioso Compañero	un	el	Izams Viciosos Compañeros		los
+_17DE47E48A2B5FF8	c_cbbpd2	Izam Maligno Compañero	un	el	Izams Malignos Compañeros		los
+_BF002F8200CB630A	c_cbbpd3	Izam Burlón Compañero	un	el	Izams Burlones Compañeros		los
+_2400C4105416DAC9	c_cbbpd4	Izam Carroñero Compañero	un	el	Izams Carroñero Compañeros	unos	los
+_E6D83797D544C094	c_cbbpe4	Izam Rapaz Compañero	un	el	Izams Rapaces Compañeros		los
+_6289987E05A4E4A1	c_cbbpe7	Izakoo Compañero					
+_3BEFFB032E5F4353	c_cbcjc1	Yber Vigilante Compañero	un	el	Ybers Vigilantes Compañeros		los
+_9C272707A30AB9C4	c_cbcjc2	Yber Hambriento Compañero	un	el	Ybers Hambrientos Compañeros		los
+_26F2B40F17C56EC3	c_cbcjc3	Yber Hurgador Compañero	un	el	Ybers Hurgadores Compañeros	unos	los
+_3A9FDFFBAF8E034D	c_cbcjc4	Yber Lascivo Compañero	un	el	Ybers Lascivos Compañeros	unos	los
+_252681D3886A639E	c_cbcla1	Yber Pichón Compañero	un	el	Ybers Pichones Compañeros	unos	los
+_FBBEEF096D6E335B	c_cbcla2	Yber Menor Compañero	un	el	Ybers Menores Compañeros		los
+_E4E1840997B576C5	c_cbclb1	Yber Hartado Compañero	un	el	Ybers Hartados Compañeros	unos	los
+_78A15381794C770A	c_cbclb2	Yber Vulgar Compañero	un	el	Ybers Vulgares Compañeros		los
+_F7913B7B383C5F04	c_cbclb3	Yber Hinchados Compañero	un	el	Ybers Hinchados Compañeros		los
+_A30621D1CC7A639E	c_cbclb4	Yber Principal Compañero	un	el	Ybers Principales Compañeros		los
+_A30621D10B8A639E	c_cbclc1	Yber Vigilante Compañero	un	el	Ybers Vigilantes Compañeros		los
+_9CC7B7FBA30AC1C8	c_cbclc2	Yber Hambriento Compañero	un	el	Ybers Hambrientos Compañeros		los
+_9889770FE30AC1C8	c_cbclc3	Yber Hurgador Compañero	un	el	Ybers Hurgadores Compañeros	unos	los
+_FBE26B707D9D8FF9	c_cbclc4	Yber Lascivo Compañero	un	el	Ybers Lascivos Compañeros	unos	los
+_2857506D88787C91	c_cbclc7	Yberkan Compañero					
+_A9A8148F17074B56	c_cbcld5	Corrah Compañero					

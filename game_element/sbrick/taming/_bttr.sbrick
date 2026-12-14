@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<FORM Version="4.0" State="modified">
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="FamilyId" Value="BTTR"/>
+      <ATOM Name="Skill" Value="ST"/>
+      <ATOM Name="MinCastTime" Value="60"/>
+      <ATOM Name="MaxCastTime" Value="60"/>
+    </STRUCT>
+    <STRUCT Name="Client">
+      <ATOM Name="IconBack" Value="FO_Back.tga"/>
+    </STRUCT>
+    <STRUCT Name="Mandatory">
+      <ATOM Name="f0" Value="BTTL"/>
+    </STRUCT>
+    <STRUCT Name="Optional">
+      <ATOM Name="f0" Value="BTTOP"/>
+      <ATOM Name="f1" Value="BTTOR"/>
+      <ATOM Name="f2" Value="BTTOQ"/>
+      <ATOM Name="f3" Value="BTTOS"/>
+      <ATOM Name="f4" Value="BTTOL"/>
+      <ATOM Name="f5" Value="BTTOE"/>
+    </STRUCT>
+    <STRUCT Name="Credit">
+      <ATOM Name="f0" Value="BTTC"/>
+    </STRUCT>
+  </STRUCT>
+</FORM>

@@ -1,0 +1,1794 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="1"/>
+    <CHILD TYPE="CPrimNode">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>missions_editor</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>missions_editor_1</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>mission_tree</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>giver_primitive</NAME>
+          <STRING>Urban_matis_majesticgarden.primitive</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_description</NAME>
+          <STRING>&quot;Varo Linia, the Stable Boy of the Yrkanis stables, offers to teach you how the wild beasts of the Majestic Garden live. Talk to him.&quot;</STRING>
+          <STRING>MIS_DESC</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_giver</NAME>
+          <STRING>$givervar@fullname$</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_icon</NAME>
+          <STRING>generic_generic</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_title</NAME>
+          <STRING>&quot;Beastlore: Wild Beasts&quot;</STRING>
+          <STRING>MIS_TITLE</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>MATIS_BEASTLORE_T1</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>run_only_once</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>need_validation</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="1"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>variables</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>variables</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_function</NAME>
+                <STRING>fct_stableboy_merchant</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>enys</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>givervar</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>pre_requisite</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_requisite</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>require_mission_not_done</NAME>
+              <STRING>R_11_21</STRING>
+              <STRING>R_11_23</STRING>
+              <STRING>R_11_24</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>require_skill/min_level/max_level</NAME>
+              <STRING>SF 15 250</STRING>
+              <STRING>SM 15 250</STRING>
+              <STRING>SH 15 250</STRING>
+              <STRING>SC 15 250</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>linear_dyn_chat_fail</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ldf_intro</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>$givervar$</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase</NAME>
+              <STRING>&quot;Welcome, traveler. Anyone can buy a mount, but taming a beast is another matter. A tamer first learns to know the wild ones, and the stable hands of Yrkanis pass that lore on to those who ask.{break}Come and speak with me when you are ready, and I will tell you what every young herder learns.&quot;</STRING>
+              <STRING>P_LDF_INTRO</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>step</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>t1_talk</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>pre_actions</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>mission_objectives</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>objectives</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>talk_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;Tell me about the wild beasts.&quot;</STRING>
+                    <STRING>M_T1_TALK</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>post_actions</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>bot_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>chat_type</NAME>
+                    <STRING>tell</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;Wild beasts are not cruel, they are hungry. The caprynis graze in herds in the meadows north of the city and trust their numbers to protect them. The raguses hunt the stragglers.\n</STRING>
+                    <STRING>A tamer never forgets that every beast, however gentle, fights when it is cornered.\n</STRING>
+                    <STRING>You have listened well. Come back when you wish to learn more: the herd north of the city has much to teach.&quot;</STRING>
+                    <STRING>P_BC_LORE</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+          </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>mission_tree</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>giver_primitive</NAME>
+          <STRING>Urban_matis_majesticgarden.primitive</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_description</NAME>
+          <STRING>&quot;Watch the capryni herd grazing north of Yrkanis, close to the stables, then tell Varo Linia what you saw.&quot;</STRING>
+          <STRING>MIS_DESC</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_giver</NAME>
+          <STRING>$givervar@fullname$</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_icon</NAME>
+          <STRING>generic_generic</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_title</NAME>
+          <STRING>&quot;Beastlore: Watching the Herd&quot;</STRING>
+          <STRING>MIS_TITLE</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>MATIS_BEASTLORE_T2</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>run_only_once</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>need_validation</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="1"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>variables</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>variables</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_function</NAME>
+                <STRING>fct_stableboy_merchant</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>enys</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>givervar</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_place</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>place_name</NAME>
+                <STRING>mission_beastlore_capryni_herd</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>capryni_herd</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>pre_requisite</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_requisite</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>require_mission_done</NAME>
+              <STRING>MATIS_BEASTLORE_T1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>require_skill/min_level/max_level</NAME>
+              <STRING>SF 15 250</STRING>
+              <STRING>SM 15 250</STRING>
+              <STRING>SH 15 250</STRING>
+              <STRING>SC 15 250</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>linear_dyn_chat_fail</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ldf_intro</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>$givervar$</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase</NAME>
+              <STRING>&quot;The best teacher of a tamer is the herd itself. Caprynis graze in the meadows just north of the city. Walk close enough to watch them, but do not hunt them. See how they move, then come back and tell me what you saw.&quot;</STRING>
+              <STRING>P_LDF_INTRO</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>step</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>t2_watch</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>pre_actions</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>add_compass</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>place_to_add</NAME>
+                    <STRING>$capryni_herd$</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>mission_objectives</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>objectives</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>visit</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>place</NAME>
+                    <STRING>$capryni_herd$</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>post_actions</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>step</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>t2_report</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>pre_actions</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>add_compass</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_to_add</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>mission_objectives</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>objectives</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>talk_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;I watched the caprynis.&quot;</STRING>
+                    <STRING>M_T2_REPORT</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>post_actions</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>bot_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>chat_type</NAME>
+                    <STRING>tell</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;Then you saw how they keep to the herd, how the young stay in the middle and how the elders watch the thickets. A beast that feels safe lets you come near. Remember that.&quot;</STRING>
+                    <STRING>P_BC_REPORT</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+          </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>mission_tree</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>giver_primitive</NAME>
+          <STRING>Urban_matis_majesticgarden.primitive</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_description</NAME>
+          <STRING>&quot;Bring Varo Linia three fragments of capryni skin, so that he can show you how a herder judges a beast by its hide. Gather a fourth fragment as well: you will need it for the Way of the Tamer.&quot;</STRING>
+          <STRING>MIS_DESC</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_giver</NAME>
+          <STRING>$givervar@fullname$</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_icon</NAME>
+          <STRING>generic_generic</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_title</NAME>
+          <STRING>&quot;Beastlore: Capryni Skin&quot;</STRING>
+          <STRING>MIS_TITLE</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>MATIS_BEASTLORE_T3</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>run_only_once</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>need_validation</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="1"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>variables</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>variables</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_function</NAME>
+                <STRING>fct_stableboy_merchant</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>enys</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>givervar</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_item</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>item_sheet</NAME>
+                <STRING>m0518chcca01</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>capryni_skin</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_quantity</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>quantity</NAME>
+                <STRING>3</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>capryni_skin_qty</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_quality</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>quality</NAME>
+                <STRING>1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>capryni_skin_qlt</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>pre_requisite</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_requisite</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>require_mission_done</NAME>
+              <STRING>MATIS_BEASTLORE_T1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>require_skill/min_level/max_level</NAME>
+              <STRING>SF 15 250</STRING>
+              <STRING>SM 15 250</STRING>
+              <STRING>SH 15 250</STRING>
+              <STRING>SC 15 250</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>linear_dyn_chat_fail</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ldf_intro</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>$givervar$</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase</NAME>
+              <STRING>&quot;A herder learns a great deal from the skin of a beast: its age, its health, how it was fed. Bring me three fragments of capryni skin from the herds near the city and I will show you what to look for. Then gather a fourth one, which I will ask you for at the end of your lessons: the Way of the Tamer needs it.&quot;</STRING>
+              <STRING>P_LDF_INTRO</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>step</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>t3_loot</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>pre_actions</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>mission_objectives</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>objectives</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>loot</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>item/quantity/quality</NAME>
+                    <STRING>$capryni_skin$ $capryni_skin_qty$ $capryni_skin_qlt$</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>post_actions</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>step</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>t3_give</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>pre_actions</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>add_compass</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_to_add</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>mission_objectives</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>objectives</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>give_item</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>item/quantity/quality</NAME>
+                    <STRING>$capryni_skin$ $capryni_skin_qty$ $capryni_skin_qlt$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>post_actions</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>bot_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>chat_type</NAME>
+                    <STRING>tell</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;Good, thick skin. See how dense the hair is, with no scars from the claws of predators? The herd that lives here is healthy.\n</STRING>
+                    <STRING>Gather one more fragment for later: when you are ready for the Way of the Tamer, I will ask you for it.&quot;</STRING>
+                    <STRING>P_BC_SKIN</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+          </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>mission_tree</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>giver_primitive</NAME>
+          <STRING>Urban_matis_majesticgarden.primitive</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_description</NAME>
+          <STRING>&quot;Help Miaccia Stazzo, the guard chief of Yrkanis, drive off the Vigorous Raguses that hunt the capryni herd, then tell Varo Linia.&quot;</STRING>
+          <STRING>MIS_DESC</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_giver</NAME>
+          <STRING>$givervar@fullname$</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_icon</NAME>
+          <STRING>generic_generic</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_title</NAME>
+          <STRING>&quot;Beastlore: Predators&quot;</STRING>
+          <STRING>MIS_TITLE</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>MATIS_BEASTLORE_T4</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>run_only_once</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>need_validation</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="1"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>variables</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>variables</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_function</NAME>
+                <STRING>fct_stableboy_merchant</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>enys</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>givervar</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_function</NAME>
+                <STRING>fct_mv_guardchief</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>yrkanis_guard_chief</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>guard_chief</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_creature</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>creature_sheet</NAME>
+                <STRING>ccefb1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>ragus</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>pre_requisite</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_requisite</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>require_mission_done</NAME>
+              <STRING>MATIS_BEASTLORE_T1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>require_skill/min_level/max_level</NAME>
+              <STRING>SF 15 250</STRING>
+              <STRING>SM 15 250</STRING>
+              <STRING>SH 15 250</STRING>
+              <STRING>SC 15 250</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>linear_dyn_chat_fail</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ldf_intro</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>$givervar$</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase</NAME>
+              <STRING>&quot;Whoever studies the herds must also know what hunts them. The guard chief of Yrkanis, Miaccia Stazzo, patrols the road and has seen every predator of the Garden. Go and ask her what she has learned.&quot;</STRING>
+              <STRING>P_LDF_INTRO</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>step</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>t4_ask</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>pre_actions</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>add_compass</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_to_add</NAME>
+                    <STRING>$guard_chief$</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>mission_objectives</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>objectives</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>talk_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$guard_chief$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;Varo Linia sent me to ask about the predators.&quot;</STRING>
+                    <STRING>M_T4_ASK</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>post_actions</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>bot_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>chat_type</NAME>
+                    <STRING>tell</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$guard_chief$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;So Varo sent you. The worst enemies of the caprynis are the Vigorous Raguses that prowl around the herd, right by the stables. They wait for a capryni to stray, then strike the weakest.\n</STRING>
+                    <STRING>A tamer must know what hunts the beasts in his care. Bring down three Vigorous Raguses, then tell Varo that the herd is safer.&quot;</STRING>
+                    <STRING>P_BC_PREDATORS</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>step</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>t4_hunt</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>mission_objectives</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>objectives</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>kill</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>fauna/quantity</NAME>
+                    <STRING>$ragus$ 3</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>step</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>t4_report</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>pre_actions</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>add_compass</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_to_add</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>mission_objectives</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>objectives</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>talk_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;The raguses will not trouble the herd for a while.&quot;</STRING>
+                    <STRING>M_T4_REPORT</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>post_actions</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>bot_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>chat_type</NAME>
+                    <STRING>tell</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;Good. Now you know the herd from both sides: as the hunter sees it, and as the hunted fear it.\n</STRING>
+                    <STRING>Once you have learned all four lessons, ask me for the Way of the Tamer. That is the rite that makes a tamer, and I will lead it myself.&quot;</STRING>
+                    <STRING>P_BC_HUNTED</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+          </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>mission_tree</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>giver_primitive</NAME>
+          <STRING>Urban_matis_majesticgarden.primitive</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_description</NAME>
+          <STRING>&quot;Show Varo Linia that you can walk among wild caprynis without a fight, and present him a fragment of capryni skin.\n</STRING>
+          <STRING>Requires: the four Beastlore lessons completed, and level 25 in all four base skills (fight, magic, harvest, craft).\n</STRING>
+          <STRING>You will learn to tame beasts (Tame), receive a Taming Stick, and learn to call your companion (Call Companion, Companion Loot, Companion Bond 1).&quot;</STRING>
+          <STRING>MIS_DESC</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_giver</NAME>
+          <STRING>$givervar@fullname$</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_icon</NAME>
+          <STRING>generic_rite</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_title</NAME>
+          <STRING>&quot;The Way of the Tamer&quot;</STRING>
+          <STRING>MIS_TITLE</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>R_11_22</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>run_only_once</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>need_validation</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="1"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>variables</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>variables</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_function</NAME>
+                <STRING>fct_stableboy_merchant</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>enys</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>givervar</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_place</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>place_name</NAME>
+                <STRING>mission_beastlore_capryni_herd</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>capryni_herd</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_item</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>item_sheet</NAME>
+                <STRING>m0518chcca01</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>capryni_skin</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_quantity</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>quantity</NAME>
+                <STRING>1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>capryni_skin_qty</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_quality</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>quality</NAME>
+                <STRING>1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>capryni_skin_qlt</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_item</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>item_sheet</NAME>
+                <STRING>ittamingstick</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>taming_stick</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_sbrick</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sbrick_sheet</NAME>
+                <STRING>bttr01</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>brick_root</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_sbrick</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sbrick_sheet</NAME>
+                <STRING>bttl01</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>brick_tame</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_sbrick</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sbrick_sheet</NAME>
+                <STRING>bttc01</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>brick_focus</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>pre_requisite</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_requisite</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>require_encyclo_thema</NAME>
+              <STRING>5 14</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>require_mission_not_done</NAME>
+              <STRING>R_11_21</STRING>
+              <STRING>R_11_23</STRING>
+              <STRING>R_11_24</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>require_skill/min_level/max_level</NAME>
+              <STRING>SF 25 250</STRING>
+              <STRING>SM 25 250</STRING>
+              <STRING>SH 25 250</STRING>
+              <STRING>SC 25 250</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>linear_dyn_chat_fail</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ldf_intro</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>$givervar$</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase</NAME>
+              <STRING>&quot;You have watched the herd, handled the skin and heard the guard chief speak of predators. Now comes the last lesson: a tamer does not fight the beast he wants to befriend.{break}Walk up to the herd north of the city, close enough to touch a capryni if you wished, and keep your weapon sheathed. Then bring me a fragment of capryni skin as proof that you know the beast, and I will give you the tools of a tamer.&quot;</STRING>
+              <STRING>P_LDF_INTRO</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>step</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>rite_approach</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>pre_actions</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>add_compass</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>place_to_add</NAME>
+                    <STRING>$capryni_herd$</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>mission_objectives</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>objectives</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>visit</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>place</NAME>
+                    <STRING>$capryni_herd$</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>post_actions</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>step</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>rite_report</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>pre_actions</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>add_compass</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_to_add</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>mission_objectives</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>objectives</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>talk_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;I walked among the caprynis.&quot;</STRING>
+                    <STRING>M_RITE_REPORT</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>post_actions</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>step</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>rite_give</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>pre_actions</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>mission_objectives</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>objectives</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>give_item</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>item/quantity/quality</NAME>
+                    <STRING>$capryni_skin$ $capryni_skin_qty$ $capryni_skin_qlt$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>post_actions</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>bot_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>chat_type</NAME>
+                    <STRING>tell</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;You walked among the beasts and came back unmarked: that is the sign of a tamer. Take this Taming Stick. It commands the beasts that follow you, and with it come the first words of taming.\n</STRING>
+                    <STRING>Use it with respect. The Way of the Tamer is yours.&quot;</STRING>
+                    <STRING>P_BC_ENDRITE</STRING>
+                  </PROPERTY>
+                </CHILD>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>learn_brick</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>bricks</NAME>
+                    <STRING>$brick_root$</STRING>
+                    <STRING>$brick_tame$</STRING>
+                    <STRING>$brick_focus$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                </CHILD>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>recv_item</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>item/quantity/quality</NAME>
+                    <STRING>$taming_stick$ 1 10</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                </CHILD>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>recv_xp</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>skill</NAME>
+                    <STRING>ST</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>value</NAME>
+                    <STRING>20</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+          </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>mission_tree</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>giver_primitive</NAME>
+          <STRING>Urban_matis_majesticgarden.primitive</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_description</NAME>
+          <STRING>UNLOCK_RITE_DEFAULT_TEXT</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_giver</NAME>
+          <STRING>$givervar@fullname$</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_icon</NAME>
+          <STRING>generic_rite</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_title</NAME>
+          <STRING>UNLOCK_RITE_DEFAULT_TEXT</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>R_11_22_UNLOCK</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>need_validation</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>automatic</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>not_in_journal</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>phrase_auto_menu</NAME>
+          <STRING>&quot;Please teach me the ways of the beast master.&quot; P_AUTO</STRING>
+        </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="1"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>variables</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>variables</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>var_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_function</NAME>
+                <STRING>fct_stableboy_merchant</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>enys</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>var_name</NAME>
+                <STRING>givervar</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>pre_requisite</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_requisite</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>require_encyclo_thema_neg</NAME>
+              <STRING>5 14</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>require_mission_not_done</NAME>
+              <STRING>R_11_21</STRING>
+              <STRING>R_11_23</STRING>
+              <STRING>R_11_24</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>require_skill/min_level/max_level</NAME>
+              <STRING>SF 15 250</STRING>
+              <STRING>SM 15 250</STRING>
+              <STRING>SH 15 250</STRING>
+              <STRING>SC 15 250</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>step</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>step_unlock</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>pre_actions</STRING>
+              </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>bot_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>UNLOCK_RITE_P_INTRO</STRING>
+                  </PROPERTY>
+                </CHILD>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>encyclo_unlock</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>album_thema</NAME>
+                    <STRING>5 14</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>encyclo_unlock : 5 14</STRING>
+                  </PROPERTY>
+                </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>mission_objectives</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>objectives</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>post_actions</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.1 $" State="modified">
+  <PARENT Filename="ittamingstick.sitem"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="tryker taming stick"/>
+      <ATOM Name="origin" Value="tryker"/>
+      <ATOM Name="CraftPlan" Value="bctmea42_tts_3.sbrick"/>
+      <ATOM Name="Drop or Sell" Value="true"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="shape" Value="GE_Wea_High_Baton1m.shape"/>
+      <ATOM Name="shape_female" Value="GE_Wea_High_Baton1m.shape"/>
+      <ATOM Name="map_variant" Value="High Quality"/>
+      <ATOM Name="icon background" Value="BK_tryker.tga"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+</FORM>

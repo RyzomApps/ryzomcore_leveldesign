@@ -996,6 +996,98 @@
         <ATOM Name="SkillsNeeded" Value="SHFPAEM 250"/>
       </STRUCT>
       <STRUCT>
+        <ATOM Name="Title" Value="Novice_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="ST 10"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Tamer_Apprentice"/>
+        <ATOM Name="SkillsNeeded" Value="STB 21"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STB 51"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Desert_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBD 101"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Forest_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBF 101"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Jungle_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBJ 101"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Lacustre_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBL 101"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Prime_Roots_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBP 101"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Advanced_Desert_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBDA 151"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Advanced_Forest_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBFA 151"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Advanced_Jungle_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBJA 151"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Advanced_Lacustre_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBLA 151"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Advanced_Prime_Roots_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBPA 151"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Expert_Desert_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBDAE 201"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Expert_Forest_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBFAE 201"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Expert_Jungle_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBJAE 201"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Expert_Lacustre_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBLAE 201"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Expert_Prime_Roots_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBPAE 201"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Master_Desert_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBDAEM 250"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Master_Forest_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBFAEM 250"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Master_Jungle_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBJAEM 250"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Master_Lacustre_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBLAEM 250"/>
+      </STRUCT>
+      <STRUCT>
+        <ATOM Name="Title" Value="Master_Prime_Roots_Tamer"/>
+        <ATOM Name="SkillsNeeded" Value="STBPAEM 250"/>
+      </STRUCT>
+      <STRUCT>
         <ATOM Name="Title" Value="FBT"/>
         <ATOM Name="Reserved" Value="true"/>
       </STRUCT>

@@ -2621,6 +2621,7 @@ lmiong	Zhao Qai-Be	zohc2
 lolchyo	Buao Ye-Ciang	zorai_guard_z_h
 lom	Tao Qi-Quang	zohc2
 lowping	Tao Nai-Da	zohc1
+yongmiu	Mao Lai-Shun	zofc2
 loxayeng	Zhao Shu-Quan	zohc1
 luleng		
 lyldaym		

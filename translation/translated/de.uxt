@@ -4333,6 +4333,7 @@ uiMissionType_Trade	[Handel]
 uiMissionType_Training	[Training]
 uiMissionType_Delivery	[Lieferung]
 uiMissionType_Tasks	[Aufgaben]
+uiMissionType_Talk	[Talk]
 uiMissionRewardItem	[+%count Gegenstand]
 uiMissionRewardItems	[+%count Gegenstände]
 uiMissionAreas	[GEBIETE]
@@ -4375,6 +4376,9 @@ uimGcmStop	[Das Tier stoppen]
 // HASH_VALUE 6458241864582418
 // INDEX 1079
 uimGcmFree	[Das Tier freilassen]
+uimGcmRest	[Rest]
+uimGcmStroke	[Stroke]
+uiStrokeCompanionEmote	[strokes %name gently.]
 
 // HASH_VALUE 28897B5DEC77428A
 // INDEX 1080
@@ -8650,6 +8654,7 @@ uimStop	[Das Tier stoppen]
 // HASH_VALUE 4450241844502418
 // INDEX 2082
 uimFree	[Das Tier freilassen]
+uimRest	[REST]
 
 // HASH_VALUE 4C10140C4C10140C
 // INDEX 2083
@@ -8690,6 +8695,7 @@ uittLegs	[Hose]
 // HASH_VALUE AF57509863476498
 // INDEX 2092
 uittFeet	[Stiefel]
+uittTamingStick	[Taming Stick]
 
 // HASH_VALUE DC275093EA09708E
 // INDEX 2093
@@ -10517,8 +10523,6 @@ uihelpItemTamingToolFormat	[@{FFF9}@{HuittInfoOrigin}Design: @{H}@{T12}@{FFFF}%o
 	@{FFF9}@{HuittInfoHP}Haltbarkeit: @{H}@{T12}@{FFFF}%hp / %hpmax\n
 	@{FFF9}@{HuittInfoItemSkill}Fertigkeit: @{H}@{T12}@{FFFF}%skill\n
 	%cansell\n
-	@{FFF9}Reichweite Befehl: @{T12}@{FFFF}%cmdrange\n
-	@{FFF9}Packtiere Max:@ {T12}@{FFFF}%maxpacker\n
 	\n
 	@{FFFF}%desc%custom_text]
 
@@ -11871,6 +11875,7 @@ fct_c_trainer	[(Handwerkslehrer)]
 // HASH_VALUE 8628A3749617D75A
 // INDEX 2789
 fct_h_trainer	[(Rohstofferntelehrer)]
+fct_t_trainer	[ (Tamer Trainer)]
 
 // HASH_VALUE 6B52890604FB88A5
 // INDEX 2790
@@ -14567,6 +14572,7 @@ uiSkillPoints2	[Handwerks]
 // HASH_VALUE 749C1420201C3494
 // INDEX 3455
 uiSkillPoints3	[Rohstoffernte ]
+uiSkillPoints4	[Available in Taming ]
 
 // HASH_VALUE 7A6F23377F011333
 // INDEX 3456
@@ -14583,6 +14589,7 @@ uiSkillPointsBold2	[HANDWERKS-FERTIGKEITSPUNKTE: ]
 // HASH_VALUE 5052C436FD033505
 // INDEX 3459
 uiSkillPointsBold3	[ROHSTOFFERNTE-FERTIGKEITSPUNKTE: ]
+uiSkillPointsBold4	[TAMING SKILL POINTS:]
 
 // HASH_VALUE 0B8188367CE31F2C
 // INDEX 3460
@@ -14964,6 +14971,7 @@ uiPhraseBookSkillPoints0	[Kampf-Fertigkeitspunkte zum Ausgeben]
 uiPhraseBookSkillPoints1	[Magie-Fertigkeitspunkte zum Ausgeben]
 uiPhraseBookSkillPoints2	[Handwerks-Fertigkeitspunkte zum Ausgeben]
 uiPhraseBookSkillPoints3	[Ernte-Fertigkeitspunkte zum Ausgeben]
+uiPhraseBookSkillPoints4	[Zähmen-Fertigkeitspunkte zum Ausgeben]
 
 // HASH_VALUE 6C58143478D82480
 // INDEX 3554
@@ -16001,6 +16009,52 @@ Master_Lacustre_Forager	[Meister-Seenlandernter]
 // HASH_VALUE 5FE3C0986464AC67
 // INDEX 3812
 Master_Prime_Roots_Forager	[Meister-Urwurzelernter]
+
+Novice_Tamer	[Novice Tamer]
+
+Tamer_Apprentice	[Tamer Apprentice]
+
+Tamer	[Tamer]
+
+Desert_Tamer	[Desert Tamer]
+
+Forest_Tamer	[Forest Tamer]
+
+Jungle_Tamer	[Jungle Tamer]
+
+Lacustre_Tamer	[Lakeland Tamer]
+
+Prime_Roots_Tamer	[Prime Roots Tamer]
+
+Advanced_Desert_Tamer	[Advanced Desert Tamer]
+
+Advanced_Forest_Tamer	[Advanced Forest Tamer]
+
+Advanced_Jungle_Tamer	[Advanced Jungle Tamer]
+
+Advanced_Lacustre_Tamer	[Advanced Lakeland Tamer]
+
+Advanced_Prime_Roots_Tamer	[Advanced Prime Roots Tamer]
+
+Expert_Desert_Tamer	[Expert Desert Tamer]
+
+Expert_Forest_Tamer	[Expert Forest Tamer]
+
+Expert_Jungle_Tamer	[Expert Jungle Tamer]
+
+Expert_Lacustre_Tamer	[Expert Lakeland Tamer]
+
+Expert_Prime_Roots_Tamer	[Expert Prime Roots Tamer]
+
+Master_Desert_Tamer	[Master Desert Tamer]
+
+Master_Forest_Tamer	[Master Forest Tamer]
+
+Master_Jungle_Tamer	[Master Jungle Tamer]
+
+Master_Lacustre_Tamer	[Master Lakeland Tamer]
+
+Master_Prime_Roots_Tamer	[Master Prime Roots Tamer]
 
 // HASH_VALUE 33681C99F1A8509A
 // INDEX 3813
@@ -19602,6 +19656,8 @@ uiPATitleDemon3	[Dämon 3]
 // HASH_VALUE 8BB4C085A0B3F606
 // INDEX 4711
 uiPATitleDemon4	[Dämon 4]
+uiPATitleDemon5	[Begleiter]
+uiPATitlePacker5	[Begleiter]
 
 // HASH_VALUE 48D0144030082414
 // INDEX 4712
@@ -24186,6 +24242,7 @@ uittIdentitySkillCraft	[Punkte, für die du bei einem @{6F6F}Handwerkslehrer @{F
 // HASH_VALUE FB2D95494A554AA9
 // INDEX 5746
 uittIdentitySkillHarvest	[Punkte, für die du bei einem @{6F6F}Rohstofferntelehrer @{FFFF} neue Aktionen und Stanzas lernen kannst. Bei jedem Stufenaufstieg in @{6F6F}Rohstofferntefertigkeiten@{FFFF} erhältst du 10 Punkte dazu.]
+uittIdentitySkillTaming	[Points for learning new skills from a @{6F6F}Taming Trainer @{FFFF}(NPC). You earn points when you level skills in the @{6F6F}Taming@{FFFF} tree.]
 
 // HASH_VALUE 28E872070328510A
 // INDEX 5747
@@ -27542,6 +27599,8 @@ uiFriendRequestAlready	[%s ist bereits dein Freund.]
 uiMapApartment	[Wohnung]
 uiMapGuildHall	[Gildenhalle]
 uiMapMissionGiver	[%name: %count Missionen verfügbar]
+uiMapRite	[Rite: %title — %name]
+uiMapRiteLocked	[Ritus (noch nicht verfügbar): %title — %name]
 uiSkillTracker	[FERTIGKEITSFORTSCHRITT]
 uiSkillTrackerLevel	[Stufe %d · %p%]
 uiSkillTrackerHint	[Sammle Erfahrung in einer Fertigkeit, um sie zu verfolgen.]
@@ -29241,4 +29300,60 @@ uiConfigSystemInfoVideoNotKnown	[Unbekannt: kein 3D-Treiber gestartet]
 // HASH_VALUE 97878720EC85FB6B
 // INDEX 6765
 uiConfigSystemInfoSoftwareRenderer	[%s (Software-Renderer)]
+
+
+uiTameKeep	[Keep]
+
+uiTameRelease	[Release]
+
+uiTameNotTameable	[&CHK&This creature cannot be tamed.]
+uiTamedCreatureName	[Tamed %name]
+uiCompanionTicketName	[%beast companion]
+
+mpstatTamingCalming	[Calming]
+
+mpstatTamingQuickHands	[Quick Hands]
+
+uittTamingStickCalming	[Calming: adds to the chance of taming a beast, up to +8% at 100.]
+
+uittTamingStickQuickHands	[Quick Hands: shortens the tame, up to 1.5 s at 100.]
+
+uittTamingStickDurability	[Durability: every tame wears the stick a little; a sturdier stick lasts more tames.]
+
+uittCompanion	[Companion]
+
+uimRenameCompanion	[Umbenennen]
+
+uimUnequipItem	[Ablegen]
+
+uimShowTamingStick	[SHOW STICK]
+
+uimHideTamingStick	[PUT AWAY]
+
+uiRenameCompanionTitle	[Companion name]
+
+uihelpItemCompanion	[Companion: %companion_species\nName: %companion_name%companion_rows%companion_roles\n\n%cansell\n%desc%custom_text]
+uihelpCompanionRowLoot	[Loot: level %level]
+uihelpCompanionRowHeal	[Heal: level %level]
+uihelpCompanionRowCare	[Care: level %level]
+
+uihelpCompanionNoName	[(none)]
+
+uihelpCompanionRoles	[Active roles: %roles]
+
+uihelpCompanionNotCalled	[Not called. A Call Companion stanza calls it out.]
+
+uihelpCompanionRoleNone	[none]
+
+uihelpCompanionRoleLoot	[Loot]
+
+uihelpCompanionRoleHeal	[Heal]
+
+uihelpCompanionRoleCare	[Care]
+
+uittCompanionRoleLoot	[Loot role: your companion runs to the corpses of your kills and brings you their loot and raw materials.\nEach level makes it pick faster (one item every 1.2 s, down to one every 0.4 s) and fetch from further away (15 m, up to 20 m).\nIt gains levels as it loots. The highest level depends on the beast.]
+
+uittCompanionRoleHeal	[Heal role: your companion heals your hit points when you are hurt.\nEach level makes its heals stronger, up to what a healer of your level heals at its highest level. A stronger beast heals a little more.\nIt gains levels with the hit points it heals. The highest level depends on the beast.]
+
+uittCompanionRoleCare	[Care role: while you extract from a forage source, your companion tends it, adding to its preservation and stability.\nEach level makes its care stronger (3, up to 9 per care) and more frequent (every 3 s, down to every 2 s). Your own forage skill counts too.\nIt gains levels as it cares. The highest level depends on the beast.]
 

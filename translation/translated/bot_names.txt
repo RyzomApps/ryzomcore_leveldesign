@@ -2621,6 +2621,7 @@ _2274189BE053AB8C	lmiong	Zhao Qai-Be	zohc2
 _169EC12D8F35009C	lolchyo	Buao Ye-Ciang	zorai_guard_z_h
 _5223CFA56463E797	lom	Tao Qi-Quang	zohc2
 _640524A5DC247394	lowping	Tao Nai-Da	zohc1
+_5A3E8C1D7B2F9046	yongmiu	Mao Lai-Shun	zofc2
 _66BA6756A9F9507F	loxayeng	Zhao Shu-Quan	zohc1
 _E838DCB2EC38A4B4	luleng	Xei Ke-Piang	
 _2AB9ACB5ADF930B3	lyldaym	Din Bai-Kung	
@@ -5101,6 +5102,8 @@ _403974A48DE9608C	ala	Krin Xaphaan	fyfc1
 _A00A1857EDB944B8	araiv	Gan Eubus	fyros_guard_f_f
 _C13DB5DF66A843BC	ariafika	Ioron Cegrips	fyros_guard_f_f
 _66144C0C632A1CAF	ariat	Lydix Pelorus	fyros_guard_f_f
+_4E9B1D7A25C06F83	ariokitam	Tyrus Kelmar	fyfc2
+_6EB6C5C6F381A6F7	lixaemus	Lisia Maxia	mafc2mid
 _2DF8F8B660E51050	arifiat	Eutis Krinn	fyfc2
 _E076B4BEE8877876	arki	Gaxius Gacaps	fyros_guard_f_f
 _4A22BCD4A2DD23DF	barkers_hunter_f1	Ibidos Gacaps	tribe_barkers_professional_f_f
@@ -6333,6 +6336,7 @@ _26F2CA0AACA19E6D	fairhaven_guard_chief	Mac'Cautty Deppan	trha3mid
 _A7904D14414EF0B2	fairhaven_intendant	Ba'Nakry Baxy	trhc3mid
 _B3C7802323D2058C	fairhaven_karavan_officer	$gn_fairhaven_karavan_officer$	karavan_emissary_h
 _356FF58DEA7DF514	fairhaven_sage	Be'Marrell Gedden	trhc2old
+_7C3A91E05B4D2F68	fairhaven_tamer_trainer	Ba'Verrin Tosley	trfc1
 _A9E9709CDDE32478	famzxa	Aniera Lillo	mafc2_a
 _763FFC216C99B421	faszxeystus	Chiaro Liri	matis_guard_m_h
 _855930036528DBAE	faxuangang	Kei-Yao Cuo	zorai_guard_z_f

@@ -8425,3 +8425,6 @@ nexus_neck_1	Nexu Neck	a	the	Nexus Neck
 nexus_neck_2	Nexu Neck	a	the	Nexus Neck
 nexus_neck_3	Nexu Neck	a	the	Nexus Neck
 nexus_neck_4	Nexu Neck	a	the	Nexus Neck
+iacyubo	Yubo Companion	a	the	Yubo Companions		the	A tame yubo that follows you around. It cannot fight and cannot be attacked.
+iacompanion	Companion	a	the	Companions		the	A tamed beast that follows you around. It cannot fight and cannot be attacked.
+ittamingstick	Taming Stick	a	the	Taming Sticks		the	A stick used to command the beasts that follow you.

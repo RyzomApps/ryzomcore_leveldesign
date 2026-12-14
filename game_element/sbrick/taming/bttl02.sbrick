@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<FORM Version="4.0" State="modified">
+  <PARENT Filename="_bttl.sbrick"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="IndexInFamily" Value="2"/>
+      <ATOM Name="SabrinaCost" Value="8"/>
+      <ATOM Name="SPCost" Value="12"/>
+      <ATOM Name="Property 0" Value="TAME_LEVEL: 20"/>
+      <ATOM Name="Skill" Value="ST"/>
+      <ATOM Name="LearnRequiresOneOfSkills" Value="ST 10"/>
+      <ATOM Name="LearnRequiresBricks" Value="BTTR01"/>
+    </STRUCT>
+    <STRUCT Name="Client">
+      <ATOM Name="Icon" Value="ico_tame_level.tga"/>
+    </STRUCT>
+  </STRUCT>
+</FORM>

@@ -1336,6 +1336,7 @@ _20554230FE0B5717	chcpc2	Wary Capryni	a	the	Wary Caprynis		the
 _D2740A7B5BB0AD54	chcpc3	Gluttonous Capryni	a	the	Gluttonous Caprynis		the
 _5D51F27D41FA217D	chcpc4	Grunting Capryni	a	the	Grunting Caprynis		the
 _C10E7506E3595C21	chdda1	Suckling Yubo	a	the	Suckling Yubos		the
+_0000000000000000	object_yubo_decor	Suckling Yubo	a	the	Suckling Yubos		the
 _82DF451523371B12	chdda2	Weanling Yubo	a	the	Weanling Yubos		the
 _ED2F4D1126B70F40	chddb1	Timorous Yubo	a	the	Timorous Yubos		the
 _05212505F072F2FA	chddb2	Roaming Yubo	a	the	Roaming Yubos		the
@@ -6018,3 +6019,885 @@ _7EF0BD008D3857A4	chxjf_zig	Gubani Zig	a	the	Gubani Zig		the
 _D5F8D49B6A662373	cpegf7	Cratchakyo	a	the	 Cratchakyo		the
 _455E0D9B68841705	chxjf2_zig	Frippo Zig	a	the	Frippo Zig		the
 _9E38B0A0A977EB83	ckhpf7	Kipeekoo					
+_73E6867F434A3CEB	c_yubo1	Yubo Companion	a	the	Yubo Companions		the
+_7AC3EC34FB5EF0BB	c_ccada1	Weeny Gingo Companion	a	the	Weeny Gingos Companions		the
+_B44C9417ED3F6717	c_ccada2	Puny Gingo Companion	a	the	Puny Gingos Companions		the
+_13BFB4B9D1C707EC	c_ccadb1	Vigorous Gingo Companion	a	the	Vigorous Gingos Companions		the
+_BC9A030E5A7E3B63	c_ccadb2	Growling Gingo Companion	a	the	Growling Gingos Companions		the
+_83ABEB2DD63E7B4D	c_ccadb3	Scowling Gingo Companion	a	the	Scowling Gingos Companions		the
+_58C75F0B2AFCDB22	c_ccadb4	Baying Gingo Companion	a	the	Baying Gingos Companions		the
+_51C5A86FAB1A9346	c_ccafa1	Weeny Gingo Companion	a	the	Weeny Gingos Companions		the
+_2550E038A4C37DD5	c_ccafa2	Puny Gingo Companion	a	the	Puny Gingos Companions		the
+_55509CC151B73BFD	c_ccafa3	Young Gingo Companion	a	the	Young Gingos Companions		the
+_E2C7FF0569FCE322	c_ccafb1	Vigorous Gingo Companion	a	the	Vigorous Gingos Companions		the
+_58879FFFA9FCE322	c_ccafb2	Growling Gingo Companion	a	the	Growling Gingos Companions		the
+_E661F831E4D32DC0	c_ccafb3	Scowling Gingo Companion	a	the	Scowling Gingos Companions		the
+_58879F132AFCE322	c_ccafb4	Baying Gingo Companion	a	the	Baying Gingos Companions		the
+_5EE7CFFF690CE322	c_ccafc1	Scary Gingo Companion	a	the	Scary Gingos Companions		the
+_13408CC154676BF5	c_ccafc2	Malicious Gingo Companion	a	the	Malicious Gingos Companions		the
+_58E7CF13E90CE322	c_ccafc3	Dangerous Gingo Companion	a	the	Dangerous Gingos Companions		the
+_7DD23835BF8D44BC	c_ccafc4	Menacing Gingo Companion	a	the	Menacing Gingos Companions		the
+_A4687076D1A3639F	c_ccafc5	Skoff Companion					
+_79FD1B8828364EDA	c_ccafd5	Torrius Companion					
+_93607CC292583F03	c_ccafe4	Huge Gingo Companion	a	the	Huge Gingos Companions		the
+_A6E76C5B09D8A88A	c_ccafe7	Ginkin Companion					
+_4E33DC6997689450	c_ccaib1	<GEN>ccaib1 Companion	i				
+_4E43DC69D7689450	c_ccaib2	<GEN>ccaib2 Companion	i				
+_4E53DC6917689450	c_ccaib3	<GEN>ccaib3 Companion	i				
+_4E63DC6958689450	c_ccaib4	<GEN>ccaib4 Companion	i				
+_4E33E06997789450	c_ccaic1	<GEN>ccaic1 Companion	i				
+_4E43E069D7789450	c_ccaic2	<GEN>ccaic2 Companion	i				
+_4E53E06917789450	c_ccaic3	<GEN>ccaic3 Companion	i				
+_4E63E06958789450	c_ccaic4	<GEN>ccaic4 Companion	i				
+_4E33E46997889450	c_ccaid1	<GEN>ccaid1 Companion	i				
+_4E43E469D7889450	c_ccaid2	<GEN>ccaid2 Companion	i				
+_4E53E46917889450	c_ccaid3	<GEN>ccaid3 Companion	i				
+_4E63E46958889450	c_ccaid4	<GEN>ccaid4 Companion	i				
+_4E33E86997989450	c_ccaie1	<GEN>ccaie1 Companion	i				
+_4E43E869D7989450	c_ccaie2	<GEN>ccaie2 Companion	i				
+_4E53E86917989450	c_ccaie3	<GEN>ccaie3 Companion	i				
+_4E63E86958989450	c_ccaie4	<GEN>ccaie4 Companion	i				
+_4E33EC6997A89450	c_ccaif1	<GEN>ccaif1 Companion	i				
+_5E6544D607F51438	c_ccaif1_a	<GEN>ccaif1_a Companion					
+_4E43EC69D7A89450	c_ccaif2	<GEN>ccaif2 Companion	i				
+_5E6544D647F51439	c_ccaif2_a	<GEN>ccaif2_a Companion					
+_4E53EC6917A89450	c_ccaif3	<GEN>ccaif3 Companion	i				
+_5E6544D687F5143A	c_ccaif3_a	<GEN>ccaif3_a Companion					
+_4E63EC6958A89450	c_ccaif4	<GEN>ccaif4 Companion	i				
+_5E6544D6C8F5143B	c_ccaif4_a	<GEN>ccaif4_a Companion					
+_7E82D042FF4DECC9	c_ccajd1	Roaring Gingo Companion	a	the	Roaring Gingos Companions		the
+_E9C3CDEA2FFF54AC	c_ccajd2	Marauding Gingo Companion	a	the	Marauding Gingos Companions		the
+_D8879F11E91CF322	c_ccajd3	Hunting Gingo Companion	a	the	Hunting Gingos Companions		the
+_548FA8B897F77FEB	c_ccajd4	Prowling Gingo Companion	a	the	Prowling Gingos Companions		the
+_A4687076D1B377A3	c_ccajd5	Freneq Companion					
+_548FA8B8D6077FEB	c_ccaje1	Preying Gingo Companion	a	the	Preying Gingos Companions		the
+_85EBD71E58DF6750	c_ccaje2	Raging Gingo Companion	a	the	Raging Gingos Companions		the
+_8EE17CC851A7FFFA	c_ccaje3	Fearsome Gingo Companion	a	the	Fearsome Gingos Companions		the
+_90E07CC7121727F2	c_ccaje4	Huge Gingo Companion	a	the	Huge Gingos Companions		the
+_A4687076D1C37BA3	c_ccaje5	Maniah Companion					
+_A468707692F37BA3	c_ccaje8	Demolisher Gingo Companion	a	the	Demolisher Gingos Companions		the
+_91B1241B52D777AA	c_ccbdc1	Scary Clopper Companion	a	the	Scary Cloppers Companions		the
+_34D0A07BF58BA403	c_ccbdc2	Malicious Clopper Companion	a	the	Malicious Cloppers Companions		the
+_B1D0A880B28BAC08	c_ccbdc3	Dangerous Clopper Companion	a	the	Dangerous Cloppers Companions		the
+_32B825E52CAC209D	c_ccbdc4	Menacing Clopper Companion	a	the	Menacing Cloppers Companions		the
+_E8F7785788396896	c_ccbdc7	Clopperketh Companion					
+_BAF9AA6A53DC8B00	c_ccbde5	Nekothus Companion					
+_E8F778574A596896	c_ccbde8	Slayer Clopper Companion	a	the	Slayer Cloppers Companions		the
+_E8F7785787998896	c_ccbla1	Weeny Clopper Companion	a	the	Weeny Cloppers Companions		the 
+_E8F77857C7998896	c_ccbla2	Puny Clopper Companion	a	the	Puny Cloppers Companions		the 
+_E8F77857C7A98896	c_ccblb1	Vigorous Clopper Companion	a	the	Vigorous Cloppers Companions		the 
+_E8F7785707A98896	c_ccblb2	Growling Clopper Companion	a	the	Growling Cloppers Companions		the 
+_E8F7785747A98896	c_ccblb3	Scowling Clopper Companion	a	the	Scowling Cloppers Companions		the 
+_E8F7785788A98896	c_ccblb4	Baying Clopper Companion	a	the	Baying Cloppers Companions		the 
+_E8F7785789A98896	c_ccblb8	Death Clopper Companion	a	the	Death Cloppers Companions		the
+_E8F7785707B98896	c_ccblc1	Scary Clopper Companion	a	the	Scary Cloppers Companions		the 
+_E8F7785747B98896	c_ccblc2	Malicious Clopper Companion	a	the	Malicious Cloppers Companions		the 
+_E8F7785787B98896	c_ccblc3	Dangerous Clopper Companion	a	the	Dangerous Cloppers Companions		the 
+_E8F77857C8B98896	c_ccblc4	Menacing Clopper Companion	a	the	Menacing Cloppers Companions		the 
+_3723D43FB8BED8C8	c_cccda1	Weeny Goari Companion	a	the	Weeny Goaris Companions		the
+_777CAC11B06F7F13	c_cccda2	Puny Goari Companion	a	the	Puny Goaris Companions		the
+_4FD080BFD1C7EFF9	c_cccdb1	Vigorous Goari Companion	a	the	Vigorous Goaris Companions		the
+_7FCA1B0ED92F0765	c_cccdb2	Growling Goari Companion	a	the	Growling Goaris Companions		the
+_46DB032D55EF474F	c_cccdb3	Scowling Goari Companion	a	the	Scowling Goaris Companions		the
+_58C72F21A4BCDB24	c_cccdb4	Baying Goari Companion	a	the	Baying Goaris Companions		the
+_E798887651B35799	c_cccdb7	Goaketh Companion					
+_58C72F21E3CCDB24	c_cccdc1	Scary Goari Companion	a	the	Scary Goaris Companions		the
+_4F5158C754674B02	c_cccdc2	Malicious Goari Companion	a	the	Malicious Goaris Companions		the
+_CCD158BF15381B0F	c_cccdc3	Dangerous Goari Companion	a	the	Dangerous Goaris Companions		the
+_7832F43FBAEDF8C8	c_cccdc4	Menacing Goari Companion	a	the	Menacing Goaris Companions		the
+_E798887692D35B99	c_cccdc8	Slayer Goari Companion	a	the	Slayer Goaris Companions		the
+_65291842512480AF	c_cccdd4	Prowling Goari Companion	a	the	Prowling Goaris Companions		the
+_A617845BC9A8A88C	c_cccdd7	Goaketh Companion					
+_E7988876D04373A1	c_cccla1	Weeny Goari Companion	a	the	Weeny Goaris Companions		the
+_E7988876105373A1	c_cccla2	Puny Goari Companion	a	the	Puny Goaris Companions		the
+_E7988876D05377A1	c_ccclb1	Vigorous Goari Companion	a	the	Vigorous Goaris Companions		the
+_E7988876106377A1	c_ccclb2	Growling Goari Companion	a	the	Growling Goaris Companions		the
+_E7988876507377A1	c_ccclb3	Scowling Goari Companion	a	the	Scowling Goaris Companions		the
+_E7988876918377A1	c_ccclb4	Baying Goari Companion	a	the	Baying Goaris Companions		the
+_13B8C86CDCA57B88	c_ccclf4	Great Goari Companion	a	the	Great Goaris Companions		the
+_E2896C7C05C4C095	c_ccclf7	Goakan Companion					
+_8D6E0A40A4FB2760	c_ccdfa3	Young Torbak Companion	a	the	Young Torbaks Companions		the
+_D2C85944362EAE39	c_ccdfd1	Roaring Torbak Companion	a	the	Roaring Torbaks Companions		the
+_2A32B431F0B8E98A	c_ccdfd2	Marauding Torbak Companion	a	the	Marauding Torbaks Companions		the
+_2573B459263EC0E3	c_ccdfd3	Hunting Torbak Companion	a	the	Hunting Torbaks Companions		the
+_5737694C37DEAA4D	c_ccdfd4	Prowling Torbak Companion	a	the	Prowling Torbaks Companions		the
+_5737694C76EEAA4D	c_ccdfe1	Preying Torbak Companion	a	the	Preying Torbaks Companions		the
+_53E030F9CA5A22F7	c_ccdfe2	Raging Torbak Companion	a	the	Raging Torbaks Companions		the
+_4E4D2255654B1B6D	c_ccdfe3	Fearsome Torbak Companion	a	the	Fearsome Torbaks Companions		the
+_CE4030F94BBBCAF3	c_ccdfe4	Huge Torbak Companion	a	the	Huge Torbaks Companions		the
+_A09A6C8905A48497	c_ccdfe5	Wyac Companion					
+_A09A6C8905A48497	c_ccdfe7	Torkin Companion					
+_A09A6C8987A48497	c_ccdfe8	Destroyer Torbak Companion	a	the	Destroyer Torbaks Companions		the
+_8C97B6C45733B944	c_ccdff5	Vispa Companion					
+_E987BDB4FCEC272A	c_ccdfx3	Young Torbak Companion	a	the	Young Torbaks Companions		the
+_5797694AF8CEB24D	c_ccdjc1	Scary Torbak Companion	a	the	Scary Torbaks Companions		the
+_12C14405CA5B0AEB	c_ccdjc2	Malicious Torbak Companion	a	the	Malicious Torbaks Companions		the
+_C80D3A3EA44A1F6C	c_ccdjc3	Dangerous Torbak Companion	a	the	Dangerous Torbaks Companions		the
+_14975146785D9248	c_ccdjc4	Menacing Torbak Companion	a	the	Menacing Torbaks Companions		the
+_A09A6C890564A497	c_ccdjc5	Spinah Companion					
+_A09A6C898764A497	c_ccdjc8	Demolisher Torbak Companion	a	the	Demolisher Torbaks Companions		the
+_14975146B76D9248	c_ccdjd1	Roaring Torbak Companion	a	the	Roaring Torbaks Companions		the
+_A98E4E95FCD635E5	c_ccdjd2	Marauding Torbak Companion	a	the	Marauding Torbaks Companions		the
+_A460A43430B8F976	c_ccdjd3	Hunting Torbak Companion	a	the	Hunting Torbaks Companions		the
+_883D164B25BA3B64	c_ccdjd4	Prowling Torbak Companion	a	the	Prowling Torbaks Companions		the
+_A09A6C8905A4A497	c_ccdje5	Fylish Companion					
+_D5777946F22E9E3A	c_ccdle1	Preying Torbak Companion	a	the	Preying Torbaks Companions		the
+_6A83A8672B5ECCF1	c_ccdle2	Raging Torbak Companion	a	the	Raging Torbaks Companions		the
+_A8439C69A91EC0F3	c_ccdle3	Fearsome Torbak Companion	a	the	Fearsome Torbaks Companions		the
+_62D19C2671C80176	c_ccdle4	Huge Torbak Companion	a	the	Huge Torbaks Companions		the
+_2498C85A1A0848AB	c_ccdle5	Zaber Companion					
+_A5E79C7E09D99094	c_ccdle7	Torkan Companion					
+_A5E79C7E4AD99094	c_ccdle8	Death Torbak Companion	a	the	Death Torbaks Companions		the
+_62D19C26B0D80176	c_ccdlf1	Terrifying Torbak Companion	a	the	Terrifying Torbaks Companions		the
+_4D73E1756C4ED4B6	c_ccdlf2	Awesome Torbak Companion	an	the	Awesome Torbaks Companions		the
+_EA09B139A6567C44	c_ccdlf3	Horrific Torbak Companion	an	the	Horrific Torbaks Companions		the
+_A5E79C7E89E99094	c_ccdlf4	Great Torbak Companion	a	the	Great Torbaks Companions		the
+_A5E79C7EC9E99094	c_ccdlf5	Slucer Companion					
+_0FD1445E2F6E54F6	c_ccefa1	Weeny Ragus Companion	a	the	Weeny Raguses Companions		the
+_E5ECB4202687068C	c_ccefa2	Puny Ragus Companion	a	the	Puny Raguses Companions		the
+_0F21A8EA9CE237B7	c_ccefa3	Young Ragus Companion	a	the	Young Raguses Companions		the
+_6AF20BC9606C3757	c_ccefb1	Vigorous Ragus Companion	a	the	Vigorous Raguses Companions		the
+_E0B2ABC3A06C3757	c_ccefb2	Growling Ragus Companion	a	the	Growling Raguses Companions		the
+_A6FDCC196697B677	c_ccefb3	Scowling Ragus Companion	a	the	Scowling Raguses Companions		the
+_E0B2ABD7216C3757	c_ccefb4	Baying Ragus Companion	a	the	Baying Raguses Companions		the
+_1359D4725956638A	c_cceff4	Great Ragus Companion	a	the	Great Raguses Companions		the
+_67D8C844DAE940A3	c_cceff7	Rakin Companion					
+_406E14EAB44E40FE	c_cceja1	Weeny Ragus Companion	a	the	Weeny Raguses Companions		the
+_84FE3F215BAE3B29	c_cceja2	Puny Ragus Companion	a	the	Puny Raguses Companions		the
+_CD90C0E21CF21BA6	c_ccejb1	Vigorous Ragus Companion	a	the	Vigorous Raguses Companions		the
+_C43D6CCC1AD9EF5A	c_ccejb2	Growling Ragus Companion	a	the	Growling Raguses Companions		the
+_8B4E54EB96992F44	c_ccejb3	Scowling Ragus Companion	a	the	Scowling Raguses Companions		the
+_E0F26BCF216C4757	c_ccejb4	Baying Ragus Companion	a	the	Baying Raguses Companions		the
+_29F8508114B36FAB	c_ccejb7	Rakya Companion					
+_E0F26BCF607C4757	c_ccejc1	Scary Ragus Companion	a	the	Scary Raguses Companions		the
+_CD1198EA9F9277AF	c_ccejc2	Malicious Ragus Companion	a	the	Malicious Raguses Companions		the
+_4A9198E2606347BC	c_ccejc3	Dangerous Ragus Companion	a	the	Dangerous Raguses Companions		the
+_817D34EAB67D60FE	c_ccejc4	Menacing Ragus Companion	a	the	Menacing Raguses Companions		the
+_29F8508155D373AB	c_ccejc8	Demolisher Ragus Companion	a	the	Demolisher Raguses Companions		the
+_E0D28BCD607C4F57	c_ccelc1	Scary Ragus Companion	a	the	Scary Raguses Companions		the
+_67BC9C1626A70286	c_ccelc2	Malicious Ragus Companion	a	the	Malicious Raguses Companions		the
+_679DA42066A7027C	c_ccelc3	Dangerous Ragus Companion	a	the	Dangerous Raguses Companions		the
+_9223206C331E8CF4	c_ccelc4	Menacing Ragus Companion	a	the	Menacing Raguses Companions		the
+_29F85081D4B37BAD	c_ccelc6	Ragus Companion	a	the	Raguses Companions		the
+_29F8508114C37BAD	c_ccelc7	Rakan Companion					
+_9223206C722E8CF4	c_cceld1	Roaring Ragus Companion	a	the	Roaring Raguses Companions		the
+_9253886CB22F98FE	c_cceld2	Marauding Ragus Companion	a	the	Marauding Raguses Companions		the
+_03ADF0FBF7BD240F	c_cceld3	Hunting Ragus Companion	a	the	Hunting Raguses Companions		the
+_C1CD34F4F6DD6808	c_cceld4	Prowling Ragus Companion	a	the	Prowling Raguses Companions		the
+_29F8508155E37FAD	c_cceld8	Death Ragus Companion	a	the	Death Raguses Companions		the
+_C92612B79683C956	c_ccele5	Toler Companion					
+_1359D47259568B8A	c_ccepf4	Great Ragus Companion	a	the	Great Ragus Companions		the
+_A738508114F397AD	c_ccepf7	Rakoo Companion					
+_A749344251247CA1	c_ccfjd4	Prowling Najab Companion	a	the	Prowling Najabs Companions		the
+_24A74C62C998E095	c_ccfjd7	Najakya Companion					
+_10AFB4B098074BEA	c_ccfje1	Preying Najab Companion	a	the	Preying Najabs Companions		the
+_C6ABB725157F5740	c_ccfje2	Raging Najab Companion	a	the	Raging Najabs Companions		the
+_4A0188C013A7CBF9	c_ccfje3	Fearsome Najab Companion	a	the	Fearsome Najabs Companions		the
+_4C0088BFD417F3F1	c_ccfje4	Huge Najab Companion	a	the	Huge Najabs Companions		the
+_4C0088BF1327F3F1	c_ccfjf1	Terrifying Najab Companion	a	the	Terrifying Najabs Companions		the
+_4F766C7EB28AAF4A	c_ccfjf2	Awesome Najab Companion	an	the	Awesome Najabs Companions		the
+_BB33C824BC1EE4B0	c_ccfjf3	Horrific Najab Companion	a	the	Horrific Najabs Companions		the
+_6428507D53C37F9B	c_ccfjf4	Great Najab Companion	a	the	Great Najabs Companions		the
+_6428507D93D37F9B	c_ccfjf5	Bajam Companion					
+_6428507D93B37F9D	c_ccfld5	Dgambi Companion					
+_611A94A787A490AC	c_ccfle8	Death Najab Companion	a	the	Death Najabs Companions		the
+_D8E797E9673C3327	c_ccflf1	Terrifying Najab Companion	a	the	Terrifying Najabs Companions		the
+_731C980CAC5F8B11	c_ccflf2	Awesome Najab Companion	an	the	Awesome Najabs Companions		the
+_CC145D377E3CF70A	c_ccflf3	Horrific Najab Companion	a	the	Horrific Najabs Companions		the
+_611A94A785C490AC	c_ccflf4	Great Najab Companion	a	the	Great Najabs Companions		the
+_611A94A705C490AC	c_ccflf5	Fijoo Companion					
+_611A94A787C490AC	c_ccflf8	Death Najab Companion	a	the	Death Najabs Companions		the
+_9CA4807AD7A92C58	c_ccfpe4	Huge Najab Companion	a	the	Huge Najabs Companions		the
+_24A74C6209E9D095	c_ccfpe7	Najakoo Companion					
+_A4A98885949397B8	c_ccgpf1	Terrifying Vorax Companion	a	the	Terrifying Voraxes Companions		the
+_A4A98885D4A397B8	c_ccgpf2	Awesome Vorax Companion	an	the	Awesome Voraxes Companions		the
+_A4A9888514B397B8	c_ccgpf3	Horrific Vorax Companion	a	the	Horrific Voraxes Companions		the
+_A4A9888555C397B8	c_ccgpf4	Great Vorax Companion	a	the	Great Voraxes Companions		the
+_66F79FA99C78CC9B	c_ccgpf5	Raj Companion					
+_66F79FA91C78CC9B	c_ccgpf7	Vorkoo Companion					
+_A4A98885560397B8	c_ccgpf8	Terminator Vorax Companion	a	the	Terminator Voraxes Companions		the
+_1611393D71A22FED	c_cchdd1	Roaring Varinx Companion	a	the	Roaring Varinxes Companions		the
+_09A0ABE5A704FB71	c_cchdd2	Marauding Varinx Companion	a	the	Marauding Varinxes Companions		the
+_E701C7450171C9CA	c_cchdd3	Hunting Varinx Companion	a	the	Hunting Varinxes Companions		the
+_D591292D346103FD	c_cchdd4	Prowling Varinx Companion	a	the	Prowling Varinxes Companions		the
+_B4B9E252534AE3FC	c_cchdd5	Blacosis Companion					
+_4E83E4649B476857	c_cchdd6	<GEN>cchdd6 Companion					
+_629A348B8784A8AC	c_cchdd8	Slayer Varinx Companion	a	the	Slayer Varinxes Companions		the
+_D591292D737103FD	c_cchde1	Preying Varinx Companion	a	the	Preying Varinxes Companions		the
+_1AC12D46F3213BFF	c_cchde2	Raging Varinx Companion	a	the	Raging Varinxes Companions		the
+_733E4C1E675E6035	c_cchde3	Fearsome Varinx Companion	a	the	Fearsome Varinxes Companions		the
+_A801F35E8430D1D7	c_cchde4	Huge Varinx Companion	a	the	Huge Varinxes Companions		the
+_629A348B05A4A8AC	c_cchde5	Tennyx Companion					
+_629A348B05A4A8AC	c_cchde7	Varyketh Companion					
+_09E09FF0E714276C	c_cchpe1	Roaring Varinx Companion	a	the	Roaring Varinxes Companions		the
+_8D0093EF25F4DB61	c_cchpe2	Marauding Varinx Companion	a	the	Marauding Varinxes Companions		the
+_E6540044683B3034	c_cchpe3	Hunting Varinx Companion	a	the	Hunting Varinxes Companions		the
+_6459FEF923E80414	c_cchpe4	Prowling Varinx Companion	a	the	Prowling Varinxes Companions		the
+_629A34AB05A408AC	c_cchpe5	Slyk Companion					
+_2A284C6A09E9D897	c_cchpe7	Varykoo Companion					
+_629A34AB87A408AC	c_cchpe8	Terminator Varinx Companion	a	the	Terminator Varinxes Companions		the
+_7EC178ACE8A9B354	c_ccidd1	Roaring Zerx Companion	a	the	Roaring Zerxes Companions		the
+_E92C7803D8780F85	c_ccidd2	Marauding Zerx Companion	a	the	Marauding Zerxes Companions		the
+_D20F2568664248FB	c_ccidd3	Hunting Zerx Companion	a	the	Hunting Zerxes Companions		the
+_7A4128A1AD59D350	c_ccidd4	Prowling Zerx Companion	a	the	Prowling Zerxes Companions		the
+_69D92490D8172B5C	c_ccidd5	Gullie Companion					
+_69D924905817335C	c_ccidd7	Zerketh Companion					
+_D06F6D76A5D29801	c_ccidf1	Terrifying Zerx Companion	a	the	Terrifying Zerxes Companions		the
+_7C417CB2AD69D35F	c_ccidf2	Awesome Zerx Companion	an	the	Awesome Zerxes Companions		the
+_FFB198AFED9AA766	c_ccidf3	Horrific Zerx Companion	a	the	Horrific Zerxes Companions		the
+_69D924909837275E	c_ccidf4	Great Zerx Companion	a	the	Great Zerxes Companions		the
+_69D92490D8372B5E	c_ccidf5	Poncha Companion					
+_A70BD37A2815EE9C	c_ccijd5	Gar-Lo Companion					
+_66EC7C1298280780	c_ccijf1	Terrifying Zerx Companion	a	the	Terrifying Zerxes Companions		the
+_857D432F39AD6F47	c_ccijf2	Awesome Zerx Companion	an	the	Awesome Zerxes Companions		the
+_BB0180A2AAAACF49	c_ccijf3	Horrific Zerx Companion	a	the	Horrific Zerxes Companions		the
+_EAD9249098373F5E	c_ccijf4	Great Zerx Companion	a	the	Great Zerxes Companions		the
+_EAD9249058374B5E	c_ccijf7	Zerkya Companion					
+_841D6F25F82DA33D	c_ccild1	Roaring Zerx Companion	a	the	Roaring Zerxes Companions		the
+_841DBB2F382DEF47	c_ccild2	Marauding Zerx Companion	a	the	Marauding Zerxes Companions		the
+_C09154AFECAAFF51	c_ccild3	Hunting Zerx Companion	a	the	Hunting Zerxes Companions		the
+_7EB198AF6B19C75B	c_ccild4	Prowling Zerx Companion	a	the	Prowling Zerxes Companions		the
+_7EB198AFAA29C75B	c_ccile1	Preying Zerx Companion	a	the	Preying Zerxes Companions		the
+_54D0FB2E12669BA6	c_ccile2	Raging Zerx Companion	a	the	Raging Zerxes Companions		the
+_D1B0EF3052667FA2	c_ccile3	Fearsome Zerx Companion	a	the	Fearsome Zerxes Companions		the
+_E449F290CE252B9C	c_ccile4	Huge Zerx Companion	a	the	Huge Zerxes Companions		the
+_6BD924B09929575D	c_ccile8	Death Zerx Companion	a	the	Death Zerxes Companions		the
+_FBF290A3ED392762	c_ccipd1	Roaring Zerx Companion	a	the	Roaring Zerxes Companions		the
+_5070EF26125677B8	c_ccipd2	Marauding Zerx Companion	a	the	Marauding Zerxes Companions		the
+_423C473B364C8B53	c_ccipd3	Hunting Zerx Companion	a	the	Hunting Zerxes Companions		the
+_E63C6C0359296383	c_ccipd4	Prowling Zerx Companion	a	the	Prowling Zerxes Companions		the
+_6CD924B0D8195B5C	c_ccipd5	Wylin Companion					
+_E29A448F0584E4AF	c_ccipd7	Zerkoo Companion					
+_26486C7F0AA9C498	c_ccipd8	Terminator Kipesta Companion	a	the	Terminator Kipestas Companions		the
+_A5C65F7C1D18F0AA	c_ccjfc1	Scary Javing Companion	a	the	Scary Javings Companions		the
+_A5C65F7C5D18F0AA	c_ccjfc2	Malicious Javing Companion	a	the	Malicious Javings Companions		the
+_A5C65F7C9D18F0AA	c_ccjfc3	Dangerous Javing Companion	a	the	Dangerous Javings Companions		the
+_A5C65F7CDE18F0AA	c_ccjfc4	Menacing Javing Companion	a	the	Menacing Javings Companions		the
+_A5C65F7C1D28F0AA	c_ccjfd1	Vicious Javing Companion	a	the	Vicious Javings Companions		the
+_A5C65F7C5D28F0AA	c_ccjfd2	Malignant Javing Companion	a	the	Malignant Javings Companions		the
+_A5C65F7C9D28F0AA	c_ccjfd3	Hunting Javing Companion	a	the	Hunting Javings Companions		the
+_A5C65F7CDE28F0AA	c_ccjfd4	Prowling Javing Companion	a	the	Prowling Javings Companions		the
+_62DA347F058474B0	c_ccjfd5	Lerang Companion					
+_62DA347F058474B0	c_ccjfd7	Javkin Companion					
+_4E333466DA887059	c_ccjfx1	<GEN>ccjfx1 Companion					
+_B7A6818DCDF332A7	c_ccjfx2	New-born Javing Companion	a	the	New-born Javings Companions		the
+_A5C65F7C1DF800AA	c_ccjja1	Fledgling Javing Companion	a	the	Fledgling Javings Companions		the
+_A5C65F7C5DF800AA	c_ccjja2	Lesser Javing Companion	a	the	Lesser Javings Companions		the
+_4E53D86A5A178059	c_ccjja3	<GEN>ccjja3 Companion					
+_A5C65F7C1D0800AA	c_ccjjb1	Vigorous Javing Companion	a	the	Vigorous Javings Companions		the
+_A5C65F7C5D0800AA	c_ccjjb2	Vulgar Javing Companion	a	the	Vulgar Javings Companions		the
+_A5C65F7C9D0800AA	c_ccjjb3	Bloated Javing Companion	a	the	Bloated Javings Companions		the
+_A5C65F7CDE0800AA	c_ccjjb4	Prime Javing Companion	a	the	Prime Javings Companions		the
+_E9489C570A498C9B	c_cckdd8	Slayer Cuttler Companion	a	the	Slayer Cuttlers Companions		the
+_669A348B03C4A8B2	c_cckdf1	Terrifying Cuttler Companion	a	the	Terrifying Cuttlers Companions		the
+_669A348B83C4A8B2	c_cckdf2	Awesome Cuttler Companion	an	the	Awesome Cuttlers Companions		the
+_669A348B03C4A8B2	c_cckdf3	Horrific Cuttler Companion	a	the	Horrific Cuttlers Companions		the
+_669A348B85C4A8B2	c_cckdf4	Great Cuttler Companion	a	the	Great Cuttlers Companions		the
+_E9489C5749698C9B	c_cckdf7	Cuttleketh Companion					
+_E9489C578A698C9B	c_cckdf8	Slayer Cuttler Companion	a	the	Slayer Cuttlers Companions		the
+_669A348B03A4B8B2	c_cckfe1	Preying Cuttler Companion	a	the	Preying Cuttlers Companions		the
+_669A348B83A4B8B2	c_cckfe2	Raging Cuttler Companion	a	the	Raging Cuttlers Companions		the
+_669A348B03A4B8B2	c_cckfe3	Fearsome Cuttler Companion	a	the	Fearsome Cuttlers Companions		the
+_669A348B85A4B8B2	c_cckfe4	Huge Cuttler Companion	a	the	Huge Cuttlers Companions		the
+_E9489C578979949B	c_cckfe5	Spurlah Companion					
+_E9489C570979949B	c_cckfe7	Cuttlekin Companion					
+_E9489C574A79949B	c_cckfe8	Destroyer Cuttler Companion	a	the	Destroyer Cuttlers Companions		the
+_669A348B03C4B8B2	c_cckff1	Terrifying Cuttler Companion	a	the	Terrifying Cuttlers Companions		the
+_669A348B83C4B8B2	c_cckff2	Awesome Cuttler Companion	an	the	Awesome Cuttlers Companions		the
+_669A348B03C4B8B2	c_cckff3	Horrific Cuttler Companion	a	the	Horrific Cuttlers Companions		the
+_669A348B85C4B8B2	c_cckff4	Great Cuttler Companion	a	the	Great Cuttlers Companions		the
+_E9489C57C989949B	c_cckff5	Zatchel Companion					
+_E9489C578A89949B	c_cckff8	Destroyer Cuttler Companion	a	the	Destroyer Cuttlers Companions		the
+_FB0BE0C64A79F4B3	c_cclde1	Preying Ocyx Companion	a	the	Preying Ocyxes Companions		the
+_FB0BE0C68A79F4B3	c_cclde2	Raging Ocyx Companion	a	the	Raging Ocyxes Companions		the
+_FB0BE0C6CA79F4B3	c_cclde3	Fearsome Ocyx Companion	a	the	Fearsome Ocyxes Companions		the
+_FB0BE0C60B79F4B3	c_cclde4	Huge Ocyx Companion	a	the	Huge Ocyxes Companions		the
+_69791C8557762B60	c_cclde5	Skellop Companion					
+_69791C85D7763360	c_cclde7	Ocyketh Companion					
+_69791C8518763760	c_cclde8	Slayer Ocyx Companion	a	the	Slayer Ocyxes Companions		the
+_E9791C8518763F60	c_cclfe8	Destroyer Ocyx Companion	a	the	Destroyer Ocyxes Companions		the
+_FB0BE0C64A89FCB3	c_cclff1	Terrifying Ocyx Companion	a	the	Terrifying Ocyxes Companions		the
+_FB0BE0C68A89FCB3	c_cclff2	Awesome Ocyx Companion	an	the	Awesome Ocyxes Companions		the
+_FB0BE0C6CA89FCB3	c_cclff3	Horrific Ocyx Companion	a	the	Horrific Ocyxes Companions		the
+_FB0BE0C60B89FCB3	c_cclff4	Great Ocyx Companion	a	the	Great Ocyxes Companions		the
+_4E4334669B88705B	c_cclfx2	<GEN>cclfx2 Companion					
+_69FF2163327DF911	c_cclfx3	Young Ocyx Companion	a	the	Young Ocyxes Companions		the
+_D456CD441667F368	c_cclfx7	Dominant Ocyx Companion	a	the	Dominant Ocyxes Companions		the
+_4E53D867DB17745B	c_cclga3	<GEN>cclga3 Companion					
+_5E4570D608F50C47	c_cclgf5_a	<GEN>cclgf5_a Companion					
+_5E4574D608050C47	c_cclgf5_b	<GEN>cclgf5_b Companion					
+_EB38507AD1936FB5	c_ccmff1	Terrifying Jugula Companion	a	the	Terrifying Jugulas Companions		the
+_EB38507A11A36FB5	c_ccmff2	Awesome Jugula Companion	an	the	Awesome Jugulas Companions		the
+_EB38507A51B36FB5	c_ccmff3	Horrific Jugula Companion	a	the	Horrific Jugulas Companions		the
+_EB38507A92C36FB5	c_ccmff4	Great Jugula Companion	a	the	Great Jugulas Companions		the
+_65E9847F05C45CB4	c_ccmff7	Jugukin Companion					
+_65E9847F87C45CB4	c_ccmff8	Destroyer Jugula Companion	a	the	Destroyer Jugulas Companions		the
+_EB38507AD19397BF	c_ccmpf1	Terrifying Jugula Companion	a	the	Terrifying Jugulas Companions		the
+_EB38507A11A397BF	c_ccmpf2	Awesome Jugula Companion	an	the	Awesome Jugulas Companions		the
+_EB38507A51B397BF	c_ccmpf3	Horrific Jugula Companion	a	the	Horrific Jugulas Companions		the
+_EB38507A92C397BF	c_ccmpf4	Great Jugula Companion	a	the	Great Jugulas Companions		the
+_9094B3814DA5C382	c_ccmpf5	Vulca Companion					
+_1094B381CDA5C382	c_ccmpf7	Jugukoo Companion					
+_65E9847F87C4ACB4	c_ccmpf8	Terminator Jugula Companion	a	the	Terminator Jugulas Companions		the
+_A589003A9D784CA4	c_ccnfe8	Destroyer Horncher Companion	a	the	Destroyer Hornchers Companions		the
+_4E33DC69DA68945D	c_ccnib1	<GEN>ccnib1 Companion	i				
+_4E43DC691A68945D	c_ccnib2	<GEN>ccnib2 Companion	i				
+_4E53DC695A68945D	c_ccnib3	<GEN>ccnib3 Companion	i				
+_4E63DC699B68945D	c_ccnib4	<GEN>ccnib4 Companion	i				
+_4E33E069DA78945D	c_ccnic1	<GEN>ccnic1 Companion	i				
+_4E43E0691A78945D	c_ccnic2	<GEN>ccnic2 Companion	i				
+_4E53E0695A78945D	c_ccnic3	<GEN>ccnic3 Companion	i				
+_4E63E0699B78945D	c_ccnic4	<GEN>ccnic4 Companion	i				
+_4E33E469DA88945D	c_ccnid1	<GEN>ccnid1 Companion	i				
+_4E43E4691A88945D	c_ccnid2	<GEN>ccnid2 Companion	i				
+_4E53E4695A88945D	c_ccnid3	<GEN>ccnid3 Companion	i				
+_4E63E4699B88945D	c_ccnid4	<GEN>ccnid4 Companion	i				
+_4E33E869DA98945D	c_ccnie1	<GEN>ccnie1 Companion	i				
+_4E43E8691A98945D	c_ccnie2	<GEN>ccnie2 Companion	i				
+_4E53E8695A98945D	c_ccnie3	<GEN>ccnie3 Companion	i				
+_4E63E8699B98945D	c_ccnie4	<GEN>ccnie4 Companion	i				
+_4E33EC69DAA8945D	c_ccnif1	<GEN>ccnif1 Companion	i				
+_5E6578D607F51445	c_ccnif1_a	<GEN>ccnif1_a Companion					
+_4E43EC691AA8945D	c_ccnif2	<GEN>ccnif2 Companion	i				
+_5E6578D647F51446	c_ccnif2_a	<GEN>ccnif2_a Companion					
+_4E53EC695AA8945D	c_ccnif3	<GEN>ccnif3 Companion	i				
+_5E6578D687F51447	c_ccnif3_a	<GEN>ccnif3_a Companion					
+_4E63EC699BA8945D	c_ccnif4	<GEN>ccnif4 Companion	i				
+_5E6578D6C8F51448	c_ccnif4_a	<GEN>ccnif4_a Companion					
+_5184A7820E95B783	c_ccnle8	Death Horncher Companion	a	the	Death Hornchers Companions		the
+_E59800359E487484	c_ccnlf1	Terrifying Horncher Companion	a	the	Terrifying Hornchers Companions		the
+_E5980035DE487484	c_ccnlf2	Awesome Horncher Companion	an	the	Awesome Hornchers Companions		the
+_E59800351E487484	c_ccnlf3	Horrific Horncher Companion	a	the	Horrific Hornchers Companions		the
+_E59800355F487484	c_ccnlf4	Great Horncher Companion	a	the	Great Hornchers Companions		the
+_1094A782CDA5B783	c_ccnlf7	Hornkan Companion					
+_5194A7820EA5B783	c_ccnlf8	Death Horncher Companion	a	the	Death Hornchers Companions		the
+_E59800359F288484	c_ccnpd1	Roaring Horncher Companion	a	the	Roaring Hornchers Companions		the
+_E5980035DF288484	c_ccnpd2	Marauding Horncher Companion	a	the	Marauding Hornchers Companions		the
+_E59800351F288484	c_ccnpd3	Hunting Horncher Companion	a	the	Hunting Hornchers Companions		the
+_E598003560288484	c_ccnpd4	Prowling Horncher Companion	a	the	Prowling Hornchers Companions		the
+_1074B782CD85C783	c_ccnpd7	Hornkoo Companion					
+_5174B7820E85C783	c_ccnpd8	Terminator Horncher Companion	a	the	Terminator Hornchers Companions		the
+_62892846D9B830B0	c_ccode8	Slayer Tyrancha Companion	a	the	Slayer Tyranchas Companions		the
+_611A948703C450BE	c_ccodf1	Terrifying Tyrancha Companion	a	the	Terrifying Tyranchas Companions		the
+_611A948783C450BE	c_ccodf2	Awesome Tyrancha Companion	an	the	Awesome Tyranchas Companions		the
+_611A948703C450BE	c_ccodf3	Horrific Tyrancha Companion	a	the	Horrific Tyranchas Companions		the
+_611A948785C450BE	c_ccodf4	Great Tyrancha Companion	a	the	Great Tyranchas Companions		the
+_611A948703A4B0BE	c_ccope1	Preying Tyrancha Companion	a	the	Preying Tyranchas Companions		the
+_611A948783A4B0BE	c_ccope2	Raging Tyrancha Companion	a	the	Raging Tyranchas Companions		the
+_611A948703A4B0BE	c_ccope3	Fearsome Tyrancha Companion	a	the	Fearsome Tyranchas Companions		the
+_611A948785A4B0BE	c_ccope4	Huge Tyrancha Companion	a	the	Huge Tyranchas Companions		the
+_9084BB834D95CB84	c_ccope5	Dhar-Teeh Companion					
+_1084BB83CD95CB84	c_ccope7	Tyrakoo Companion					
+_5184BB830E95CB84	c_ccope8	Terminator Tyrancha Companion	a	the	Terminator Tyranchas Companions		the
+_611A948703C4B0BE	c_ccopf1	Terrifying Tyrancha Companion	a	the	Terrifying Tyranchas Companions		the
+_611A948783C4B0BE	c_ccopf2	Awesome Tyrancha Companion	an	the	Awesome Tyranchas Companions		the
+_611A948703C4B0BE	c_ccopf3	Horrific Tyrancha Companion	a	the	Horrific Tyranchas Companions		the
+_611A948785C4B0BE	c_ccopf4	Great Tyrancha Companion	a	the	Great Tyranchas Companions		the
+_9094BB834DA5CB84	c_ccopf5	Ryx Companion					
+_1094BB83CDA5CB84	c_ccopf7	Tyrakoo Companion					
+_62892846DCC860B0	c_ccopf8	Terminator Tyrancha Companion	a	the	Terminator Tyranchas Companions		the
+_E9C9608817F36BAD	c_ccpfe8	Destroyer Yetin Companion	a	the	Destroyer Yetins Companions		the
+_E9C9608817036FAD	c_ccpff8	Destroyer Yetin Companion	a	the	Destroyer Yetins Companions		the
+_669A348B03C4D8BC	c_ccpjf1	Terrifying Yetin Companion	a	the	Terrifying Yetins Companions		the
+_669A348B83C4D8BC	c_ccpjf2	Awesome Yetin Companion	an	the	Awesome Yetins Companions		the
+_669A348B03C4D8BC	c_ccpjf3	Horrific Yetin Companion	a	the	Horrific Yetins Companions		the
+_669A348B85C4D8BC	c_ccpjf4	Great Yetin Companion	a	the	Great Yetins Companions		the
+_E9C96088D6F37FB1	c_ccpjf7	Yetikya Companion					
+_259635BD090B2384	c_chadc1	Robust Arma Companion	a	the	Robust Armas Companions		the
+_A8B1DC09D1966EC6	c_chadc2	Wary Arma Companion	a	the	Wary Armas Companions		the
+_25B1BC0111B6AAC5	c_chadc3	Gluttonous Arma Companion	a	the	Gluttonous Armas Companions		the
+_BE7F8BF924CE2F25	c_chadc4	Grunting Arma Companion	a	the	Grunting Armas Companions		the
+_FEFBCA5E519CE3E1	c_chafc5	Hisserto Companion					
+_3E3F6F06E68E7F24	c_chafd1	Gruff Arma Companion	a	the	Gruff Armas Companions		the
+_6A2881CC491B2B84	c_chafd2	Obstinate Arma Companion	an	the	Obstinate Armas Companions		the
+_148D3FD6CA2BE7F0	c_chafd3	Rooting Arma Companion	a	the	Rooting Armas Companions		the
+_3F909B05ABEF5B28	c_chafd4	Scrounging Arma Companion	a	the	Scrounging Armas Companions		the
+_3F909B05EAFF5B28	c_chafe1	Nettled Arma Companion	a	the	Nettled Armas Companions		the
+_22E777FFAB28A9BE	c_chafe2	Vicious Arma Companion	a	the	Vicious Armas Companions		the
+_E5401C0F11D6B6D6	c_chafe3	Feral Arma Companion	a	the	Feral Armas Companions		the
+_6A81D00A52E576D5	c_chafe4	Violent Arma Companion	a	the	Violent Armas Companions		the
+_65086C771B963355	c_chafe5	Raktol Companion					
+_61E498BD0B39BCA0	c_chaje8	Demolisher Arma Companion	a	the	Demolisher Armas Companions		the
+_23B0E40F91157EC5	c_chajf1	Furious Arma Companion	a	the	Furious Armas Companions		the
+_82C1FB8201AC1709	c_chajf2	Fierce Arma Companion	a	the	Fierce Armas Companions		the
+_FBBF93EF25DF4B1A	c_chajf3	Ferocious Arma Companion	a	the	Ferocious Armas Companions		the
+_66086C77DBA63F56	c_chajf4	Voracious Arma Companion	a	the	Voracious Armas Companions		the
+_66086C771BA64356	c_chajf5	Manda Companion					
+_66086C77DCA64F56	c_chajf8	Demolisher Arma Companion	a	the	Demolisher Armas Companions		the
+_BE6FABFC255E432C	c_chale1	Nettled Arma Companion	a	the	Nettled Armas Companions		the
+_987E33E48A3B53F1	c_chale2	Vicious Arma Companion	a	the	Vicious Armas Companions		the
+_155E27E6CA3B37ED	c_chale3	Feral Arma Companion	a	the	Feral Armas Companions		the
+_653669C6082B4384	c_chale4	Violent Arma Companion	a	the	Violent Armas Companions		the
+_E7086C971B984B55	c_chale5	Tron Companion					
+_E7086C979B985355	c_chale7	Arkan Companion					
+_653669C6473B4384	c_chalf1	Furious Arma Companion	a	the	Furious Armas Companions		the
+_C0CDA4C59BFB9020	c_chalf2	Fierce Arma Companion	a	the	Fierce Armas Companions		the
+_C7BE20E1FE0113E1	c_chalf3	Ferocious Arma Companion	a	the	Ferocious Armas Companions		the
+_E7086C77DBA64756	c_chalf4	Voracious Arma Companion	a	the	Voracious Armas Companions		the
+_3BB0A3F0686EA333	c_chapd1	Gruff Arma Companion	a	the	Gruff Armas Companions		the
+_941E27DC8A2B2F03	c_chapd2	Obstinate Arma Companion	an	the	Obstinate Armas Companions		the
+_3F80FF8EFE4B3315	c_chapd3	Rooting Arma Companion	a	the	Rooting Armas Companions		the
+_A300D4005216DAC8	c_chapd4	Scrounging Arma Companion	a	the	Scrounging Armas Companions		the
+_A300D4009126DAC8	c_chape1	Nettled Arma Companion	a	the	Nettled Armas Companions		the
+_A2F01814D1D566BE	c_chape2	Vicious Arma Companion	a	the	Vicious Armas Companions		the
+_7D62DB3B3C3D0FC2	c_chape3	Feral Arma Companion	a	the	Feral Armas Companions		the
+_5E34039C7C47C55C	c_chape4	Violent Arma Companion	a	the	Violent Armas Companions		the
+_E8086C971B985B55	c_chape5	Smyler Companion					
+_6649787605A4E49F	c_chape7	Arkoo Companion					
+_E8086C97DC986755	c_chape8	Terminator Arma Companion	a	the	Terminator Armas Companions		the
+_9AC7FF1B65CCB323	c_chbdc1	Robust Bodoc Companion	a	the	Robust Bodocs Companions		the
+_D02050C7136733FE	c_chbdc2	Wary Bodoc Companion	a	the	Wary Bodocs Companions		the
+_4DA050BFD438030B	c_chbdc3	Gluttonous Bodoc Companion	a	the	Gluttonous Bodocs Companions		the
+_7B32C83C7BEDCCC4	c_chbdc4	Grunting Bodoc Companion	a	the	Grunting Bodocs Companions		the
+_7AA2CC47B93DD8CF	c_chbfa1	Suckling Bodoc Companion	a	the	Suckling Bodocs Companions		the
+_3B828C4BBA1D98D3	c_chbfa2	Weanling Bodoc Companion	a	the	Weanling Bodocs Companions		the
+_7EB3B44E3D4EC0D6	c_chbfa3	Docile Bodoc Companion	a	the	Docile Bodocs Companions		the
+_24C79F1565BCBB23	c_chbfb1	Timorous Bodoc Companion	a	the	Timorous Bodocs Companions		the
+_9A873F0FA5BCBB23	c_chbfb2	Roaming Bodoc Companion	a	the	Roaming Bodocs Companions		the
+_2521F02D24832DC1	c_chbfb3	Scampering Bodoc Companion	a	the	Scampering Bodocs Companions		the
+_A0E76F0F26BCBB23	c_chbfb4	Sprightly Bodoc Companion	a	the	Sprightly Bodocs Companions		the
+_28188871D0A35F94	c_chbfb6	Contagious Bodoc Companion	a	the	Contagious Bodocs Companions		the
+_2818887110B35F94	c_chbfb7	Bodokin Companion					
+_2818887151C35F94	c_chbfb8	Destroyer Bodoc Companion	a	the	Destroyer Bodocs Companions		the
+_A0E76F0F65CCBB23	c_chbfc1	Robust Bodoc Companion	a	the	Robust Bodocs Companions		the
+_D02050C713673BFE	c_chbfc2	Wary Bodoc Companion	a	the	Wary Bodocs Companions		the
+_9AE76F23E5CCBB23	c_chbfc3	Gluttonous Bodoc Companion	a	the	Gluttonous Bodocs Companions		the
+_3D32F43D3DED00C5	c_chbfc4	Grunting Bodoc Companion	a	the	Grunting Bodocs Companions		the
+_70A6B986845F8BD7	c_chbfx2	Docile Bodoc Companion	a	the	Docile Bodocs Companions		the
+_9053346658D87051	c_chbfx3	<GEN>chbfx3 Companion					
+_116F6CBE95074FF4	c_chbje1	Nettled Bodoc Companion	a	the	Nettled Bodocs Companions		the
+_884BEF19555F3F4B	c_chbje2	Vicious Bodoc Companion	a	the	Vicious Bodocs Companions		the
+_4BC140CE10A7CF03	c_chbje3	Feral Bodoc Companion	a	the	Feral Bodocs Companions		the
+_4DC040CDD117F7FB	c_chbje4	Violent Bodoc Companion	a	the	Violent Bodocs Companions		the
+_2818887190A37B9A	c_chblc5	Dabbin Companion					
+_94475C83AD1AEB3B	c_chbld1	Gruff Bodoc Companion	a	the	Gruff Bodocs Companions		the
+_9477C483ED1BF745	c_chbld2	Obstinate Bodoc Companion	an	the	Obstinate Bodocs Companions		the
+_FD62844DBC2DA8D5	c_chbld3	Rooting Bodoc Companion	a	the	Rooting Bodocs Companions		the
+_BB82C846BB4DECCE	c_chbld4	Scrounging Bodoc Companion	a	the	Scrounging Bodocs Companions		the
+_3BC3C0437A8EF4CB	c_chbpd1	Gruff Bodoc Companion	a	the	Gruff Bodocs Companions		the
+_047B331894FE8756	c_chbpd2	Obstinate Bodoc Companion	an	the	Obstinate Bodocs Companions		the
+_5085548EAC5A333D	c_chbpd3	Rooting Bodoc Companion	a	the	Rooting Bodocs Companions		the
+_116F6CBE56F767F4	c_chbpd4	Scrounging Bodoc Companion	a	the	Scrounging Bodocs Companions		the
+_1699948E5C689448	c_chbpd5	Gormac Companion					
+_116F6CBE950767F4	c_chbpe1	Nettled Bodoc Companion	a	the	Nettled Bodocs Companions		the
+_CFD060D290870BEE	c_chbpe2	Vicious Bodoc Companion	a	the	Vicious Bodocs Companions		the
+_D6566B77EBEBABFA	c_chbpe3	Feral Bodoc Companion	a	the	Feral Bodocs Companions		the
+_DA75F1DDDAF885EB	c_chbpe4	Violent Bodoc Companion	a	the	Violent Bodocs Companions		the
+_5699948E5C789448	c_chbpe5	Glump Companion					
+_B9F9C5EB243C50A7	c_chcda1	Suckling Capryni Companion	a	the	Suckling Caprynis Companions		the
+_30D9355DD7A81F46	c_chcda2	Weanling Capryni Companion	a	the	Weanling Caprynis Companions		the
+_36EF7478759A7801	c_chcdb1	Timorous Capryni Companion	a	the	Timorous Caprynis Companions		the
+_52F80D4D258EEB12	c_chcdb2	Roaming Capryni Companion	a	the	Roaming Caprynis Companions		the
+_55FAB568A62E6703	c_chcdb3	Scampering Capryni Companion	a	the	Scampering Caprynis Companions		the
+_D3614C12541753B4	c_chcdb4	Sprightly Capryni Companion	a	the	Sprightly Caprynis Companions		the
+_69573F775D188CA8	c_chcdb7	Capryketh Companion					
+_F7CDAFABB6508A75	c_chcfa1	Suckling Capryni Companion	a	the	Suckling Caprynies Companions		the
+_F7CDAFABF6508A75	c_chcfa2	Weanling Capryni Companion	a	the	Weanling Caprynies Companions		the
+_1D319C0F9317AFB4	c_chcfb1	Timorous Capryni Companion	a	the	Timorous Caprynis Companions		the
+_D5E06C0CD3175BB2	c_chcfb2	Roaming Capryni Companion	a	the	Roaming Caprynis Companions		the
+_92FFBB00A59C425F	c_chcfb3	Scampering Capryni Companion	a	the	Scampering Caprynis Companions		the
+_D910840C541793B5	c_chcfb4	Sprightly Capryni Companion	a	the	Sprightly Caprynis Companions		the
+_328A2E86F38A2923	c_chcfx2	Nauseous Capryni Companion	a	the	Nauseous Caprynis Companions		the
+_F5D8E5E12A2C6CBB	c_chcjd1	Gruff Capryni Companion	a	the	Gruff Caprynis Companions		the
+_40AB69E7E30AB584	c_chcjd2	Obstinate Capryni Companion	an	the	Obstinate Caprynis Companions		the
+_15716C1513376FB2	c_chcjd3	Rooting Capryni Companion	a	the	Rooting Caprynis Companions		the
+_37CFB878379AD401	c_chcjd4	Scrounging Capryni Companion	a	the	Scrounging Caprynis Companions		the
+_AA084C574918A8A5	c_chcjd5	Ferryni Companion					
+_D4C15C11932773AB	c_chclc1	Robust Capryni Companion	a	the	Robust Caprynis Companions		the
+_514F97FDA8CC6E63	c_chclc2	Wary Capryni Companion	a	the	Wary Caprynis Companions		the
+_51B07707E82C865B	c_chclc3	Gluttonous Capryni Companion	a	the	Gluttonous Caprynis Companions		the
+_6D02E2433D0799E0	c_chclc4	Grunting Capryni Companion	a	the	Grunting Caprynis Companions		the
+_24DBD3E7CC6D0D84	c_chclc5	Runroy Companion					
+_3057F1001DEAE0A8	c_chcld4	Scrounging Capryni Companion	a	the	Scrounging Caprynis Companions		the
+_E869C835DD7884AF	c_chcld7	Caprykan Companion					
+_3AA09B0766AEA738	c_chdda1	Suckling Yubo Companion	a	the	Suckling Yubos Companions		the
+_8C1DA8E3596B241C	c_chdda2	Weanling Yubo Companion	a	the	Weanling Yubos Companions		the
+_A580C41C97B556C6	c_chddb1	Timorous Yubo Companion	a	the	Timorous Yubos Companions		the
+_550E27EB488CE7FE	c_chddb2	Roaming Yubo Companion	a	the	Roaming Yubos Companions		the
+_56200BFC4CAB4FF0	c_chddb3	Scampering Yubo Companion	a	the	Scampering Yubos Companions		the
+_259635CB8A7B8F9F	c_chddb4	Sprightly Yubo Companion	a	the	Sprightly Yubos Companions		the
+_BF115B6FFEAC67F9	c_chdfa1	Suckling Yubo Companion	a	the	Suckling Yubos Companions		the
+_9EA77F092DEAA9D7	c_chdfa2	Weanling Yubo Companion	a	the	Weanling Yubos Companions		the
+_9053D866D9677053	c_chdfa3	<GEN>chdfa3 Companion					
+_6AE785DC097B979F	c_chdfb1	Timorous Yubo Companion	a	the	Timorous Yubos Companions		the
+_25764DCD887B979F	c_chdfb2	Roaming Yubo Companion	a	the	Roaming Yubos Companions		the
+_1E27E7FB6DFAA9AF	c_chdfb3	Scampering Yubo Companion	a	the	Scampering Yubos Companions		the
+_A88771D3097B979F	c_chdfb4	Sprightly Yubo Companion	a	the	Sprightly Yubos Companions		the
+_06552A38A54F654D	c_chdfb5	Ora Companion					
+_C19F1F61D507BAD2	c_chdfx1	Inexperienced Yubo Companion	an	the	Inexperienced Yubos Companions		the
+_9033DC6958B89453	c_chdib1	<GEN>chdib1 Companion	i				
+_9043DC6998B89453	c_chdib2	<GEN>chdib2 Companion	i				
+_9053DC69D8B89453	c_chdib3	<GEN>chdib3 Companion	i				
+_9063DC6919B89453	c_chdib4	<GEN>chdib4 Companion	i				
+_9093DC69D9B89453	c_chdib7	<GEN>chdib7 Companion	i				
+_3AA09B0766AEBF38	c_chdja1	Suckling Yubo Companion	a	the	Suckling Yubos Companions		the
+_8C1DA8E3596B3C1C	c_chdja2	Weanling Yubo Companion	a	the	Weanling Yubos Companions		the
+_A580C41C97B56EC6	c_chdjb1	Timorous Yubo Companion	a	the	Timorous Yubos Companions		the
+_550E27EB488CFFFE	c_chdjb2	Roaming Yubo Companion	a	the	Roaming Yubos Companions		the
+_56200BFC4CAB67F0	c_chdjb3	Scampering Yubo Companion	a	the	Scampering Yubos Companions		the
+_259635CB8A7BA79F	c_chdjb4	Sprightly Yubo Companion	a	the	Sprightly Yubos Companions		the
+_A72681D0066BAF9F	c_chdla1	Suckling Yubo Companion	a	the	Suckling Yubos Companions		the
+_BCEFEF09AC3E7F59	c_chdla2	Weanling Yubo Companion	a	the	Weanling Yubos Companions		the
+_A580C41C97B576C6	c_chdlb1	Timorous Yubo Companion	a	the	Timorous Yubos Companions		the
+_BFA1477E3E4C6B08	c_chdlb2	Roaming Yubo Companion	a	the	Roaming Yubos Companions		the
+_3E912F78FD3C5302	c_chdlb3	Scampering Yubo Companion	a	the	Scampering Yubos Companions		the
+_250621CE4A7BAF9F	c_chdlb4	Sprightly Yubo Companion	a	the	Sprightly Yubos Companions		the
+_6A88788F9DE75755	c_chdlb8	Death Yubo Companion	a	the	Death Yubos Companions		the
+_0D2B9B5BC7C204F6	c_chefx3	Young Cray Companion	a	the	Young Crays Companions		the
+_72D8F5A7F6138445	c_chefx7	Dominant Cray Companion	a	the	Dominant Crays Companions		the
+_E67621D30B2B438A	c_cheja3	Docile Cray Companion	a	the	Docile Crays Companions		the
+_ADF5381488072508	c_cheje5	Tin-Bok-Haï Companion	a	the	Tin-Bok-Haïs Companions		the
+_67062DC5882B4B8A	c_chela3	Docile Cray Companion	a	the	Docile Crays Companions		the
+_ED886C79DC965757	c_chelc8	Death Cray Companion	a	the	Death Crays Companions		the
+_8181876CC04CABF7	c_cheld1	Gruff Cray Companion	a	the	Gruff Crays Companions		the
+_8181D376004CF701	c_cheld2	Obstinate Cray Companion	an	the	Obstinate Crays Companions		the
+_FD4F6FFC6D1F7B40	c_cheld3	Rooting Cray Companion	a	the	Rooting Crays Companions		the
+_BB6FB3FCEC8E434A	c_cheld4	Scrounging Cray Companion	a	the	Scrounging Crays Companions		the
+_ED886C791BA64B58	c_cheld5	Crimp Companion					
+_653669DE0B6B4B8A	c_chele4	Violent Cray Companion	a	the	Violent Crays Companions		the
+_6C17905709988499	c_chele7	Craykan Companion					
+_4D7602C6D353D953	c_chfjb5	Zoann Companion					
+_E470BC436E97DD77	c_chfjc1	Robust Messab Companion	a	the	Robust Messabs Companions		the
+_0CFEFE439E0BAB4F	c_chfjc2	Wary Messab Companion	a	the	Wary Messabs Companions		the
+_87FEFE3D212AB35C	c_chfjc3	Gluttonous Messab Companion	a	the	Gluttonous Messabs Companions		the
+_53078547728D8A42	c_chfjc4	Grunting Messab Companion	a	the	Grunting Messabs Companions		the
+_53078547B19D8A42	c_chfjd1	Gruff Messab Companion	a	the	Gruff Messabs Companions		the
+_489D263620BA8363	c_chfjd2	Obstinate Messab Companion	an	the	Obstinate Messabs Companions		the
+_275D3E7C79C855D6	c_chfjd3	Rooting Messab Companion	a	the	Rooting Messabs Companions		the
+_12877537745C5E52	c_chfjd4	Scrounging Messab Companion	a	the	Scrounging Messabs Companions		the
+_68AA44828784809B	c_chfjd8	Demolisher Messab Companion	a	the	Demolisher Messabs Companions		the
+_26A1D0346E77E581	c_chfla1	Suckling Messab Companion	a	the	Suckling Messabs Companions		the
+_5498B14AF27DD258	c_chfla2	Weanling Messab Companion	a	the	Weanling Messabs Companions		the
+_88FD262E205A3F60	c_chflb1	Timorous Messab Companion	a	the	Timorous Messabs Companions		the
+_B2A6F81C5C705CA6	c_chflb2	Roaming Messab Companion	a	the	Roaming Messabs Companions		the
+_B036F00B9C6F44B0	c_chflb3	Scampering Messab Companion	a	the	Scampering Messabs Companions		the
+_A220C8422F87E577	c_chflb4	Sprightly Messab Companion	a	the	Sprightly Messabs Companions		the
+_68AA44820544909B	c_chflb7	Messakan Companion					
+_E06C6BD107CCD58E	c_chgdb5	Ibakus Companion					
+_D6487541B58E8240	c_chgdd1	Gruff Lumper Companion	a	the	Gruff Lumpers Companions		the
+_4D5D0E46E4FA5F6E	c_chgdd2	Obstinate Lumper Companion	an	the	Obstinate Lumpers Companions		the
+_EB4D3E8C7ED819E1	c_chgdd3	Rooting Lumper Companion	a	the	Rooting Lumpers Companions		the
+_95C86531784D5650	c_chgdd4	Scrounging Lumper Companion	a	the	Scrounging Lumpers Companions		the
+_95C86531B75D5650	c_chgde1	Nettled Lumper Companion	a	the	Nettled Lumpers Companions		the
+_DAF8694A370D8E52	c_chgde2	Vicious Lumper Companion	a	the	Vicious Lumpers Companions		the
+_EFC29863AE9D9CF0	c_chgde3	Feral Lumper Companion	a	the	Feral Lumpers Companions		the
+_AC4D6AA5019721EE	c_chgde4	Violent Lumper Companion	a	the	Violent Lumpers Companions		the
+_A849848105A490A1	c_chgde5	Godgin Companion					
+_1859AD3779EE8E54	c_chgpd1	Gruff Lumper Companion	a	the	Gruff Lumpers Companions		the
+_ED53D05B6C1E04E8	c_chgpd2	Obstinate Lumper Companion	an	the	Obstinate Lumpers Companions		the
+_36354C1CA080909F	c_chgpd3	Rooting Lumper Companion	a	the	Rooting Lumpers Companions		the
+_4D9D0251E5FA8B69	c_chgpd4	Scrounging Lumper Companion	a	the	Scrounging Lumpers Companions		the
+_AB88509ADAB38FB9	c_chgpd5	Spyker Companion					
+_2AD79C60C9D9D49B	c_chgpd7	Lumkoo Companion					
+_65EF3E0465855360	c_chgpf1	Furious Lumper Companion	a	the	Furious Lumpers Companions		the
+_6A7E9AA6BEC879DA	c_chgpf2	Fierce Lumper Companion	a	the	Fierce Lumpers Companions		the
+_5958493636CE8A45	c_chgpf3	Ferocious Lumper Companion	a	the	Ferocious Lumpers Companions		the
+_AB88509A9AC397B9	c_chgpf4	Voracious Lumper Companion	a	the	Voracious Lumpers Companions		the
+_AB88509ADAD397B9	c_chgpf5	Budaï Companion					
+_AB88509A5AF397B9	c_chgpf7	Lumkoo Companion					
+_A849848187C4F0A1	c_chgpf8	Terminator Lumper Companion	a	the	Terminator Lumpers Companions		the
+_E02CD7E5CCFCB589	c_chhdc5	Kussok Companion					
+_32883DDEEABDDCB7	c_chhdd1	Gruff Mektoub Companion	a	the	Gruff Mektoubs Companions		the
+_37AF6885B67A6C13	c_chhdd2	Obstinate Mektoub Companion	an	the	Obstinate Mektoubs Companions		the
+_CA0B39D3A3AA8D7B	c_chhdd3	Rooting Mektoub Companion	a	the	Rooting Mektoubs Companions		the
+_F109D9DBA60CDCC7	c_chhdd4	Scrounging Mektoub Companion	a	the	Scrounging Mektoubs Companions		the
+_2BB75C614948C0A0	c_chhdd5	Buntah Companion					
+_F9202C8BB8BB3819	c_chhfa3	Docile Mektoub Companion	a	the	Docile Mektoubs Companions		the
+_94A14812D4679FC1	c_chhfc1	Robust Mektoub Companion	a	the	Robust Mektoubs Companions		the
+_B810508437CB5C12	c_chhfc2	Wary Mektoub Companion	a	the	Wary Mektoubs Companions		the
+_1142481C546767C1	c_chhfc3	Gluttonous Mektoub Companion	a	the	Gluttonous Mektoubs Companions		the
+_75E82DE1EC5D3CB5	c_chhfc4	Grunting Mektoub Companion	a	the	Grunting Mektoubs Companions		the
+_2BB75C61C958C8A0	c_chhfc8	Destroyer Mektoub Companion	a	the	Destroyer Mektoubs Companions		the
+_75E82DE12B6D3CB5	c_chhfd1	Gruff Mektoub Companion	a	the	Gruff Mektoubs Companions		the
+_97334C181477BBC4	c_chhfd2	Obstinate Mektoub Companion	an	the	Obstinate Mektoubs Companions		the
+_92F8ED5C613F5B02	c_chhfd3	Rooting Mektoub Companion	a	the	Rooting Mektoubs Companions		the
+_339911E56B0E3CD6	c_chhfd4	Scrounging Mektoub Companion	a	the	Scrounging Mektoubs Companions		the
+_ABC8A947C7E355C2	c_chhfx2	Docile Mektoub Companion	a	the	Docile Mektoubs Companions		the
+_30AAA166D284C0CE	c_chhfx3	Young Mektoub Companion	a	the	Young Mektoubs Companions		the
+_875DA6D3C914DD97	c_chhja1	Suckling Mektoub Companion	a	the	Suckling Mektoubs Companions		the
+_C44BC113DDBCAD85	c_chhja2	Weanling Mektoub Companion	a	the	Weanling Mektoubs Companions		the
+_360F448375BA6011	c_chhjb1	Timorous Mektoub Companion	a	the	Timorous Mektoubs Companions		the
+_D0D1100814579BBE	c_chhjb2	Roaming Mektoub Companion	a	the	Roaming Mektoubs Companions		the
+_B0C9FDF0299E08C9	c_chhjb3	Scampering Mektoub Companion	a	the	Scampering Mektoubs Companions		the
+_33F911E96BCE4CD6	c_chhjb4	Sprightly Mektoub Companion	a	the	Sprightly Mektoubs Companions		the
+_F2C831DC6A7D0CC8	c_chhle1	Nettled Mektoub Companion	a	the	Nettled Mektoubs Companions		the
+_D708E17F611FAB02	c_chhle2	Vicious Mektoub Companion	a	the	Vicious Mektoubs Companions		the
+_15C8D57AA0EEB302	c_chhle3	Feral Mektoub Companion	a	the	Feral Mektoubs Companions		the
+_D3D1600D958783B9	c_chhle4	Violent Mektoub Companion	a	the	Violent Mektoubs Companions		the
+_2BB75C8189D8E0A0	c_chhle5	Norse Companion					
+_4D5FAEE14B637199	c_chhpf1	Furious Mektoub Companion	a	the	Furious Mektoubs Companions		the
+_464DA1EDDDCC5D85	c_chhpf2	Fierce Mektoub Companion	a	the	Fierce Mektoubs Companions		the
+_72980DD3680D20C6	c_chhpf3	Ferocious Mektoub Companion	a	the	Ferocious Mektoubs Companions		the
+_2BB75C618929F0A0	c_chhpf4	Voracious Mektoub Companion	a	the	Voracious Mektoubs Companions		the
+_2BB75C81C929F0A0	c_chhpf5	Bukah Companion					
+_2BB75C814929F0A0	c_chhpf7	Mekoo Companion					
+_2BB75C618A29F0A0	c_chhpf8	Terminator Mektoub Companion	a	the	Terminator Mektoubs Companions		the
+_53D84931B44D8A45	c_chkde1	Nettled Timari Companion	a	the	Nettled Timaris Companions		the
+_98084D4A34FDC247	c_chkde2	Vicious Timari Companion	a	the	Vicious Timaris Companions		the
+_2BC24478EA9D4809	c_chkde3	Feral Timari Companion	a	the	Feral Timaris Companions		the
+_ABCE6A9C0277E5E6	c_chkde4	Violent Timari Companion	a	the	Violent Timaris Companions		the
+_E449548905A46CB6	c_chkde5	Fimpon Companion					
+_ABCE6A9C4187E5E6	c_chkdf1	Furious Timari Companion	a	the	Furious Timaris Companions		the
+_13D88539F4ADCE47	c_chkdf2	Fierce Timari Companion	a	the	Fierce Timaris Companions		the
+_D728A147F11EC24B	c_chkdf3	Ferocious Timari Companion	a	the	Ferocious Timaris Companions		the
+_E449548985C46CB6	c_chkdf4	Voracious Timari Companion	a	the	Voracious Timaris Companions		the
+_95484D41364DD64E	c_chkjd1	Gruff Timari Companion	a	the	Gruff Timaris Companions		the
+_6A8E4E93C0D71DE1	c_chkjd2	Obstinate Timari Companion	an	the	Obstinate Timaris Companions		the
+_6651E42E6E58F97D	c_chkjd3	Rooting Timari Companion	a	the	Rooting Timaris Companions		the
+_8D2D0245A5CB3764	c_chkjd4	Scrounging Timari Companion	a	the	Scrounging Timaris Companions		the
+_E449548905849CB6	c_chkjd7	Timkya Companion					
+_8D2D0245E4DB3764	c_chkje1	Nettled Timari Companion	a	the	Nettled Timaris Companions		the
+_2BF3207DAACE3C0E	c_chkje2	Vicious Timari Companion	a	the	Vicious Timaris Companions		the
+_8E7ED641E21B3B53	c_chkje3	Feral Timari Companion	a	the	Feral Timaris Companions		the
+_508DD642E59B075A	c_chkje4	Violent Timari Companion	a	the	Violent Timaris Companions		the
+_67A8388F99E7375D	c_chldb8	Slayer Yelk Companion	a	the	Slayer Yelks Companions		the
+_CF94B57EE4EEF751	c_chldf1	Furious Yelk Companion	a	the	Furious Yelks Companions		the
+_7C2EEFFFAA8E1B5D	c_chldf2	Fierce Yelk Companion	a	the	Fierce Yelks Companions		the
+_FF9E0BFCEABFEF64	c_chldf3	Ferocious Yelk Companion	a	the	Ferocious Yelks Companions		the
+_67A8388F98272761	c_chldf4	Voracious Yelk Companion	a	the	Voracious Yelks Companions		the
+_67A8388FD8272B61	c_chldf5	Minyon Companion					
+_67A8388F58273361	c_chldf7	Yelketh Companion					
+_BCD137FF9588F324	c_chlfa3	Docile Yelk Companion	a	the	Docile Yelks Companions		the
+_05220C4F880FF63B	c_chlfe1	Nettled Yelk Companion	a	the	Nettled Yelks Companions		the
+_73CA242619488908	c_chlfe2	Vicious Yelk Companion	a	the	Vicious Yelks Companions		the
+_7DB04F1456D8E731	c_chlfe3	Feral Yelk Companion	a	the	Feral Yelks Companions		the
+_3CD1170057D8F322	c_chlfe4	Violent Yelk Companion	a	the	Violent Yelks Companions		the
+_E7A8388FD8173360	c_chlfe5	Thompor Companion					
+_E7A8388F58173B60	c_chlfe7	Yelkin Companion					
+_E7A8388F99173F60	c_chlfe8	Destroyer Yelk Companion	a	the	Destroyer Yelks Companions		the
+_3CD1170096E8F322	c_chlff1	Furious Yelk Companion	a	the	Furious Yelks Companions		the
+_A1A62C9C8F48945C	c_chlff2	Fierce Yelk Companion	a	the	Fierce Yelks Companions		the
+_EE2A242659B93104	c_chlff3	Ferocious Yelk Companion	a	the	Ferocious Yelks Companions		the
+_EE2A24269AB93104	c_chlff4	Voracious Yelk Companion	a	the	Voracious Yelks Companions		the
+_F78BAB79E7B5F2D2	c_chlff5	Sadichi Companion					
+_896C797543BA0414	c_chlfx2	Weaned Yelk Companion	a	the	Weaned Yelks Companions		the
+_69A8388FD7073B5F	c_chlld1	Gruff Yelk Companion	a	the	Gruff Yelks Companions		the
+_69A8388F17073F5F	c_chlld2	Obstinate Yelk Companion	an	the	Obstinate Yelks Companions		the
+_69A8388F5707435F	c_chlld3	Rooting Yelk Companion	a	the	Rooting Yelks Companions		the
+_69A8388F9807475F	c_chlld4	Scrounging Yelk Companion	a	the	Scrounging Yelks Companions		the
+_69A8388FD7173B60	c_chlle1	Nettled Yelk Companion	a	the	Nettled Yelks Companions		the
+_69A8388F17173F60	c_chlle2	Vicious Yelk Companion	a	the	Vicious Yelks Companions		the
+_69A8388F57174360	c_chlle3	Feral Yelk Companion	a	the	Feral Yelks Companions		the
+_69A8388F98174760	c_chlle4	Violent Yelk Companion	a	the	Violent Yelks Companions		the
+_25909C0B9726DAD3	c_chlpe1	Nettled Yelk Companion	a	the	Nettled Yelks Companions		the
+_2480E01FD7D566C9	c_chlpe2	Vicious Yelk Companion	a	the	Vicious Yelks Companions		the
+_3AE3033AF9BE37CC	c_chlpe3	Feral Yelk Companion	a	the	Feral Yelks Companions		the
+_5E3403A6BE66F17F	c_chlpe4	Violent Yelk Companion	a	the	Violent Yelks Companions		the
+_E9263FB0DED8ACA1	c_chlpe5	Mukah Companion					
+_E9263FB05ED8ACA1	c_chlpe7	Yelkoo Companion					
+_5E3403A6FD76F17F	c_chlpf1	Furious Yelk Companion	a	the	Furious Yelks Companions		the
+_1514B57624CFDB45	c_chlpf2	Fierce Yelk Companion	a	the	Fierce Yelks Companions		the
+_BBEEF3EFA7CF2F47	c_chlpf3	Ferocious Yelk Companion	a	the	Ferocious Yelks Companions		the
+_E9263FB09EE8ACA1	c_chlpf4	Voracious Yelk Companion	a	the	Voracious Yelks Companions		the
+_E9263FB0DEE8ACA1	c_chlpf5	Weebil Companion					
+_E9263FB05EE8ACA1	c_chlpf7	Yelkoo Companion					
+_AA084C5748B9B89F	c_chmdd1	Gruff Raspal Companion	a	the	Gruff Raspals Companions		the
+_AA084C5788B9B89F	c_chmdd2	Obstinate Raspal Companion	an	the	Obstinate Raspals Companions		the
+_AA084C57C8B9B89F	c_chmdd3	Rooting Raspal Companion	a	the	Rooting Raspals Companions		the
+_AA084C5709B9B89F	c_chmdd4	Scrounging Raspal Companion	a	the	Scrounging Raspals Companions		the
+_A8AA3487058478A9	c_chmdd5	Rucca Companion					
+_A8AA3487058478A9	c_chmdd7	Raspaketh Companion					
+_AA084C5707C9C09F	c_chmfc1	Robust Raspal Companion	a	the	Robust Raspals Companions		the
+_AA084C5747C9C09F	c_chmfc2	Wary Raspal Companion	a	the	Wary Raspals Companions		the
+_AA084C5787C9C09F	c_chmfc3	Gluttonous Raspal Companion	a	the	Gluttonous Raspals Companions		the
+_AA084C57C8C9C09F	c_chmfc4	Grunting Raspal Companion	a	the	Grunting Raspals Companions		the
+_6D88507AD17367B6	c_chnfd1	Gruff Bawaab Companion	a	the	Gruff Bawaabs Companions		the
+_6D88507A118367B6	c_chnfd2	Obstinate Bawaab Companion	an	the	Obstinate Bawaabs Companions		the
+_6D88507A519367B6	c_chnfd3	Rooting Bawaab Companion	a	the	Rooting Bawaabs Companions		the
+_6D88507A92A367B6	c_chnfd4	Scrounging Bawaab Companion	a	the	Scrounging Bawaabs Companions		the
+_E4EA3477058460AB	c_chnfd5	Quadon Companion					
+_E4EA3477878460AB	c_chnfd8	Destroyer Bawaab Companion	a	the	Destroyer Bawaabs Companions		the
+_6D88507AD16373BA	c_chnjc1	Robust Bawaab Companion	a	the	Robust Bawaabs Companions		the
+_6D88507A117373BA	c_chnjc2	Wary Bawaab Companion	a	the	Wary Bawaabs Companions		the
+_6D88507A518373BA	c_chnjc3	Gluttonous Bawaab Companion	a	the	Gluttonous Bawaabs Companions		the
+_6D88507A929373BA	c_chnjc4	Grunting Bawaab Companion	a	the	Grunting Bawaabs Companions		the
+_E4EA3477056480AB	c_chnjc7	Bawakya Companion					
+_D5A878701917F451	c_chofc1	Robust Frippo Companion	a	the	Robust Frippos Companions		the
+_D5A878705917F452	c_chofc2	Wary Frippo Companion	a	the	Wary Frippos Companions		the
+_D5A878709917F453	c_chofc3	Gluttonous Frippo Companion	a	the	Gluttonous Frippos Companions		the
+_D5A87870DA17F454	c_chofc4	Grunting Frippo Companion	a	the	Grunting Frippos Companions		the
+_AA084C5707A9C4A2	c_chpdc1	Robust Rendor Companion	a	the	Robust Rendors Companions		the
+_AA084C5747A9C4A2	c_chpdc2	Wary Rendor Companion	a	the	Wary Rendors Companions		the
+_AA084C5787A9C4A2	c_chpdc3	Gluttonous Rendor Companion	a	the	Gluttonous Rendors Companions		the
+_AA084C57C8A9C4A2	c_chpdc4	Grunting Rendor Companion	a	the	Grunting Rendors Companions		the
+_A809787B056484BE	c_chpdc5	Bingle Companion					
+_A809787B876484BE	c_chpdc8	Slayer Rendor Companion	a	the	Slayer Rendors Companions		the
+_A6196C7A8095B8B2	c_chpde4	Violent Rendor Companion	a	the	Violent Rendors Companions		the
+_E6364F86A1488CAB	c_chpde7	Rendoketh Companion					
+_9053D866DC67705F	c_chpfa3	<GEN>chpfa3 Companion					
+_AA084C5748D9CCA2	c_chpfd1	Gruff Rendor Companion	a	the	Gruff Rendors Companions		the
+_AA084C5788D9CCA2	c_chpfd2	Obstinate Rendor Companion	an	the	Obstinate Rendors Companions		the
+_AA084C57C8D9CCA2	c_chpfd3	Rooting Rendor Companion	a	the	Rooting Rendors Companions		the
+_AA084C5709D9CCA2	c_chpfd4	Scrounging Rendor Companion	a	the	Scrounging Rendors Companions		the
+_6548D8445BC96CB2	c_chpfd7	Rendokin Companion					
+_A809787B878494BE	c_chpfd8	Destroyer Rendor Companion	a	the	Destroyer Rendors Companions		the
+_2C579DB5A52BF8D3	c_chpfx1	Docile Rendor Companion	a	the	Docile Rendors Companions		the
+_8FAFB1AF7C5D4344	c_chpfx2	Weaned Rendor Companion	a	the	Weaned Rendors Companions		the
+_2C77CD99252BF8D3	c_chpfx3	Weak Rendor Companion	a	the	Weak Rendors Companions		the
+_9053D867DC67745F	c_chpga3	<GEN>chpga3 Companion					
+_2BB75C618878ECA9	c_chqfe1	Nettled Gnoof Companion	a	the	Nettled Gnoofs Companions		the
+_2BB75C61C878ECA9	c_chqfe2	Vicious Gnoof Companion	a	the	Vicious Gnoofs Companions		the
+_2BB75C610878ECA9	c_chqfe3	Feral Gnoof Companion	a	the	Feral Gnoofs Companions		the
+_2BB75C614978ECA9	c_chqfe4	Violent Gnoof Companion	a	the	Violent Gnoofs Companions		the
+_ECC88476D1C36BA6	c_chqfe5	Filoop Companion					
+_ECC8847651E36BA6	c_chqfe7	Gnookin Companion					
+_ECC8847692F36BA6	c_chqfe8	Destroyer Gnoof Companion	a	the	Destroyer Gnoofs Companions		the
+_2BB75C6107B804A9	c_chqlc1	Robust Gnoof Companion	a	the	Robust Gnoofs Companions		the
+_2BB75C6147B804A9	c_chqlc2	Wary Gnoof Companion	a	the	Wary Gnoofs Companions		the
+_2BB75C6187B804A9	c_chqlc3	Gluttonous Gnoof Companion	a	the	Gluttonous Gnoofs Companions		the
+_2BB75C61C8B804A9	c_chqlc4	Grunting Gnoof Companion	a	the	Grunting Gnoofs Companions		the
+_9083E06CDD878860	c_chqlc6	<GEN>chqlc6 Companion					
+_6E88507AD1836BBA	c_chrfe1	Nettled Bolobi Companion	a	the	Nettled Bolobis Companions		the
+_6E88507A11936BBA	c_chrfe2	Vicious Bolobi Companion	a	the	Vicious Bolobis Companions		the
+_6E88507A51A36BBA	c_chrfe3	Feral Bolobi Companion	a	the	Feral Bolobis Companions		the
+_6E88507A92B36BBA	c_chrfe4	Violent Bolobi Companion	a	the	Violent Bolobis Companions		the
+_67396C7705A47CB4	c_chrfe5	Lobbin Companion					
+_67396C7705A47CB4	c_chrfe7	Bolkin Companion					
+_6E88507AD19387C0	c_chrlf1	Furious Bolobi Companion	a	the	Furious Bolobis Companions		the
+_6E88507A11A387C0	c_chrlf2	Fierce Bolobi Companion	a	the	Fierce Bolobis Companions		the
+_6E88507A51B387C0	c_chrlf3	Ferocious Bolobi Companion	a	the	Ferocious Bolobis Companions		the
+_6E88507A92C387C0	c_chrlf4	Voracious Bolobi Companion	a	the	Voracious Bolobis Companions		the
+_D294AB8B8FA5BB8C	c_chrlf5	Niobi Companion					
+_E51A948703C450C6	c_chsdf1	Furious Shalah Companion	a	the	Furious Shalahs Companions		the
+_E51A948783C450C6	c_chsdf2	Fierce Shalah Companion	a	the	Fierce Shalahs Companions		the
+_E51A948703C450C6	c_chsdf3	Ferocious Shalah Companion	a	the	Ferocious Shalahs Companions		the
+_E51A948785C450C6	c_chsdf4	Voracious Shalah Companion	a	the	Voracious Shalahs Companions		the
+_A789508805C468B5	c_chsdf5	Utasha Companion					
+_E8665B8761588CA0	c_chsdf7	Shalaketh Companion					
+_E51A948703A490C6	c_chsle1	Nettled Shalah Companion	a	the	Nettled Shalahs Companions		the
+_E51A948783A490C6	c_chsle2	Vicious Shalah Companion	a	the	Vicious Shalahs Companions		the
+_E51A948703A490C6	c_chsle3	Feral Shalah Companion	a	the	Feral Shalahs Companions		the
+_E51A948785A490C6	c_chsle4	Violent Shalah Companion	a	the	Violent Shalahs Companions		the
+_D284AF8C8F95BF8D	c_chsle5	Shinkah Companion					
+_5284AF8C0F95BF8D	c_chsle7	Shakan Companion					
+_E5396C771A961B68	c_chtde1	Nettled Ploderos Companion	a	the	Nettled Ploderoses Companions		the
+_E5396C775A961F68	c_chtde2	Vicious Ploderos Companion	a	the	Vicious Ploderoses Companions		the
+_E5396C779A962368	c_chtde3	Feral Ploderos Companion	a	the	Feral Ploderoses Companions		the
+_E5396C77DB962768	c_chtde4	Violent Ploderos Companion	a	the	Violent Ploderoses Companions		the
+_6558F4421C7980AC	c_chtde7	Plodeketh Companion					
+_6558F442DD7988AC	c_chtfe8	Destroyer Ploderos Companion	a	the	Destroyer Ploderoses Companions		the
+_66396C771AA63369	c_chtjf1	Furious Ploderos Companion	a	the	Furious Ploderoses Companions		the
+_66396C775AA63769	c_chtjf2	Fierce Ploderos Companion	a	the	Fierce Ploderoses Companions		the
+_66396C779AA63B69	c_chtjf3	Ferocious Ploderos Companion	a	the	Ferocious Ploderoses Companions		the
+_66396C77DBA63F69	c_chtjf4	Voracious Ploderos Companion	a	the	Voracious Ploderoses Companions		the
+_6558F4421D8998AC	c_chtjf5	Dolak Companion					
+_6558F442192A7CAC	c_chtjf7	Plodekya Companion					
+_6558F442DE8998AC	c_chtjf8	Demolisher Ploderos Companion	a	the	Demolisher Ploderoses Companions		the
+_2F88507AD1837BC1	c_chuje1	Nettled Wombaï Companion	a	the	Nettled Wombaïs Companions		the
+_2F88507A11937BC1	c_chuje2	Vicious Wombaï Companion	a	the	Vicious Wombaïs Companions		the
+_2F88507A51A37BC1	c_chuje3	Feral Wombaï Companion	a	the	Feral Wombaïs Companions		the
+_2F88507A92B37BC1	c_chuje4	Violent Wombaï Companion	a	the	Violent Wombaïs Companions		the
+_24496C8C05A49CB9	c_chuje5	Mombi Companion					
+_E4380049192A7CA9	c_chuje7	Womkya Companion					
+_2F88507AD19387C3	c_chulf1	Furious Wombaï Companion	a	the	Furious Wombaïs Companions		the
+_2F88507A11A387C3	c_chulf2	Fierce Wombaï Companion	a	the	Fierce Wombaïs Companions		the
+_2F88507A51B387C3	c_chulf3	Ferocious Wombaï Companion	a	the	Ferocious Wombaïs Companions		the
+_2F88507A92C387C3	c_chulf4	Voracious Wombaï Companion	a	the	Voracious Wombaïs Companions		the
+_5294B78E0FA5C78F	c_chulf7	Womkan Companion					
+_9394B78E50A5C78F	c_chulf8	Death Wombaï Companion	a	the	Death Wombaïs Companions		the
+_A94864B7F80990A7	c_chvfe4	Violent Madakam Companion	a	the	Violent Madakams Companions		the
+_A4A8C83FDAEA54B4	c_chvfe7	Madakin Companion					
+_65596C771AA6236B	c_chvff1	Furious Madakam Companion	a	the	Furious Madakams Companions		the
+_65596C775AA6276B	c_chvff2	Fierce Madakam Companion	a	the	Fierce Madakams Companions		the
+_65596C779AA62B6B	c_chvff3	Ferocious Madakam Companion	a	the	Ferocious Madakams Companions		the
+_65596C77DBA62F6B	c_chvff4	Voracious Madakam Companion	a	the	Voracious Madakams Companions		the
+_66474C61C938B0AA	c_chvff5	Muncham Companion					
+_66596C771A96336A	c_chvje1	Nettled Madakam Companion	a	the	Nettled Madakams Companions		the
+_66596C775A96376A	c_chvje2	Vicious Madakam Companion	a	the	Vicious Madakams Companions		the
+_66596C779A963B6A	c_chvje3	Feral Madakam Companion	a	the	Feral Madakams Companions		the
+_66596C77DB963F6A	c_chvje4	Violent Madakam Companion	a	the	Violent Madakams Companions		the
+_66474C610968C0AA	c_chvje7	Madakya Companion					
+_66474C614A68C0AA	c_chvje8	Demolisher Madakam Companion	a	the	Demolisher Madakams Companions		the
+_A94864B7F819B8A7	c_chvpf4	Violent Madakam Companion	a	the	Violent Madakams Companions		the
+_66474C6149F910AA	c_chvpf7	Madakoo Companion					
+_E51A948703A450CE	c_chwde1	Nettled Arana Companion	a	the	Nettled Aranas Companions		the
+_E51A948783A450CE	c_chwde2	Vicious Arana Companion	a	the	Vicious Aranas Companions		the
+_E51A948703A450CE	c_chwde3	Feral Arana Companion	a	the	Feral Aranas Companions		the
+_E51A948785A450CE	c_chwde4	Violent Arana Companion	a	the	Violent Aranas Companions		the
+_2DE8947050C363A5	c_chwde5	Tarron Companion					
+_2DE89470D0E363A5	c_chwde7	Aranaketh Companion					
+_E51A948703C460CE	c_chwff1	Furious Arana Companion	a	the	Furious Aranas Companions		the
+_E51A948783C460CE	c_chwff2	Fierce Arana Companion	a	the	Fierce Aranas Companions		the
+_E51A948703C460CE	c_chwff3	Ferocious Arana Companion	a	the	Ferocious Aranas Companions		the
+_E51A948785C460CE	c_chwff4	Voracious Arana Companion	a	the	Voracious Aranas Companions		the
+_2DE89470D0F36FA7	c_chwff7	Aranakin Companion					
+_2BB75C61C8C818B0	c_chxjf1	Furious Gubani Companion	a	the	Furious Gubanis Companions		the
+_2BB75C6108C818B0	c_chxjf2	Fierce Gubani Companion	a	the	Fierce Gubanis Companions		the
+_2BB75C6148C818B0	c_chxjf3	Ferocious Gubani Companion	a	the	Ferocious Gubanis Companions		the
+_2BB75C6189C818B0	c_chxjf4	Voracious Gubani Companion	a	the	Voracious Gubanis Companions		the
+_E499847C05C49CCC	c_chxjf7	Gubakya Companion					
+_E499847C87C49CCC	c_chxjf8	Demolisher Gubani Companion	a	the	Demolisher Gubanis Companions		the
+_2BB75C61881930B0	c_chxpe1	Nettled Gubani Companion	a	the	Nettled Gubanis Companions		the
+_2BB75C61C81930B0	c_chxpe2	Vicious Gubani Companion	a	the	Vicious Gubanis Companions		the
+_2BB75C61081930B0	c_chxpe3	Feral Gubani Companion	a	the	Feral Gubanis Companions		the
+_2BB75C61491930B0	c_chxpe4	Violent Gubani Companion	a	the	Violent Gubanis Companions		the
+_56F6DB74CD342C5E	c_chxpe5	Harini Companion					
+_56F6DB744D342C60	c_chxpe7	Gubakoo Companion					
+_56F6DB748E342C61	c_chxpe8	Terminator Gubani Companion	a	the	Terminator Gubanis Companions		the
+_E499847C87C4CCCC	c_chxpf8	Terminator Gubani Companion	a	the	Terminator Gubanis Companions		the
+_18C7EF21E3CCEB22	c_cbadc1	Vigilant Igara Companion	a	the	Vigilant Igaras Companions		the
+_0DD160BFD5672B00	c_cbadc2	Hungry Igara Companion	a	the	Hungry Igaras Companions		the
+_8A5160B79638FB0D	c_cbadc3	Scavenging Igara Companion	a	the	Scavenging Igaras Companions		the
+_38B2DC3FBA6DE0C6	c_cbadc4	Leering Igara Companion	a	the	Leering Igaras Companions		the
+_38B2DC3FF97DE0C6	c_cbadd1	Vicious Igara Companion	a	the	Vicious Igaras Companions		the
+_0EE088B6D4170304	c_cbadd2	Malignant Igara Companion	a	the	Malignant Igaras Companions		the
+_EAA3FDD4F0D0089D	c_cbadd3	Mocking Igara Companion	a	the	Mocking Igaras Companions		the
+_F7328C4479FD90CB	c_cbadd4	Carrion Igara Companion	a	the	Carrion Igaras Companions		the
+_3B33C851BDDEE4D8	c_cbajb4	Prime Igara Companion	a	the	Prime Igaras Companions		the
+_62894C7E05447CA9	c_cbajb7	Igakya Companion					
+_FB62A04DBC2DBCD4	c_cbajd1	Vicious Igara Companion	a	the	Vicious Igaras Companions		the
+_E7A3D5EAACB0E8B5	c_cbajd2	Malignant Igara Companion	a	the	Malignant Igaras Companions		the
+_98872F2763DC0322	c_cbajd3	Mocking Igara Companion	a	the	Mocking Igaras Companions		the
+_4E207CB618F747F6	c_cbajd4	Carrion Igara Companion	a	the	Carrion Igaras Companions		the
+_6857EF79E5E52AD6	c_cbajf5	Kim-Kol Companion					
+_78F05B07E69EBB24	c_cbbda1	Fledgling Izam Companion	a	the	Fledgling Izams Companions		the
+_860DBCD3594B201F	c_cbbda2	Lesser Izam Companion	a	the	Lesser Izams Companions		the
+_A350D41193B556C4	c_cbbdb1	Gorged Izam Companion	a	the	Gorged Izams Companions		the
+_94FD3BDB488CDFFB	c_cbbdb2	Vulgar Izam Companion	a	the	Vulgar Izams Companions		the
+_950F1FEC4CAB47ED	c_cbbdb3	Bloated Izam Companion	a	the	Bloated Izams Companions		the
+_A39635C9CABB638D	c_cbbdb4	Prime Izam Companion	a	the	Prime Izams Companions		the
+_E959705F4758145A	c_cbbdd4	Carrion Izam Companion	a	the	Carrion Izams Companions		the
+_6617B05DC9A8A48A	c_cbbdd7	Izaketh Companion					
+_9DBBBFD7CDACC183	c_cbbde5	Dylion Companion					
+_D832CF9D7677F174	c_cbbja1	Fledgling Izam Companion	a	the	Fledgling Izams Companions		the
+_4D34197420801750	c_cbbja2	Lesser Izam Companion	a	the	Lesser Izams Companions		the
+_A350D41193B56EC4	c_cbbjb1	Gorged Izam Companion	a	the	Gorged Izams Companions		the
+_E5062DB945BB7B8D	c_cbbjb2	Vulgar Izam Companion	a	the	Vulgar Izams Companions		the
+_F740BFFCE86FAB35	c_cbbjb3	Bloated Izam Companion	a	the	Bloated Izams Companions		the
+_3A70BB03AE0FA33D	c_cbbjb4	Prime Izam Companion	a	the	Prime Izams Companions		the
+_3A70BB03ED1FA33D	c_cbbjc1	Vigilant Izam Companion	a	the	Vigilant Izams Companions		the
+_9C27FFFFAF08B9C3	c_cbbjc2	Hungry Izam Companion	a	the	Hungry Izams Companions		the
+_E561041713C56EC2	c_cbbjc3	Scavenging Izam Companion	a	the	Scavenging Izams Companions		the
+_39209FFB6E4E6337	c_cbbjc4	Leering Izam Companion	a	the	Leering Izams Companions		the
+_0E83E06A19278051	c_cbbjc6	<GEN>cbbjc6 Companion					
+_A30621CCC9CB838D	c_cbblc1	Vigilant Izam Companion	a	the	Vigilant Izams Companions		the
+_9CC78FF3AF08C1C7	c_cbblc2	Hungry Izam Companion	a	the	Hungry Izams Companions		the
+_98894F07EF08C1C7	c_cbblc3	Scavenging Izam Companion	a	the	Scavenging Izams Companions		the
+_01E1576C839C7BF4	c_cbblc4	Leering Izam Companion	a	the	Leering Izams Companions		the
+_6858747FDEF65754	c_cbblc8	Death Izam Companion	a	the	Death Izams Companions		the
+_01E1576CC2AC7BF4	c_cbbld1	Vicious Izam Companion	a	the	Vicious Izams Companions		the
+_01E1A37602ACC7FE	c_cbbld2	Malignant Izam Companion	a	the	Malignant Izams Companions		the
+_7BCF87FC6A1F9B37	c_cbbld3	Mocking Izam Companion	a	the	Mocking Izams Companions		the
+_39EFCBFCE98E6341	c_cbbld4	Carrion Izam Companion	a	the	Carrion Izams Companions		the
+_B630C3F06BAEC348	c_cbbpd1	Vicious Izam Companion	a	the	Vicious Izams Companions		the
+_17DE47E48A2B5FF8	c_cbbpd2	Malignant Izam Companion	a	the	Malignant Izams Companions		the
+_BF002F8200CB630A	c_cbbpd3	Mocking Izam Companion	a	the	Mocking Izams Companions		the
+_2400C4105416DAC9	c_cbbpd4	Carrion Izam Companion	a	the	Carrion Izams Companions		the
+_E6D83797D544C094	c_cbbpe4	Rapacious Izam Companion	a	the	Rapacious Izams Companions		the
+_6289987E05A4E4A1	c_cbbpe7	Izakoo Companion					
+_3BEFFB032E5F4353	c_cbcjc1	Vigilant Yber Companion	a	the	Vigilant Ybers Companions		the
+_9C272707A30AB9C4	c_cbcjc2	Hungry Yber Companion	a	the	Hungry Ybers Companions		the
+_26F2B40F17C56EC3	c_cbcjc3	Scavenging Yber Companion	a	the	Scavenging Ybers Companions		the
+_3A9FDFFBAF8E034D	c_cbcjc4	Leering Yber Companion	a	the	Leering Ybers Companions		the
+_252681D3886A639E	c_cbcla1	Fledgling Yber Companion	a	the	Fledgling Ybers Companions		the
+_FBBEEF096D6E335B	c_cbcla2	Lesser Yber Companion	a	the	Lesser Ybers Companions		the
+_E4E1840997B576C5	c_cbclb1	Gorged Yber Companion	a	the	Gorged Ybers Companions		the
+_78A15381794C770A	c_cbclb2	Vulgar Yber Companion	a	the	Vulgar Ybers Companions		the
+_F7913B7B383C5F04	c_cbclb3	Bloated Yber Companion	a	the	Bloated Ybers Companions		the
+_A30621D1CC7A639E	c_cbclb4	Prime Yber Companion	a	the	Prime Ybers Companions		the
+_A30621D10B8A639E	c_cbclc1	Vigilant Yber Companion	a	the	Vigilant Ybers Companions		the
+_9CC7B7FBA30AC1C8	c_cbclc2	Hungry Yber Companion	a	the	Hungry Ybers Companions		the
+_9889770FE30AC1C8	c_cbclc3	Scavenging Yber Companion	a	the	Scavenging Ybers Companions		the
+_FBE26B707D9D8FF9	c_cbclc4	Leering Yber Companion	a	the	Leering Ybers Companions		the
+_2857506D88787C91	c_cbclc7	Yberkan Companion					
+_A9A8148F17074B56	c_cbcld5	Corrah Companion					

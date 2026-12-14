@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <PRIMITIVES VERSION="1">
   <ROOT_PRIMITIVE TYPE="CPrimNode">
-    <ALIAS LAST_GENERATED="2159"/>
+    <ALIAS LAST_GENERATED="2166"/>
     <!--@expanded-->
     <CHILD TYPE="CPrimNode">
       <PROPERTY TYPE="string">
@@ -25738,6 +25738,379 @@
                   <STRING>alias</STRING>
                 </PROPERTY>
               </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>ZORAI_BEASTLORE_T1</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_11_24_zorai_beastlore.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>once</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>mission_icon : generic_generic</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : enix</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SF 15 250; SM 15 250; SH 15 250; SC 15 250</STRING>
+                  <STRING>req_mission_neg : R_11_21</STRING>
+                  <STRING>req_mission_neg : R_11_22</STRING>
+                  <STRING>req_mission_neg : R_11_23</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : ZORAI_BEASTLORE_T1_MIS_TITLE</STRING>
+                  <STRING>mission_desc : ZORAI_BEASTLORE_T1_MIS_DESC</STRING>
+                  <STRING># t1_talk</STRING>
+                  <STRING>add_compass_npc : enix</STRING>
+                  <STRING>talk_to : enix : ZORAI_BEASTLORE_T1_M_T1_TALK</STRING>
+                  <STRING>bot_chat : tell : enix : ZORAI_BEASTLORE_T1_P_BC_LORE</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2160"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>ZORAI_BEASTLORE_T2</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_11_24_zorai_beastlore.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>once</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>mission_icon : generic_generic</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : enix</STRING>
+                  <STRING>decl : place : mission_beastlore_zora_herd</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SF 15 250; SM 15 250; SH 15 250; SC 15 250</STRING>
+                  <STRING>req_mission : ZORAI_BEASTLORE_T1</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : ZORAI_BEASTLORE_T2_MIS_TITLE</STRING>
+                  <STRING>mission_desc : ZORAI_BEASTLORE_T2_MIS_DESC</STRING>
+                  <STRING># ldf_intro</STRING>
+                  <STRING>dyn_chat : enix : ZORAI_BEASTLORE_T2_P_LDF_INTRO : ldf_intro_resp ANSWER_OK</STRING>
+                  <STRING>fail</STRING>
+                  <STRING>jump_point : ldf_intro_resp</STRING>
+                  <STRING># t2_study</STRING>
+                  <STRING>add_compass_place : mission_beastlore_zora_herd</STRING>
+                  <STRING>target_fauna : chhjb1 : mission_beastlore_zora_herd</STRING>
+                  <STRING>target_fauna : cbbjb1</STRING>
+                  <STRING># t2_watch</STRING>
+                  <STRING>jump_point : t2_watch</STRING>
+                  <STRING>failure</STRING>
+                  <STRING>	jump : t2_watched</STRING>
+                  <STRING>/failure</STRING>
+                  <STRING>inside : mission_beastlore_zora_herd : 1200</STRING>
+                  <STRING>timer : 600</STRING>
+                  <STRING>set_obj : ZORAI_BEASTLORE_T2_O_WATCH</STRING>
+                  <STRING>kill_fauna : chhjb1 1</STRING>
+                  <STRING># t2_startled</STRING>
+                  <STRING>system_msg : ZORAI_BEASTLORE_T2_P_STARTLED</STRING>
+                  <STRING>jump : t2_watch</STRING>
+                  <STRING># t2_watched</STRING>
+                  <STRING>jump_point : t2_watched</STRING>
+                  <STRING>cancel_inside : mission_beastlore_zora_herd</STRING>
+                  <STRING>remove_compass_place : mission_beastlore_zora_herd</STRING>
+                  <STRING># t2_report</STRING>
+                  <STRING>jump_point : t2_report</STRING>
+                  <STRING>add_compass_npc : enix</STRING>
+                  <STRING>talk_to : enix : ZORAI_BEASTLORE_T2_M_T2_REPORT</STRING>
+                  <STRING>dyn_chat : enix : ZORAI_BEASTLORE_T2_P_QUIZ : t2_wrong_a ZORAI_BEASTLORE_T2_A_WRONG_1 : t2_wrong_b ZORAI_BEASTLORE_T2_A_WRONG_2 : t2_right ZORAI_BEASTLORE_T2_A_RIGHT</STRING>
+                  <STRING>jump : t2_report</STRING>
+                  <STRING>jump_point : t2_wrong_a</STRING>
+                  <STRING>jump : t2_wrong</STRING>
+                  <STRING>jump_point : t2_wrong_b</STRING>
+                  <STRING>jump : t2_wrong</STRING>
+                  <STRING>jump_point : t2_wrong</STRING>
+                  <STRING>bot_chat : tell : enix : ZORAI_BEASTLORE_T2_P_BC_WRONG</STRING>
+                  <STRING>jump : t2_watch</STRING>
+                  <STRING>jump_point : t2_right</STRING>
+                  <STRING>bot_chat : tell : enix : ZORAI_BEASTLORE_T2_P_BC_REPORT</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2161"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>ZORAI_BEASTLORE_T3</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_11_24_zorai_beastlore.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>once</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>mission_icon : generic_generic</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : enix</STRING>
+                  <STRING>decl : item : m0152chdca01</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SF 15 250; SM 15 250; SH 15 250; SC 15 250</STRING>
+                  <STRING>req_mission : ZORAI_BEASTLORE_T1</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : ZORAI_BEASTLORE_T3_MIS_TITLE</STRING>
+                  <STRING>mission_desc : ZORAI_BEASTLORE_T3_MIS_DESC</STRING>
+                  <STRING># ldf_intro</STRING>
+                  <STRING>dyn_chat : enix : ZORAI_BEASTLORE_T3_P_LDF_INTRO : ldf_intro_resp ANSWER_OK</STRING>
+                  <STRING>fail</STRING>
+                  <STRING>jump_point : ldf_intro_resp</STRING>
+                  <STRING># t3_loot</STRING>
+                  <STRING>loot_mp : m0152chdca01 3 1</STRING>
+                  <STRING># t3_give</STRING>
+                  <STRING>add_compass_npc : enix</STRING>
+                  <STRING>give_item : m0152chdca01 3 1 : enix</STRING>
+                  <STRING>bot_chat : tell : enix : ZORAI_BEASTLORE_T3_P_BC_SKIN</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2162"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>ZORAI_BEASTLORE_T4</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_11_24_zorai_beastlore.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>once</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>mission_icon : generic_generic</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : enix</STRING>
+                  <STRING>decl : bot : zora_guard_chief</STRING>
+                  <STRING>decl : creature_model : cbbjb1</STRING>
+                  <STRING>decl : place : mission_beastlore_zora_herd</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SF 15 250; SM 15 250; SH 15 250; SC 15 250</STRING>
+                  <STRING>req_mission : ZORAI_BEASTLORE_T1</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : ZORAI_BEASTLORE_T4_MIS_TITLE</STRING>
+                  <STRING>mission_desc : ZORAI_BEASTLORE_T4_MIS_DESC</STRING>
+                  <STRING># ldf_intro</STRING>
+                  <STRING>dyn_chat : enix : ZORAI_BEASTLORE_T4_P_LDF_INTRO : ldf_intro_resp ANSWER_OK</STRING>
+                  <STRING>fail</STRING>
+                  <STRING>jump_point : ldf_intro_resp</STRING>
+                  <STRING># t4_ask</STRING>
+                  <STRING>add_compass_npc : zora_guard_chief</STRING>
+                  <STRING>talk_to : zora_guard_chief : ZORAI_BEASTLORE_T4_M_T4_ASK</STRING>
+                  <STRING>bot_chat : tell : zora_guard_chief : ZORAI_BEASTLORE_T4_P_BC_PREDATORS</STRING>
+                  <STRING>remove_compass_npc : zora_guard_chief</STRING>
+                  <STRING># t4_hunt</STRING>
+                  <STRING>add_compass_place : mission_beastlore_zora_herd</STRING>
+                  <STRING>kill_fauna : cbbjb1 3</STRING>
+                  <STRING>remove_compass_place : mission_beastlore_zora_herd</STRING>
+                  <STRING># t4_report</STRING>
+                  <STRING>add_compass_npc : enix</STRING>
+                  <STRING>talk_to : enix : ZORAI_BEASTLORE_T4_M_T4_REPORT</STRING>
+                  <STRING>bot_chat : tell : enix : ZORAI_BEASTLORE_T4_P_BC_HUNTED</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2163"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_11_24</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_11_24_zorai_beastlore.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>once</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : enix</STRING>
+                  <STRING>decl : place : mission_beastlore_zora_herd</STRING>
+                  <STRING>decl : item : m0152chdca01</STRING>
+                  <STRING>decl : item : ittamingstick</STRING>
+                  <STRING>decl : sbrick : bttr01</STRING>
+                  <STRING>decl : sbrick : bttl01</STRING>
+                  <STRING>decl : sbrick : bttc01</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SF 25 250; SM 25 250; SH 25 250; SC 25 250</STRING>
+                  <STRING>req_mission_neg : R_11_21</STRING>
+                  <STRING>req_mission_neg : R_11_22</STRING>
+                  <STRING>req_mission_neg : R_11_23</STRING>
+                  <STRING>req_encyclo_thema : 5 17</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : R_11_24_MIS_TITLE</STRING>
+                  <STRING>mission_desc : R_11_24_MIS_DESC</STRING>
+                  <STRING># ldf_intro</STRING>
+                  <STRING>dyn_chat : enix : R_11_24_P_LDF_INTRO : ldf_intro_resp ANSWER_OK</STRING>
+                  <STRING>fail</STRING>
+                  <STRING>jump_point : ldf_intro_resp</STRING>
+                  <STRING># rite_approach</STRING>
+                  <STRING>add_compass_place : mission_beastlore_zora_herd</STRING>
+                  <STRING>visit : mission_beastlore_zora_herd</STRING>
+                  <STRING># rite_report</STRING>
+                  <STRING>add_compass_npc : enix</STRING>
+                  <STRING>talk_to : enix : R_11_24_M_RITE_REPORT</STRING>
+                  <STRING># rite_give</STRING>
+                  <STRING>give_item : m0152chdca01 1 1 : enix</STRING>
+                  <STRING>bot_chat : tell : enix : R_11_24_P_BC_ENDRITE</STRING>
+                  <STRING>learn_brick : bttr01; bttl01; bttc01 : enix</STRING>
+                  <STRING>recv_item : ittamingstick 1 10 : enix</STRING>
+                  <STRING>recv_xp : ST 20</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2164"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_11_24_UNLOCK</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_11_24_zorai_beastlore.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>no_list</STRING>
+                  <STRING>auto : R_11_24_UNLOCK_P_AUTO</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : enix</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SF 15 250; SM 15 250; SH 15 250; SC 15 250</STRING>
+                  <STRING>req_encyclo_thema_neg : 5 17</STRING>
+                  <STRING>req_mission_neg : R_11_21</STRING>
+                  <STRING>req_mission_neg : R_11_22</STRING>
+                  <STRING>req_mission_neg : R_11_23</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING>mission_desc : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING># step_unlock</STRING>
+                  <STRING>bot_chat : tell : giver : UNLOCK_RITE_P_INTRO</STRING>
+                  <STRING>encyclo_unlock : 5 17</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2165"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimNode">
@@ -39290,6 +39663,59 @@
               </PROPERTY>
               <CHILD TYPE="CPrimAlias">
                 <ALIAS VALUE="464"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="8731.904" Y="-2898.293" Z="0.000000"/>
+              <ANGLE VALUE="-1.047"/>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>193595160</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>chat_parameters</NAME>
+                <STRING>shop: ZORAI_TAMING_ACTION</STRING>
+                <STRING>shop: characteristics_seller</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>equipment</NAME>
+                <STRING>CL: 5</STRING>
+                <STRING>CU: 5</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>is_stuck</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>level</NAME>
+                <STRING>10</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>yongmiu$fct_t_trainer$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>zofc2</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_server</NAME>
+                <STRING>botsheet_range_fighter</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="2166"/>
                 <PROPERTY TYPE="string">
                   <NAME>class</NAME>
                   <STRING>alias</STRING>

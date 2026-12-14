@@ -186,6 +186,29 @@
   <DEFINITION Label="Master_Jungle_Forager" Value="Master_Jungle_Forager"/>
   <DEFINITION Label="Master_Lacustre_Forager" Value="Master_Lacustre_Forager"/>
   <DEFINITION Label="Master_Prime_Roots_Forager" Value="Master_Prime_Roots_Forager"/>
+  <DEFINITION Label="Novice_Tamer" Value="Novice_Tamer"/>
+  <DEFINITION Label="Tamer_Apprentice" Value="Tamer_Apprentice"/>
+  <DEFINITION Label="Tamer" Value="Tamer"/>
+  <DEFINITION Label="Desert_Tamer" Value="Desert_Tamer"/>
+  <DEFINITION Label="Forest_Tamer" Value="Forest_Tamer"/>
+  <DEFINITION Label="Jungle_Tamer" Value="Jungle_Tamer"/>
+  <DEFINITION Label="Lacustre_Tamer" Value="Lacustre_Tamer"/>
+  <DEFINITION Label="Prime_Roots_Tamer" Value="Prime_Roots_Tamer"/>
+  <DEFINITION Label="Advanced_Desert_Tamer" Value="Advanced_Desert_Tamer"/>
+  <DEFINITION Label="Advanced_Forest_Tamer" Value="Advanced_Forest_Tamer"/>
+  <DEFINITION Label="Advanced_Jungle_Tamer" Value="Advanced_Jungle_Tamer"/>
+  <DEFINITION Label="Advanced_Lacustre_Tamer" Value="Advanced_Lacustre_Tamer"/>
+  <DEFINITION Label="Advanced_Prime_Roots_Tamer" Value="Advanced_Prime_Roots_Tamer"/>
+  <DEFINITION Label="Expert_Desert_Tamer" Value="Expert_Desert_Tamer"/>
+  <DEFINITION Label="Expert_Forest_Tamer" Value="Expert_Forest_Tamer"/>
+  <DEFINITION Label="Expert_Jungle_Tamer" Value="Expert_Jungle_Tamer"/>
+  <DEFINITION Label="Expert_Lacustre_Tamer" Value="Expert_Lacustre_Tamer"/>
+  <DEFINITION Label="Expert_Prime_Roots_Tamer" Value="Expert_Prime_Roots_Tamer"/>
+  <DEFINITION Label="Master_Desert_Tamer" Value="Master_Desert_Tamer"/>
+  <DEFINITION Label="Master_Forest_Tamer" Value="Master_Forest_Tamer"/>
+  <DEFINITION Label="Master_Jungle_Tamer" Value="Master_Jungle_Tamer"/>
+  <DEFINITION Label="Master_Lacustre_Tamer" Value="Master_Lacustre_Tamer"/>
+  <DEFINITION Label="Master_Prime_Roots_Tamer" Value="Master_Prime_Roots_Tamer"/>
   <DEFINITION Label="Kami_Ally" Value="Kami_Ally"/>
   <DEFINITION Label="Karavan_Ally" Value="Karavan_Ally"/>
 

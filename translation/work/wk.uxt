@@ -8658,6 +8658,52 @@ Master_Lacustre_Forager	[Master Lacustre Forager]
 
 Master_Prime_Roots_Forager	[Master Prime Roots Forager]
 
+Novice_Tamer	[Novice Tamer]
+
+Tamer_Apprentice	[Tamer Apprentice]
+
+Tamer	[Tamer]
+
+Desert_Tamer	[Desert Tamer]
+
+Forest_Tamer	[Forest Tamer]
+
+Jungle_Tamer	[Jungle Tamer]
+
+Lacustre_Tamer	[Lakeland Tamer]
+
+Prime_Roots_Tamer	[Prime Roots Tamer]
+
+Advanced_Desert_Tamer	[Advanced Desert Tamer]
+
+Advanced_Forest_Tamer	[Advanced Forest Tamer]
+
+Advanced_Jungle_Tamer	[Advanced Jungle Tamer]
+
+Advanced_Lacustre_Tamer	[Advanced Lakeland Tamer]
+
+Advanced_Prime_Roots_Tamer	[Advanced Prime Roots Tamer]
+
+Expert_Desert_Tamer	[Expert Desert Tamer]
+
+Expert_Forest_Tamer	[Expert Forest Tamer]
+
+Expert_Jungle_Tamer	[Expert Jungle Tamer]
+
+Expert_Lacustre_Tamer	[Expert Lakeland Tamer]
+
+Expert_Prime_Roots_Tamer	[Expert Prime Roots Tamer]
+
+Master_Desert_Tamer	[Master Desert Tamer]
+
+Master_Forest_Tamer	[Master Forest Tamer]
+
+Master_Jungle_Tamer	[Master Jungle Tamer]
+
+Master_Lacustre_Tamer	[Master Lakeland Tamer]
+
+Master_Prime_Roots_Tamer	[Master Prime Roots Tamer]
+
 // Weather names (must be adjective)
 uiCloudy	[cloudy]
 
@@ -10383,6 +10429,8 @@ uiPATitleDemon2	[Demon 2]
 uiPATitleDemon3	[Demon 3]
 
 uiPATitleDemon4	[Demon 4]
+uiPATitleDemon5	[Companion]
+uiPATitlePacker5	[Companion]
 
 // Pack animals : chaque sac
 uiPABagTitlePacker0	[PACKER 1]

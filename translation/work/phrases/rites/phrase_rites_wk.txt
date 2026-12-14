@@ -159,3 +159,6 @@
 #include "rite_09_01_matis_and_zorai_wk.txt"
 #include "rite_12_04_tryker_story_wk.txt"
 #include "rite_12_10_region_libertylake_wk.txt"
+#include "rite_11_21_fyros_beastlore_wk.txt"
+#include "rite_11_22_matis_beastlore_wk.txt"
+#include "rite_11_24_zorai_beastlore_wk.txt"

@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <PRIMITIVES VERSION="1">
   <ROOT_PRIMITIVE TYPE="CPrimNode">
-    <ALIAS LAST_GENERATED="2657"/>
+    <ALIAS LAST_GENERATED="2664"/>
     <!--@expanded-->
     <CHILD TYPE="CPrimZone">
       <PROPERTY TYPE="string">
@@ -28643,6 +28643,384 @@
                     <STRING>alias</STRING>
                   </PROPERTY>
                 </CHILD>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>mission</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>FYROS_BEASTLORE_T1</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>script</NAME>
+                    <STRING># script generated from 'rite_11_21_fyros_beastlore.primitive'</STRING>
+                    <STRING></STRING>
+                    <STRING>#mission tags and pre-requisites</STRING>
+                    <STRING>once</STRING>
+                    <STRING>solo</STRING>
+                    <STRING>mission_icon : generic_generic</STRING>
+                    <STRING></STRING>
+                    <STRING>#Variables declaration</STRING>
+                    <STRING>decl : bot : giver</STRING>
+                    <STRING>decl : bot : player</STRING>
+                    <STRING>decl : bot : khalaham</STRING>
+                    <STRING></STRING>
+                    <STRING>#pre-requisites</STRING>
+                    <STRING>req_skill : SF 15 250; SM 15 250; SH 15 250; SC 15 250</STRING>
+                    <STRING>req_mission_neg : R_11_22</STRING>
+                    <STRING>req_mission_neg : R_11_23</STRING>
+                    <STRING>req_mission_neg : R_11_24</STRING>
+                    <STRING></STRING>
+                    <STRING>#script</STRING>
+                    <STRING>mission_title : FYROS_BEASTLORE_T1_MIS_TITLE</STRING>
+                    <STRING>mission_desc : FYROS_BEASTLORE_T1_MIS_DESC</STRING>
+                    <STRING># t1_talk</STRING>
+                    <STRING>add_compass_npc : khalaham</STRING>
+                    <STRING>talk_to : khalaham : FYROS_BEASTLORE_T1_M_T1_TALK</STRING>
+                    <STRING>bot_chat : tell : khalaham : FYROS_BEASTLORE_T1_P_BC_LORE</STRING>
+                    <STRING></STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="2658"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>mission</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>FYROS_BEASTLORE_T2</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>script</NAME>
+                    <STRING># script generated from 'rite_11_21_fyros_beastlore.primitive'</STRING>
+                    <STRING></STRING>
+                    <STRING>#mission tags and pre-requisites</STRING>
+                    <STRING>once</STRING>
+                    <STRING>solo</STRING>
+                    <STRING>mission_icon : generic_generic</STRING>
+                    <STRING></STRING>
+                    <STRING>#Variables declaration</STRING>
+                    <STRING>decl : bot : giver</STRING>
+                    <STRING>decl : bot : player</STRING>
+                    <STRING>decl : bot : khalaham</STRING>
+                    <STRING>decl : place : mission_beastlore_yubo_herd</STRING>
+                    <STRING></STRING>
+                    <STRING>#pre-requisites</STRING>
+                    <STRING>req_skill : SF 15 250; SM 15 250; SH 15 250; SC 15 250</STRING>
+                    <STRING>req_mission : FYROS_BEASTLORE_T1</STRING>
+                    <STRING></STRING>
+                    <STRING>#script</STRING>
+                    <STRING>mission_title : FYROS_BEASTLORE_T2_MIS_TITLE</STRING>
+                    <STRING>mission_desc : FYROS_BEASTLORE_T2_MIS_DESC</STRING>
+                    <STRING># ldf_intro</STRING>
+                    <STRING>dyn_chat : khalaham : FYROS_BEASTLORE_T2_P_LDF_INTRO : ldf_intro_resp ANSWER_OK</STRING>
+                    <STRING>fail</STRING>
+                    <STRING>jump_point : ldf_intro_resp</STRING>
+                    <STRING># t2_study</STRING>
+                    <STRING>add_compass_place : mission_beastlore_yubo_herd</STRING>
+                    <STRING>target_fauna : chdda1;chddb2;chddb3 : mission_beastlore_yubo_herd</STRING>
+                    <STRING># t2_watch</STRING>
+                    <STRING>jump_point : t2_watch</STRING>
+                    <STRING>failure</STRING>
+                    <STRING>	jump : t2_watched</STRING>
+                    <STRING>/failure</STRING>
+                    <STRING>inside : mission_beastlore_yubo_herd : 1200</STRING>
+                    <STRING>timer : 600</STRING>
+                    <STRING>any</STRING>
+                    <STRING>	set_obj : FYROS_BEASTLORE_T2_O_WATCH</STRING>
+                    <STRING>	kill_fauna : chdda1 1</STRING>
+                    <STRING>	hide_obj</STRING>
+                    <STRING>	kill_fauna : chddb2 1</STRING>
+                    <STRING>	hide_obj</STRING>
+                    <STRING>	kill_fauna : chddb3 1</STRING>
+                    <STRING>/any</STRING>
+                    <STRING># t2_startled</STRING>
+                    <STRING>system_msg : FYROS_BEASTLORE_T2_P_STARTLED</STRING>
+                    <STRING>jump : t2_watch</STRING>
+                    <STRING># t2_watched</STRING>
+                    <STRING>jump_point : t2_watched</STRING>
+                    <STRING>cancel_inside : mission_beastlore_yubo_herd</STRING>
+                    <STRING>remove_compass_place : mission_beastlore_yubo_herd</STRING>
+                    <STRING># t2_report</STRING>
+                    <STRING>jump_point : t2_report</STRING>
+                    <STRING>add_compass_npc : khalaham</STRING>
+                    <STRING>talk_to : khalaham : FYROS_BEASTLORE_T2_M_T2_REPORT</STRING>
+                    <STRING>dyn_chat : khalaham : FYROS_BEASTLORE_T2_P_QUIZ : t2_wrong_a FYROS_BEASTLORE_T2_A_WRONG_1 : t2_right FYROS_BEASTLORE_T2_A_RIGHT : t2_wrong_b FYROS_BEASTLORE_T2_A_WRONG_2</STRING>
+                    <STRING>jump : t2_report</STRING>
+                    <STRING>jump_point : t2_wrong_a</STRING>
+                    <STRING>jump : t2_wrong</STRING>
+                    <STRING>jump_point : t2_wrong_b</STRING>
+                    <STRING>jump : t2_wrong</STRING>
+                    <STRING>jump_point : t2_wrong</STRING>
+                    <STRING>bot_chat : tell : khalaham : FYROS_BEASTLORE_T2_P_BC_WRONG</STRING>
+                    <STRING>jump : t2_watch</STRING>
+                    <STRING>jump_point : t2_right</STRING>
+                    <STRING>bot_chat : tell : khalaham : FYROS_BEASTLORE_T2_P_BC_REPORT</STRING>
+                    <STRING></STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="2659"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>mission</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>FYROS_BEASTLORE_T3</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>script</NAME>
+                    <STRING># script generated from 'rite_11_21_fyros_beastlore.primitive'</STRING>
+                    <STRING></STRING>
+                    <STRING>#mission tags and pre-requisites</STRING>
+                    <STRING>once</STRING>
+                    <STRING>solo</STRING>
+                    <STRING>mission_icon : generic_generic</STRING>
+                    <STRING></STRING>
+                    <STRING>#Variables declaration</STRING>
+                    <STRING>decl : bot : giver</STRING>
+                    <STRING>decl : bot : player</STRING>
+                    <STRING>decl : bot : khalaham</STRING>
+                    <STRING>decl : item : m0152chdca01</STRING>
+                    <STRING></STRING>
+                    <STRING>#pre-requisites</STRING>
+                    <STRING>req_skill : SF 15 250; SM 15 250; SH 15 250; SC 15 250</STRING>
+                    <STRING>req_mission : FYROS_BEASTLORE_T1</STRING>
+                    <STRING></STRING>
+                    <STRING>#script</STRING>
+                    <STRING>mission_title : FYROS_BEASTLORE_T3_MIS_TITLE</STRING>
+                    <STRING>mission_desc : FYROS_BEASTLORE_T3_MIS_DESC</STRING>
+                    <STRING># ldf_intro</STRING>
+                    <STRING>dyn_chat : khalaham : FYROS_BEASTLORE_T3_P_LDF_INTRO : ldf_intro_resp ANSWER_OK</STRING>
+                    <STRING>fail</STRING>
+                    <STRING>jump_point : ldf_intro_resp</STRING>
+                    <STRING># t3_loot</STRING>
+                    <STRING>loot_mp : m0152chdca01 3 1</STRING>
+                    <STRING># t3_give</STRING>
+                    <STRING>add_compass_npc : khalaham</STRING>
+                    <STRING>give_item : m0152chdca01 3 1 : khalaham</STRING>
+                    <STRING>bot_chat : tell : khalaham : FYROS_BEASTLORE_T3_P_BC_SKIN</STRING>
+                    <STRING></STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="2660"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>mission</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>FYROS_BEASTLORE_T4</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>script</NAME>
+                    <STRING># script generated from 'rite_11_21_fyros_beastlore.primitive'</STRING>
+                    <STRING></STRING>
+                    <STRING>#mission tags and pre-requisites</STRING>
+                    <STRING>once</STRING>
+                    <STRING>solo</STRING>
+                    <STRING>mission_icon : generic_generic</STRING>
+                    <STRING></STRING>
+                    <STRING>#Variables declaration</STRING>
+                    <STRING>decl : bot : giver</STRING>
+                    <STRING>decl : bot : player</STRING>
+                    <STRING>decl : bot : khalaham</STRING>
+                    <STRING>decl : bot : pyr_guard_chief</STRING>
+                    <STRING>decl : creature_model : cccdb1</STRING>
+                    <STRING>decl : place : mission_beastlore_yubo_herd</STRING>
+                    <STRING></STRING>
+                    <STRING>#pre-requisites</STRING>
+                    <STRING>req_skill : SF 15 250; SM 15 250; SH 15 250; SC 15 250</STRING>
+                    <STRING>req_mission : FYROS_BEASTLORE_T1</STRING>
+                    <STRING></STRING>
+                    <STRING>#script</STRING>
+                    <STRING>mission_title : FYROS_BEASTLORE_T4_MIS_TITLE</STRING>
+                    <STRING>mission_desc : FYROS_BEASTLORE_T4_MIS_DESC</STRING>
+                    <STRING># ldf_intro</STRING>
+                    <STRING>dyn_chat : khalaham : FYROS_BEASTLORE_T4_P_LDF_INTRO : ldf_intro_resp ANSWER_OK</STRING>
+                    <STRING>fail</STRING>
+                    <STRING>jump_point : ldf_intro_resp</STRING>
+                    <STRING># t4_ask</STRING>
+                    <STRING>add_compass_npc : pyr_guard_chief</STRING>
+                    <STRING>talk_to : pyr_guard_chief : FYROS_BEASTLORE_T4_M_T4_ASK</STRING>
+                    <STRING>bot_chat : tell : pyr_guard_chief : FYROS_BEASTLORE_T4_P_BC_PREDATORS</STRING>
+                    <STRING>remove_compass_npc : pyr_guard_chief</STRING>
+                    <STRING># t4_hunt</STRING>
+                    <STRING>add_compass_place : mission_beastlore_yubo_herd</STRING>
+                    <STRING>kill_fauna : cccdb1 3</STRING>
+                    <STRING>remove_compass_place : mission_beastlore_yubo_herd</STRING>
+                    <STRING># t4_report</STRING>
+                    <STRING>add_compass_npc : khalaham</STRING>
+                    <STRING>talk_to : khalaham : FYROS_BEASTLORE_T4_M_T4_REPORT</STRING>
+                    <STRING>bot_chat : tell : khalaham : FYROS_BEASTLORE_T4_P_BC_HUNTED</STRING>
+                    <STRING></STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="2661"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>mission</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>R_11_21</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>script</NAME>
+                    <STRING># script generated from 'rite_11_21_fyros_beastlore.primitive'</STRING>
+                    <STRING></STRING>
+                    <STRING>#mission tags and pre-requisites</STRING>
+                    <STRING>once</STRING>
+                    <STRING>solo</STRING>
+                    <STRING>mission_icon : generic_rite</STRING>
+                    <STRING></STRING>
+                    <STRING>#Variables declaration</STRING>
+                    <STRING>decl : bot : giver</STRING>
+                    <STRING>decl : bot : player</STRING>
+                    <STRING>decl : bot : khalaham</STRING>
+                    <STRING>decl : place : mission_beastlore_yubo_herd</STRING>
+                    <STRING>decl : item : m0152chdca01</STRING>
+                    <STRING>decl : item : ittamingstick</STRING>
+                    <STRING>decl : sbrick : bttr01</STRING>
+                    <STRING>decl : sbrick : bttl01</STRING>
+                    <STRING>decl : sbrick : bttc01</STRING>
+                    <STRING></STRING>
+                    <STRING>#pre-requisites</STRING>
+                    <STRING>req_skill : SF 25 250; SM 25 250; SH 25 250; SC 25 250</STRING>
+                    <STRING>req_mission_neg : R_11_22</STRING>
+                    <STRING>req_mission_neg : R_11_23</STRING>
+                    <STRING>req_mission_neg : R_11_24</STRING>
+                    <STRING>req_encyclo_thema : 5 13</STRING>
+                    <STRING></STRING>
+                    <STRING>#script</STRING>
+                    <STRING>mission_title : R_11_21_MIS_TITLE</STRING>
+                    <STRING>mission_desc : R_11_21_MIS_DESC</STRING>
+                    <STRING># ldf_intro</STRING>
+                    <STRING>dyn_chat : khalaham : R_11_21_P_LDF_INTRO : ldf_intro_resp ANSWER_OK</STRING>
+                    <STRING>fail</STRING>
+                    <STRING>jump_point : ldf_intro_resp</STRING>
+                    <STRING># rite_approach</STRING>
+                    <STRING>add_compass_place : mission_beastlore_yubo_herd</STRING>
+                    <STRING>visit : mission_beastlore_yubo_herd</STRING>
+                    <STRING># rite_report</STRING>
+                    <STRING>add_compass_npc : khalaham</STRING>
+                    <STRING>talk_to : khalaham : R_11_21_M_RITE_REPORT</STRING>
+                    <STRING># rite_give</STRING>
+                    <STRING>give_item : m0152chdca01 1 1 : khalaham</STRING>
+                    <STRING>bot_chat : tell : khalaham : R_11_21_P_BC_ENDRITE</STRING>
+                    <STRING>learn_brick : bttr01; bttl01; bttc01 : khalaham</STRING>
+                    <STRING>recv_item : ittamingstick 1 10 : khalaham</STRING>
+                    <STRING>recv_xp : ST 20</STRING>
+                    <STRING></STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="2662"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>mission</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>R_11_21_UNLOCK</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>script</NAME>
+                    <STRING># script generated from 'rite_11_21_fyros_beastlore.primitive'</STRING>
+                    <STRING></STRING>
+                    <STRING>#mission tags and pre-requisites</STRING>
+                    <STRING>solo</STRING>
+                    <STRING>no_list</STRING>
+                    <STRING>auto : R_11_21_UNLOCK_P_AUTO</STRING>
+                    <STRING>mission_icon : generic_rite</STRING>
+                    <STRING></STRING>
+                    <STRING>#Variables declaration</STRING>
+                    <STRING>decl : bot : giver</STRING>
+                    <STRING>decl : bot : player</STRING>
+                    <STRING>decl : bot : khalaham</STRING>
+                    <STRING></STRING>
+                    <STRING>#pre-requisites</STRING>
+                    <STRING>req_skill : SF 15 250; SM 15 250; SH 15 250; SC 15 250</STRING>
+                    <STRING>req_encyclo_thema_neg : 5 13</STRING>
+                    <STRING>req_mission_neg : R_11_22</STRING>
+                    <STRING>req_mission_neg : R_11_23</STRING>
+                    <STRING>req_mission_neg : R_11_24</STRING>
+                    <STRING></STRING>
+                    <STRING>#script</STRING>
+                    <STRING>mission_title : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                    <STRING>mission_desc : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                    <STRING># step_unlock</STRING>
+                    <STRING>bot_chat : tell : giver : UNLOCK_RITE_P_INTRO</STRING>
+                    <STRING>encyclo_unlock : 5 13</STRING>
+                    <STRING></STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="2663"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
               </CHILD>
             </CHILD>
           </CHILD>
@@ -29287,6 +29665,51 @@
               </PROPERTY>
               <CHILD TYPE="CPrimAlias">
                 <ALIAS VALUE="216"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="18836.765" Y="-24327.147" Z="0.000000"/>
+              <ANGLE VALUE="-2.994"/>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>4769800</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>chat_parameters</NAME>
+                <STRING>shop: FYROS_TAMING_ACTION</STRING>
+                <STRING>shop: characteristics_seller</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>equipment</NAME>
+                <STRING>CL: 5</STRING>
+                <STRING>CU: 5</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>is_stuck</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>ariokitam$fct_t_trainer$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>fyfc2</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="2664"/>
                 <PROPERTY TYPE="string">
                   <NAME>class</NAME>
                   <STRING>alias</STRING>

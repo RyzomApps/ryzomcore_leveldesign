@@ -4,6 +4,10 @@
 		<ATOM Name="Title" Value="ENCY_ALB_05"/>
 		<ARRAY Name="Themas">
 			<ATOM Value="thema_05_12.encyclo_thema"/>
+			<ATOM Value="thema_05_13.encyclo_thema"/>
+			<ATOM Value="thema_05_14.encyclo_thema"/>
+			<ATOM Value="thema_05_16.encyclo_thema"/>
+			<ATOM Value="thema_05_17.encyclo_thema"/>
 		</ARRAY>
 		<ATOM Name="AlbumNumber" Value="5"/>
 	</STRUCT>

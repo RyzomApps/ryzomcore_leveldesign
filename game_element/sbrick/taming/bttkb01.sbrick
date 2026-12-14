@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<FORM Version="4.0" State="modified">
+  <PARENT Filename="_bttkb.sbrick"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="IndexInFamily" Value="1"/>
+      <ATOM Name="SabrinaCost" Value="-10"/>
+      <ATOM Name="SPCost" Value="10"/>
+      <ATOM Name="Property 0" Value="COMPANION_BOND: 1"/>
+      <ATOM Name="Skill" Value="ST"/>
+      <ATOM Name="LearnRequiresOneOfSkills" Value="ST 0"/>
+      <ATOM Name="LearnRequiresBricks" Value="BTTK01"/>
+    </STRUCT>
+    <STRUCT Name="Client">
+      <ATOM Name="Icon" Value="ico_tame_bond.tga"/>
+    </STRUCT>
+  </STRUCT>
+</FORM>

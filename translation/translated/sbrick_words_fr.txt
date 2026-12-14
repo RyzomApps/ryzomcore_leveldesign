@@ -4445,3 +4445,81 @@ _0000000000000000	bcbmea44_hbm2sa_3	Crafting Plan / High Quality Long Axe of the
 _0000000000000000	bcbmea45_hbm1ps_2	Crafting Plan / Medium Quality Spear of the High Tribes	a	the				Crafting Plan / Medium Quality Spear of the High Tribes.	
 _0000000000000000	bcbmea46_hbm1ps_3	Crafting Plan / High Quality Spear of the High Tribes	a	the				Crafting Plan / High Quality Spear of the High Tribes.	
 _0000000000000000	bcbmea47_hbm1ss_2	Crafting Plan / Medium Quality Sword of the High Tribes	a	the				Crafting Plan / Medium Quality Sword of the High Tribes.	
+_271FBAC77A8FC965	BTTR01	Tame	a	the				Calm a wild beast of the fauna and make it your companion. You need a taming stick in the Taming Stick slot of your equipment, a beast stanza and a focus credit. The stick must be sound, and its quality must be at least the level of the beast.	
+_0652F26E9421D4F7	BTTL01	Tame Beast lv 10	a	the				Tames beasts up to level 10.	
+_4652F26E9421D8F8	BTTL02	Tame Beast lv 20	a	the				Tames beasts up to level 20.	
+_8652F26E9421DCF9	BTTL03	Tame Beast lv 30	a	the				Tames beasts up to level 30.	
+_C752F26E9421E0FA	BTTL04	Tame Beast lv 40	a	the				Tames beasts up to level 40.	
+_0752F26E9421E4FB	BTTL05	Tame Beast lv 50	a	the				Tames beasts up to level 50.	
+_4752F26E9421E8FC	BTTL06	Tame Beast lv 60	a	the				Tames beasts up to level 60.	
+_8752F26E9421ECFD	BTTL07	Tame Beast lv 70	a	the				Tames beasts up to level 70.	
+_C852F26E9421F0FE	BTTL08	Tame Beast lv 80	a	the				Tames beasts up to level 80.	
+_0852F26E9421F4FF	BTTL09	Tame Beast lv 90	a	the				Tames beasts up to level 90.	
+_3D22174E95D5CB3B	BTTL10	Tame Beast lv 100	a	the				Tames beasts up to level 100.	
+_3D22174E95D5D73B	BTTL11	Tame Beast lv 110	a	the				Tames beasts up to level 110.	
+_3D22174E95D5E33B	BTTL12	Tame Beast lv 120	a	the				Tames beasts up to level 120.	
+_3D22174E95D5EF3B	BTTL13	Tame Beast lv 130	a	the				Tames beasts up to level 130.	
+_3D22174E95D5FB3B	BTTL14	Tame Beast lv 140	a	the				Tames beasts up to level 140.	
+_3D22174E95D5073B	BTTL15	Tame Beast lv 150	a	the				Tames beasts up to level 150.	
+_3D22174E95D5133B	BTTL16	Tame Beast lv 160	a	the				Tames beasts up to level 160.	
+_3D22174E95D51F3B	BTTL17	Tame Beast lv 170	a	the				Tames beasts up to level 170.	
+_3D22174E95D52B3B	BTTL18	Tame Beast lv 180	a	the				Tames beasts up to level 180.	
+_3D22174E95D5373B	BTTL19	Tame Beast lv 190	a	the				Tames beasts up to level 190.	
+_3D22174E95D5CB3E	BTTL20	Tame Beast lv 200	a	the				Tames beasts up to level 200.	
+_3D22174E95D5D73E	BTTL21	Tame Beast lv 210	a	the				Tames beasts up to level 210.	
+_3D22174E95D5E33E	BTTL22	Tame Beast lv 220	a	the				Tames beasts up to level 220.	
+_3D22174E95D5EF3E	BTTL23	Tame Beast lv 230	a	the				Tames beasts up to level 230.	
+_3D22174E95D5FB3E	BTTL24	Tame Beast lv 240	a	the				Tames beasts up to level 240.	
+_3D22174E95D5073E	BTTL25	Tame Beast lv 250	a	the				Tames beasts up to level 250.	
+_7000BDE9BD16A9A2	BTTC01	Focus Credit 1	a	the				Pays the cost of a Tame stanza with 10 focus.	
+_B000BDE9BD16ADA3	BTTC02	Focus Credit 2	a	the				Pays the cost of a Tame stanza with 20 focus.	
+_F000BDE9BD16B1A4	BTTC03	Focus Credit 3	a	the				Pays the cost of a Tame stanza with 30 focus.	
+_3100BDE9BD16B5A5	BTTC04	Focus Credit 4	a	the				Pays the cost of a Tame stanza with 40 focus.	
+_7100BDE9BD16B9A6	BTTC05	Focus Credit 5	a	the				Pays the cost of a Tame stanza with 50 focus.	
+_B100BDE9BD16BDA7	BTTC06	Focus Credit 6	a	the				Pays the cost of a Tame stanza with 60 focus.	
+_F100BDE9BD16C1A8	BTTC07	Focus Credit 7	a	the				Pays the cost of a Tame stanza with 70 focus.	
+_3200BDE9BD16C5A9	BTTC08	Focus Credit 8	a	the				Pays the cost of a Tame stanza with 80 focus.	
+_7200BDE9BD16C9AA	BTTC09	Focus Credit 9	a	the				Pays the cost of a Tame stanza with 90 focus.	
+_AF6443F5701B5EE1	BTTC10	Focus Credit 10	a	the				Pays the cost of a Tame stanza with 100 focus.	
+_AF6443F5702B62E2	BTTC11	Focus Credit 11	a	the				Pays the cost of a Tame stanza with 110 focus.	
+_AF6443F5703B66E3	BTTC12	Focus Credit 12	a	the				Pays the cost of a Tame stanza with 120 focus.	
+_AF6443F5704B6AE4	BTTC13	Focus Credit 13	a	the				Pays the cost of a Tame stanza with 130 focus.	
+_AF6443F5705B6EE5	BTTC14	Focus Credit 14	a	the				Pays the cost of a Tame stanza with 140 focus.	
+_AF6443F5706B72E6	BTTC15	Focus Credit 15	a	the				Pays the cost of a Tame stanza with 150 focus.	
+_2546FDA99F516047	BTTOP01	Patience 1	a	the				Waits 2 s longer before the beast is tamed, and gives credit.	
+_A646FDAA9F616047	BTTOP02	Patience 2	a	the				Waits 4 s longer before the beast is tamed, and gives credit.	
+_2646FDAB9F716047	BTTOP03	Patience 3	a	the				Waits 6 s longer before the beast is tamed, and gives credit.	
+_15979EC5313EAC01	BTTOR01	Reach 1	a	the				Tames beasts up to 5 m further away (at most 30 m).	
+_EC9D11548944E9DE	BTTOR02	Reach 2	a	the				Tames beasts up to 10 m further away (at most 30 m).	
+_EC9D115489A4EDDE	BTTOR03	Reach 3	a	the				Tames beasts up to 15 m further away (at most 30 m).	
+_EC9D11548964F5DE	BTTOR04	Reach 4	a	the				Tames beasts up to 20 m further away (at most 30 m).	
+_EC9D115489C4F9DE	BTTOR05	Reach 5	a	the				Tames beasts up to 25 m further away (at most 30 m).	
+_F651BB17CBADFDC8	BTTOQ01	Quick Hands 1	a	the				Shortens the taming by 1 s.	
+_3651BB170BBDFDC8	BTTOQ02	Quick Hands 2	a	the				Shortens the taming by 2 s.	
+_6CF77449E2F348E5	BTTOS01	Steady Hand 1	a	the				Adds 5% to the chance of taming the beast.	
+_A85E9CE1E2C439B1	BTTOS02	Steady Hand 2	a	the				Adds 10% to the chance of taming the beast.	
+_E85E9CE1E22439B1	BTTOS03	Steady Hand 3	a	the				Adds 15% to the chance of taming the beast.	
+_8CA0890E04B6D03A	BTTOE01	Ecosystem Lore: Desert	a	the				Adds 15% to the chance of taming beasts of the Desert.	
+_CC90AD1A84C6D03B	BTTOE02	Ecosystem Lore: Forest	a	the				Adds 15% to the chance of taming beasts of the Forest.	
+_D10F3E4038DB4FEB	BTTOE03	Ecosystem Lore: Lakes	a	the				Adds 15% to the chance of taming beasts of the Lakes.	
+_8B6FB52485E69425	BTTOE04	Ecosystem Lore: Jungle	a	the				Adds 15% to the chance of taming beasts of the Jungle.	
+_667227735AB943CF	BTTOE05	Ecosystem Lore: Prime Roots	a	the				Adds 15% to the chance of taming beasts of the Prime Roots.	
+_088E45DBD9D77C26	BTTK01	Call Companion	a	the				Calls out the companion in your Companion slot, beside you. Add the roles it is to do (Companion Loot, Heal, Care) and a Companion Bond that pays for them. Casting it again while the companion is out changes its roles.	
+_47E75B6CEADAFFF0	BTTKL01	Companion Loot	a	the				Role: the companion loots the corpses near you. Costs 10, paid by a Companion Bond.	
+_2E6EF5BBD71C7AE4	BTTKH01	Companion Heal	a	the				Role: the companion heals you. Costs 10, paid by a Companion Bond.	
+_637B286BDAAF071E	BTTKC01	Companion Care	a	the				Role: the companion tends the forage sources you extract. Costs 10, paid by a Companion Bond.	
+_ED87E20CF1043364	BTTKB01	Companion Bond 1	a	the				Pays for 1 companion role in a Call Companion stanza.	
+_7E1F2C3FEA2B8915	BTTKB02	Companion Bond 2	a	the				Pays for 2 companion roles in a Call Companion stanza.	
+_C63C9FD65742722C	BTTKB03	Companion Bond 3	a	the				Pays for 3 companion roles in a Call Companion stanza.	
+_06558F87796F8E18	bcfmea40_fts	Taming Stick - Basic Quality	a	the				Crafting plan for Fyros taming sticks.	
+_DF50DC099B5DA4C0	bcfmea41_fts_2	Taming Stick - Medium Quality	a	the				Crafting plan for Medium Quality Fyros taming sticks.	
+_0E9E5306FA90BD72	bcfmea42_fts_3	Taming Stick - High Quality	a	the				Crafting plan for High Quality Fyros taming sticks.	
+_364C68A0D0A84DB7	bcmmea40_mts	Taming Stick - Basic Quality	a	the				Crafting plan for Matis taming sticks.	
+_44643B76F20C138F	bcmmea41_mts_2	Taming Stick - Medium Quality	a	the				Crafting plan for Medium Quality Matis taming sticks.	
+_AA1A5457B8B1F987	bcmmea42_mts_3	Taming Stick - High Quality	a	the				Crafting plan for High Quality Matis taming sticks.	
+_D7A4F1A365BAD40E	bctmea40_tts	Taming Stick - Basic Quality	a	the				Crafting plan for Tryker taming sticks.	
+_D94C693C391B6C81	bctmea41_tts_2	Taming Stick - Medium Quality	a	the				Crafting plan for Medium Quality Tryker taming sticks.	
+_E83BFE56A08A57E3	bctmea42_tts_3	Taming Stick - High Quality	a	the				Crafting plan for High Quality Tryker taming sticks.	
+_3BF318A0786146B8	bczmea40_zts	Taming Stick - Basic Quality	a	the				Crafting plan for Zoraï taming sticks.	
+_2678367DAD04F093	bczmea41_zts_2	Taming Stick - Medium Quality	a	the				Crafting plan for Medium Quality Zoraï taming sticks.	
+_867BC036795537AC	bczmea42_zts_3	Taming Stick - High Quality	a	the				Crafting plan for High Quality Zoraï taming sticks.	

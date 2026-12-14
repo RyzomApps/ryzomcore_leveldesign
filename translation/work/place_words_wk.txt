@@ -1079,3 +1079,6 @@ uiR2_Primes24	Kitin Desolation the	in	the
 uiR2_Primes07	Ruins of the Past the	in	the		
 uiR2_Primes11	Valley of Spores the	in	the		
 uiR2_Primes12	The Hive the	in	the		
+mission_beastlore_yubo_herd	Yubo Grazing Grounds	the				
+mission_beastlore_capryni_herd	Capryni Grazing Grounds	the				
+mission_beastlore_zora_herd	Grazing Grounds of Zora	the				

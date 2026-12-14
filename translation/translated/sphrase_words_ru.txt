@@ -3985,3 +3985,77 @@ _0000000000000000	abckamsea03	Grade 3 Kamist Shield Pattern			Plan For Grade 3 K
 _0000000000000000	abckarsea01	Grade 1 Karavaneer Shield Pattern			Plan For Grade 1 Karavaneer Shield
 _0000000000000000	abckarsea02	Grade 2 Karavaneer Shield Pattern			Plan For Grade 2 Karavaneer Shield
 _0000000000000000	abckarsea03	Grade 3 Karavaneer Shield Pattern			Plan For Grade 3 Karavaneer Shield
+_31B3C6544AB346D0	ABTTR01	Tame			Tames a beast of level 10 or less and makes it your companion. Includes the Tame and beast level 10 stanzas and a focus credit.
+_F796048B835AFCB9	ABTTL02	Tame Beast lv 20			Tames beasts up to level 20.
+_F796048C836A00B9	ABTTL03	Tame Beast lv 30			Tames beasts up to level 30.
+_F796048D837A04B9	ABTTL04	Tame Beast lv 40			Tames beasts up to level 40.
+_F796048E838A08B9	ABTTL05	Tame Beast lv 50			Tames beasts up to level 50.
+_F796048F839A0CB9	ABTTL06	Tame Beast lv 60			Tames beasts up to level 60.
+_F796049083AA10B9	ABTTL07	Tame Beast lv 70			Tames beasts up to level 70.
+_F796049183BA14B9	ABTTL08	Tame Beast lv 80			Tames beasts up to level 80.
+_F796049283CA18B9	ABTTL09	Tame Beast lv 90			Tames beasts up to level 90.
+_1683115F799F4BD4	ABTTL10	Tame Beast lv 100			Tames beasts up to level 100.
+_1693115F79BF4BD4	ABTTL11	Tame Beast lv 110			Tames beasts up to level 110.
+_16A3115F79DF4BD4	ABTTL12	Tame Beast lv 120			Tames beasts up to level 120.
+_16B3115F79FF4BD4	ABTTL13	Tame Beast lv 130			Tames beasts up to level 130.
+_16C3115F791F4BD4	ABTTL14	Tame Beast lv 140			Tames beasts up to level 140.
+_16D3115F793F4BD4	ABTTL15	Tame Beast lv 150			Tames beasts up to level 150.
+_16E3115F795F4BD4	ABTTL16	Tame Beast lv 160			Tames beasts up to level 160.
+_16F3115F797F4BD4	ABTTL17	Tame Beast lv 170			Tames beasts up to level 170.
+_1603115F799F4BD4	ABTTL18	Tame Beast lv 180			Tames beasts up to level 180.
+_1613115F79BF4BD4	ABTTL19	Tame Beast lv 190			Tames beasts up to level 190.
+_1683155F799F53D4	ABTTL20	Tame Beast lv 200			Tames beasts up to level 200.
+_1693155F79BF53D4	ABTTL21	Tame Beast lv 210			Tames beasts up to level 210.
+_16A3155F79DF53D4	ABTTL22	Tame Beast lv 220			Tames beasts up to level 220.
+_16B3155F79FF53D4	ABTTL23	Tame Beast lv 230			Tames beasts up to level 230.
+_16C3155F791F53D4	ABTTL24	Tame Beast lv 240			Tames beasts up to level 240.
+_16D3155F793F53D4	ABTTL25	Tame Beast lv 250			Tames beasts up to level 250.
+_571B7A4FFA703D5D	ABTTC02	Focus Credit 2			Pays the cost of a Tame stanza with 20 focus.
+_571B7E4FFA803D5E	ABTTC03	Focus Credit 3			Pays the cost of a Tame stanza with 30 focus.
+_571B824FFA903D5F	ABTTC04	Focus Credit 4			Pays the cost of a Tame stanza with 40 focus.
+_571B864FFAA03D60	ABTTC05	Focus Credit 5			Pays the cost of a Tame stanza with 50 focus.
+_571B8A4FFAB03D61	ABTTC06	Focus Credit 6			Pays the cost of a Tame stanza with 60 focus.
+_571B8E4FFAC03D62	ABTTC07	Focus Credit 7			Pays the cost of a Tame stanza with 70 focus.
+_571B924FFAD03D63	ABTTC08	Focus Credit 8			Pays the cost of a Tame stanza with 80 focus.
+_571B964FFAE03D64	ABTTC09	Focus Credit 9			Pays the cost of a Tame stanza with 90 focus.
+_6833344887669C20	ABTTC10	Focus Credit 10			Pays the cost of a Tame stanza with 100 focus.
+_A83334488776A020	ABTTC11	Focus Credit 11			Pays the cost of a Tame stanza with 110 focus.
+_E83334488786A420	ABTTC12	Focus Credit 12			Pays the cost of a Tame stanza with 120 focus.
+_283334488796A820	ABTTC13	Focus Credit 13			Pays the cost of a Tame stanza with 130 focus.
+_6933344887A6AC20	ABTTC14	Focus Credit 14			Pays the cost of a Tame stanza with 140 focus.
+_A933344887B6B020	ABTTC15	Focus Credit 15			Pays the cost of a Tame stanza with 150 focus.
+_15EAE6363BA354C7	ABTTOP01	Patience 1			Waits 2 s longer before the beast is tamed, and gives credit.
+_15EAEA387BA354C7	ABTTOP02	Patience 2			Waits 4 s longer before the beast is tamed, and gives credit.
+_15EAEE3ABBA354C7	ABTTOP03	Patience 3			Waits 6 s longer before the beast is tamed, and gives credit.
+_440ADF41C6EEA4BF	ABTTOR01	Reach 1			Tames beasts up to 5 m further away (at most 30 m).
+_1CF2539C17CCE219	ABTTOR02	Reach 2			Tames beasts up to 10 m further away (at most 30 m).
+_5DF2539C57DCE219	ABTTOR03	Reach 3			Tames beasts up to 15 m further away (at most 30 m).
+_1C02539C98ECE219	ABTTOR04	Reach 4			Tames beasts up to 20 m further away (at most 30 m).
+_5D02539CD8FCE219	ABTTOR05	Reach 5			Tames beasts up to 25 m further away (at most 30 m).
+_F04649F7FD71B7FC	ABTTOQ01	Quick Hands 1			Shortens the taming by 1 s.
+_F04649F73D71B7FE	ABTTOQ02	Quick Hands 2			Shortens the taming by 2 s.
+_D2C877CCCB06CB60	ABTTOS01	Steady Hand 1			Adds 5% to the chance of taming the beast.
+_D68CA6BCACA82A61	ABTTOS02	Steady Hand 2			Adds 10% to the chance of taming the beast.
+_178CA6BCECA82A62	ABTTOS03	Steady Hand 3			Adds 15% to the chance of taming the beast.
+_3F8F55C912ED4767	ABTTOE01	Ecosystem Lore: Desert			Adds 15% to the chance of taming beasts of the Desert.
+_3F7F81CB128D4F68	ABTTOE02	Ecosystem Lore: Forest			Adds 15% to the chance of taming beasts of the Forest.
+_52D754E95044E434	ABTTOE03	Ecosystem Lore: Lakes			Adds 15% to the chance of taming beasts of the Lakes.
+_BF4D7DD192EE2361	ABTTOE04	Ecosystem Lore: Jungle			Adds 15% to the chance of taming beasts of the Jungle.
+_8C895C44DFFA1DA3	ABTTOE05	Ecosystem Lore: Prime Roots			Adds 15% to the chance of taming beasts of the Prime Roots.
+_0000000000000000	ABTTK01	Call Companion			Calls your companion out to your side, with the Loot role and a Companion Bond.
+_A65227FDEC135C18	ABTTKH01	Companion Heal			Role: the companion heals you. Costs 10, paid by a Companion Bond.
+_345B5C735BE245F7	ABTTKC01	Companion Care			Role: the companion tends the forage sources you extract. Costs 10, paid by a Companion Bond.
+_B4321DA191D05F86	ABTTKB02	Companion Bond 2			Pays for 2 companion roles in a Call Companion stanza.
+_D21DF24079B2CA5F	ABTTKB03	Companion Bond 3			Pays for 3 companion roles in a Call Companion stanza.
+_A682BCF84684C460	abcfmea40_fts	Fyros Taming Stick Plan - Basic Quality			Crafting plan for Fyros taming sticks.
+_1ACE5DB4C1A87C7E	abcfmea41_fts_2	Fyros Taming Stick Plan - Medium Quality			Crafting plan for medium quality Fyros taming sticks.
+_E6FC9C09FD418E66	abcfmea42_fts_3	Fyros Taming Stick Plan - High Quality			Crafting plan for high quality Fyros taming sticks.
+_39F45D44018AA202	abcmmea40_mts	Matis Taming Stick Plan - Basic Quality			Crafting plan for Matis taming sticks.
+_23797947BCE26A63	abcmmea41_mts_2	Matis Taming Stick Plan - Medium Quality			Crafting plan for medium quality Matis taming sticks.
+_8958CCFEA24FC647	abcmmea42_mts_3	Matis Taming Stick Plan - High Quality			Crafting plan for high quality Matis taming sticks.
+_0E46353D68E92CF6	abctmea40_tts	Tryker Taming Stick Plan - Basic Quality			Crafting plan for Tryker taming sticks.
+_4FAF981180110EE6	abctmea41_tts_2	Tryker Taming Stick Plan - Medium Quality			Crafting plan for medium quality Tryker taming sticks.
+_BC44A3884092BD8F	abctmea42_tts_3	Tryker Taming Stick Plan - High Quality			Crafting plan for high quality Tryker taming sticks.
+_CDC5F2EA815D9F27	abczmea40_zts	Zoraï Taming Stick Plan - Basic Quality			Crafting plan for Zoraï taming sticks.
+_A14AC9BD889A5245	abczmea41_zts_2	Zoraï Taming Stick Plan - Medium Quality			Crafting plan for medium quality Zoraï taming sticks.
+_4064DEBC27D956EF	abczmea42_zts_3	Zoraï Taming Stick Plan - High Quality			Crafting plan for high quality Zoraï taming sticks.

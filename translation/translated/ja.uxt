@@ -4320,6 +4320,9 @@ uimGcmStop	[止まれ]
 // HASH_VALUE 6458241864582418
 // INDEX 1079
 uimGcmFree	[解放]
+uimGcmRest	[Rest]
+uimGcmStroke	[Stroke]
+uiStrokeCompanionEmote	[strokes %name gently.]
 
 // HASH_VALUE 28897B5DEC77428A
 // INDEX 1080
@@ -8339,6 +8342,7 @@ uimStop	[停止]
 // HASH_VALUE 4450241844502418
 // INDEX 2082
 uimFree	[解放]
+uimRest	[REST]
 
 // HASH_VALUE 4C10140C4C10140C
 // INDEX 2083
@@ -8379,6 +8383,7 @@ uittLegs	[レギンス]
 // HASH_VALUE AF57509863476498
 // INDEX 2092
 uittFeet	[ブーツ]
+uittTamingStick	[Taming Stick]
 
 // HASH_VALUE DC275093EA09708E
 // INDEX 2093
@@ -9897,6 +9902,7 @@ uiMissionType_Trade	[取引]
 uiMissionType_Training	[訓練]
 uiMissionType_Delivery	[配達]
 uiMissionType_Tasks	[任務]
+uiMissionType_Talk	[Talk]
 uiMissionRewardItem	[アイテム +%count]
 uiMissionRewardItems	[アイテム +%count]
 uiMissionAreas	[エリア]
@@ -9907,6 +9913,8 @@ uiMapForageWeather	[特定の天気のみ]
 uiMapForageDay	[昼のみ]
 uiMapForageNight	[夜のみ]
 uiMapMissionGiver	[%name: 受けられるミッション %count 件]
+uiMapRite	[Rite: %title — %name]
+uiMapRiteLocked	[儀式（まだ受けられません）: %title — %name]
 uiMissionItemInBag	[(バッグに%n)]
 uiMissionStepsComplete	[完了したステップ]
 uiMissionItemQualityTip	[品質%q以上]
@@ -10026,7 +10034,7 @@ uihelpItemHarvestToolFormat	[@{FFF9}@{HuittInfoOrigin}出自：@{H}@{T10}@{FFFF}
 
 // HASH_VALUE AB833BD0D048F9BB
 // INDEX 2495
-uihelpItemTamingToolFormat	[@{FFF9}@{HuittInfoOrigin}出自：@{H}@{T10}@{FFFF}%origin\n@{FFF9}@{HuittInfoToolQuality}品質：@{H}@{T10}@{FFFF}%quality\n@{FFF9}@{HuittInfoWeight}重量：@{H}@{T10}@{FFFF}%weight kg\n@{FFF9}@{HuittInfoBulk}容積：@{H}@{T10}@{FFFF}%bulk\n@{FFF9}@{HuittInfoHP}耐久値：@{H}@{T10}@{FFFF}%hp/%hpmax\n@{FFF9}@{HuittInfoItemSkill}スキル：@{H}@{T10}@{FFFF}%skill\n%cansell\n@{FFF9}命令範囲：@{T12}@{FFFF}%cmdrange\n@{FFF9}最大荷獣数：@{T12}@{FFFF}%maxpacker\n\n@{FFFF}%desc%custom_text]
+uihelpItemTamingToolFormat	[@{FFF9}@{HuittInfoOrigin}出自：@{H}@{T10}@{FFFF}%origin\n@{FFF9}@{HuittInfoToolQuality}品質：@{H}@{T10}@{FFFF}%quality\n@{FFF9}@{HuittInfoWeight}重量：@{H}@{T10}@{FFFF}%weight kg\n@{FFF9}@{HuittInfoBulk}容積：@{H}@{T10}@{FFFF}%bulk\n@{FFF9}@{HuittInfoHP}耐久値：@{H}@{T10}@{FFFF}%hp/%hpmax\n@{FFF9}@{HuittInfoItemSkill}スキル：@{H}@{T10}@{FFFF}%skill\n%cansell\n\n@{FFFF}%desc%custom_text]
 
 // HASH_VALUE C6ED74E2DF2FE4E5
 // INDEX 2496
@@ -11203,6 +11211,7 @@ fct_c_trainer	[ （製作師範）]
 // HASH_VALUE 8628A3749617D75A
 // INDEX 2789
 fct_h_trainer	[ （採集師範）]
+fct_t_trainer	[ (Tamer Trainer)]
 
 // HASH_VALUE 6B52890604FB88A5
 // INDEX 2790
@@ -13867,6 +13876,7 @@ uiSkillPoints2	[製作で使用可能 ]
 // HASH_VALUE 749C1420201C3494
 // INDEX 3455
 uiSkillPoints3	[採集で使用可能 ]
+uiSkillPoints4	[Available in Taming ]
 
 // HASH_VALUE 7A6F23377F011333
 // INDEX 3456
@@ -13883,6 +13893,7 @@ uiSkillPointsBold2	[製作スキルポイント：]
 // HASH_VALUE 5052C436FD033505
 // INDEX 3459
 uiSkillPointsBold3	[採集スキルポイント：]
+uiSkillPointsBold4	[TAMING SKILL POINTS:]
 
 // HASH_VALUE 0B8188367CE31F2C
 // INDEX 3460
@@ -15295,6 +15306,52 @@ Master_Lacustre_Forager	[湖沼採掘の達人]
 // HASH_VALUE 5FE3C0986464AC67
 // INDEX 3812
 Master_Prime_Roots_Forager	[原初の根採掘の達人]
+
+Novice_Tamer	[Novice Tamer]
+
+Tamer_Apprentice	[Tamer Apprentice]
+
+Tamer	[Tamer]
+
+Desert_Tamer	[Desert Tamer]
+
+Forest_Tamer	[Forest Tamer]
+
+Jungle_Tamer	[Jungle Tamer]
+
+Lacustre_Tamer	[Lakeland Tamer]
+
+Prime_Roots_Tamer	[Prime Roots Tamer]
+
+Advanced_Desert_Tamer	[Advanced Desert Tamer]
+
+Advanced_Forest_Tamer	[Advanced Forest Tamer]
+
+Advanced_Jungle_Tamer	[Advanced Jungle Tamer]
+
+Advanced_Lacustre_Tamer	[Advanced Lakeland Tamer]
+
+Advanced_Prime_Roots_Tamer	[Advanced Prime Roots Tamer]
+
+Expert_Desert_Tamer	[Expert Desert Tamer]
+
+Expert_Forest_Tamer	[Expert Forest Tamer]
+
+Expert_Jungle_Tamer	[Expert Jungle Tamer]
+
+Expert_Lacustre_Tamer	[Expert Lakeland Tamer]
+
+Expert_Prime_Roots_Tamer	[Expert Prime Roots Tamer]
+
+Master_Desert_Tamer	[Master Desert Tamer]
+
+Master_Forest_Tamer	[Master Forest Tamer]
+
+Master_Jungle_Tamer	[Master Jungle Tamer]
+
+Master_Lacustre_Tamer	[Master Lakeland Tamer]
+
+Master_Prime_Roots_Tamer	[Master Prime Roots Tamer]
 
 // HASH_VALUE 33681C99F1A8509A
 // INDEX 3813
@@ -18891,6 +18948,8 @@ uiPATitleDemon3	[デーモン3]
 // HASH_VALUE 8BB4C085A0B3F606
 // INDEX 4711
 uiPATitleDemon4	[デーモン4]
+uiPATitleDemon5	[コンパニオン]
+uiPATitlePacker5	[コンパニオン]
 
 // HASH_VALUE 48D0144030082414
 // INDEX 4712
@@ -23035,6 +23094,7 @@ uittIdentitySkillCraft	[@{6F6F}製作師範@{FFFF}（NPC）のもとでスキル
 // HASH_VALUE FB2D95494A554AA9
 // INDEX 5746
 uittIdentitySkillHarvest	[@{6F6F}採集師範@{FFFF}（NPC）から新しいスキルを習得するためのポイントです。@{6F6F}採集@{FFFF}ツリーのスキルのレベルを上げると獲得できます。]
+uittIdentitySkillTaming	[Points for learning new skills from a @{6F6F}Taming Trainer @{FFFF}(NPC). You earn points when you level skills in the @{6F6F}Taming@{FFFF} tree.]
 
 // HASH_VALUE 28E872070328510A
 // INDEX 5747
@@ -27113,4 +27173,60 @@ uiConfigSystemInfoVideoNotKnown	[不明：3Dドライバーが起動しません
 // HASH_VALUE 97878720EC85FB6B
 // INDEX 6765
 uiConfigSystemInfoSoftwareRenderer	[%s（ソフトウェアレンダラー）]
+
+
+uiTameKeep	[Keep]
+
+uiTameRelease	[Release]
+
+uiTameNotTameable	[&CHK&This creature cannot be tamed.]
+uiTamedCreatureName	[Tamed %name]
+uiCompanionTicketName	[%beast companion]
+
+mpstatTamingCalming	[Calming]
+
+mpstatTamingQuickHands	[Quick Hands]
+
+uittTamingStickCalming	[Calming: adds to the chance of taming a beast, up to +8% at 100.]
+
+uittTamingStickQuickHands	[Quick Hands: shortens the tame, up to 1.5 s at 100.]
+
+uittTamingStickDurability	[Durability: every tame wears the stick a little; a sturdier stick lasts more tames.]
+
+uittCompanion	[Companion]
+
+uimRenameCompanion	[名前を変更]
+
+uimUnequipItem	[装備を外す]
+
+uimShowTamingStick	[SHOW STICK]
+
+uimHideTamingStick	[PUT AWAY]
+
+uiRenameCompanionTitle	[Companion name]
+
+uihelpItemCompanion	[Companion: %companion_species\nName: %companion_name%companion_rows%companion_roles\n\n%cansell\n%desc%custom_text]
+uihelpCompanionRowLoot	[Loot: level %level]
+uihelpCompanionRowHeal	[Heal: level %level]
+uihelpCompanionRowCare	[Care: level %level]
+
+uihelpCompanionNoName	[(none)]
+
+uihelpCompanionRoles	[Active roles: %roles]
+
+uihelpCompanionNotCalled	[Not called. A Call Companion stanza calls it out.]
+
+uihelpCompanionRoleNone	[none]
+
+uihelpCompanionRoleLoot	[Loot]
+
+uihelpCompanionRoleHeal	[Heal]
+
+uihelpCompanionRoleCare	[Care]
+
+uittCompanionRoleLoot	[Loot role: your companion runs to the corpses of your kills and brings you their loot and raw materials.\nEach level makes it pick faster (one item every 1.2 s, down to one every 0.4 s) and fetch from further away (15 m, up to 20 m).\nIt gains levels as it loots. The highest level depends on the beast.]
+
+uittCompanionRoleHeal	[Heal role: your companion heals your hit points when you are hurt.\nEach level makes its heals stronger, up to what a healer of your level heals at its highest level. A stronger beast heals a little more.\nIt gains levels with the hit points it heals. The highest level depends on the beast.]
+
+uittCompanionRoleCare	[Care role: while you extract from a forage source, your companion tends it, adding to its preservation and stability.\nEach level makes its care stronger (3, up to 9 per care) and more frequent (every 3 s, down to every 2 s). Your own forage skill counts too.\nIt gains levels as it cares. The highest level depends on the beast.]
 

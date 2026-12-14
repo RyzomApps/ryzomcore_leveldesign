@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.1 $" State="modified">
+	<STRUCT>
+		<ATOM Name="Title" Value="ENCY_THM_BEASTLORE"/>
+		<ATOM Name="RewardText" Value="ENCY_THM_TXT_BEASTLORE_ZORAI"/>
+		<ATOM Name="RewardSheet" Value="bttr01.sbrick"/>
+		<ARRAY Name="Tasks">
+			<ATOM Value="ZORAI_BEASTLORE_T1"/>
+			<ATOM Value="ZORAI_BEASTLORE_T2"/>
+			<ATOM Value="ZORAI_BEASTLORE_T3"/>
+			<ATOM Value="ZORAI_BEASTLORE_T4"/>
+		</ARRAY>
+		<ATOM Name="Rite" Value="R_11_24"/>
+		<ATOM Name="ThemaNumber" Value="17"/>
+	</STRUCT>
+</FORM>

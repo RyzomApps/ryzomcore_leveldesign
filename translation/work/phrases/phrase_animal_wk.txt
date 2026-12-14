@@ -4,6 +4,31 @@ EGS_ALREADY_HAVE_MOUNT ()
 	[&CHK&You can only have one mektoub mount.]
 }
 
+EGS_ALREADY_HAVE_COMPANION ()
+{
+	[&CHK&You can only have one companion.]
+}
+
+EGS_COMPANION_NOT_IN_PVP ()
+{
+	[&CHK&Your companion cannot be out while you are in PvP. It will join you again when you are out of PvP.]
+}
+
+EGS_COMPANION_LEAVES_PVP ()
+{
+	[&CHK&Your companion stays away from PvP. It will come back to you when you are out of PvP.]
+}
+
+EGS_COMPANION_LOOT_LEVEL (int level)
+{
+	[&SYS&Your companion's Loot skill is now level $level$.]
+}
+
+EGS_COMPANION_HEAL_LEVEL (int level)
+{
+	[&SYS&Your companion's Heal skill is now level $level$.]
+}
+
 EGS_CANT_BUY_ANOTHER_PACKER ()
 {
 	[&CHK&You can't buy another mektoub packer.]

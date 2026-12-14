@@ -2122,6 +2122,215 @@
           <ATOM Name="Type of Stage" Value="0"/>
           <ATOM Name="ParentSkill" Value="SMOEAE"/>
         </STRUCT>
+        <STRUCT Name="ST">
+          <ATOM Name="Skill" Value="ST"/>
+          <ATOM Name="SkillCode" Value="ST"/>
+          <ATOM Name="MaxSkillValue" Value="20"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value=""/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="STB" Value="STB"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="STB">
+          <ATOM Name="Skill" Value="STB"/>
+          <ATOM Name="SkillCode" Value="STB"/>
+          <ATOM Name="MaxSkillValue" Value="50"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="ST"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="STBD" Value="STBD"/>
+            <ATOM Name="STBF" Value="STBF"/>
+            <ATOM Name="STBJ" Value="STBJ"/>
+            <ATOM Name="STBL" Value="STBL"/>
+            <ATOM Name="STBP" Value="STBP"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="STBD">
+          <ATOM Name="Skill" Value="STBD"/>
+          <ATOM Name="SkillCode" Value="STBD"/>
+          <ATOM Name="MaxSkillValue" Value="100"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STB"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="STBDA" Value="STBDA"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="STBDA">
+          <ATOM Name="Skill" Value="STBDA"/>
+          <ATOM Name="SkillCode" Value="STBDA"/>
+          <ATOM Name="MaxSkillValue" Value="150"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STBD"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="STBDAE" Value="STBDAE"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="STBDAE">
+          <ATOM Name="Skill" Value="STBDAE"/>
+          <ATOM Name="SkillCode" Value="STBDAE"/>
+          <ATOM Name="MaxSkillValue" Value="200"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STBDA"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="STBDAEM" Value="STBDAEM"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="STBDAEM">
+          <ATOM Name="Skill" Value="STBDAEM"/>
+          <ATOM Name="SkillCode" Value="STBDAEM"/>
+          <ATOM Name="MaxSkillValue" Value="250"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STBDAE"/>
+        </STRUCT>
+        <STRUCT Name="STBF">
+          <ATOM Name="Skill" Value="STBF"/>
+          <ATOM Name="SkillCode" Value="STBF"/>
+          <ATOM Name="MaxSkillValue" Value="100"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STB"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="STBFA" Value="STBFA"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="STBFA">
+          <ATOM Name="Skill" Value="STBFA"/>
+          <ATOM Name="SkillCode" Value="STBFA"/>
+          <ATOM Name="MaxSkillValue" Value="150"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STBF"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="STBFAE" Value="STBFAE"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="STBFAE">
+          <ATOM Name="Skill" Value="STBFAE"/>
+          <ATOM Name="SkillCode" Value="STBFAE"/>
+          <ATOM Name="MaxSkillValue" Value="200"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STBFA"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="STBFAEM" Value="STBFAEM"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="STBFAEM">
+          <ATOM Name="Skill" Value="STBFAEM"/>
+          <ATOM Name="SkillCode" Value="STBFAEM"/>
+          <ATOM Name="MaxSkillValue" Value="250"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STBFAE"/>
+        </STRUCT>
+        <STRUCT Name="STBJ">
+          <ATOM Name="Skill" Value="STBJ"/>
+          <ATOM Name="SkillCode" Value="STBJ"/>
+          <ATOM Name="MaxSkillValue" Value="100"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STB"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="STBJA" Value="STBJA"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="STBJA">
+          <ATOM Name="Skill" Value="STBJA"/>
+          <ATOM Name="SkillCode" Value="STBJA"/>
+          <ATOM Name="MaxSkillValue" Value="150"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STBJ"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="STBJAE" Value="STBJAE"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="STBJAE">
+          <ATOM Name="Skill" Value="STBJAE"/>
+          <ATOM Name="SkillCode" Value="STBJAE"/>
+          <ATOM Name="MaxSkillValue" Value="200"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STBJA"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="STBJAEM" Value="STBJAEM"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="STBJAEM">
+          <ATOM Name="Skill" Value="STBJAEM"/>
+          <ATOM Name="SkillCode" Value="STBJAEM"/>
+          <ATOM Name="MaxSkillValue" Value="250"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STBJAE"/>
+        </STRUCT>
+        <STRUCT Name="STBL">
+          <ATOM Name="Skill" Value="STBL"/>
+          <ATOM Name="SkillCode" Value="STBL"/>
+          <ATOM Name="MaxSkillValue" Value="100"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STB"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="STBLA" Value="STBLA"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="STBLA">
+          <ATOM Name="Skill" Value="STBLA"/>
+          <ATOM Name="SkillCode" Value="STBLA"/>
+          <ATOM Name="MaxSkillValue" Value="150"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STBL"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="STBLAE" Value="STBLAE"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="STBLAE">
+          <ATOM Name="Skill" Value="STBLAE"/>
+          <ATOM Name="SkillCode" Value="STBLAE"/>
+          <ATOM Name="MaxSkillValue" Value="200"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STBLA"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="STBLAEM" Value="STBLAEM"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="STBLAEM">
+          <ATOM Name="Skill" Value="STBLAEM"/>
+          <ATOM Name="SkillCode" Value="STBLAEM"/>
+          <ATOM Name="MaxSkillValue" Value="250"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STBLAE"/>
+        </STRUCT>
+        <STRUCT Name="STBP">
+          <ATOM Name="Skill" Value="STBP"/>
+          <ATOM Name="SkillCode" Value="STBP"/>
+          <ATOM Name="MaxSkillValue" Value="100"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STB"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="STBPA" Value="STBPA"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="STBPA">
+          <ATOM Name="Skill" Value="STBPA"/>
+          <ATOM Name="SkillCode" Value="STBPA"/>
+          <ATOM Name="MaxSkillValue" Value="150"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STBP"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="STBPAE" Value="STBPAE"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="STBPAE">
+          <ATOM Name="Skill" Value="STBPAE"/>
+          <ATOM Name="SkillCode" Value="STBPAE"/>
+          <ATOM Name="MaxSkillValue" Value="200"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STBPA"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="STBPAEM" Value="STBPAEM"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="STBPAEM">
+          <ATOM Name="Skill" Value="STBPAEM"/>
+          <ATOM Name="SkillCode" Value="STBPAEM"/>
+          <ATOM Name="MaxSkillValue" Value="250"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="STBPAE"/>
+        </STRUCT>
 		</ARRAY>
 	</STRUCT>
 </FORM>

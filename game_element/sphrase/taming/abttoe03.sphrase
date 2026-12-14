@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.1 $" State="modified">
+  <STRUCT>
+    <ATOM Name="brick 0" Value="bttr01.sbrick"/>
+    <ATOM Name="brick 1" Value="bttl01.sbrick"/>
+    <ATOM Name="brick 2" Value="bttoe03.sbrick"/>
+    <ATOM Name="brick 3" Value="bttc02.sbrick"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+</FORM>

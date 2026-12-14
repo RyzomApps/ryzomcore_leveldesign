@@ -3985,3 +3985,61 @@ absp_speeding_up_02	<GEN>absp_speeding_up_02
 absp_speeding_up_03	<GEN>absp_speeding_up_03							
 absp_speeding_up_04	<GEN>absp_speeding_up_04							
 absp_speeding_up_05	<GEN>absp_speeding_up_05							
+abttr01	Tame		a	the				Tames a beast of level 10 or less and makes it your companion. Includes the Tame and beast level 10 stanzas and a focus credit.
+abttl02	Tame Beast lv 20		a	the				Tames beasts up to level 20.
+abttl03	Tame Beast lv 30		a	the				Tames beasts up to level 30.
+abttl04	Tame Beast lv 40		a	the				Tames beasts up to level 40.
+abttl05	Tame Beast lv 50		a	the				Tames beasts up to level 50.
+abttl06	Tame Beast lv 60		a	the				Tames beasts up to level 60.
+abttl07	Tame Beast lv 70		a	the				Tames beasts up to level 70.
+abttl08	Tame Beast lv 80		a	the				Tames beasts up to level 80.
+abttl09	Tame Beast lv 90		a	the				Tames beasts up to level 90.
+abttl10	Tame Beast lv 100		a	the				Tames beasts up to level 100.
+abttl11	Tame Beast lv 110		a	the				Tames beasts up to level 110.
+abttl12	Tame Beast lv 120		a	the				Tames beasts up to level 120.
+abttl13	Tame Beast lv 130		a	the				Tames beasts up to level 130.
+abttl14	Tame Beast lv 140		a	the				Tames beasts up to level 140.
+abttl15	Tame Beast lv 150		a	the				Tames beasts up to level 150.
+abttl16	Tame Beast lv 160		a	the				Tames beasts up to level 160.
+abttl17	Tame Beast lv 170		a	the				Tames beasts up to level 170.
+abttl18	Tame Beast lv 180		a	the				Tames beasts up to level 180.
+abttl19	Tame Beast lv 190		a	the				Tames beasts up to level 190.
+abttl20	Tame Beast lv 200		a	the				Tames beasts up to level 200.
+abttl21	Tame Beast lv 210		a	the				Tames beasts up to level 210.
+abttl22	Tame Beast lv 220		a	the				Tames beasts up to level 220.
+abttl23	Tame Beast lv 230		a	the				Tames beasts up to level 230.
+abttl24	Tame Beast lv 240		a	the				Tames beasts up to level 240.
+abttl25	Tame Beast lv 250		a	the				Tames beasts up to level 250.
+abttc02	Focus Credit 2		a	the				Pays the cost of a Tame stanza with 20 focus.
+abttc03	Focus Credit 3		a	the				Pays the cost of a Tame stanza with 30 focus.
+abttc04	Focus Credit 4		a	the				Pays the cost of a Tame stanza with 40 focus.
+abttc05	Focus Credit 5		a	the				Pays the cost of a Tame stanza with 50 focus.
+abttc06	Focus Credit 6		a	the				Pays the cost of a Tame stanza with 60 focus.
+abttc07	Focus Credit 7		a	the				Pays the cost of a Tame stanza with 70 focus.
+abttc08	Focus Credit 8		a	the				Pays the cost of a Tame stanza with 80 focus.
+abttc09	Focus Credit 9		a	the				Pays the cost of a Tame stanza with 90 focus.
+abttc10	Focus Credit 10		a	the				Pays the cost of a Tame stanza with 100 focus.
+abttc11	Focus Credit 11		a	the				Pays the cost of a Tame stanza with 110 focus.
+abttc12	Focus Credit 12		a	the				Pays the cost of a Tame stanza with 120 focus.
+abttc13	Focus Credit 13		a	the				Pays the cost of a Tame stanza with 130 focus.
+abttc14	Focus Credit 14		a	the				Pays the cost of a Tame stanza with 140 focus.
+abttc15	Focus Credit 15		a	the				Pays the cost of a Tame stanza with 150 focus.
+abttop01	Patience 1		a	the				Waits 2 s longer before the beast is tamed, and gives credit.
+abttop02	Patience 2		a	the				Waits 4 s longer before the beast is tamed, and gives credit.
+abttop03	Patience 3		a	the				Waits 6 s longer before the beast is tamed, and gives credit.
+abttor01	Reach 1		a	the				Tames beasts up to 5 m further away (at most 30 m).
+abttor02	Reach 2		a	the				Tames beasts up to 10 m further away (at most 30 m).
+abttor03	Reach 3		a	the				Tames beasts up to 15 m further away (at most 30 m).
+abttor04	Reach 4		a	the				Tames beasts up to 20 m further away (at most 30 m).
+abttor05	Reach 5		a	the				Tames beasts up to 25 m further away (at most 30 m).
+abttoq01	Quick Hands 1		a	the				Shortens the taming by 1 s.
+abttoq02	Quick Hands 2		a	the				Shortens the taming by 2 s.
+abttos01	Steady Hand 1		a	the				Adds 5% to the chance of taming the beast.
+abttos02	Steady Hand 2		a	the				Adds 10% to the chance of taming the beast.
+abttos03	Steady Hand 3		a	the				Adds 15% to the chance of taming the beast.
+abttol01	Predator Lore		a	the				Lets you tame carnivores. Without it only herbivores can be tamed.
+abttoe01	Ecosystem Lore: Desert		a	the				Adds 15% to the chance of taming beasts of the Desert.
+abttoe02	Ecosystem Lore: Forest		a	the				Adds 15% to the chance of taming beasts of the Forest.
+abttoe03	Ecosystem Lore: Lakes		a	the				Adds 15% to the chance of taming beasts of the Lakes.
+abttoe04	Ecosystem Lore: Jungle		a	the				Adds 15% to the chance of taming beasts of the Jungle.
+abttoe05	Ecosystem Lore: Prime Roots		a	the				Adds 15% to the chance of taming beasts of the Prime Roots.
