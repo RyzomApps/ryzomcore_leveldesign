@@ -3985,77 +3985,77 @@ _0000000000000000	abckamsea03	Grade 3 Kamist Shield Pattern		a	the				Plan For G
 _0000000000000000	abckarsea01	Grade 1 Karavaneer Shield Pattern		a	the				Plan For Grade 1 Karavaneer Shield
 _0000000000000000	abckarsea02	Grade 2 Karavaneer Shield Pattern		a	the				Plan For Grade 2 Karavaneer Shield
 _0000000000000000	abckarsea03	Grade 3 Karavaneer Shield Pattern		a	the				Plan For Grade 3 Karavaneer Shield
-_A23B442031816978	ABTTR01	Tame		a	the				Tames a beast of level 10 or less and makes it your companion. Includes the Tame and beast level 10 stanzas and a focus credit.
-_4CD5BE958671E323	ABTTL02	Tame Beast lv 20		a	the				Tames beasts up to level 20.
-_4CD5BE958681E724	ABTTL03	Tame Beast lv 30		a	the				Tames beasts up to level 30.
-_4CD5BE958691EB25	ABTTL04	Tame Beast lv 40		a	the				Tames beasts up to level 40.
-_4CD5BE9586A1EF26	ABTTL05	Tame Beast lv 50		a	the				Tames beasts up to level 50.
-_4CD5BE9586B1F327	ABTTL06	Tame Beast lv 60		a	the				Tames beasts up to level 60.
-_4CD5BE9586C1F728	ABTTL07	Tame Beast lv 70		a	the				Tames beasts up to level 70.
-_4CD5BE9586D1FB29	ABTTL08	Tame Beast lv 80		a	the				Tames beasts up to level 80.
-_4CD5BE9586E1FF2A	ABTTL09	Tame Beast lv 90		a	the				Tames beasts up to level 90.
-_8F6A3D9D593EF0F7	ABTTL10	Tame Beast lv 100		a	the				Tames beasts up to level 100.
-_8F6A3D9D596EF0F7	ABTTL11	Tame Beast lv 110		a	the				Tames beasts up to level 110.
-_8F6A3D9D599EF0F7	ABTTL12	Tame Beast lv 120		a	the				Tames beasts up to level 120.
-_8F6A3D9D59CEF0F7	ABTTL13	Tame Beast lv 130		a	the				Tames beasts up to level 130.
-_8F6A3D9D59FEF0F7	ABTTL14	Tame Beast lv 140		a	the				Tames beasts up to level 140.
-_8F6A3D9D592EF0F7	ABTTL15	Tame Beast lv 150		a	the				Tames beasts up to level 150.
-_8F6A3D9D595EF0F7	ABTTL16	Tame Beast lv 160		a	the				Tames beasts up to level 160.
-_8F6A3D9D598EF0F7	ABTTL17	Tame Beast lv 170		a	the				Tames beasts up to level 170.
-_8F6A3D9D59BEF0F7	ABTTL18	Tame Beast lv 180		a	the				Tames beasts up to level 180.
-_8F6A3D9D59EEF0F7	ABTTL19	Tame Beast lv 190		a	the				Tames beasts up to level 190.
-_8F6A3D9D593EFCF7	ABTTL20	Tame Beast lv 200		a	the				Tames beasts up to level 200.
-_8F6A3D9D596EFCF7	ABTTL21	Tame Beast lv 210		a	the				Tames beasts up to level 210.
-_8F6A3D9D599EFCF7	ABTTL22	Tame Beast lv 220		a	the				Tames beasts up to level 220.
-_8F6A3D9D59CEFCF7	ABTTL23	Tame Beast lv 230		a	the				Tames beasts up to level 230.
-_8F6A3D9D59FEFCF7	ABTTL24	Tame Beast lv 240		a	the				Tames beasts up to level 240.
-_8F6A3D9D592EFCF7	ABTTL25	Tame Beast lv 250		a	the				Tames beasts up to level 250.
-_0909AB4162C991D0	ABTTC02	Focus Credit 2		a	the				Pays the cost of a Tame stanza with 20 focus.
-_0909AB4162D995D1	ABTTC03	Focus Credit 3		a	the				Pays the cost of a Tame stanza with 30 focus.
-_0909AB4162E999D2	ABTTC04	Focus Credit 4		a	the				Pays the cost of a Tame stanza with 40 focus.
-_0909AB4162F99DD3	ABTTC05	Focus Credit 5		a	the				Pays the cost of a Tame stanza with 50 focus.
-_0909AB416209A1D4	ABTTC06	Focus Credit 6		a	the				Pays the cost of a Tame stanza with 60 focus.
-_0909AB416219A5D5	ABTTC07	Focus Credit 7		a	the				Pays the cost of a Tame stanza with 70 focus.
-_0909AB416229A9D6	ABTTC08	Focus Credit 8		a	the				Pays the cost of a Tame stanza with 80 focus.
-_0909AB416239ADD7	ABTTC09	Focus Credit 9		a	the				Pays the cost of a Tame stanza with 90 focus.
-_961FDB0876908AC8	ABTTC10	Focus Credit 10		a	the				Pays the cost of a Tame stanza with 100 focus.
-_961FDB08B6A08EC8	ABTTC11	Focus Credit 11		a	the				Pays the cost of a Tame stanza with 110 focus.
-_961FDB08F6B092C8	ABTTC12	Focus Credit 12		a	the				Pays the cost of a Tame stanza with 120 focus.
-_961FDB0836C096C8	ABTTC13	Focus Credit 13		a	the				Pays the cost of a Tame stanza with 130 focus.
-_961FDB0877D09AC8	ABTTC14	Focus Credit 14		a	the				Pays the cost of a Tame stanza with 140 focus.
-_961FDB08B7E09EC8	ABTTC15	Focus Credit 15		a	the				Pays the cost of a Tame stanza with 150 focus.
-_220CACC44B9723A1	ABTTOP01	Patience 1		a	the				Waits 2 s longer before the beast is tamed, and gives credit.
-_220CB0C48B9723A3	ABTTOP02	Patience 2		a	the				Waits 4 s longer before the beast is tamed, and gives credit.
-_220CB4C4CB9723A5	ABTTOP03	Patience 3		a	the				Waits 6 s longer before the beast is tamed, and gives credit.
-_67891A0FFBC50A65	ABTTOR01	Reach 1		a	the				Tames beasts up to 5 m further away (at most 30 m).
-_7857586913BD7EC0	ABTTOR02	Reach 2		a	the				Tames beasts up to 10 m further away (at most 30 m).
-_7857586994CD7EC0	ABTTOR03	Reach 3		a	the				Tames beasts up to 15 m further away (at most 30 m).
-_7857586994ED7EC0	ABTTOR04	Reach 4		a	the				Tames beasts up to 20 m further away (at most 30 m).
-_7857586915FD7EC0	ABTTOR05	Reach 5		a	the				Tames beasts up to 25 m further away (at most 30 m).
-_4EFC6176B90224E2	ABTTOQ01	Quick Hands 1		a	the				Shortens the taming by 1 s.
-_4EFC6177F90224E3	ABTTOQ02	Quick Hands 2		a	the				Shortens the taming by 2 s.
-_E2E22CD6D5339BBB	ABTTOS01	Steady Hand 1		a	the				Adds 5% to the chance of taming the beast.
-_83848BD619F7CAAC	ABTTOS02	Steady Hand 2		a	the				Adds 10% to the chance of taming the beast.
-_83848BD69AF7CAAD	ABTTOS03	Steady Hand 3		a	the				Adds 15% to the chance of taming the beast.
-_8A363F5AE45CF23E	ABTTOE01	Ecosystem Lore: Desert		a	the				Adds 15% to the chance of taming beasts of the Desert.
-_4AC66F5C245CF63F	ABTTOE02	Ecosystem Lore: Forest		a	the				Adds 15% to the chance of taming beasts of the Forest.
-_480C082B7456B557	ABTTOE03	Ecosystem Lore: Lakes		a	the				Adds 15% to the chance of taming beasts of the Lakes.
-_C9E69760A56B9E3A	ABTTOE04	Ecosystem Lore: Jungle		a	the				Adds 15% to the chance of taming beasts of the Jungle.
-_D5B4D6B6EE2544A5	ABTTOE05	Ecosystem Lore: Prime Roots		a	the				Adds 15% to the chance of taming beasts of the Prime Roots.
-_0000000000000000	ABTTK01	Call Companion		a	the				Calls your companion out to your side, with the Loot role and a Companion Bond.
-_A65227FDEC135C18	ABTTKH01	Companion Heal		a	the				Role: the companion heals you. Costs 10, paid by a Companion Bond.
-_345B5C735BE245F7	ABTTKC01	Companion Care		a	the				Role: the companion tends the forage sources you extract. Costs 10, paid by a Companion Bond.
-_B4321DA191D05F86	ABTTKB02	Companion Bond 2		a	the				Pays for 2 companion roles in a Call Companion stanza.
-_D21DF24079B2CA5F	ABTTKB03	Companion Bond 3		a	the				Pays for 3 companion roles in a Call Companion stanza.
-_A682BCF84684C460	abcfmea40_fts	Fyros Taming Stick Plan - Basic Quality		a	the				Crafting plan for Fyros taming sticks.
-_1ACE5DB4C1A87C7E	abcfmea41_fts_2	Fyros Taming Stick Plan - Medium Quality		a	the				Crafting plan for medium quality Fyros taming sticks.
-_E6FC9C09FD418E66	abcfmea42_fts_3	Fyros Taming Stick Plan - High Quality		a	the				Crafting plan for high quality Fyros taming sticks.
-_39F45D44018AA202	abcmmea40_mts	Matis Taming Stick Plan - Basic Quality		a	the				Crafting plan for Matis taming sticks.
-_23797947BCE26A63	abcmmea41_mts_2	Matis Taming Stick Plan - Medium Quality		a	the				Crafting plan for medium quality Matis taming sticks.
-_8958CCFEA24FC647	abcmmea42_mts_3	Matis Taming Stick Plan - High Quality		a	the				Crafting plan for high quality Matis taming sticks.
-_0E46353D68E92CF6	abctmea40_tts	Tryker Taming Stick Plan - Basic Quality		a	the				Crafting plan for Tryker taming sticks.
-_4FAF981180110EE6	abctmea41_tts_2	Tryker Taming Stick Plan - Medium Quality		a	the				Crafting plan for medium quality Tryker taming sticks.
-_BC44A3884092BD8F	abctmea42_tts_3	Tryker Taming Stick Plan - High Quality		a	the				Crafting plan for high quality Tryker taming sticks.
-_CDC5F2EA815D9F27	abczmea40_zts	Zoraï Taming Stick Plan - Basic Quality		a	the				Crafting plan for Zoraï taming sticks.
-_A14AC9BD889A5245	abczmea41_zts_2	Zoraï Taming Stick Plan - Medium Quality		a	the				Crafting plan for medium quality Zoraï taming sticks.
-_4064DEBC27D956EF	abczmea42_zts_3	Zoraï Taming Stick Plan - High Quality		a	the				Crafting plan for high quality Zoraï taming sticks.
+_A23B442031816978	ABTTR01	Domar		un	el				Doma a una bestia de nivel 10 o inferior y la convierte en tu compañero. Incluye las estancias Domar y bestia de nivel 10 y un crédito de concentración.
+_4CD5BE958671E323	ABTTL02	Domar Bestia nv 20		una	la				Doma bestias hasta el nivel 20.
+_4CD5BE958681E724	ABTTL03	Domar Bestia nv 30		una	la				Doma bestias hasta el nivel 30.
+_4CD5BE958691EB25	ABTTL04	Domar Bestia nv 40		una	la				Doma bestias hasta el nivel 40.
+_4CD5BE9586A1EF26	ABTTL05	Domar Bestia nv 50		una	la				Doma bestias hasta el nivel 50.
+_4CD5BE9586B1F327	ABTTL06	Domar Bestia nv 60		una	la				Doma bestias hasta el nivel 60.
+_4CD5BE9586C1F728	ABTTL07	Domar Bestia nv 70		una	la				Doma bestias hasta el nivel 70.
+_4CD5BE9586D1FB29	ABTTL08	Domar Bestia nv 80		una	la				Doma bestias hasta el nivel 80.
+_4CD5BE9586E1FF2A	ABTTL09	Domar Bestia nv 90		una	la				Doma bestias hasta el nivel 90.
+_8F6A3D9D593EF0F7	ABTTL10	Domar Bestia nv 100		una	la				Doma bestias hasta el nivel 100.
+_8F6A3D9D596EF0F7	ABTTL11	Domar Bestia nv 110		una	la				Doma bestias hasta el nivel 110.
+_8F6A3D9D599EF0F7	ABTTL12	Domar Bestia nv 120		una	la				Doma bestias hasta el nivel 120.
+_8F6A3D9D59CEF0F7	ABTTL13	Domar Bestia nv 130		una	la				Doma bestias hasta el nivel 130.
+_8F6A3D9D59FEF0F7	ABTTL14	Domar Bestia nv 140		una	la				Doma bestias hasta el nivel 140.
+_8F6A3D9D592EF0F7	ABTTL15	Domar Bestia nv 150		una	la				Doma bestias hasta el nivel 150.
+_8F6A3D9D595EF0F7	ABTTL16	Domar Bestia nv 160		una	la				Doma bestias hasta el nivel 160.
+_8F6A3D9D598EF0F7	ABTTL17	Domar Bestia nv 170		una	la				Doma bestias hasta el nivel 170.
+_8F6A3D9D59BEF0F7	ABTTL18	Domar Bestia nv 180		una	la				Doma bestias hasta el nivel 180.
+_8F6A3D9D59EEF0F7	ABTTL19	Domar Bestia nv 190		una	la				Doma bestias hasta el nivel 190.
+_8F6A3D9D593EFCF7	ABTTL20	Domar Bestia nv 200		una	la				Doma bestias hasta el nivel 200.
+_8F6A3D9D596EFCF7	ABTTL21	Domar Bestia nv 210		una	la				Doma bestias hasta el nivel 210.
+_8F6A3D9D599EFCF7	ABTTL22	Domar Bestia nv 220		una	la				Doma bestias hasta el nivel 220.
+_8F6A3D9D59CEFCF7	ABTTL23	Domar Bestia nv 230		una	la				Doma bestias hasta el nivel 230.
+_8F6A3D9D59FEFCF7	ABTTL24	Domar Bestia nv 240		una	la				Doma bestias hasta el nivel 240.
+_8F6A3D9D592EFCF7	ABTTL25	Domar Bestia nv 250		una	la				Doma bestias hasta el nivel 250.
+_0909AB4162C991D0	ABTTC02	Crédito de Concentración 2		un	el				Paga el coste de una estancia de Domar con 20 de concentración.
+_0909AB4162D995D1	ABTTC03	Crédito de Concentración 3		un	el				Paga el coste de una estancia de Domar con 30 de concentración.
+_0909AB4162E999D2	ABTTC04	Crédito de Concentración 4		un	el				Paga el coste de una estancia de Domar con 40 de concentración.
+_0909AB4162F99DD3	ABTTC05	Crédito de Concentración 5		un	el				Paga el coste de una estancia de Domar con 50 de concentración.
+_0909AB416209A1D4	ABTTC06	Crédito de Concentración 6		un	el				Paga el coste de una estancia de Domar con 60 de concentración.
+_0909AB416219A5D5	ABTTC07	Crédito de Concentración 7		un	el				Paga el coste de una estancia de Domar con 70 de concentración.
+_0909AB416229A9D6	ABTTC08	Crédito de Concentración 8		un	el				Paga el coste de una estancia de Domar con 80 de concentración.
+_0909AB416239ADD7	ABTTC09	Crédito de Concentración 9		un	el				Paga el coste de una estancia de Domar con 90 de concentración.
+_961FDB0876908AC8	ABTTC10	Crédito de Concentración 10		un	el				Paga el coste de una estancia de Domar con 100 de concentración.
+_961FDB08B6A08EC8	ABTTC11	Crédito de Concentración 11		un	el				Paga el coste de una estancia de Domar con 110 de concentración.
+_961FDB08F6B092C8	ABTTC12	Crédito de Concentración 12		un	el				Paga el coste de una estancia de Domar con 120 de concentración.
+_961FDB0836C096C8	ABTTC13	Crédito de Concentración 13		un	el				Paga el coste de una estancia de Domar con 130 de concentración.
+_961FDB0877D09AC8	ABTTC14	Crédito de Concentración 14		un	el				Paga el coste de una estancia de Domar con 140 de concentración.
+_961FDB08B7E09EC8	ABTTC15	Crédito de Concentración 15		un	el				Paga el coste de una estancia de Domar con 150 de concentración.
+_220CACC44B9723A1	ABTTOP01	Paciencia 1		una	la				Espera 2 s más antes de que la bestia sea domada, y otorga crédito.
+_220CB0C48B9723A3	ABTTOP02	Paciencia 2		una	la				Espera 4 s más antes de que la bestia sea domada, y otorga crédito.
+_220CB4C4CB9723A5	ABTTOP03	Paciencia 3		una	la				Espera 6 s más antes de que la bestia sea domada, y otorga crédito.
+_67891A0FFBC50A65	ABTTOR01	Alcance 1		un	el				Doma bestias hasta 5 m más lejos (máximo 30 m).
+_7857586913BD7EC0	ABTTOR02	Alcance 2		un	el				Doma bestias hasta 10 m más lejos (máximo 30 m).
+_7857586994CD7EC0	ABTTOR03	Alcance 3		un	el				Doma bestias hasta 15 m más lejos (máximo 30 m).
+_7857586994ED7EC0	ABTTOR04	Alcance 4		un	el				Doma bestias hasta 20 m más lejos (máximo 30 m).
+_7857586915FD7EC0	ABTTOR05	Alcance 5		un	el				Doma bestias hasta 25 m más lejos (máximo 30 m).
+_4EFC6176B90224E2	ABTTOQ01	Manos Rápidas 1		unas	las				Acorta la doma en 1 s.
+_4EFC6177F90224E3	ABTTOQ02	Manos Rápidas 2		unas	las				Acorta la doma en 2 s.
+_E2E22CD6D5339BBB	ABTTOS01	Pulso Firme 1		un	el				Añade un 5% a la probabilidad de domar a la bestia.
+_83848BD619F7CAAC	ABTTOS02	Pulso Firme 2		un	el				Añade un 10% a la probabilidad de domar a la bestia.
+_83848BD69AF7CAAD	ABTTOS03	Pulso Firme 3		un	el				Añade un 15% a la probabilidad de domar a la bestia.
+_8A363F5AE45CF23E	ABTTOE01	Conocimiento del Ecosistema: Desierto		un	el				Añade un 15% a la probabilidad de domar bestias del Desierto.
+_4AC66F5C245CF63F	ABTTOE02	Conocimiento del Ecosistema: Bosque		un	el				Añade un 15% a la probabilidad de domar bestias del Bosque.
+_480C082B7456B557	ABTTOE03	Conocimiento del Ecosistema: Lagos		un	el				Añade un 15% a la probabilidad de domar bestias de los Lagos.
+_C9E69760A56B9E3A	ABTTOE04	Conocimiento del Ecosistema: Selva		un	el				Añade un 15% a la probabilidad de domar bestias de la Selva.
+_D5B4D6B6EE2544A5	ABTTOE05	Conocimiento del Ecosistema: Raíces Primarias		un	el				Añade un 15% a la probabilidad de domar bestias de las Raíces Primarias.
+_0000000000000000	ABTTK01	Llamar al Compañero		un	el				Llama a tu compañero a tu lado, con el rol de Saqueo y un Vínculo de Compañero.
+_A65227FDEC135C18	ABTTKH01	Curación del Compañero		una	la				Rol: el compañero te cura. Cuesta 10, pagados por un Vínculo de Compañero.
+_345B5C735BE245F7	ABTTKC01	Cuidado del Compañero		un	el				Rol: el compañero atiende las fuentes de recolección que extraes. Cuesta 10, pagados por un Vínculo de Compañero.
+_B4321DA191D05F86	ABTTKB02	Vínculo de Compañero 2		un	el				Paga 2 roles de compañero en una estancia de Llamar al Compañero.
+_D21DF24079B2CA5F	ABTTKB03	Vínculo de Compañero 3		un	el				Paga 3 roles de compañero en una estancia de Llamar al Compañero.
+_A682BCF84684C460	abcfmea40_fts	Plan de Vara de Doma Fyros - Calidad Básica		un	el				Plan de fabricación de varas de doma Fyros.
+_1ACE5DB4C1A87C7E	abcfmea41_fts_2	Plan de Vara de Doma Fyros - Calidad Media		un	el				Plan de fabricación de varas de doma Fyros de calidad media.
+_E6FC9C09FD418E66	abcfmea42_fts_3	Plan de Vara de Doma Fyros - Calidad Alta		un	el				Plan de fabricación de varas de doma Fyros de calidad alta.
+_39F45D44018AA202	abcmmea40_mts	Plan de Vara de Doma Matis - Calidad Básica		un	el				Plan de fabricación de varas de doma Matis.
+_23797947BCE26A63	abcmmea41_mts_2	Plan de Vara de Doma Matis - Calidad Media		un	el				Plan de fabricación de varas de doma Matis de calidad media.
+_8958CCFEA24FC647	abcmmea42_mts_3	Plan de Vara de Doma Matis - Calidad Alta		un	el				Plan de fabricación de varas de doma Matis de calidad alta.
+_0E46353D68E92CF6	abctmea40_tts	Plan de Vara de Doma Tryker - Calidad Básica		un	el				Plan de fabricación de varas de doma Tryker.
+_4FAF981180110EE6	abctmea41_tts_2	Plan de Vara de Doma Tryker - Calidad Media		un	el				Plan de fabricación de varas de doma Tryker de calidad media.
+_BC44A3884092BD8F	abctmea42_tts_3	Plan de Vara de Doma Tryker - Calidad Alta		un	el				Plan de fabricación de varas de doma Tryker de calidad alta.
+_CDC5F2EA815D9F27	abczmea40_zts	Plan de Vara de Doma Zoraï - Calidad Básica		un	el				Plan de fabricación de varas de doma Zoraï.
+_A14AC9BD889A5245	abczmea41_zts_2	Plan de Vara de Doma Zoraï - Calidad Media		un	el				Plan de fabricación de varas de doma Zoraï de calidad media.
+_4064DEBC27D956EF	abczmea42_zts_3	Plan de Vara de Doma Zoraï - Calidad Alta		un	el				Plan de fabricación de varas de doma Zoraï de calidad alta.

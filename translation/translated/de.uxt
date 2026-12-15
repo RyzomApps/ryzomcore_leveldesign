@@ -4333,7 +4333,7 @@ uiMissionType_Trade	[Handel]
 uiMissionType_Training	[Training]
 uiMissionType_Delivery	[Lieferung]
 uiMissionType_Tasks	[Aufgaben]
-uiMissionType_Talk	[Talk]
+uiMissionType_Talk	[Gespräch]
 uiMissionRewardItem	[+%count Gegenstand]
 uiMissionRewardItems	[+%count Gegenstände]
 uiMissionAreas	[GEBIETE]
@@ -4376,9 +4376,9 @@ uimGcmStop	[Das Tier stoppen]
 // HASH_VALUE 6458241864582418
 // INDEX 1079
 uimGcmFree	[Das Tier freilassen]
-uimGcmRest	[Rest]
-uimGcmStroke	[Stroke]
-uiStrokeCompanionEmote	[strokes %name gently.]
+uimGcmRest	[Rasten]
+uimGcmStroke	[Streicheln]
+uiStrokeCompanionEmote	[streichelt %name sanft.]
 
 // HASH_VALUE 28897B5DEC77428A
 // INDEX 1080
@@ -8654,7 +8654,7 @@ uimStop	[Das Tier stoppen]
 // HASH_VALUE 4450241844502418
 // INDEX 2082
 uimFree	[Das Tier freilassen]
-uimRest	[REST]
+uimRest	[RASTEN]
 
 // HASH_VALUE 4C10140C4C10140C
 // INDEX 2083
@@ -8695,7 +8695,7 @@ uittLegs	[Hose]
 // HASH_VALUE AF57509863476498
 // INDEX 2092
 uittFeet	[Stiefel]
-uittTamingStick	[Taming Stick]
+uittTamingStick	[Zähmstab]
 
 // HASH_VALUE DC275093EA09708E
 // INDEX 2093
@@ -11876,7 +11876,7 @@ fct_c_trainer	[(Handwerkslehrer)]
 // HASH_VALUE 8628A3749617D75A
 // INDEX 2789
 fct_h_trainer	[(Rohstofferntelehrer)]
-fct_t_trainer	[ (Tamer Trainer)]
+fct_t_trainer	[ (Zähmlehrer)]
 
 // HASH_VALUE 6B52890604FB88A5
 // INDEX 2790
@@ -14573,7 +14573,7 @@ uiSkillPoints2	[Handwerks]
 // HASH_VALUE 749C1420201C3494
 // INDEX 3455
 uiSkillPoints3	[Rohstoffernte ]
-uiSkillPoints4	[Available in Taming ]
+uiSkillPoints4	[Zähmen ]
 
 // HASH_VALUE 7A6F23377F011333
 // INDEX 3456
@@ -14590,7 +14590,7 @@ uiSkillPointsBold2	[HANDWERKS-FERTIGKEITSPUNKTE: ]
 // HASH_VALUE 5052C436FD033505
 // INDEX 3459
 uiSkillPointsBold3	[ROHSTOFFERNTE-FERTIGKEITSPUNKTE: ]
-uiSkillPointsBold4	[TAMING SKILL POINTS:]
+uiSkillPointsBold4	[ZÄHMEN-FERTIGKEITSPUNKTE:]
 
 // HASH_VALUE 0B8188367CE31F2C
 // INDEX 3460
@@ -16011,51 +16011,51 @@ Master_Lacustre_Forager	[Meister-Seenlandernter]
 // INDEX 3812
 Master_Prime_Roots_Forager	[Meister-Urwurzelernter]
 
-Novice_Tamer	[Novice Tamer]
+Novice_Tamer	[Zähmer-Neuling]
 
-Tamer_Apprentice	[Tamer Apprentice]
+Tamer_Apprentice	[Zähmer-Lehrling]
 
-Tamer	[Tamer]
+Tamer	[Zähmerin]
 
-Desert_Tamer	[Desert Tamer]
+Desert_Tamer	[Wüstenzähmer]
 
-Forest_Tamer	[Forest Tamer]
+Forest_Tamer	[Waldzähmer]
 
-Jungle_Tamer	[Jungle Tamer]
+Jungle_Tamer	[Dschungelzähmer]
 
-Lacustre_Tamer	[Lakeland Tamer]
+Lacustre_Tamer	[Seenlandzähmer]
 
-Prime_Roots_Tamer	[Prime Roots Tamer]
+Prime_Roots_Tamer	[Urwurzelzähmer]
 
-Advanced_Desert_Tamer	[Advanced Desert Tamer]
+Advanced_Desert_Tamer	[Fortgeschrittener Wüstenzähmer]
 
-Advanced_Forest_Tamer	[Advanced Forest Tamer]
+Advanced_Forest_Tamer	[Fortgeschrittener Waldzähmer]
 
-Advanced_Jungle_Tamer	[Advanced Jungle Tamer]
+Advanced_Jungle_Tamer	[Fortgeschrittener Dschungelzähmer]
 
-Advanced_Lacustre_Tamer	[Advanced Lakeland Tamer]
+Advanced_Lacustre_Tamer	[Fortgeschrittener Seenlandzähmer]
 
-Advanced_Prime_Roots_Tamer	[Advanced Prime Roots Tamer]
+Advanced_Prime_Roots_Tamer	[Fortgeschrittener Urwurzelzähmer]
 
-Expert_Desert_Tamer	[Expert Desert Tamer]
+Expert_Desert_Tamer	[Erfahrener Wüstenzähmer]
 
-Expert_Forest_Tamer	[Expert Forest Tamer]
+Expert_Forest_Tamer	[Erfahrener Waldzähmer]
 
-Expert_Jungle_Tamer	[Expert Jungle Tamer]
+Expert_Jungle_Tamer	[Erfahrener Dschungelzähmer]
 
-Expert_Lacustre_Tamer	[Expert Lakeland Tamer]
+Expert_Lacustre_Tamer	[Erfahrener Seenlandzähmer]
 
-Expert_Prime_Roots_Tamer	[Expert Prime Roots Tamer]
+Expert_Prime_Roots_Tamer	[Erfahrener Urwurzelzähmer]
 
-Master_Desert_Tamer	[Master Desert Tamer]
+Master_Desert_Tamer	[Meister-Wüstenzähmer]
 
-Master_Forest_Tamer	[Master Forest Tamer]
+Master_Forest_Tamer	[Meister-Waldzähmer]
 
-Master_Jungle_Tamer	[Master Jungle Tamer]
+Master_Jungle_Tamer	[Meister-Dschungelzähmer]
 
-Master_Lacustre_Tamer	[Master Lakeland Tamer]
+Master_Lacustre_Tamer	[Meister-Seenlandzähmer]
 
-Master_Prime_Roots_Tamer	[Master Prime Roots Tamer]
+Master_Prime_Roots_Tamer	[Meister-Urwurzelzähmer]
 
 // HASH_VALUE 33681C99F1A8509A
 // INDEX 3813
@@ -24243,7 +24243,7 @@ uittIdentitySkillCraft	[Punkte, für die du bei einem @{6F6F}Handwerkslehrer @{F
 // HASH_VALUE FB2D95494A554AA9
 // INDEX 5746
 uittIdentitySkillHarvest	[Punkte, für die du bei einem @{6F6F}Rohstofferntelehrer @{FFFF} neue Aktionen und Stanzas lernen kannst. Bei jedem Stufenaufstieg in @{6F6F}Rohstofferntefertigkeiten@{FFFF} erhältst du 10 Punkte dazu.]
-uittIdentitySkillTaming	[Points for learning new skills from a @{6F6F}Taming Trainer @{FFFF}(NPC). You earn points when you level skills in the @{6F6F}Taming@{FFFF} tree.]
+uittIdentitySkillTaming	[Punkte, für die du bei einem @{6F6F}Zähmlehrer @{FFFF}neue Aktionen und Stanzas lernen kannst. Bei jedem Stufenaufstieg in @{6F6F}Zähmfertigkeiten@{FFFF} erhältst du Punkte dazu.]
 
 // HASH_VALUE 28E872070328510A
 // INDEX 5747
@@ -27600,7 +27600,7 @@ uiFriendRequestAlready	[%s ist bereits dein Freund.]
 uiMapApartment	[Wohnung]
 uiMapGuildHall	[Gildenhalle]
 uiMapMissionGiver	[%name: %count Missionen verfügbar]
-uiMapRite	[Rite: %title — %name]
+uiMapRite	[Ritus: %title — %name]
 uiMapRiteLocked	[Ritus (noch nicht verfügbar): %title — %name]
 uiSkillTracker	[FERTIGKEITSFORTSCHRITT]
 uiSkillTrackerLevel	[Stufe %d · %p%]
@@ -29303,63 +29303,63 @@ uiConfigSystemInfoVideoNotKnown	[Unbekannt: kein 3D-Treiber gestartet]
 uiConfigSystemInfoSoftwareRenderer	[%s (Software-Renderer)]
 
 
-uiTameKeep	[Keep]
+uiTameKeep	[Behalten]
 
-uiTameRelease	[Release]
+uiTameRelease	[Freilassen]
 
-uiTameNotTameable	[&CHK&This creature cannot be tamed.]
-uiTamedCreatureName	[Tamed %name]
-uiCompanionTicketName	[%beast companion]
+uiTameNotTameable	[&CHK&Diese Kreatur kann nicht gezähmt werden.]
+uiTamedCreatureName	[Gezähmter %name]
+uiCompanionTicketName	[%beast-Begleiter]
 
-mpstatTamingCalming	[Calming]
+mpstatTamingCalming	[Beruhigung]
 
-mpstatTamingQuickHands	[Quick Hands]
+mpstatTamingQuickHands	[Flinke Hände]
 
-uittTamingStickCalming	[Calming: adds to the chance of taming a beast, up to +8% at 100.]
+uittTamingStickCalming	[Beruhigung: erhöht die Chance, ein Tier zu zähmen, bei 100 um bis zu +8%.]
 
-uittTamingStickQuickHands	[Quick Hands: shortens the tame, up to 1.5 s at 100.]
+uittTamingStickQuickHands	[Flinke Hände: verkürzt das Zähmen, bei 100 um bis zu 1,5 s.]
 
-uittTamingStickDurability	[Durability: every tame wears the stick a little; a sturdier stick lasts more tames.]
+uittTamingStickDurability	[Haltbarkeit: Jedes Zähmen nutzt den Stab ein wenig ab; ein robusterer Stab hält mehr Zähmversuche aus.]
 
-uittCompanion	[Companion]
+uittCompanion	[Begleiter]
 
 uimRenameCompanion	[Umbenennen]
 
 uimUnequipItem	[Ablegen]
 
-uimShowTamingStick	[SHOW STICK]
+uimShowTamingStick	[STAB ZEIGEN]
 
-uimHideTamingStick	[PUT AWAY]
+uimHideTamingStick	[WEGSTECKEN]
 
-uiRenameCompanionTitle	[Companion name]
+uiRenameCompanionTitle	[Name des Begleiters]
 
-uihelpItemCompanion	[Companion: %companion_species\nName: %companion_name%companion_rows%companion_roles\n\n%cansell\n%desc%custom_text]
-uihelpCompanionRowLoot	[Loot: level %level]
-uihelpCompanionRowHeal	[Heal: level %level]
-uihelpCompanionRowCare	[Care: level %level]
+uihelpItemCompanion	[Begleiter: %companion_species\nName: %companion_name%companion_rows%companion_roles\n\n%cansell\n%desc%custom_text]
+uihelpCompanionRowLoot	[Beute: Stufe %level]
+uihelpCompanionRowHeal	[Heilung: Stufe %level]
+uihelpCompanionRowCare	[Pflege: Stufe %level]
 
 uihelpTamingStickStats	[@{FFF9}Tiere bis:@{T10}@{FFFF}Stufe %maxlevel\n
 	@{FFF9}Wirkzeit:@{T10}@{FFFF}-%quick s\n
 	@{FFF9}Chance:@{T10}@{FFFF}+%steady%\n
 	@{FFF9}-%penalty% Chance für jede Stufe des Tieres über der Qualität des Stabs.\n]
 
-uihelpCompanionNoName	[(none)]
+uihelpCompanionNoName	[(keiner)]
 
-uihelpCompanionRoles	[Active roles: %roles]
+uihelpCompanionRoles	[Aktive Rollen: %roles]
 
-uihelpCompanionNotCalled	[Not called. A Call Companion stanza calls it out.]
+uihelpCompanionNotCalled	[Nicht gerufen. Eine Stanza „Begleiter rufen“ ruft ihn herbei.]
 
-uihelpCompanionRoleNone	[none]
+uihelpCompanionRoleNone	[keine]
 
-uihelpCompanionRoleLoot	[Loot]
+uihelpCompanionRoleLoot	[Beute]
 
-uihelpCompanionRoleHeal	[Heal]
+uihelpCompanionRoleHeal	[Heilung]
 
-uihelpCompanionRoleCare	[Care]
+uihelpCompanionRoleCare	[Pflege]
 
-uittCompanionRoleLoot	[Loot role: your companion runs to the corpses of your kills and brings you their loot and raw materials.\nEach level makes it pick faster (one item every 1.2 s, down to one every 0.4 s) and fetch from further away (15 m, up to 20 m).\nIt gains levels as it loots. The highest level depends on the beast.]
+uittCompanionRoleLoot	[Rolle Beute: Dein Begleiter läuft zu den Kadavern deiner Opfer und bringt dir deren Beute und Rohmaterialien.\nMit jeder Stufe sammelt er schneller (ein Gegenstand alle 1,2 s, bis hinunter zu einem alle 0,4 s) und holt auch aus größerer Entfernung (15 m, bis zu 20 m).\nEr steigt beim Plündern in Stufen auf. Die höchste Stufe hängt vom Tier ab.]
 
-uittCompanionRoleHeal	[Heal role: your companion heals your hit points when you are hurt.\nEach level makes its heals stronger, up to what a healer of your level heals at its highest level. A stronger beast heals a little more.\nIt gains levels with the hit points it heals. The highest level depends on the beast.]
+uittCompanionRoleHeal	[Rolle Heilung: Dein Begleiter heilt deine Trefferpunkte, wenn du verletzt bist.\nMit jeder Stufe heilt er stärker, bis zu dem, was ein Heiler deiner Stufe auf seiner höchsten Stufe heilt. Ein stärkeres Tier heilt etwas mehr.\nEr steigt mit den Trefferpunkten, die er heilt, in Stufen auf. Die höchste Stufe hängt vom Tier ab.]
 
-uittCompanionRoleCare	[Care role: while you extract from a forage source, your companion tends it, adding to its preservation and stability.\nEach level makes its care stronger (3, up to 9 per care) and more frequent (every 3 s, down to every 2 s). Your own forage skill counts too.\nIt gains levels as it cares. The highest level depends on the beast.]
+uittCompanionRoleCare	[Rolle Pflege: Während du an einer Sammelquelle extrahierst, kümmert sich dein Begleiter um sie und erhöht ihre Haltbarkeit und Stabilität.\nMit jeder Stufe wird seine Pflege stärker (3, bis zu 9 pro Pflege) und häufiger (alle 3 s, bis hinunter zu alle 2 s). Auch deine eigene Sammelfertigkeit zählt.\nEr steigt mit jeder Pflege in Stufen auf. Die höchste Stufe hängt vom Tier ab.]
 

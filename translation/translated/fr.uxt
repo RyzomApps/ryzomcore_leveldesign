@@ -4333,7 +4333,7 @@ uiMissionType_Trade	[Commerce]
 uiMissionType_Training	[Entraînement]
 uiMissionType_Delivery	[Livraison]
 uiMissionType_Tasks	[Tâches]
-uiMissionType_Talk	[Talk]
+uiMissionType_Talk	[Dialogue]
 uiMissionRewardItem	[+%count objet]
 uiMissionRewardItems	[+%count objets]
 uiMissionAreas	[ZONES]
@@ -4376,9 +4376,9 @@ uimGcmStop	[Stop !]
 // HASH_VALUE 6458241864582418
 // INDEX 1079
 uimGcmFree	[Libérer]
-uimGcmRest	[Rest]
-uimGcmStroke	[Stroke]
-uiStrokeCompanionEmote	[strokes %name gently.]
+uimGcmRest	[Repos]
+uimGcmStroke	[Caresser]
+uiStrokeCompanionEmote	[caresse doucement %name.]
 
 // HASH_VALUE 28897B5DEC77428A
 // INDEX 1080
@@ -8654,7 +8654,7 @@ uimStop	[Stop]
 // HASH_VALUE 4450241844502418
 // INDEX 2082
 uimFree	[Libérer]
-uimRest	[REST]
+uimRest	[REPOS]
 
 // HASH_VALUE 4C10140C4C10140C
 // INDEX 2083
@@ -8695,7 +8695,7 @@ uittLegs	[Jambières]
 // HASH_VALUE AF57509863476498
 // INDEX 2092
 uittFeet	[Bottes]
-uittTamingStick	[Taming Stick]
+uittTamingStick	[Bâton d'apprivoisement]
 
 // HASH_VALUE DC275093EA09708E
 // INDEX 2093
@@ -11876,7 +11876,7 @@ fct_c_trainer	[Entraîneur en artisanat]
 // HASH_VALUE 8628A3749617D75A
 // INDEX 2789
 fct_h_trainer	[Entraîneur en récolte]
-fct_t_trainer	[ (Tamer Trainer)]
+fct_t_trainer	[ (Entraîneur en apprivoisement)]
 
 // HASH_VALUE 6B52890604FB88A5
 // INDEX 2790
@@ -14575,7 +14575,7 @@ uiSkillPoints2	[Artisanat]
 // HASH_VALUE 749C1420201C3494
 // INDEX 3455
 uiSkillPoints3	[Récolte]
-uiSkillPoints4	[Available in Taming ]
+uiSkillPoints4	[Apprivoisement]
 
 // HASH_VALUE 7A6F23377F011333
 // INDEX 3456
@@ -14592,7 +14592,7 @@ uiSkillPointsBold2	[Points de compétence en artisanat :]
 // HASH_VALUE 5052C436FD033505
 // INDEX 3459
 uiSkillPointsBold3	[Points de compétence en récolte :]
-uiSkillPointsBold4	[TAMING SKILL POINTS:]
+uiSkillPointsBold4	[Points de compétence en apprivoisement :]
 
 // HASH_VALUE 0B8188367CE31F2C
 // INDEX 3460
@@ -16013,51 +16013,51 @@ Master_Lacustre_Forager	[Maître foreur des Lacs]
 // INDEX 3812
 Master_Prime_Roots_Forager	[Maître foreur des Primes Racines]
 
-Novice_Tamer	[Novice Tamer]
+Novice_Tamer	[Apprivoiseur Novice]
 
-Tamer_Apprentice	[Tamer Apprentice]
+Tamer_Apprentice	[Apprenti Apprivoiseur]
 
-Tamer	[Tamer]
+Tamer	[Apprivoiseur]
 
-Desert_Tamer	[Desert Tamer]
+Desert_Tamer	[Apprivoiseur du Désert]
 
-Forest_Tamer	[Forest Tamer]
+Forest_Tamer	[Apprivoiseur de la Forêt]
 
-Jungle_Tamer	[Jungle Tamer]
+Jungle_Tamer	[Apprivoiseur de la Jungle]
 
-Lacustre_Tamer	[Lakeland Tamer]
+Lacustre_Tamer	[Apprivoiseur des Lacs]
 
-Prime_Roots_Tamer	[Prime Roots Tamer]
+Prime_Roots_Tamer	[Apprivoiseur des Primes Racines]
 
-Advanced_Desert_Tamer	[Advanced Desert Tamer]
+Advanced_Desert_Tamer	[Apprivoiseur Initié du Désert]
 
-Advanced_Forest_Tamer	[Advanced Forest Tamer]
+Advanced_Forest_Tamer	[Apprivoiseur Initié de la Forêt]
 
-Advanced_Jungle_Tamer	[Advanced Jungle Tamer]
+Advanced_Jungle_Tamer	[Apprivoiseur Initié de la Jungle]
 
-Advanced_Lacustre_Tamer	[Advanced Lakeland Tamer]
+Advanced_Lacustre_Tamer	[Apprivoiseur Initié des Lacs]
 
-Advanced_Prime_Roots_Tamer	[Advanced Prime Roots Tamer]
+Advanced_Prime_Roots_Tamer	[Apprivoiseur Initié des Primes Racines]
 
-Expert_Desert_Tamer	[Expert Desert Tamer]
+Expert_Desert_Tamer	[Apprivoiseur Expert du Désert]
 
-Expert_Forest_Tamer	[Expert Forest Tamer]
+Expert_Forest_Tamer	[Apprivoiseur Expert de la Forêt]
 
-Expert_Jungle_Tamer	[Expert Jungle Tamer]
+Expert_Jungle_Tamer	[Apprivoiseur Expert de la Jungle]
 
-Expert_Lacustre_Tamer	[Expert Lakeland Tamer]
+Expert_Lacustre_Tamer	[Apprivoiseur Expert des Lacs]
 
-Expert_Prime_Roots_Tamer	[Expert Prime Roots Tamer]
+Expert_Prime_Roots_Tamer	[Apprivoiseur Expert des Primes Racines]
 
-Master_Desert_Tamer	[Master Desert Tamer]
+Master_Desert_Tamer	[Maître Apprivoiseur du Désert]
 
-Master_Forest_Tamer	[Master Forest Tamer]
+Master_Forest_Tamer	[Maître Apprivoiseur de la Forêt]
 
-Master_Jungle_Tamer	[Master Jungle Tamer]
+Master_Jungle_Tamer	[Maître Apprivoiseur de la Jungle]
 
-Master_Lacustre_Tamer	[Master Lakeland Tamer]
+Master_Lacustre_Tamer	[Maître Apprivoiseur des Lacs]
 
-Master_Prime_Roots_Tamer	[Master Prime Roots Tamer]
+Master_Prime_Roots_Tamer	[Maître Apprivoiseur des Primes Racines]
 
 // HASH_VALUE 33681C99F1A8509A
 // INDEX 3813
@@ -24251,7 +24251,7 @@ uittIdentitySkillCraft	[Points destinés à l'apprentissage auprès des entraîn
 // HASH_VALUE FB2D95494A554AA9
 // INDEX 5746
 uittIdentitySkillHarvest	[Points destinés à l'apprentissage auprès des entraîneurs en @{6F6F}récolte @{FFFF}(PNJ). Vous obtenez des points parallèlement à la progression de vos compétences en @{6F6F}récolte@{FFFF}.]
-uittIdentitySkillTaming	[Points for learning new skills from a @{6F6F}Taming Trainer @{FFFF}(NPC). You earn points when you level skills in the @{6F6F}Taming@{FFFF} tree.]
+uittIdentitySkillTaming	[Points destinés à l'apprentissage auprès des entraîneurs en @{6F6F}apprivoisement @{FFFF}(PNJ). Vous obtenez des points parallèlement à la progression de vos compétences en @{6F6F}apprivoisement@{FFFF}.]
 
 // HASH_VALUE 28E872070328510A
 // INDEX 5747
@@ -27608,7 +27608,7 @@ uiFriendRequestAlready	[%s est déjà votre ami.]
 uiMapApartment	[Appartement]
 uiMapGuildHall	[Hall de guilde]
 uiMapMissionGiver	[%name : %count missions disponibles]
-uiMapRite	[Rite: %title — %name]
+uiMapRite	[Rite : %title — %name]
 uiMapRiteLocked	[Rite (pas encore disponible) : %title — %name]
 uiSkillTracker	[PROGRESSION DE COMPÉTENCE]
 uiSkillTrackerLevel	[Niveau %d · %p%]
@@ -29311,63 +29311,63 @@ uiConfigSystemInfoVideoNotKnown	[Inconnu : aucun pilote 3D n'a démarré]
 uiConfigSystemInfoSoftwareRenderer	[%s (rendu logiciel)]
 
 
-uiTameKeep	[Keep]
+uiTameKeep	[Garder]
 
-uiTameRelease	[Release]
+uiTameRelease	[Relâcher]
 
-uiTameNotTameable	[&CHK&This creature cannot be tamed.]
-uiTamedCreatureName	[Tamed %name]
-uiCompanionTicketName	[%beast companion]
+uiTameNotTameable	[&CHK&Cette créature ne peut pas être apprivoisée.]
+uiTamedCreatureName	[%name apprivoisé]
+uiCompanionTicketName	[Compagnon : %beast]
 
-mpstatTamingCalming	[Calming]
+mpstatTamingCalming	[Apaisement]
 
-mpstatTamingQuickHands	[Quick Hands]
+mpstatTamingQuickHands	[Mains agiles]
 
-uittTamingStickCalming	[Calming: adds to the chance of taming a beast, up to +8% at 100.]
+uittTamingStickCalming	[Apaisement : augmente les chances d'apprivoiser une bête, jusqu'à +8 % à 100.]
 
-uittTamingStickQuickHands	[Quick Hands: shortens the tame, up to 1.5 s at 100.]
+uittTamingStickQuickHands	[Mains agiles : raccourcit l'apprivoisement, jusqu'à 1,5 s à 100.]
 
-uittTamingStickDurability	[Durability: every tame wears the stick a little; a sturdier stick lasts more tames.]
+uittTamingStickDurability	[Durabilité : chaque apprivoisement use un peu le bâton ; un bâton plus solide dure plus longtemps.]
 
-uittCompanion	[Companion]
+uittCompanion	[Compagnon]
 
 uimRenameCompanion	[Renommer]
 
 uimUnequipItem	[Déséquiper]
 
-uimShowTamingStick	[SHOW STICK]
+uimShowTamingStick	[SORTIR LE BÂTON]
 
-uimHideTamingStick	[PUT AWAY]
+uimHideTamingStick	[RANGER]
 
-uiRenameCompanionTitle	[Companion name]
+uiRenameCompanionTitle	[Nom du compagnon]
 
-uihelpItemCompanion	[Companion: %companion_species\nName: %companion_name%companion_rows%companion_roles\n\n%cansell\n%desc%custom_text]
-uihelpCompanionRowLoot	[Loot: level %level]
-uihelpCompanionRowHeal	[Heal: level %level]
-uihelpCompanionRowCare	[Care: level %level]
+uihelpItemCompanion	[Compagnon : %companion_species\nNom : %companion_name%companion_rows%companion_roles\n\n%cansell\n%desc%custom_text]
+uihelpCompanionRowLoot	[Butin : niveau %level]
+uihelpCompanionRowHeal	[Soins : niveau %level]
+uihelpCompanionRowCare	[Entretien : niveau %level]
 
 uihelpTamingStickStats	[@{FFF9}Bêtes jusqu'au :@{T10}@{FFFF}niveau %maxlevel\n
 	@{FFF9}Incantation :@{T10}@{FFFF}-%quick s\n
 	@{FFF9}Chance :@{T10}@{FFFF}+%steady%\n
 	@{FFF9}-%penalty% de chance par niveau de la bête au-dessus de la qualité du bâton.\n]
 
-uihelpCompanionNoName	[(none)]
+uihelpCompanionNoName	[(aucun)]
 
-uihelpCompanionRoles	[Active roles: %roles]
+uihelpCompanionRoles	[Rôles actifs : %roles]
 
-uihelpCompanionNotCalled	[Not called. A Call Companion stanza calls it out.]
+uihelpCompanionNotCalled	[Non appelé. Une action Appel du compagnon le fait venir.]
 
-uihelpCompanionRoleNone	[none]
+uihelpCompanionRoleNone	[aucun]
 
-uihelpCompanionRoleLoot	[Loot]
+uihelpCompanionRoleLoot	[Butin]
 
-uihelpCompanionRoleHeal	[Heal]
+uihelpCompanionRoleHeal	[Soins]
 
-uihelpCompanionRoleCare	[Care]
+uihelpCompanionRoleCare	[Entretien]
 
-uittCompanionRoleLoot	[Loot role: your companion runs to the corpses of your kills and brings you their loot and raw materials.\nEach level makes it pick faster (one item every 1.2 s, down to one every 0.4 s) and fetch from further away (15 m, up to 20 m).\nIt gains levels as it loots. The highest level depends on the beast.]
+uittCompanionRoleLoot	[Rôle Butin : votre compagnon court jusqu'aux cadavres de vos victimes et vous rapporte leur butin et leurs matières premières.\nChaque niveau le rend plus rapide (un objet toutes les 1,2 s, jusqu'à un toutes les 0,4 s) et l'envoie chercher plus loin (15 m, jusqu'à 20 m).\nIl gagne des niveaux en ramassant du butin. Le niveau maximal dépend de la bête.]
 
-uittCompanionRoleHeal	[Heal role: your companion heals your hit points when you are hurt.\nEach level makes its heals stronger, up to what a healer of your level heals at its highest level. A stronger beast heals a little more.\nIt gains levels with the hit points it heals. The highest level depends on the beast.]
+uittCompanionRoleHeal	[Rôle Soins : votre compagnon vous soigne quand vous êtes blessé.\nChaque niveau renforce ses soins, jusqu'à égaler ce que soigne un soigneur de votre niveau à son plus haut niveau. Une bête plus forte soigne un peu plus.\nIl gagne des niveaux avec les points de vie qu'il soigne. Le niveau maximal dépend de la bête.]
 
-uittCompanionRoleCare	[Care role: while you extract from a forage source, your companion tends it, adding to its preservation and stability.\nEach level makes its care stronger (3, up to 9 per care) and more frequent (every 3 s, down to every 2 s). Your own forage skill counts too.\nIt gains levels as it cares. The highest level depends on the beast.]
+uittCompanionRoleCare	[Rôle Entretien : pendant que vous extrayez une source de prospection, votre compagnon s'en occupe et augmente sa conservation et sa stabilité.\nChaque niveau renforce ses soins (3, jusqu'à 9 par soin) et les rend plus fréquents (toutes les 3 s, jusqu'à toutes les 2 s). Votre propre compétence de prospection compte aussi.\nIl gagne des niveaux en s'occupant de la source. Le niveau maximal dépend de la bête.]
 

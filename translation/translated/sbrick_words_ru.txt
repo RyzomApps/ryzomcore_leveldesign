@@ -4445,81 +4445,81 @@ _0000000000000000	bcbmea44_hbm2sa_3	Crafting Plan / High Quality Long Axe of the
 _0000000000000000	bcbmea45_hbm1ps_2	Crafting Plan / Medium Quality Spear of the High Tribes	Crafting Plan / Medium Quality Spear of the High Tribes.	
 _0000000000000000	bcbmea46_hbm1ps_3	Crafting Plan / High Quality Spear of the High Tribes	Crafting Plan / High Quality Spear of the High Tribes.	
 _0000000000000000	bcbmea47_hbm1ss_2	Crafting Plan / Medium Quality Sword of the High Tribes	Crafting Plan / Medium Quality Sword of the High Tribes.	
-_B68F567CCE099848	BTTR01	Tame	Calm a wild beast of the fauna and make it your companion. You need a taming stick in the Taming Stick slot of your equipment, a beast stanza and a focus credit. The stick must be sound, and its quality must be at least the level of the beast.	
-_AD3D6200D020CFFD	BTTL01	Tame Beast lv 10	Tames beasts up to level 10.	
-_AD3D62001020D3FE	BTTL02	Tame Beast lv 20	Tames beasts up to level 20.	
-_AD3D62005020D7FF	BTTL03	Tame Beast lv 30	Tames beasts up to level 30.	
-_AD3D62009120DB00	BTTL04	Tame Beast lv 40	Tames beasts up to level 40.	
-_AD3D6200D120DF01	BTTL05	Tame Beast lv 50	Tames beasts up to level 50.	
-_AD3D62001120E302	BTTL06	Tame Beast lv 60	Tames beasts up to level 60.	
-_AD3D62005120E703	BTTL07	Tame Beast lv 70	Tames beasts up to level 70.	
-_AD3D62009220EB04	BTTL08	Tame Beast lv 80	Tames beasts up to level 80.	
-_AD3D6200D220EF05	BTTL09	Tame Beast lv 90	Tames beasts up to level 90.	
-_73045D43079DE4D2	BTTL10	Tame Beast lv 100	Tames beasts up to level 100.	
-_73046143079DECD2	BTTL11	Tame Beast lv 110	Tames beasts up to level 110.	
-_73046543079DF4D2	BTTL12	Tame Beast lv 120	Tames beasts up to level 120.	
-_73046943079DFCD2	BTTL13	Tame Beast lv 130	Tames beasts up to level 130.	
-_73046D43079D04D2	BTTL14	Tame Beast lv 140	Tames beasts up to level 140.	
-_73047143079D0CD2	BTTL15	Tame Beast lv 150	Tames beasts up to level 150.	
-_73047543079D14D2	BTTL16	Tame Beast lv 160	Tames beasts up to level 160.	
-_73047943079D1CD2	BTTL17	Tame Beast lv 170	Tames beasts up to level 170.	
-_73047D43079D24D2	BTTL18	Tame Beast lv 180	Tames beasts up to level 180.	
-_73048143079D2CD2	BTTL19	Tame Beast lv 190	Tames beasts up to level 190.	
-_73045D44079DE4D4	BTTL20	Tame Beast lv 200	Tames beasts up to level 200.	
-_73046144079DECD4	BTTL21	Tame Beast lv 210	Tames beasts up to level 210.	
-_73046544079DF4D4	BTTL22	Tame Beast lv 220	Tames beasts up to level 220.	
-_73046944079DFCD4	BTTL23	Tame Beast lv 230	Tames beasts up to level 230.	
-_73046D44079D04D4	BTTL24	Tame Beast lv 240	Tames beasts up to level 240.	
-_73047144079D0CD4	BTTL25	Tame Beast lv 250	Tames beasts up to level 250.	
-_945442DC403C534E	BTTC01	Focus Credit 1	Pays the cost of a Tame stanza with 10 focus.	
-_D45442DD403C574E	BTTC02	Focus Credit 2	Pays the cost of a Tame stanza with 20 focus.	
-_145442DE403C5B4E	BTTC03	Focus Credit 3	Pays the cost of a Tame stanza with 30 focus.	
-_555442DF403C5F4E	BTTC04	Focus Credit 4	Pays the cost of a Tame stanza with 40 focus.	
-_955442E0403C634E	BTTC05	Focus Credit 5	Pays the cost of a Tame stanza with 50 focus.	
-_D55442E1403C674E	BTTC06	Focus Credit 6	Pays the cost of a Tame stanza with 60 focus.	
-_155442E2403C6B4E	BTTC07	Focus Credit 7	Pays the cost of a Tame stanza with 70 focus.	
-_565442E3403C6F4E	BTTC08	Focus Credit 8	Pays the cost of a Tame stanza with 80 focus.	
-_965442E4403C734E	BTTC09	Focus Credit 9	Pays the cost of a Tame stanza with 90 focus.	
-_8698474B7FA0D526	BTTC10	Focus Credit 10	Pays the cost of a Tame stanza with 100 focus.	
-_86A8474B7FA0D927	BTTC11	Focus Credit 11	Pays the cost of a Tame stanza with 110 focus.	
-_86B8474B7FA0DD28	BTTC12	Focus Credit 12	Pays the cost of a Tame stanza with 120 focus.	
-_86C8474B7FA0E129	BTTC13	Focus Credit 13	Pays the cost of a Tame stanza with 130 focus.	
-_86D8474B7FA0E52A	BTTC14	Focus Credit 14	Pays the cost of a Tame stanza with 140 focus.	
-_86E8474B7FA0E92B	BTTC15	Focus Credit 15	Pays the cost of a Tame stanza with 150 focus.	
-_AFC335F8FB8DA393	BTTOP01	Patience 1	Waits 2 s longer before the beast is tamed, and gives credit.	
-_AFC335F97C9DA393	BTTOP02	Patience 2	Waits 4 s longer before the beast is tamed, and gives credit.	
-_AFC335FAFCADA393	BTTOP03	Patience 3	Waits 6 s longer before the beast is tamed, and gives credit.	
-_6D90FE36BC2FB728	BTTOR01	Reach 1	Tames beasts up to 5 m further away (at most 30 m).	
-_C586371393452EB7	BTTOR02	Reach 2	Tames beasts up to 10 m further away (at most 30 m).	
-_C5D63713935532B7	BTTOR03	Reach 3	Tames beasts up to 15 m further away (at most 30 m).	
-_C5863B13936536B7	BTTOR04	Reach 4	Tames beasts up to 20 m further away (at most 30 m).	
-_C5D63B1393753AB7	BTTOR05	Reach 5	Tames beasts up to 25 m further away (at most 30 m).	
-_7C7B0E11ECFDD96D	BTTOQ01	Quick Hands 1	Shortens the taming by 1 s.	
-_FC7B0E11EC0DD96D	BTTOQ02	Quick Hands 2	Shortens the taming by 2 s.	
-_9533AEDC60313DF1	BTTOS01	Steady Hand 1	Adds 5% to the chance of taming the beast.	
-_D5F49FA85CA86589	BTTOS02	Steady Hand 2	Adds 10% to the chance of taming the beast.	
-_15449FA85CB86589	BTTOS03	Steady Hand 3	Adds 15% to the chance of taming the beast.	
-_96CCDED3E043F610	BTTOE01	Ecosystem Lore: Desert	Adds 15% to the chance of taming beasts of the Desert.	
-_D6CCDADE60431E12	BTTOE02	Ecosystem Lore: Forest	Adds 15% to the chance of taming beasts of the Forest.	
-_C992F193E7D2CB37	BTTOE03	Ecosystem Lore: Lakes	Adds 15% to the chance of taming beasts of the Lakes.	
-_15EC8EDDE1223607	BTTOE04	Ecosystem Lore: Jungle	Adds 15% to the chance of taming beasts of the Jungle.	
-_E5609DD5BEB53805	BTTOE05	Ecosystem Lore: Prime Roots	Adds 15% to the chance of taming beasts of the Prime Roots.	
-_088E45DBD9D77C26	BTTK01	Call Companion	Calls out the companion in your Companion slot, beside you. Add the roles it is to do (Companion Loot, Heal, Care) and a Companion Bond that pays for them. Casting it again while the companion is out changes its roles.	
-_47E75B6CEADAFFF0	BTTKL01	Companion Loot	Role: the companion loots the corpses near you. Costs 10, paid by a Companion Bond.	
-_2E6EF5BBD71C7AE4	BTTKH01	Companion Heal	Role: the companion heals you. Costs 10, paid by a Companion Bond.	
-_637B286BDAAF071E	BTTKC01	Companion Care	Role: the companion tends the forage sources you extract. Costs 10, paid by a Companion Bond.	
-_ED87E20CF1043364	BTTKB01	Companion Bond 1	Pays for 1 companion role in a Call Companion stanza.	
-_7E1F2C3FEA2B8915	BTTKB02	Companion Bond 2	Pays for 2 companion roles in a Call Companion stanza.	
-_C63C9FD65742722C	BTTKB03	Companion Bond 3	Pays for 3 companion roles in a Call Companion stanza.	
-_06558F87796F8E18	bcfmea40_fts	Taming Stick - Basic Quality	Crafting plan for Fyros taming sticks.	
-_DF50DC099B5DA4C0	bcfmea41_fts_2	Taming Stick - Medium Quality	Crafting plan for Medium Quality Fyros taming sticks.	
-_0E9E5306FA90BD72	bcfmea42_fts_3	Taming Stick - High Quality	Crafting plan for High Quality Fyros taming sticks.	
-_364C68A0D0A84DB7	bcmmea40_mts	Taming Stick - Basic Quality	Crafting plan for Matis taming sticks.	
-_44643B76F20C138F	bcmmea41_mts_2	Taming Stick - Medium Quality	Crafting plan for Medium Quality Matis taming sticks.	
-_AA1A5457B8B1F987	bcmmea42_mts_3	Taming Stick - High Quality	Crafting plan for High Quality Matis taming sticks.	
-_D7A4F1A365BAD40E	bctmea40_tts	Taming Stick - Basic Quality	Crafting plan for Tryker taming sticks.	
-_D94C693C391B6C81	bctmea41_tts_2	Taming Stick - Medium Quality	Crafting plan for Medium Quality Tryker taming sticks.	
-_E83BFE56A08A57E3	bctmea42_tts_3	Taming Stick - High Quality	Crafting plan for High Quality Tryker taming sticks.	
-_3BF318A0786146B8	bczmea40_zts	Taming Stick - Basic Quality	Crafting plan for Zoraï taming sticks.	
-_2678367DAD04F093	bczmea41_zts_2	Taming Stick - Medium Quality	Crafting plan for Medium Quality Zoraï taming sticks.	
-_867BC036795537AC	bczmea42_zts_3	Taming Stick - High Quality	Crafting plan for High Quality Zoraï taming sticks.	
+_B68F567CCE099848	BTTR01	Приручить	Успокаивает дикого зверя и делает его вашим компаньоном. Вам понадобятся жезл приручения в слоте жезла приручения вашего снаряжения, компонент зверя и штраф на внимание. Жезл должен быть исправен, а его качество - не ниже уровня зверя.	
+_AD3D6200D020CFFD	BTTL01	Приручение зверя, ур. 10	Позволяет приручать зверей до 10 уровня включительно.	
+_AD3D62001020D3FE	BTTL02	Приручение зверя, ур. 20	Позволяет приручать зверей до 20 уровня включительно.	
+_AD3D62005020D7FF	BTTL03	Приручение зверя, ур. 30	Позволяет приручать зверей до 30 уровня включительно.	
+_AD3D62009120DB00	BTTL04	Приручение зверя, ур. 40	Позволяет приручать зверей до 40 уровня включительно.	
+_AD3D6200D120DF01	BTTL05	Приручение зверя, ур. 50	Позволяет приручать зверей до 50 уровня включительно.	
+_AD3D62001120E302	BTTL06	Приручение зверя, ур. 60	Позволяет приручать зверей до 60 уровня включительно.	
+_AD3D62005120E703	BTTL07	Приручение зверя, ур. 70	Позволяет приручать зверей до 70 уровня включительно.	
+_AD3D62009220EB04	BTTL08	Приручение зверя, ур. 80	Позволяет приручать зверей до 80 уровня включительно.	
+_AD3D6200D220EF05	BTTL09	Приручение зверя, ур. 90	Позволяет приручать зверей до 90 уровня включительно.	
+_73045D43079DE4D2	BTTL10	Приручение зверя, ур. 100	Позволяет приручать зверей до 100 уровня включительно.	
+_73046143079DECD2	BTTL11	Приручение зверя, ур. 110	Позволяет приручать зверей до 110 уровня включительно.	
+_73046543079DF4D2	BTTL12	Приручение зверя, ур. 120	Позволяет приручать зверей до 120 уровня включительно.	
+_73046943079DFCD2	BTTL13	Приручение зверя, ур. 130	Позволяет приручать зверей до 130 уровня включительно.	
+_73046D43079D04D2	BTTL14	Приручение зверя, ур. 140	Позволяет приручать зверей до 140 уровня включительно.	
+_73047143079D0CD2	BTTL15	Приручение зверя, ур. 150	Позволяет приручать зверей до 150 уровня включительно.	
+_73047543079D14D2	BTTL16	Приручение зверя, ур. 160	Позволяет приручать зверей до 160 уровня включительно.	
+_73047943079D1CD2	BTTL17	Приручение зверя, ур. 170	Позволяет приручать зверей до 170 уровня включительно.	
+_73047D43079D24D2	BTTL18	Приручение зверя, ур. 180	Позволяет приручать зверей до 180 уровня включительно.	
+_73048143079D2CD2	BTTL19	Приручение зверя, ур. 190	Позволяет приручать зверей до 190 уровня включительно.	
+_73045D44079DE4D4	BTTL20	Приручение зверя, ур. 200	Позволяет приручать зверей до 200 уровня включительно.	
+_73046144079DECD4	BTTL21	Приручение зверя, ур. 210	Позволяет приручать зверей до 210 уровня включительно.	
+_73046544079DF4D4	BTTL22	Приручение зверя, ур. 220	Позволяет приручать зверей до 220 уровня включительно.	
+_73046944079DFCD4	BTTL23	Приручение зверя, ур. 230	Позволяет приручать зверей до 230 уровня включительно.	
+_73046D44079D04D4	BTTL24	Приручение зверя, ур. 240	Позволяет приручать зверей до 240 уровня включительно.	
+_73047144079D0CD4	BTTL25	Приручение зверя, ур. 250	Позволяет приручать зверей до 250 уровня включительно.	
+_945442DC403C534E	BTTC01	Штраф на внимание 1	Покрывает стоимость действия «Приручить» в 10 ед. внимания.	
+_D45442DD403C574E	BTTC02	Штраф на внимание 2	Покрывает стоимость действия «Приручить» в 20 ед. внимания.	
+_145442DE403C5B4E	BTTC03	Штраф на внимание 3	Покрывает стоимость действия «Приручить» в 30 ед. внимания.	
+_555442DF403C5F4E	BTTC04	Штраф на внимание 4	Покрывает стоимость действия «Приручить» в 40 ед. внимания.	
+_955442E0403C634E	BTTC05	Штраф на внимание 5	Покрывает стоимость действия «Приручить» в 50 ед. внимания.	
+_D55442E1403C674E	BTTC06	Штраф на внимание 6	Покрывает стоимость действия «Приручить» в 60 ед. внимания.	
+_155442E2403C6B4E	BTTC07	Штраф на внимание 7	Покрывает стоимость действия «Приручить» в 70 ед. внимания.	
+_565442E3403C6F4E	BTTC08	Штраф на внимание 8	Покрывает стоимость действия «Приручить» в 80 ед. внимания.	
+_965442E4403C734E	BTTC09	Штраф на внимание 9	Покрывает стоимость действия «Приручить» в 90 ед. внимания.	
+_8698474B7FA0D526	BTTC10	Штраф на внимание 10	Покрывает стоимость действия «Приручить» в 100 ед. внимания.	
+_86A8474B7FA0D927	BTTC11	Штраф на внимание 11	Покрывает стоимость действия «Приручить» в 110 ед. внимания.	
+_86B8474B7FA0DD28	BTTC12	Штраф на внимание 12	Покрывает стоимость действия «Приручить» в 120 ед. внимания.	
+_86C8474B7FA0E129	BTTC13	Штраф на внимание 13	Покрывает стоимость действия «Приручить» в 130 ед. внимания.	
+_86D8474B7FA0E52A	BTTC14	Штраф на внимание 14	Покрывает стоимость действия «Приручить» в 140 ед. внимания.	
+_86E8474B7FA0E92B	BTTC15	Штраф на внимание 15	Покрывает стоимость действия «Приручить» в 150 ед. внимания.	
+_AFC335F8FB8DA393	BTTOP01	Терпение 1	Увеличивает время до приручения зверя на 2 с и дает штраф.	
+_AFC335F97C9DA393	BTTOP02	Терпение 2	Увеличивает время до приручения зверя на 4 с и дает штраф.	
+_AFC335FAFCADA393	BTTOP03	Терпение 3	Увеличивает время до приручения зверя на 6 с и дает штраф.	
+_6D90FE36BC2FB728	BTTOR01	Дальность 1	Позволяет приручать зверей на 5 м дальше (не более 30 м).	
+_C586371393452EB7	BTTOR02	Дальность 2	Позволяет приручать зверей на 10 м дальше (не более 30 м).	
+_C5D63713935532B7	BTTOR03	Дальность 3	Позволяет приручать зверей на 15 м дальше (не более 30 м).	
+_C5863B13936536B7	BTTOR04	Дальность 4	Позволяет приручать зверей на 20 м дальше (не более 30 м).	
+_C5D63B1393753AB7	BTTOR05	Дальность 5	Позволяет приручать зверей на 25 м дальше (не более 30 м).	
+_7C7B0E11ECFDD96D	BTTOQ01	Ловкие руки 1	Сокращает приручение на 1 с.	
+_FC7B0E11EC0DD96D	BTTOQ02	Ловкие руки 2	Сокращает приручение на 2 с.	
+_9533AEDC60313DF1	BTTOS01	Твердая рука 1	Повышает шанс приручения зверя на 5%.	
+_D5F49FA85CA86589	BTTOS02	Твердая рука 2	Повышает шанс приручения зверя на 10%.	
+_15449FA85CB86589	BTTOS03	Твердая рука 3	Повышает шанс приручения зверя на 15%.	
+_96CCDED3E043F610	BTTOE01	Знание экосистемы: пустыни	Повышает шанс приручения зверей пустыни на 15%.	
+_D6CCDADE60431E12	BTTOE02	Знание экосистемы: леса	Повышает шанс приручения зверей леса на 15%.	
+_C992F193E7D2CB37	BTTOE03	Знание экосистемы: озер	Повышает шанс приручения зверей озер на 15%.	
+_15EC8EDDE1223607	BTTOE04	Знание экосистемы: джунглей	Повышает шанс приручения зверей джунглей на 15%.	
+_E5609DD5BEB53805	BTTOE05	Знание экосистемы: Изначальных Корней	Повышает шанс приручения зверей Изначальных Корней на 15%.	
+_088E45DBD9D77C26	BTTK01	Призвать компаньона	Призывает компаньона из слота «Компаньон» к вашей стороне. Добавьте роли, которые он будет выполнять (Трофеи компаньона, Лечение компаньона, Забота компаньона), и связь с компаньоном, оплачивающую их. Повторное применение, пока компаньон рядом, меняет его роли.	
+_47E75B6CEADAFFF0	BTTKL01	Трофеи компаньона	Роль: компаньон собирает трофеи с тел убитых поблизости существ. Стоимость 10, оплачивается связью с компаньоном.	
+_2E6EF5BBD71C7AE4	BTTKH01	Лечение компаньона	Роль: компаньон лечит вас. Стоимость 10, оплачивается связью с компаньоном.	
+_637B286BDAAF071E	BTTKC01	Забота компаньона	Роль: компаньон ухаживает за источниками сырья, которые вы разрабатываете. Стоимость 10, оплачивается связью с компаньоном.	
+_ED87E20CF1043364	BTTKB01	Связь с компаньоном 1	Оплачивает 1 роль компаньона в действии «Призвать компаньона».	
+_7E1F2C3FEA2B8915	BTTKB02	Связь с компаньоном 2	Оплачивает 2 роли компаньона в действии «Призвать компаньона».	
+_C63C9FD65742722C	BTTKB03	Связь с компаньоном 3	Оплачивает 3 роли компаньона в действии «Призвать компаньона».	
+_06558F87796F8E18	bcfmea40_fts	Чертеж жезлов приручения файросов	Чертеж для изготовления жезлов приручения файросов.	
+_DF50DC099B5DA4C0	bcfmea41_fts_2	Чертеж жезла приручения среднего качества файросов	Чертеж для изготовления жезлов приручения среднего качества файросов.	
+_0E9E5306FA90BD72	bcfmea42_fts_3	Чертеж жезла приручения высокого качества файросов	Чертеж для изготовления жезлов приручения высокого качества файросов.	
+_364C68A0D0A84DB7	bcmmea40_mts	Чертеж жезлов приручения матисов	Чертеж для изготовления жезлов приручения матисов.	
+_44643B76F20C138F	bcmmea41_mts_2	Чертеж жезла приручения среднего качества матисов	Чертеж для изготовления жезлов приручения среднего качества матисов.	
+_AA1A5457B8B1F987	bcmmea42_mts_3	Чертеж жезла приручения высокого качества матисов	Чертеж для изготовления жезлов приручения высокого качества матисов.	
+_D7A4F1A365BAD40E	bctmea40_tts	Чертеж жезлов приручения трайкеров	Чертеж для изготовления жезлов приручения трайкеров.	
+_D94C693C391B6C81	bctmea41_tts_2	Чертеж жезла приручения среднего качества трайкеров	Чертеж для изготовления жезлов приручения среднего качества трайкеров.	
+_E83BFE56A08A57E3	bctmea42_tts_3	Чертеж жезла приручения высокого качества трайкеров	Чертеж для изготовления жезлов приручения высокого качества трайкеров.	
+_3BF318A0786146B8	bczmea40_zts	Чертеж жезлов приручения Зораи	Чертеж для изготовления жезлов приручения Зораи.	
+_2678367DAD04F093	bczmea41_zts_2	Чертеж жезла приручения среднего качества Зораи	Чертеж для изготовления жезлов приручения среднего качества Зораи.	
+_867BC036795537AC	bczmea42_zts_3	Чертеж жезла приручения высокого качества Зораи	Чертеж для изготовления жезлов приручения высокого качества Зораи.	

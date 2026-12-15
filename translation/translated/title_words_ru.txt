@@ -411,7 +411,7 @@ _FEE10832815C7C47	fct_f_trainer	 (Наставник воинов)
 _3A30101023C7B85B	fct_m_trainer	 (Наставник магов)	
 _2D80081AA4667F2D	fct_c_trainer	 (Наставник ремесленников)	
 _3AE134166CF4C85D	fct_h_trainer	 (Наставник добытчиков)	
-_7C41A9E05B3D26F8	fct_t_trainer	 (Tamer Trainer)	
+_7C41A9E05B3D26F8	fct_t_trainer	 (Наставник по приручению)	
 _B9C8045A62476B86	fct_f_guild_trainer	(Наставник ведения боя гильдии)	
 _39A61F0126172F82	fct_m_guild_trainer	(Наставник по магии гильдии)	
 _B94727EB93D56E7D	fct_c_guild_trainer	(Наставник по ремеслам гильдии)	
@@ -641,29 +641,29 @@ _CE0F89DEB6D7C487	Master_Forest_Forager	Мастер-добытчик лесов
 _177253E12AE23348	Master_Jungle_Forager	Мастер-добытчик джунглей	Мастер-добытчик джунглей
 _82F86F311B6BF7E3	Master_Lacustre_Forager	Мастер-добытчик озер	Мастер-добытчик озер
 _2708503476F5D33B	Master_Prime_Roots_Forager	Мастер-добытчик Изначальных Корней	Мастер-добытчик Изначальных Корней
-_0000000000000000	Novice_Tamer	Novice Tamer	Novice Tamer
-_0000000000000000	Tamer_Apprentice	Tamer Apprentice	Tamer Apprentice
-_0000000000000000	Tamer	Tamer	Tamer
-_0000000000000000	Desert_Tamer	Desert Tamer	Desert Tamer
-_0000000000000000	Forest_Tamer	Forest Tamer	Forest Tamer
-_0000000000000000	Jungle_Tamer	Jungle Tamer	Jungle Tamer
-_0000000000000000	Lacustre_Tamer	Lakeland Tamer	Lakeland Tamer
-_0000000000000000	Prime_Roots_Tamer	Prime Roots Tamer	Prime Roots Tamer
-_0000000000000000	Advanced_Desert_Tamer	Advanced Desert Tamer	Advanced Desert Tamer
-_0000000000000000	Advanced_Forest_Tamer	Advanced Forest Tamer	Advanced Forest Tamer
-_0000000000000000	Advanced_Jungle_Tamer	Advanced Jungle Tamer	Advanced Jungle Tamer
-_0000000000000000	Advanced_Lacustre_Tamer	Advanced Lakeland Tamer	Advanced Lakeland Tamer
-_0000000000000000	Advanced_Prime_Roots_Tamer	Advanced Prime Roots Tamer	Advanced Prime Roots Tamer
-_0000000000000000	Expert_Desert_Tamer	Expert Desert Tamer	Expert Desert Tamer
-_0000000000000000	Expert_Forest_Tamer	Expert Forest Tamer	Expert Forest Tamer
-_0000000000000000	Expert_Jungle_Tamer	Expert Jungle Tamer	Expert Jungle Tamer
-_0000000000000000	Expert_Lacustre_Tamer	Expert Lakeland Tamer	Expert Lakeland Tamer
-_0000000000000000	Expert_Prime_Roots_Tamer	Expert Prime Roots Tamer	Expert Prime Roots Tamer
-_0000000000000000	Master_Desert_Tamer	Master Desert Tamer	Master Desert Tamer
-_0000000000000000	Master_Forest_Tamer	Master Forest Tamer	Master Forest Tamer
-_0000000000000000	Master_Jungle_Tamer	Master Jungle Tamer	Master Jungle Tamer
-_0000000000000000	Master_Lacustre_Tamer	Master Lakeland Tamer	Master Lakeland Tamer
-_0000000000000000	Master_Prime_Roots_Tamer	Master Prime Roots Tamer	Master Prime Roots Tamer
+_0000000000000000	Novice_Tamer	Начинающий приручитель	Начинающая приручительница
+_0000000000000000	Tamer_Apprentice	Подмастерье-приручитель	Подмастерье-приручитель
+_0000000000000000	Tamer	Приручитель	Приручительница
+_0000000000000000	Desert_Tamer	Приручитель пустыни	Приручительница пустыни
+_0000000000000000	Forest_Tamer	Приручитель леса	Приручительница леса
+_0000000000000000	Jungle_Tamer	Приручитель джунглей	Приручительница джунглей
+_0000000000000000	Lacustre_Tamer	Приручитель озер	Приручительница озер
+_0000000000000000	Prime_Roots_Tamer	Приручитель Изначальных Корней	Приручительница Изначальных Корней
+_0000000000000000	Advanced_Desert_Tamer	Продвинутый приручитель пустыни	Продвинутая приручительница пустыни
+_0000000000000000	Advanced_Forest_Tamer	Продвинутый приручитель леса	Продвинутая приручительница леса
+_0000000000000000	Advanced_Jungle_Tamer	Продвинутый приручитель джунглей	Продвинутая приручительница джунглей
+_0000000000000000	Advanced_Lacustre_Tamer	Продвинутый приручитель озер	Продвинутая приручительница озер
+_0000000000000000	Advanced_Prime_Roots_Tamer	Продвинутый приручитель Изначальных Корней	Продвинутая приручительница Изначальных Корней
+_0000000000000000	Expert_Desert_Tamer	Опытный приручитель пустыни	Опытная приручительница пустыни
+_0000000000000000	Expert_Forest_Tamer	Опытный приручитель леса	Опытная приручительница леса
+_0000000000000000	Expert_Jungle_Tamer	Опытный приручитель джунглей	Опытная приручительница джунглей
+_0000000000000000	Expert_Lacustre_Tamer	Опытный приручитель озер	Опытная приручительница озер
+_0000000000000000	Expert_Prime_Roots_Tamer	Опытный приручитель Изначальных Корней	Опытная приручительница Изначальных Корней
+_0000000000000000	Master_Desert_Tamer	Мастер-приручитель пустыни	Мастер-приручительница пустыни
+_0000000000000000	Master_Forest_Tamer	Мастер-приручитель леса	Мастер-приручительница леса
+_0000000000000000	Master_Jungle_Tamer	Мастер-приручитель джунглей	Мастер-приручительница джунглей
+_0000000000000000	Master_Lacustre_Tamer	Мастер-приручитель озер	Мастер-приручительница озер
+_0000000000000000	Master_Prime_Roots_Tamer	Мастер-приручитель Изначальных Корней	Мастер-приручительница Изначальных Корней
 _C58698FE29D8F4A2	gn_green_seed_comrade	Предводитель регулярной стражи	
 _61208066BB6B6D62	gn_kitin_gatherers-magician_guard	Мастер стражник	
 _0075026D1C60BDD1	gn_kitin_gatheres_wander_guards	Мастер стражник	

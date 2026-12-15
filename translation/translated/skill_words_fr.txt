@@ -730,25 +730,25 @@ _D7BBEEF5702B51E0	SCMC	Créer amplificateur magique			Créer amplificateurs magi
 _80C9965548175036	SCMCA	Initié en création d'amplificateur magique	un	l'\d	Initiés en création d'amplificateur magique	des	les	Initié en création d'amplificateur magique
 _7CF7AC665E6FB8A3	SCMCAE	Expert en création d'amplificateur magique	un	l'\d	Experts en création d'amplificateur magique	des	les	Expert en création d'amplificateur magique
 _5FDB6AB40ED68708	SCMCAEM	Maître en création d'amplificateur magique	un	le	Maîtres en création d'amplificateur magique	des	les	Maître en création d'amplificateur magique
-_2EF67D42E6EDC7D2	ST	Taming	a	the	Taming	\d	the	Taming
-_C0180756C2C24E40	STB	Beast Taming	a	the	Beast Taming	\d	the	Beast Taming
-_62E342BEDE0BBFC3	STBD	Desert Taming	a	the	Desert Taming	\d	the	Desert Taming
-_B93DFC845A24118E	STBDA	Advanced Desert Taming	an	the	Advanced Desert Taming	\d	the	Advanced Desert Taming
-_22571486E7846653	STBDAE	Expert Desert Taming	an	the	Expert Desert Taming	\d	the	Expert Desert Taming
-_8779645A3DF55A05	STBDAEM	Master Desert Taming	a	the	Master Desert Taming	\d	the	Master Desert Taming
-_A4A34EBE1EBBCBC2	STBF	Forest Taming	a	the	Forest Taming	\d	the	Forest Taming
-_39DD008E9A241198	STBFA	Advanced Forest Taming	an	the	Advanced Forest Taming	\d	the	Advanced Forest Taming
-_26A71485E9C46651	STBFAE	Expert Forest Taming	an	the	Expert Forest Taming	\d	the	Expert Forest Taming
-_89A964597F25560E	STBFAEM	Master Forest Taming	a	the	Master Forest Taming	\d	the	Master Forest Taming
-_255342C05ABAC7C0	STBJ	Jungle Taming	a	the	Jungle Taming	\d	the	Jungle Taming
-_785E0085DB53E591	STBJA	Advanced Jungle Taming	an	the	Advanced Jungle Taming	\d	the	Advanced Jungle Taming
-_66B61C81E4227649	STBJAE	Expert Jungle Taming	an	the	Expert Jungle Taming	\d	the	Expert Jungle Taming
-_48786C467D144E10	STBJAEM	Master Jungle Taming	a	the	Master Jungle Taming	\d	the	Master Jungle Taming
-_4FABA9689A397956	STBL	Lake Taming	a	the	Lake Taming	\d	the	Lake Taming
-_1DEB67CBCB5F4D5F	STBLA	Advanced Lake Taming	an	the	Advanced Lake Taming	\d	the	Advanced Lake Taming
-_CEB51C4A5A2FE898	STBLAE	Expert Lake Taming	an	the	Expert Lake Taming	\d	the	Expert Lake Taming
-_F6480D264D6D5D68	STBLAEM	Master Lake Taming	a	the	Master Lake Taming	\d	the	Master Lake Taming
-_8116E33222313853	STBP	Prime Roots Taming	a	the	Prime Roots Taming	\d	the	Prime Roots Taming
-_858A2BAF6EE367B1	STBPA	Advanced Prime Roots Taming	an	the	Advanced Prime Roots Taming	\d	the	Advanced Prime Roots Taming
-_451D0602B1F38F78	STBPAE	Expert Prime Roots Taming	an	the	Expert Prime Roots Taming	\d	the	Expert Prime Roots Taming
-_2EEEAFB7C400F3BD	STBPAEM	Master Prime Roots Taming	a	the	Master Prime Roots Taming	\d	the	Master Prime Roots Taming
+_2EF67D42E6EDC7D2	ST	Apprivoisement	un	l'\d	Apprivoisements	des	les	Apprivoisement
+_C0180756C2C24E40	STB	Apprivoisement des bêtes	un	l'\d	Apprivoisements des bêtes	des	les	Apprivoisement des bêtes
+_62E342BEDE0BBFC3	STBD	Apprivoisement du Désert	un	l'\d	Apprivoisements du Désert	des	les	Apprivoisement du Désert
+_B93DFC845A24118E	STBDA	Initié en apprivoisement du Désert	un	l'\d	Initiés en apprivoisement du Désert	des	les	Initié en apprivoisement du Désert
+_22571486E7846653	STBDAE	Expert en apprivoisement du Désert	un	l'\d	Experts en apprivoisement du Désert	des	les	Expert en apprivoisement du Désert
+_8779645A3DF55A05	STBDAEM	Maître en apprivoisement du Désert	un	le	Maîtres en apprivoisement du Désert	des	les	Maître en apprivoisement du Désert
+_A4A34EBE1EBBCBC2	STBF	Apprivoisement de la Forêt	un	l'\d	Apprivoisements de la Forêt	des	les	Apprivoisement de la Forêt
+_39DD008E9A241198	STBFA	Initié en apprivoisement de la Forêt	un	l'\d	Initiés en apprivoisement de la Forêt	des	les	Initié en apprivoisement de la Forêt
+_26A71485E9C46651	STBFAE	Expert en apprivoisement de la Forêt	un	l'\d	Experts en apprivoisement de la Forêt	des	les	Expert en apprivoisement de la Forêt
+_89A964597F25560E	STBFAEM	Maître en apprivoisement de la Forêt	un	le	Maîtres en apprivoisement de la Forêt	des	les	Maître en apprivoisement de la Forêt
+_255342C05ABAC7C0	STBJ	Apprivoisement de la Jungle	un	l'\d	Apprivoisements de la Jungle	des	les	Apprivoisement de la Jungle
+_785E0085DB53E591	STBJA	Initié en apprivoisement de la Jungle	un	l'\d	Initiés en apprivoisement de la Jungle	des	les	Initié en apprivoisement de la Jungle
+_66B61C81E4227649	STBJAE	Expert en apprivoisement de la Jungle	un	l'\d	Experts en apprivoisement de la Jungle	des	les	Expert en apprivoisement de la Jungle
+_48786C467D144E10	STBJAEM	Maître en apprivoisement de la Jungle	un	le	Maîtres en apprivoisement de la Jungle	des	les	Maître en apprivoisement de la Jungle
+_4FABA9689A397956	STBL	Apprivoisement des Lacs	un	l'\d	Apprivoisements des Lacs	des	les	Apprivoisement des Lacs
+_1DEB67CBCB5F4D5F	STBLA	Initié en apprivoisement des Lacs	un	l'\d	Initiés en apprivoisement des Lacs	des	les	Initié en apprivoisement des Lacs
+_CEB51C4A5A2FE898	STBLAE	Expert en apprivoisement des Lacs	un	l'\d	Experts en apprivoisement des Lacs	des	les	Expert en apprivoisement des Lacs
+_F6480D264D6D5D68	STBLAEM	Maître en apprivoisement des Lacs	un	le	Maîtres en apprivoisement des Lacs	des	les	Maître en apprivoisement des Lacs
+_8116E33222313853	STBP	Apprivoisement des Primes Racines	un	l'\d	Apprivoisements des Primes Racines	des	les	Apprivoisement des Primes Racines
+_858A2BAF6EE367B1	STBPA	Initié en apprivoisement des Primes Racines	un	l'\d	Initiés en apprivoisement des Primes Racines	des	les	Initié en apprivoisement des Primes Racines
+_451D0602B1F38F78	STBPAE	Expert en apprivoisement des Primes Racines	un	l'\d	Experts en apprivoisement des Primes Racines	des	les	Expert en apprivoisement des Primes Racines
+_2EEEAFB7C400F3BD	STBPAEM	Maître en apprivoisement des Primes Racines	un	le	Maîtres en apprivoisement des Primes Racines	des	les	Maître en apprivoisement des Primes Racines

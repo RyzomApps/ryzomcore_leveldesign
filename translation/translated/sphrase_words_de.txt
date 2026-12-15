@@ -3985,77 +3985,77 @@ _0000000000000000	abckamsea03	Grade 3 Kamist Shield Pattern			a	the					Plan For
 _0000000000000000	abckarsea01	Grade 1 Karavaneer Shield Pattern			a	the					Plan For Grade 1 Karavaneer Shield
 _0000000000000000	abckarsea02	Grade 2 Karavaneer Shield Pattern			a	the					Plan For Grade 2 Karavaneer Shield
 _0000000000000000	abckarsea03	Grade 3 Karavaneer Shield Pattern			a	the					Plan For Grade 3 Karavaneer Shield
-_A23B442031816978	ABTTR01	Tame			a	the					Tames a beast of level 10 or less and makes it your companion. Includes the Tame and beast level 10 stanzas and a focus credit.
-_4CD5BE958671E323	ABTTL02	Tame Beast lv 20			a	the					Tames beasts up to level 20.
-_4CD5BE958681E724	ABTTL03	Tame Beast lv 30			a	the					Tames beasts up to level 30.
-_4CD5BE958691EB25	ABTTL04	Tame Beast lv 40			a	the					Tames beasts up to level 40.
-_4CD5BE9586A1EF26	ABTTL05	Tame Beast lv 50			a	the					Tames beasts up to level 50.
-_4CD5BE9586B1F327	ABTTL06	Tame Beast lv 60			a	the					Tames beasts up to level 60.
-_4CD5BE9586C1F728	ABTTL07	Tame Beast lv 70			a	the					Tames beasts up to level 70.
-_4CD5BE9586D1FB29	ABTTL08	Tame Beast lv 80			a	the					Tames beasts up to level 80.
-_4CD5BE9586E1FF2A	ABTTL09	Tame Beast lv 90			a	the					Tames beasts up to level 90.
-_8F6A3D9D593EF0F7	ABTTL10	Tame Beast lv 100			a	the					Tames beasts up to level 100.
-_8F6A3D9D596EF0F7	ABTTL11	Tame Beast lv 110			a	the					Tames beasts up to level 110.
-_8F6A3D9D599EF0F7	ABTTL12	Tame Beast lv 120			a	the					Tames beasts up to level 120.
-_8F6A3D9D59CEF0F7	ABTTL13	Tame Beast lv 130			a	the					Tames beasts up to level 130.
-_8F6A3D9D59FEF0F7	ABTTL14	Tame Beast lv 140			a	the					Tames beasts up to level 140.
-_8F6A3D9D592EF0F7	ABTTL15	Tame Beast lv 150			a	the					Tames beasts up to level 150.
-_8F6A3D9D595EF0F7	ABTTL16	Tame Beast lv 160			a	the					Tames beasts up to level 160.
-_8F6A3D9D598EF0F7	ABTTL17	Tame Beast lv 170			a	the					Tames beasts up to level 170.
-_8F6A3D9D59BEF0F7	ABTTL18	Tame Beast lv 180			a	the					Tames beasts up to level 180.
-_8F6A3D9D59EEF0F7	ABTTL19	Tame Beast lv 190			a	the					Tames beasts up to level 190.
-_8F6A3D9D593EFCF7	ABTTL20	Tame Beast lv 200			a	the					Tames beasts up to level 200.
-_8F6A3D9D596EFCF7	ABTTL21	Tame Beast lv 210			a	the					Tames beasts up to level 210.
-_8F6A3D9D599EFCF7	ABTTL22	Tame Beast lv 220			a	the					Tames beasts up to level 220.
-_8F6A3D9D59CEFCF7	ABTTL23	Tame Beast lv 230			a	the					Tames beasts up to level 230.
-_8F6A3D9D59FEFCF7	ABTTL24	Tame Beast lv 240			a	the					Tames beasts up to level 240.
-_8F6A3D9D592EFCF7	ABTTL25	Tame Beast lv 250			a	the					Tames beasts up to level 250.
-_0909AB4162C991D0	ABTTC02	Focus Credit 2			a	the					Pays the cost of a Tame stanza with 20 focus.
-_0909AB4162D995D1	ABTTC03	Focus Credit 3			a	the					Pays the cost of a Tame stanza with 30 focus.
-_0909AB4162E999D2	ABTTC04	Focus Credit 4			a	the					Pays the cost of a Tame stanza with 40 focus.
-_0909AB4162F99DD3	ABTTC05	Focus Credit 5			a	the					Pays the cost of a Tame stanza with 50 focus.
-_0909AB416209A1D4	ABTTC06	Focus Credit 6			a	the					Pays the cost of a Tame stanza with 60 focus.
-_0909AB416219A5D5	ABTTC07	Focus Credit 7			a	the					Pays the cost of a Tame stanza with 70 focus.
-_0909AB416229A9D6	ABTTC08	Focus Credit 8			a	the					Pays the cost of a Tame stanza with 80 focus.
-_0909AB416239ADD7	ABTTC09	Focus Credit 9			a	the					Pays the cost of a Tame stanza with 90 focus.
-_961FDB0876908AC8	ABTTC10	Focus Credit 10			a	the					Pays the cost of a Tame stanza with 100 focus.
-_961FDB08B6A08EC8	ABTTC11	Focus Credit 11			a	the					Pays the cost of a Tame stanza with 110 focus.
-_961FDB08F6B092C8	ABTTC12	Focus Credit 12			a	the					Pays the cost of a Tame stanza with 120 focus.
-_961FDB0836C096C8	ABTTC13	Focus Credit 13			a	the					Pays the cost of a Tame stanza with 130 focus.
-_961FDB0877D09AC8	ABTTC14	Focus Credit 14			a	the					Pays the cost of a Tame stanza with 140 focus.
-_961FDB08B7E09EC8	ABTTC15	Focus Credit 15			a	the					Pays the cost of a Tame stanza with 150 focus.
-_220CACC44B9723A1	ABTTOP01	Patience 1			a	the					Waits 2 s longer before the beast is tamed, and gives credit.
-_220CB0C48B9723A3	ABTTOP02	Patience 2			a	the					Waits 4 s longer before the beast is tamed, and gives credit.
-_220CB4C4CB9723A5	ABTTOP03	Patience 3			a	the					Waits 6 s longer before the beast is tamed, and gives credit.
-_67891A0FFBC50A65	ABTTOR01	Reach 1			a	the					Tames beasts up to 5 m further away (at most 30 m).
-_7857586913BD7EC0	ABTTOR02	Reach 2			a	the					Tames beasts up to 10 m further away (at most 30 m).
-_7857586994CD7EC0	ABTTOR03	Reach 3			a	the					Tames beasts up to 15 m further away (at most 30 m).
-_7857586994ED7EC0	ABTTOR04	Reach 4			a	the					Tames beasts up to 20 m further away (at most 30 m).
-_7857586915FD7EC0	ABTTOR05	Reach 5			a	the					Tames beasts up to 25 m further away (at most 30 m).
-_4EFC6176B90224E2	ABTTOQ01	Quick Hands 1			a	the					Shortens the taming by 1 s.
-_4EFC6177F90224E3	ABTTOQ02	Quick Hands 2			a	the					Shortens the taming by 2 s.
-_E2E22CD6D5339BBB	ABTTOS01	Steady Hand 1			a	the					Adds 5% to the chance of taming the beast.
-_83848BD619F7CAAC	ABTTOS02	Steady Hand 2			a	the					Adds 10% to the chance of taming the beast.
-_83848BD69AF7CAAD	ABTTOS03	Steady Hand 3			a	the					Adds 15% to the chance of taming the beast.
-_8A363F5AE45CF23E	ABTTOE01	Ecosystem Lore: Desert			a	the					Adds 15% to the chance of taming beasts of the Desert.
-_4AC66F5C245CF63F	ABTTOE02	Ecosystem Lore: Forest			a	the					Adds 15% to the chance of taming beasts of the Forest.
-_480C082B7456B557	ABTTOE03	Ecosystem Lore: Lakes			a	the					Adds 15% to the chance of taming beasts of the Lakes.
-_C9E69760A56B9E3A	ABTTOE04	Ecosystem Lore: Jungle			a	the					Adds 15% to the chance of taming beasts of the Jungle.
-_D5B4D6B6EE2544A5	ABTTOE05	Ecosystem Lore: Prime Roots			a	the					Adds 15% to the chance of taming beasts of the Prime Roots.
-_0000000000000000	ABTTK01	Call Companion			a	the					Calls your companion out to your side, with the Loot role and a Companion Bond.
-_A65227FDEC135C18	ABTTKH01	Companion Heal			a	the					Role: the companion heals you. Costs 10, paid by a Companion Bond.
-_345B5C735BE245F7	ABTTKC01	Companion Care			a	the					Role: the companion tends the forage sources you extract. Costs 10, paid by a Companion Bond.
-_B4321DA191D05F86	ABTTKB02	Companion Bond 2			a	the					Pays for 2 companion roles in a Call Companion stanza.
-_D21DF24079B2CA5F	ABTTKB03	Companion Bond 3			a	the					Pays for 3 companion roles in a Call Companion stanza.
-_A682BCF84684C460	abcfmea40_fts	Fyros Taming Stick Plan - Basic Quality			a	the					Crafting plan for Fyros taming sticks.
-_1ACE5DB4C1A87C7E	abcfmea41_fts_2	Fyros Taming Stick Plan - Medium Quality			a	the					Crafting plan for medium quality Fyros taming sticks.
-_E6FC9C09FD418E66	abcfmea42_fts_3	Fyros Taming Stick Plan - High Quality			a	the					Crafting plan for high quality Fyros taming sticks.
-_39F45D44018AA202	abcmmea40_mts	Matis Taming Stick Plan - Basic Quality			a	the					Crafting plan for Matis taming sticks.
-_23797947BCE26A63	abcmmea41_mts_2	Matis Taming Stick Plan - Medium Quality			a	the					Crafting plan for medium quality Matis taming sticks.
-_8958CCFEA24FC647	abcmmea42_mts_3	Matis Taming Stick Plan - High Quality			a	the					Crafting plan for high quality Matis taming sticks.
-_0E46353D68E92CF6	abctmea40_tts	Tryker Taming Stick Plan - Basic Quality			a	the					Crafting plan for Tryker taming sticks.
-_4FAF981180110EE6	abctmea41_tts_2	Tryker Taming Stick Plan - Medium Quality			a	the					Crafting plan for medium quality Tryker taming sticks.
-_BC44A3884092BD8F	abctmea42_tts_3	Tryker Taming Stick Plan - High Quality			a	the					Crafting plan for high quality Tryker taming sticks.
-_CDC5F2EA815D9F27	abczmea40_zts	Zoraï Taming Stick Plan - Basic Quality			a	the					Crafting plan for Zoraï taming sticks.
-_A14AC9BD889A5245	abczmea41_zts_2	Zoraï Taming Stick Plan - Medium Quality			a	the					Crafting plan for medium quality Zoraï taming sticks.
-_4064DEBC27D956EF	abczmea42_zts_3	Zoraï Taming Stick Plan - High Quality			a	the					Crafting plan for high quality Zoraï taming sticks.
+_A23B442031816978	ABTTR01	Zähmen	Zähmen		ein	das	Zähmen	Zähmen		die	Zähmt ein Tier bis Stufe 10 und macht es zu deinem Begleiter. Enthält die Stanzas Zähmen und Tierstufe 10 sowie einen Fokus-Ausgleich.
+_4CD5BE958671E323	ABTTL02	Zähmen bis Stufe 20	Zähmen bis Stufe 20		ein	das	Zähmen bis Stufe 20	Zähmen bis Stufe 20		die	Zähmt Tiere bis Stufe 20.
+_4CD5BE958681E724	ABTTL03	Zähmen bis Stufe 30	Zähmen bis Stufe 30		ein	das	Zähmen bis Stufe 30	Zähmen bis Stufe 30		die	Zähmt Tiere bis Stufe 30.
+_4CD5BE958691EB25	ABTTL04	Zähmen bis Stufe 40	Zähmen bis Stufe 40		ein	das	Zähmen bis Stufe 40	Zähmen bis Stufe 40		die	Zähmt Tiere bis Stufe 40.
+_4CD5BE9586A1EF26	ABTTL05	Zähmen bis Stufe 50	Zähmen bis Stufe 50		ein	das	Zähmen bis Stufe 50	Zähmen bis Stufe 50		die	Zähmt Tiere bis Stufe 50.
+_4CD5BE9586B1F327	ABTTL06	Zähmen bis Stufe 60	Zähmen bis Stufe 60		ein	das	Zähmen bis Stufe 60	Zähmen bis Stufe 60		die	Zähmt Tiere bis Stufe 60.
+_4CD5BE9586C1F728	ABTTL07	Zähmen bis Stufe 70	Zähmen bis Stufe 70		ein	das	Zähmen bis Stufe 70	Zähmen bis Stufe 70		die	Zähmt Tiere bis Stufe 70.
+_4CD5BE9586D1FB29	ABTTL08	Zähmen bis Stufe 80	Zähmen bis Stufe 80		ein	das	Zähmen bis Stufe 80	Zähmen bis Stufe 80		die	Zähmt Tiere bis Stufe 80.
+_4CD5BE9586E1FF2A	ABTTL09	Zähmen bis Stufe 90	Zähmen bis Stufe 90		ein	das	Zähmen bis Stufe 90	Zähmen bis Stufe 90		die	Zähmt Tiere bis Stufe 90.
+_8F6A3D9D593EF0F7	ABTTL10	Zähmen bis Stufe 100	Zähmen bis Stufe 100		ein	das	Zähmen bis Stufe 100	Zähmen bis Stufe 100		die	Zähmt Tiere bis Stufe 100.
+_8F6A3D9D596EF0F7	ABTTL11	Zähmen bis Stufe 110	Zähmen bis Stufe 110		ein	das	Zähmen bis Stufe 110	Zähmen bis Stufe 110		die	Zähmt Tiere bis Stufe 110.
+_8F6A3D9D599EF0F7	ABTTL12	Zähmen bis Stufe 120	Zähmen bis Stufe 120		ein	das	Zähmen bis Stufe 120	Zähmen bis Stufe 120		die	Zähmt Tiere bis Stufe 120.
+_8F6A3D9D59CEF0F7	ABTTL13	Zähmen bis Stufe 130	Zähmen bis Stufe 130		ein	das	Zähmen bis Stufe 130	Zähmen bis Stufe 130		die	Zähmt Tiere bis Stufe 130.
+_8F6A3D9D59FEF0F7	ABTTL14	Zähmen bis Stufe 140	Zähmen bis Stufe 140		ein	das	Zähmen bis Stufe 140	Zähmen bis Stufe 140		die	Zähmt Tiere bis Stufe 140.
+_8F6A3D9D592EF0F7	ABTTL15	Zähmen bis Stufe 150	Zähmen bis Stufe 150		ein	das	Zähmen bis Stufe 150	Zähmen bis Stufe 150		die	Zähmt Tiere bis Stufe 150.
+_8F6A3D9D595EF0F7	ABTTL16	Zähmen bis Stufe 160	Zähmen bis Stufe 160		ein	das	Zähmen bis Stufe 160	Zähmen bis Stufe 160		die	Zähmt Tiere bis Stufe 160.
+_8F6A3D9D598EF0F7	ABTTL17	Zähmen bis Stufe 170	Zähmen bis Stufe 170		ein	das	Zähmen bis Stufe 170	Zähmen bis Stufe 170		die	Zähmt Tiere bis Stufe 170.
+_8F6A3D9D59BEF0F7	ABTTL18	Zähmen bis Stufe 180	Zähmen bis Stufe 180		ein	das	Zähmen bis Stufe 180	Zähmen bis Stufe 180		die	Zähmt Tiere bis Stufe 180.
+_8F6A3D9D59EEF0F7	ABTTL19	Zähmen bis Stufe 190	Zähmen bis Stufe 190		ein	das	Zähmen bis Stufe 190	Zähmen bis Stufe 190		die	Zähmt Tiere bis Stufe 190.
+_8F6A3D9D593EFCF7	ABTTL20	Zähmen bis Stufe 200	Zähmen bis Stufe 200		ein	das	Zähmen bis Stufe 200	Zähmen bis Stufe 200		die	Zähmt Tiere bis Stufe 200.
+_8F6A3D9D596EFCF7	ABTTL21	Zähmen bis Stufe 210	Zähmen bis Stufe 210		ein	das	Zähmen bis Stufe 210	Zähmen bis Stufe 210		die	Zähmt Tiere bis Stufe 210.
+_8F6A3D9D599EFCF7	ABTTL22	Zähmen bis Stufe 220	Zähmen bis Stufe 220		ein	das	Zähmen bis Stufe 220	Zähmen bis Stufe 220		die	Zähmt Tiere bis Stufe 220.
+_8F6A3D9D59CEFCF7	ABTTL23	Zähmen bis Stufe 230	Zähmen bis Stufe 230		ein	das	Zähmen bis Stufe 230	Zähmen bis Stufe 230		die	Zähmt Tiere bis Stufe 230.
+_8F6A3D9D59FEFCF7	ABTTL24	Zähmen bis Stufe 240	Zähmen bis Stufe 240		ein	das	Zähmen bis Stufe 240	Zähmen bis Stufe 240		die	Zähmt Tiere bis Stufe 240.
+_8F6A3D9D592EFCF7	ABTTL25	Zähmen bis Stufe 250	Zähmen bis Stufe 250		ein	das	Zähmen bis Stufe 250	Zähmen bis Stufe 250		die	Zähmt Tiere bis Stufe 250.
+_0909AB4162C991D0	ABTTC02	Fokus-Ausgleich 2	Fokus-Ausgleich 2		ein	der	Fokus-Ausgleiche 2	Fokus-Ausgleiche 2		die	Gleicht die Kosten einer Zähmen-Stanza mit 20 Fokus aus.
+_0909AB4162D995D1	ABTTC03	Fokus-Ausgleich 3	Fokus-Ausgleich 3		ein	der	Fokus-Ausgleiche 3	Fokus-Ausgleiche 3		die	Gleicht die Kosten einer Zähmen-Stanza mit 30 Fokus aus.
+_0909AB4162E999D2	ABTTC04	Fokus-Ausgleich 4	Fokus-Ausgleich 4		ein	der	Fokus-Ausgleiche 4	Fokus-Ausgleiche 4		die	Gleicht die Kosten einer Zähmen-Stanza mit 40 Fokus aus.
+_0909AB4162F99DD3	ABTTC05	Fokus-Ausgleich 5	Fokus-Ausgleich 5		ein	der	Fokus-Ausgleiche 5	Fokus-Ausgleiche 5		die	Gleicht die Kosten einer Zähmen-Stanza mit 50 Fokus aus.
+_0909AB416209A1D4	ABTTC06	Fokus-Ausgleich 6	Fokus-Ausgleich 6		ein	der	Fokus-Ausgleiche 6	Fokus-Ausgleiche 6		die	Gleicht die Kosten einer Zähmen-Stanza mit 60 Fokus aus.
+_0909AB416219A5D5	ABTTC07	Fokus-Ausgleich 7	Fokus-Ausgleich 7		ein	der	Fokus-Ausgleiche 7	Fokus-Ausgleiche 7		die	Gleicht die Kosten einer Zähmen-Stanza mit 70 Fokus aus.
+_0909AB416229A9D6	ABTTC08	Fokus-Ausgleich 8	Fokus-Ausgleich 8		ein	der	Fokus-Ausgleiche 8	Fokus-Ausgleiche 8		die	Gleicht die Kosten einer Zähmen-Stanza mit 80 Fokus aus.
+_0909AB416239ADD7	ABTTC09	Fokus-Ausgleich 9	Fokus-Ausgleich 9		ein	der	Fokus-Ausgleiche 9	Fokus-Ausgleiche 9		die	Gleicht die Kosten einer Zähmen-Stanza mit 90 Fokus aus.
+_961FDB0876908AC8	ABTTC10	Fokus-Ausgleich 10	Fokus-Ausgleich 10		ein	der	Fokus-Ausgleiche 10	Fokus-Ausgleiche 10		die	Gleicht die Kosten einer Zähmen-Stanza mit 100 Fokus aus.
+_961FDB08B6A08EC8	ABTTC11	Fokus-Ausgleich 11	Fokus-Ausgleich 11		ein	der	Fokus-Ausgleiche 11	Fokus-Ausgleiche 11		die	Gleicht die Kosten einer Zähmen-Stanza mit 110 Fokus aus.
+_961FDB08F6B092C8	ABTTC12	Fokus-Ausgleich 12	Fokus-Ausgleich 12		ein	der	Fokus-Ausgleiche 12	Fokus-Ausgleiche 12		die	Gleicht die Kosten einer Zähmen-Stanza mit 120 Fokus aus.
+_961FDB0836C096C8	ABTTC13	Fokus-Ausgleich 13	Fokus-Ausgleich 13		ein	der	Fokus-Ausgleiche 13	Fokus-Ausgleiche 13		die	Gleicht die Kosten einer Zähmen-Stanza mit 130 Fokus aus.
+_961FDB0877D09AC8	ABTTC14	Fokus-Ausgleich 14	Fokus-Ausgleich 14		ein	der	Fokus-Ausgleiche 14	Fokus-Ausgleiche 14		die	Gleicht die Kosten einer Zähmen-Stanza mit 140 Fokus aus.
+_961FDB08B7E09EC8	ABTTC15	Fokus-Ausgleich 15	Fokus-Ausgleich 15		ein	der	Fokus-Ausgleiche 15	Fokus-Ausgleiche 15		die	Gleicht die Kosten einer Zähmen-Stanza mit 150 Fokus aus.
+_220CACC44B9723A1	ABTTOP01	Geduld 1	Geduld 1		eine	die	Geduld 1	Geduld 1		die	Wartet 2 s länger, bevor das Tier gezähmt ist, und verschafft einen Fokus-Ausgleich.
+_220CB0C48B9723A3	ABTTOP02	Geduld 2	Geduld 2		eine	die	Geduld 2	Geduld 2		die	Wartet 4 s länger, bevor das Tier gezähmt ist, und verschafft einen Fokus-Ausgleich.
+_220CB4C4CB9723A5	ABTTOP03	Geduld 3	Geduld 3		eine	die	Geduld 3	Geduld 3		die	Wartet 6 s länger, bevor das Tier gezähmt ist, und verschafft einen Fokus-Ausgleich.
+_67891A0FFBC50A65	ABTTOR01	Reichweite 1	Reichweite 1		eine	die	Reichweite 1	Reichweite 1		die	Zähmt Tiere, die bis zu 5 m weiter entfernt sind (höchstens 30 m).
+_7857586913BD7EC0	ABTTOR02	Reichweite 2	Reichweite 2		eine	die	Reichweite 2	Reichweite 2		die	Zähmt Tiere, die bis zu 10 m weiter entfernt sind (höchstens 30 m).
+_7857586994CD7EC0	ABTTOR03	Reichweite 3	Reichweite 3		eine	die	Reichweite 3	Reichweite 3		die	Zähmt Tiere, die bis zu 15 m weiter entfernt sind (höchstens 30 m).
+_7857586994ED7EC0	ABTTOR04	Reichweite 4	Reichweite 4		eine	die	Reichweite 4	Reichweite 4		die	Zähmt Tiere, die bis zu 20 m weiter entfernt sind (höchstens 30 m).
+_7857586915FD7EC0	ABTTOR05	Reichweite 5	Reichweite 5		eine	die	Reichweite 5	Reichweite 5		die	Zähmt Tiere, die bis zu 25 m weiter entfernt sind (höchstens 30 m).
+_4EFC6176B90224E2	ABTTOQ01	Flinke Hände 1	Flinke Hände 1		eine	die	Flinke Hände 1	Flinke Hände 1		die	Verkürzt das Zähmen um 1 s.
+_4EFC6177F90224E3	ABTTOQ02	Flinke Hände 2	Flinke Hände 2		eine	die	Flinke Hände 2	Flinke Hände 2		die	Verkürzt das Zähmen um 2 s.
+_E2E22CD6D5339BBB	ABTTOS01	Ruhige Hand 1	Ruhige Hand 1		eine	die	Ruhige Hand 1	Ruhige Hand 1		die	Erhöht die Chance, das Tier zu zähmen, um 5%.
+_83848BD619F7CAAC	ABTTOS02	Ruhige Hand 2	Ruhige Hand 2		eine	die	Ruhige Hand 2	Ruhige Hand 2		die	Erhöht die Chance, das Tier zu zähmen, um 10%.
+_83848BD69AF7CAAD	ABTTOS03	Ruhige Hand 3	Ruhige Hand 3		eine	die	Ruhige Hand 3	Ruhige Hand 3		die	Erhöht die Chance, das Tier zu zähmen, um 15%.
+_8A363F5AE45CF23E	ABTTOE01	Ökosystemkunde: Wüste	Ökosystemkunde: Wüste		eine	die	Ökosystemkunde: Wüste	Ökosystemkunde: Wüste		die	Erhöht die Chance, Tiere der Wüste zu zähmen, um 15%.
+_4AC66F5C245CF63F	ABTTOE02	Ökosystemkunde: Wald	Ökosystemkunde: Wald		eine	die	Ökosystemkunde: Wald	Ökosystemkunde: Wald		die	Erhöht die Chance, Tiere des Waldes zu zähmen, um 15%.
+_480C082B7456B557	ABTTOE03	Ökosystemkunde: Seen	Ökosystemkunde: Seen		eine	die	Ökosystemkunde: Seen	Ökosystemkunde: Seen		die	Erhöht die Chance, Tiere der Seen zu zähmen, um 15%.
+_C9E69760A56B9E3A	ABTTOE04	Ökosystemkunde: Dschungel	Ökosystemkunde: Dschungel		eine	die	Ökosystemkunde: Dschungel	Ökosystemkunde: Dschungel		die	Erhöht die Chance, Tiere des Dschungels zu zähmen, um 15%.
+_D5B4D6B6EE2544A5	ABTTOE05	Ökosystemkunde: Urwurzeln	Ökosystemkunde: Urwurzeln		eine	die	Ökosystemkunde: Urwurzeln	Ökosystemkunde: Urwurzeln		die	Erhöht die Chance, Tiere der Urwurzeln zu zähmen, um 15%.
+_0000000000000000	ABTTK01	Begleiter rufen	Begleiter rufen		ein	der	Begleiter rufen	Begleiter rufen		die	Ruft deinen Begleiter an deine Seite, mit der Rolle Beute und einer Begleiter-Bindung.
+_A65227FDEC135C18	ABTTKH01	Begleiter-Heilung	Begleiter-Heilung		eine	die	Begleiter-Heilung	Begleiter-Heilung		die	Rolle: Der Begleiter heilt dich. Kostet 10, bezahlt durch eine Begleiter-Bindung.
+_345B5C735BE245F7	ABTTKC01	Begleiter-Pflege	Begleiter-Pflege		eine	die	Begleiter-Pflege	Begleiter-Pflege		die	Rolle: Der Begleiter kümmert sich um die Sammelquellen, die du extrahierst. Kostet 10, bezahlt durch eine Begleiter-Bindung.
+_B4321DA191D05F86	ABTTKB02	Begleiter-Bindung 2	Begleiter-Bindung 2		eine	die	Begleiter-Bindungen 2	Begleiter-Bindungen 2		die	Bezahlt 2 Begleiter-Rollen in einer Stanza „Begleiter rufen“.
+_D21DF24079B2CA5F	ABTTKB03	Begleiter-Bindung 3	Begleiter-Bindung 3		eine	die	Begleiter-Bindungen 3	Begleiter-Bindungen 3		die	Bezahlt 3 Begleiter-Rollen in einer Stanza „Begleiter rufen“.
+_A682BCF84684C460	abcfmea40_fts	Fyros-Handwerksplan Zähmstab - Basisqualität	Fyros-Handwerksplan Zähmstab - Basisqualität		ein	der	Fyros-Handwerksplan Zähmstab - Basisqualität	Fyros-Handwerksplan Zähmstab - Basisqualität		die	Handwerksplan für Fyros-Zähmstäbe.
+_1ACE5DB4C1A87C7E	abcfmea41_fts_2	Fyros-Handwerksplan Zähmstab - Mittlere Qualität	Fyros-Handwerksplan Zähmstab - Mittlere Qualität		ein	der	Fyros-Handwerksplan Zähmstab - Mittlere Qualität	Fyros-Handwerksplan Zähmstab - Mittlere Qualität		die	Handwerksplan für Fyros-Zähmstäbe in mittlere Qualität.
+_E6FC9C09FD418E66	abcfmea42_fts_3	Fyros-Handwerksplan Zähmstab - Hohe Qualität	Fyros-Handwerksplan Zähmstab - Hohe Qualität		ein	der	Fyros-Handwerksplan Zähmstab - Hohe Qualität	Fyros-Handwerksplan Zähmstab - Hohe Qualität		die	Handwerksplan für Fyros-Zähmstäbe in hohe Qualität.
+_39F45D44018AA202	abcmmea40_mts	Matis-Handwerksplan Zähmstab - Basisqualität	Matis-Handwerksplan Zähmstab - Basisqualität		ein	der	Matis-Handwerksplan Zähmstab - Basisqualität	Matis-Handwerksplan Zähmstab - Basisqualität		die	Handwerksplan für Matis-Zähmstäbe.
+_23797947BCE26A63	abcmmea41_mts_2	Matis-Handwerksplan Zähmstab - Mittlere Qualität	Matis-Handwerksplan Zähmstab - Mittlere Qualität		ein	der	Matis-Handwerksplan Zähmstab - Mittlere Qualität	Matis-Handwerksplan Zähmstab - Mittlere Qualität		die	Handwerksplan für Matis-Zähmstäbe in mittlere Qualität.
+_8958CCFEA24FC647	abcmmea42_mts_3	Matis-Handwerksplan Zähmstab - Hohe Qualität	Matis-Handwerksplan Zähmstab - Hohe Qualität		ein	der	Matis-Handwerksplan Zähmstab - Hohe Qualität	Matis-Handwerksplan Zähmstab - Hohe Qualität		die	Handwerksplan für Matis-Zähmstäbe in hohe Qualität.
+_0E46353D68E92CF6	abctmea40_tts	Tryker-Handwerksplan Zähmstab - Basisqualität	Tryker-Handwerksplan Zähmstab - Basisqualität		ein	der	Tryker-Handwerksplan Zähmstab - Basisqualität	Tryker-Handwerksplan Zähmstab - Basisqualität		die	Handwerksplan für Tryker-Zähmstäbe.
+_4FAF981180110EE6	abctmea41_tts_2	Tryker-Handwerksplan Zähmstab - Mittlere Qualität	Tryker-Handwerksplan Zähmstab - Mittlere Qualität		ein	der	Tryker-Handwerksplan Zähmstab - Mittlere Qualität	Tryker-Handwerksplan Zähmstab - Mittlere Qualität		die	Handwerksplan für Tryker-Zähmstäbe in mittlere Qualität.
+_BC44A3884092BD8F	abctmea42_tts_3	Tryker-Handwerksplan Zähmstab - Hohe Qualität	Tryker-Handwerksplan Zähmstab - Hohe Qualität		ein	der	Tryker-Handwerksplan Zähmstab - Hohe Qualität	Tryker-Handwerksplan Zähmstab - Hohe Qualität		die	Handwerksplan für Tryker-Zähmstäbe in hohe Qualität.
+_CDC5F2EA815D9F27	abczmea40_zts	Zoraï-Handwerksplan Zähmstab - Basisqualität	Zoraï-Handwerksplan Zähmstab - Basisqualität		ein	der	Zoraï-Handwerksplan Zähmstab - Basisqualität	Zoraï-Handwerksplan Zähmstab - Basisqualität		die	Handwerksplan für Zoraï-Zähmstäbe.
+_A14AC9BD889A5245	abczmea41_zts_2	Zoraï-Handwerksplan Zähmstab - Mittlere Qualität	Zoraï-Handwerksplan Zähmstab - Mittlere Qualität		ein	der	Zoraï-Handwerksplan Zähmstab - Mittlere Qualität	Zoraï-Handwerksplan Zähmstab - Mittlere Qualität		die	Handwerksplan für Zoraï-Zähmstäbe in mittlere Qualität.
+_4064DEBC27D956EF	abczmea42_zts_3	Zoraï-Handwerksplan Zähmstab - Hohe Qualität	Zoraï-Handwerksplan Zähmstab - Hohe Qualität		ein	der	Zoraï-Handwerksplan Zähmstab - Hohe Qualität	Zoraï-Handwerksplan Zähmstab - Hohe Qualität		die	Handwerksplan für Zoraï-Zähmstäbe in hohe Qualität.

@@ -730,25 +730,25 @@ _D7BBEEF5702B51E0	SCMC	Fabricación de amplificador mágico	una	la	Fabricaciones
 _80C9965548175036	SCMCA	Fabricación avanzada de amplificador mágico	una	la	Fabricaciones avanzadas de amplificador mágico		las	
 _7CF7AC665E6FB8A3	SCMCAE	Ciencia de la fabricación de amplificador mágico	una	la	Ciencias de la fabricación de amplificador mágico		las	
 _5FDB6AB40ED68708	SCMCAEM	Maestría en la fabricación de amplificador mágico	una	la	Maestrías en la fabricación de amplificador mágico		las	
-_2EF67D42E6EDC7D2	ST	Taming	a	the	Taming	\d	the	Taming
-_C0180756C2C24E40	STB	Beast Taming	a	the	Beast Taming	\d	the	Beast Taming
-_62E342BEDE0BBFC3	STBD	Desert Taming	a	the	Desert Taming	\d	the	Desert Taming
-_B93DFC845A24118E	STBDA	Advanced Desert Taming	an	the	Advanced Desert Taming	\d	the	Advanced Desert Taming
-_22571486E7846653	STBDAE	Expert Desert Taming	an	the	Expert Desert Taming	\d	the	Expert Desert Taming
-_8779645A3DF55A05	STBDAEM	Master Desert Taming	a	the	Master Desert Taming	\d	the	Master Desert Taming
-_A4A34EBE1EBBCBC2	STBF	Forest Taming	a	the	Forest Taming	\d	the	Forest Taming
-_39DD008E9A241198	STBFA	Advanced Forest Taming	an	the	Advanced Forest Taming	\d	the	Advanced Forest Taming
-_26A71485E9C46651	STBFAE	Expert Forest Taming	an	the	Expert Forest Taming	\d	the	Expert Forest Taming
-_89A964597F25560E	STBFAEM	Master Forest Taming	a	the	Master Forest Taming	\d	the	Master Forest Taming
-_255342C05ABAC7C0	STBJ	Jungle Taming	a	the	Jungle Taming	\d	the	Jungle Taming
-_785E0085DB53E591	STBJA	Advanced Jungle Taming	an	the	Advanced Jungle Taming	\d	the	Advanced Jungle Taming
-_66B61C81E4227649	STBJAE	Expert Jungle Taming	an	the	Expert Jungle Taming	\d	the	Expert Jungle Taming
-_48786C467D144E10	STBJAEM	Master Jungle Taming	a	the	Master Jungle Taming	\d	the	Master Jungle Taming
-_4FABA9689A397956	STBL	Lake Taming	a	the	Lake Taming	\d	the	Lake Taming
-_1DEB67CBCB5F4D5F	STBLA	Advanced Lake Taming	an	the	Advanced Lake Taming	\d	the	Advanced Lake Taming
-_CEB51C4A5A2FE898	STBLAE	Expert Lake Taming	an	the	Expert Lake Taming	\d	the	Expert Lake Taming
-_F6480D264D6D5D68	STBLAEM	Master Lake Taming	a	the	Master Lake Taming	\d	the	Master Lake Taming
-_8116E33222313853	STBP	Prime Roots Taming	a	the	Prime Roots Taming	\d	the	Prime Roots Taming
-_858A2BAF6EE367B1	STBPA	Advanced Prime Roots Taming	an	the	Advanced Prime Roots Taming	\d	the	Advanced Prime Roots Taming
-_451D0602B1F38F78	STBPAE	Expert Prime Roots Taming	an	the	Expert Prime Roots Taming	\d	the	Expert Prime Roots Taming
-_2EEEAFB7C400F3BD	STBPAEM	Master Prime Roots Taming	a	the	Master Prime Roots Taming	\d	the	Master Prime Roots Taming
+_2EF67D42E6EDC7D2	ST	Doma	una	la	Domas		las	Doma
+_C0180756C2C24E40	STB	Doma de Bestias	una	la	Domas de Bestias		las	Doma de Bestias
+_62E342BEDE0BBFC3	STBD	Doma del Desierto	una	la	Domas del Desierto		las	Doma del Desierto
+_B93DFC845A24118E	STBDA	Doma Avanzada del Desierto	una	la	Domas Avanzadas del Desierto		las	Doma Avanzada del Desierto
+_22571486E7846653	STBDAE	Doma Experta del Desierto	una	la	Domas Expertas del Desierto		las	Doma Experta del Desierto
+_8779645A3DF55A05	STBDAEM	Maestría de Doma del Desierto	una	la	Maestrías de Doma del Desierto		las	Maestría de Doma del Desierto
+_A4A34EBE1EBBCBC2	STBF	Doma del Bosque	una	la	Domas del Bosque		las	Doma del Bosque
+_39DD008E9A241198	STBFA	Doma Avanzada del Bosque	una	la	Domas Avanzadas del Bosque		las	Doma Avanzada del Bosque
+_26A71485E9C46651	STBFAE	Doma Experta del Bosque	una	la	Domas Expertas del Bosque		las	Doma Experta del Bosque
+_89A964597F25560E	STBFAEM	Maestría de Doma del Bosque	una	la	Maestrías de Doma del Bosque		las	Maestría de Doma del Bosque
+_255342C05ABAC7C0	STBJ	Doma de la Selva	una	la	Domas de la Selva		las	Doma de la Selva
+_785E0085DB53E591	STBJA	Doma Avanzada de la Selva	una	la	Domas Avanzadas de la Selva		las	Doma Avanzada de la Selva
+_66B61C81E4227649	STBJAE	Doma Experta de la Selva	una	la	Domas Expertas de la Selva		las	Doma Experta de la Selva
+_48786C467D144E10	STBJAEM	Maestría de Doma de la Selva	una	la	Maestrías de Doma de la Selva		las	Maestría de Doma de la Selva
+_4FABA9689A397956	STBL	Doma de los Lagos	una	la	Domas de los Lagos		las	Doma de los Lagos
+_1DEB67CBCB5F4D5F	STBLA	Doma Avanzada de los Lagos	una	la	Domas Avanzadas de los Lagos		las	Doma Avanzada de los Lagos
+_CEB51C4A5A2FE898	STBLAE	Doma Experta de los Lagos	una	la	Domas Expertas de los Lagos		las	Doma Experta de los Lagos
+_F6480D264D6D5D68	STBLAEM	Maestría de Doma de los Lagos	una	la	Maestrías de Doma de los Lagos		las	Maestría de Doma de los Lagos
+_8116E33222313853	STBP	Doma de las Raíces Primarias	una	la	Domas de las Raíces Primarias		las	Doma de las Raíces Primarias
+_858A2BAF6EE367B1	STBPA	Doma Avanzada de las Raíces Primarias	una	la	Domas Avanzadas de las Raíces Primarias		las	Doma Avanzada de las Raíces Primarias
+_451D0602B1F38F78	STBPAE	Doma Experta de las Raíces Primarias	una	la	Domas Expertas de las Raíces Primarias		las	Doma Experta de las Raíces Primarias
+_2EEEAFB7C400F3BD	STBPAEM	Maestría de Doma de las Raíces Primarias	una	la	Maestrías de Doma de las Raíces Primarias		las	Maestría de Doma de las Raíces Primarias

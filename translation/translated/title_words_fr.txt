@@ -411,7 +411,7 @@ _FEE10832815C7C47	fct_f_trainer	 (Entraîneur de Combattants)
 _3A30101023C7B85B	fct_m_trainer	 (Entraîneur de Magiciens)	
 _2D80081AA4667F2D	fct_c_trainer	 (Entraîneur d'Artisans)	
 _3AE134166CF4C85D	fct_h_trainer	 (Entraîneur de Récolteurs)	
-_7C41A9E05B3D26F8	fct_t_trainer	 (Tamer Trainer)	
+_7C41A9E05B3D26F8	fct_t_trainer	 (Entraîneur en apprivoisement)	
 _B9C8045A62476B86	fct_f_guild_trainer	 (Entraîneur des Guildes de Combattants)	
 _39A61F0126172F82	fct_m_guild_trainer	 (Entraîneur des Guildes de Magiciens)	
 _B94727EB93D56E7D	fct_c_guild_trainer	 (Entraîneur des Guildes d'Artisans)	
@@ -641,29 +641,29 @@ _CE0F89DEB6D7C487	Master_Forest_Forager	Maître Foreur des Forêts	Maître Foreu
 _177253E12AE23348	Master_Jungle_Forager	Maître Foreur de la Jungle	Maître Foreur de la Jungle
 _82F86F311B6BF7E3	Master_Lacustre_Forager	Maître Foreur des Lacs	Maître Foreur des Lacs
 _2708503476F5D33B	Master_Prime_Roots_Forager	Maître Foreur des Primes Racines	Maître Foreur des Primes Racines
-_0000000000000000	Novice_Tamer	Novice Tamer	Novice Tamer
-_0000000000000000	Tamer_Apprentice	Tamer Apprentice	Tamer Apprentice
-_0000000000000000	Tamer	Tamer	Tamer
-_0000000000000000	Desert_Tamer	Desert Tamer	Desert Tamer
-_0000000000000000	Forest_Tamer	Forest Tamer	Forest Tamer
-_0000000000000000	Jungle_Tamer	Jungle Tamer	Jungle Tamer
-_0000000000000000	Lacustre_Tamer	Lakeland Tamer	Lakeland Tamer
-_0000000000000000	Prime_Roots_Tamer	Prime Roots Tamer	Prime Roots Tamer
-_0000000000000000	Advanced_Desert_Tamer	Advanced Desert Tamer	Advanced Desert Tamer
-_0000000000000000	Advanced_Forest_Tamer	Advanced Forest Tamer	Advanced Forest Tamer
-_0000000000000000	Advanced_Jungle_Tamer	Advanced Jungle Tamer	Advanced Jungle Tamer
-_0000000000000000	Advanced_Lacustre_Tamer	Advanced Lakeland Tamer	Advanced Lakeland Tamer
-_0000000000000000	Advanced_Prime_Roots_Tamer	Advanced Prime Roots Tamer	Advanced Prime Roots Tamer
-_0000000000000000	Expert_Desert_Tamer	Expert Desert Tamer	Expert Desert Tamer
-_0000000000000000	Expert_Forest_Tamer	Expert Forest Tamer	Expert Forest Tamer
-_0000000000000000	Expert_Jungle_Tamer	Expert Jungle Tamer	Expert Jungle Tamer
-_0000000000000000	Expert_Lacustre_Tamer	Expert Lakeland Tamer	Expert Lakeland Tamer
-_0000000000000000	Expert_Prime_Roots_Tamer	Expert Prime Roots Tamer	Expert Prime Roots Tamer
-_0000000000000000	Master_Desert_Tamer	Master Desert Tamer	Master Desert Tamer
-_0000000000000000	Master_Forest_Tamer	Master Forest Tamer	Master Forest Tamer
-_0000000000000000	Master_Jungle_Tamer	Master Jungle Tamer	Master Jungle Tamer
-_0000000000000000	Master_Lacustre_Tamer	Master Lakeland Tamer	Master Lakeland Tamer
-_0000000000000000	Master_Prime_Roots_Tamer	Master Prime Roots Tamer	Master Prime Roots Tamer
+_0000000000000000	Novice_Tamer	Apprivoiseur Novice	Apprivoiseuse Novice
+_0000000000000000	Tamer_Apprentice	Apprenti Apprivoiseur	Apprentie Apprivoiseuse
+_0000000000000000	Tamer	Apprivoiseur	Apprivoiseuse
+_0000000000000000	Desert_Tamer	Apprivoiseur du Désert	Apprivoiseuse du Désert
+_0000000000000000	Forest_Tamer	Apprivoiseur de la Forêt	Apprivoiseuse de la Forêt
+_0000000000000000	Jungle_Tamer	Apprivoiseur de la Jungle	Apprivoiseuse de la Jungle
+_0000000000000000	Lacustre_Tamer	Apprivoiseur des Lacs	Apprivoiseuse des Lacs
+_0000000000000000	Prime_Roots_Tamer	Apprivoiseur des Primes Racines	Apprivoiseuse des Primes Racines
+_0000000000000000	Advanced_Desert_Tamer	Apprivoiseur Initié du Désert	Apprivoiseuse Initiée du Désert
+_0000000000000000	Advanced_Forest_Tamer	Apprivoiseur Initié de la Forêt	Apprivoiseuse Initiée de la Forêt
+_0000000000000000	Advanced_Jungle_Tamer	Apprivoiseur Initié de la Jungle	Apprivoiseuse Initiée de la Jungle
+_0000000000000000	Advanced_Lacustre_Tamer	Apprivoiseur Initié des Lacs	Apprivoiseuse Initiée des Lacs
+_0000000000000000	Advanced_Prime_Roots_Tamer	Apprivoiseur Initié des Primes Racines	Apprivoiseuse Initiée des Primes Racines
+_0000000000000000	Expert_Desert_Tamer	Apprivoiseur Expert du Désert	Apprivoiseuse Experte du Désert
+_0000000000000000	Expert_Forest_Tamer	Apprivoiseur Expert de la Forêt	Apprivoiseuse Experte de la Forêt
+_0000000000000000	Expert_Jungle_Tamer	Apprivoiseur Expert de la Jungle	Apprivoiseuse Experte de la Jungle
+_0000000000000000	Expert_Lacustre_Tamer	Apprivoiseur Expert des Lacs	Apprivoiseuse Experte des Lacs
+_0000000000000000	Expert_Prime_Roots_Tamer	Apprivoiseur Expert des Primes Racines	Apprivoiseuse Experte des Primes Racines
+_0000000000000000	Master_Desert_Tamer	Maître Apprivoiseur du Désert	Maître Apprivoiseuse du Désert
+_0000000000000000	Master_Forest_Tamer	Maître Apprivoiseur de la Forêt	Maître Apprivoiseuse de la Forêt
+_0000000000000000	Master_Jungle_Tamer	Maître Apprivoiseur de la Jungle	Maître Apprivoiseuse de la Jungle
+_0000000000000000	Master_Lacustre_Tamer	Maître Apprivoiseur des Lacs	Maître Apprivoiseuse des Lacs
+_0000000000000000	Master_Prime_Roots_Tamer	Maître Apprivoiseur des Primes Racines	Maître Apprivoiseuse des Primes Racines
 _C58698FE29D8F4A2	gn_green_seed_comrade	Chef Régulier	
 _61208066BB6B6D62	gn_kitin_gatherers-magician_guard	Garde Maître	
 _0075026D1C60BDD1	gn_kitin_gatheres_wander_guards	Garde Maître	

@@ -411,7 +411,7 @@ _FEE10832815C7C47	fct_f_trainer	 (Entrenador de Combate)
 _3A30101023C7B85B	fct_m_trainer	 (Entrenador de Mago)	
 _2D80081AA4667F2D	fct_c_trainer	 (Entrenador de Artesano)	
 _3AE134166CF4C85D	fct_h_trainer	 (Entrenador de Recolector)	
-_7C41A9E05B3D26F8	fct_t_trainer	 (Tamer Trainer)	
+_7C41A9E05B3D26F8	fct_t_trainer	 (Entrenador de Doma)	
 _B9C8045A62476B86	fct_f_guild_trainer	 (Entrenador de Combate del Gremio)	
 _39A61F0126172F82	fct_m_guild_trainer	 (Entrenador de Mago del Gremio)	
 _B94727EB93D56E7D	fct_c_guild_trainer	 (Entrenador de Artesano del Gremio)	
@@ -641,29 +641,29 @@ _CE0F89DEB6D7C487	Master_Forest_Forager	Maestro Buscador del Bosque	Maestra Busc
 _177253E12AE23348	Master_Jungle_Forager	Maestro Buscador de la Selva	Maestra Buscadora de la Selva
 _82F86F311B6BF7E3	Master_Lacustre_Forager	Maestro Buscador de la Tierra del Lago	Maestra Buscadora de la Tierra del Lago
 _2708503476F5D33B	Master_Prime_Roots_Forager	Maestro Buscador de las Primeras Raices	Maestra Buscadora de las Primeras Raíces
-_0000000000000000	Novice_Tamer	Novice Tamer	Novice Tamer
-_0000000000000000	Tamer_Apprentice	Tamer Apprentice	Tamer Apprentice
-_0000000000000000	Tamer	Tamer	Tamer
-_0000000000000000	Desert_Tamer	Desert Tamer	Desert Tamer
-_0000000000000000	Forest_Tamer	Forest Tamer	Forest Tamer
-_0000000000000000	Jungle_Tamer	Jungle Tamer	Jungle Tamer
-_0000000000000000	Lacustre_Tamer	Lakeland Tamer	Lakeland Tamer
-_0000000000000000	Prime_Roots_Tamer	Prime Roots Tamer	Prime Roots Tamer
-_0000000000000000	Advanced_Desert_Tamer	Advanced Desert Tamer	Advanced Desert Tamer
-_0000000000000000	Advanced_Forest_Tamer	Advanced Forest Tamer	Advanced Forest Tamer
-_0000000000000000	Advanced_Jungle_Tamer	Advanced Jungle Tamer	Advanced Jungle Tamer
-_0000000000000000	Advanced_Lacustre_Tamer	Advanced Lakeland Tamer	Advanced Lakeland Tamer
-_0000000000000000	Advanced_Prime_Roots_Tamer	Advanced Prime Roots Tamer	Advanced Prime Roots Tamer
-_0000000000000000	Expert_Desert_Tamer	Expert Desert Tamer	Expert Desert Tamer
-_0000000000000000	Expert_Forest_Tamer	Expert Forest Tamer	Expert Forest Tamer
-_0000000000000000	Expert_Jungle_Tamer	Expert Jungle Tamer	Expert Jungle Tamer
-_0000000000000000	Expert_Lacustre_Tamer	Expert Lakeland Tamer	Expert Lakeland Tamer
-_0000000000000000	Expert_Prime_Roots_Tamer	Expert Prime Roots Tamer	Expert Prime Roots Tamer
-_0000000000000000	Master_Desert_Tamer	Master Desert Tamer	Master Desert Tamer
-_0000000000000000	Master_Forest_Tamer	Master Forest Tamer	Master Forest Tamer
-_0000000000000000	Master_Jungle_Tamer	Master Jungle Tamer	Master Jungle Tamer
-_0000000000000000	Master_Lacustre_Tamer	Master Lakeland Tamer	Master Lakeland Tamer
-_0000000000000000	Master_Prime_Roots_Tamer	Master Prime Roots Tamer	Master Prime Roots Tamer
+_0000000000000000	Novice_Tamer	Domador Novato	Domadora Novata
+_0000000000000000	Tamer_Apprentice	Aprendiz de Domador	Aprendiz de Domadora
+_0000000000000000	Tamer	Domador	Domadora
+_0000000000000000	Desert_Tamer	Domador del Desierto	Domadora del Desierto
+_0000000000000000	Forest_Tamer	Domador del Bosque	Domadora del Bosque
+_0000000000000000	Jungle_Tamer	Domador de la Selva	Domadora de la Selva
+_0000000000000000	Lacustre_Tamer	Domador de los Lagos	Domadora de los Lagos
+_0000000000000000	Prime_Roots_Tamer	Domador de las Raíces Primarias	Domadora de las Raíces Primarias
+_0000000000000000	Advanced_Desert_Tamer	Domador Avanzado del Desierto	Domadora Avanzada del Desierto
+_0000000000000000	Advanced_Forest_Tamer	Domador Avanzado del Bosque	Domadora Avanzada del Bosque
+_0000000000000000	Advanced_Jungle_Tamer	Domador Avanzado de la Selva	Domadora Avanzada de la Selva
+_0000000000000000	Advanced_Lacustre_Tamer	Domador Avanzado de los Lagos	Domadora Avanzada de los Lagos
+_0000000000000000	Advanced_Prime_Roots_Tamer	Domador Avanzado de las Raíces Primarias	Domadora Avanzada de las Raíces Primarias
+_0000000000000000	Expert_Desert_Tamer	Domador Experto del Desierto	Domadora Experta del Desierto
+_0000000000000000	Expert_Forest_Tamer	Domador Experto del Bosque	Domadora Experta del Bosque
+_0000000000000000	Expert_Jungle_Tamer	Domador Experto de la Selva	Domadora Experta de la Selva
+_0000000000000000	Expert_Lacustre_Tamer	Domador Experto de los Lagos	Domadora Experta de los Lagos
+_0000000000000000	Expert_Prime_Roots_Tamer	Domador Experto de las Raíces Primarias	Domadora Experta de las Raíces Primarias
+_0000000000000000	Master_Desert_Tamer	Maestro Domador del Desierto	Maestra Domadora del Desierto
+_0000000000000000	Master_Forest_Tamer	Maestro Domador del Bosque	Maestra Domadora del Bosque
+_0000000000000000	Master_Jungle_Tamer	Maestro Domador de la Selva	Maestra Domadora de la Selva
+_0000000000000000	Master_Lacustre_Tamer	Maestro Domador de los Lagos	Maestra Domadora de los Lagos
+_0000000000000000	Master_Prime_Roots_Tamer	Maestro Domador de las Raíces Primarias	Maestra Domadora de las Raíces Primarias
 _C58698FE29D8F4A2	gn_green_seed_comrade	Líder Regular	
 _61208066BB6B6D62	gn_kitin_gatherers-magician_guard	Guardia Maestro	
 _0075026D1C60BDD1	gn_kitin_gatheres_wander_guards	Guarda Maestro	

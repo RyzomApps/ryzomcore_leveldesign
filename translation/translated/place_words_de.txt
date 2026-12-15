@@ -1079,8 +1079,8 @@ _21DA6911ACFA50CE	uiR2_Primes24	Kitin Verwüstung	Kitin Verwüstung	Kitin Verwü
 _66F91C1DEB1D7CE3	uiR2_Primes07	Ruinen der Vergangenheit	Ruinen der Vergangenheit	Ruinen der Vergangenheit	der	den	beim	zum
 _56003123638648DA	uiR2_Primes11	Tal der Sporen	Tal der Sporen	Tal der Sporen	der	den	beim	zum
 _92D80067274BA75E	uiR2_Primes12	Der Bienenstock	Der Bienenstock	Der Bienenstock	der	den	beim	zum
-_0000000000000000	mission_beastlore_yubo_herd	Yubo Grazing Grounds	the				
-_0000000000000000	mission_beastlore_capryni_herd	Capryni Grazing Grounds	the				
-_D40D4CB30925680E	mission_beastlore_messab_herd	Messab Grazing Grounds	the				
-_4FA91BB35E7B45F2	mission_beastlore_yber_shore	Yber Hunting Grounds	the				
-_0000000000000000	mission_beastlore_zora_herd	Grazing Grounds of Zora	the				
+_0000000000000000	mission_beastlore_yubo_herd	Yubo-Weidegründe	Yubo-Weidegründe	Yubo-Weidegründen	die	die	in den	zu den
+_0000000000000000	mission_beastlore_capryni_herd	Capryni-Weidegründe	Capryni-Weidegründe	Capryni-Weidegründen	die	die	in den	zu den
+_D40D4CB30925680E	mission_beastlore_messab_herd	Messab-Weidegründe	Messab-Weidegründe	Messab-Weidegründen	die	die	in den	zu den
+_4FA91BB35E7B45F2	mission_beastlore_yber_shore	Yber-Jagdgründe	Yber-Jagdgründe	Yber-Jagdgründen	die	die	in den	zu den
+_0000000000000000	mission_beastlore_zora_herd	Weidegründe von Zora	Weidegründe von Zora	Weidegründen von Zora	die	die	in den	zu den

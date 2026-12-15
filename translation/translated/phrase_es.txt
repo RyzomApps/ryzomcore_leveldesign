@@ -12299,67 +12299,67 @@ EGS_COMPANION_CARE_START ()
 
 CALL_COMPANION_IN_COMBAT ()
 {
-			[&CHK&You cannot call your companion while you are fighting.]
+			[&CHK&No puedes llamar a tu compañero mientras luchas.]
 
 }
 
 CALL_COMPANION_BOND (int n)
 {
-			[&CHK&This stanza gives your companion $n$ roles: a Companion Bond that pays for $n$ roles is needed.]
+			[&CHK&Esta estancia da $n$ roles a tu compañero: hace falta un Vínculo de Compañero que pague $n$ roles.]
 
 }
 
 CALL_COMPANION_NO_ROLE ()
 {
-			[&CHK&This stanza gives your companion no role: add a Companion Bond and at least one role (Loot, Heal or Care).]
+			[&CHK&Esta estancia no da ningún rol a tu compañero: añade un Vínculo de Compañero y al menos un rol (Saqueo, Curación o Cuidado).]
 
 }
 
 CALL_COMPANION_NO_ITEM ()
 {
-			[&CHK&You have no companion in your Companion slot. Equip a companion item first.]
+			[&CHK&No tienes ningún compañero en tu ranura de Compañero. Equipa primero un objeto de compañero.]
 
 }
 
 CALL_COMPANION_INTERRUPTED ()
 {
-			[&CHK&Calling your companion is interrupted.]
+			[&CHK&Se ha interrumpido la llamada a tu compañero.]
 
 }
 
 EGS_COMPANION_CALLED (creature_model c)
 {
-			[&SYS&Your $c$ comes to your side.]
+			[&SYS&Tu $c$ llega a tu lado.]
 
 }
 
 EGS_COMPANION_CALLED_NAMED (literal n)
 {
-			[&SYS&$n$ comes to your side.]
+			[&SYS&$n$ llega a tu lado.]
 
 }
 
 EGS_COMPANION_ROLES (literal r)
 {
-			[&SYS&Your companion now: $r$.]
+			[&SYS&Tu compañero ahora: $r$.]
 
 }
 
 EGS_COMPANION_NAME_INVALID ()
 {
-			[&CHK&A companion name has up to 20 letters, digits, spaces, apostrophes, hyphens or dots, and no space at its start or end.]
+			[&CHK&El nombre de un compañero tiene hasta 20 letras, dígitos, espacios, apóstrofos, guiones o puntos, y no puede empezar ni terminar con un espacio.]
 
 }
 
 EGS_COMPANION_RENAMED (literal n)
 {
-			[&SYS&Your companion is now named $n$.]
+			[&SYS&Tu compañero se llama ahora $n$.]
 
 }
 
 EGS_COMPANION_NAME_CLEARED ()
 {
-			[&SYS&Your companion has its own name back.]
+			[&SYS&Tu compañero ha recuperado su propio nombre.]
 
 }
 
@@ -79626,235 +79626,235 @@ CLASSICPLUS_SKILL_MASTERED (player p, skill s, int i)
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T1_MIS_TITLE (bot giver)
 {
-		fyros_beastlore_t1_mis_title	[Beastlore: Wild Beasts]
+		fyros_beastlore_t1_mis_title	[Conocimiento de las bestias: Bestias salvajes]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T1_MIS_DESC (bot giver)
 {
-		fyros_beastlore_t1_mis_desc	[Ulyton Abygrian, the Stable Boy of the Pyr stables, offers to teach you how the wild beasts of the desert live. Talk to him.]
+		fyros_beastlore_t1_mis_desc	[Ulyton Abygrian, el mozo de los establos de Pyr, se ofrece a enseñarte cómo viven las bestias salvajes del desierto. Habla con él.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T1_P_LDF_INTRO ()
 {
-		fyros_beastlore_t1_p_ldf_intro	[Welcome, traveler. Anyone can buy a mount, but taming a beast is another matter. A tamer first learns to know the wild ones, and the stable hands of Pyr pass that lore on to those who ask.{break}Come and speak with me when you are ready, and I will tell you what every young herder learns.]
+		fyros_beastlore_t1_p_ldf_intro	[Bienvenido, viajero. Cualquiera puede comprar una montura, pero domar una bestia es otra cosa. Un domador empieza por conocer a las bestias salvajes, y los mozos de cuadra de Pyr transmiten ese saber a quien lo pide.{break}Ven a hablar conmigo cuando estés listo y te contaré lo que aprende todo joven pastor.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T1_M_T1_TALK (bot givervar)
 {
-		fyros_beastlore_t1_m_t1_talk	[Tell me about the wild beasts.]
+		fyros_beastlore_t1_m_t1_talk	[Háblame de las bestias salvajes.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T1_P_BC_LORE ()
 {
-		fyros_beastlore_t1_p_bc_lore	[Welcome, traveler. Anyone can buy a mount, but taming a beast is another matter. A tamer must first learn to know the wild ones.\nWild beasts are not cruel, they are hungry. The yubos graze in herds in the dunes north of the city and trust their numbers to protect them. The great predators hunt the stragglers.\nA tamer never forgets that every beast, however gentle, fights when it is cornered.\nYou have listened well. Come back when you wish to learn more: the herd north of the city has much to teach.]
+		fyros_beastlore_t1_p_bc_lore	[Bienvenido, viajero. Cualquiera puede comprar una montura, pero domar una bestia es otra cosa. Un domador debe empezar por conocer a las bestias salvajes.\nLas bestias salvajes no son crueles, tienen hambre. Los yubos pastan en manadas en las dunas al norte de la ciudad y confían en su número para protegerse. Los grandes depredadores cazan a los rezagados.\nUn domador nunca olvida que toda bestia, por mansa que sea, lucha cuando se ve acorralada.\nHas escuchado bien. Vuelve cuando quieras aprender más: la manada del norte de la ciudad tiene mucho que enseñar.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T2_MIS_TITLE (bot giver)
 {
-		fyros_beastlore_t2_mis_title	[Beastlore: Watching the Herd]
+		fyros_beastlore_t2_mis_title	[Conocimiento de las bestias: Observar la manada]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T2_MIS_DESC (bot giver)
 {
-		fyros_beastlore_t2_mis_desc	[Study the yubo herd grazing north of Pyr, close to the stables: pick out its beasts, watch it quietly for a while, then tell Ulyton Abygrian what you saw.]
+		fyros_beastlore_t2_mis_desc	[Estudia la manada de yubos que pasta al norte de Pyr, cerca de los establos: distingue a sus bestias, obsérvala en silencio durante un rato y cuéntale a Ulyton Abygrian lo que viste.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T2_P_LDF_INTRO ()
 {
-		fyros_beastlore_t2_p_ldf_intro	[The best teacher of a tamer is the herd itself. A herd of yubos grazes in the dunes just north of the city. First pick out its beasts one by one: a suckling, a roamer and a scampering one. Then stay among them and watch quietly for a while. Do not hunt them, or the herd scatters and you must start the watch again. Mark where the young keep and what the elders do, then come back and tell me what you saw.]
+		fyros_beastlore_t2_p_ldf_intro	[El mejor maestro de un domador es la propia manada. Una manada de yubos pasta en las dunas justo al norte de la ciudad. Primero distingue a sus bestias una por una: un lactante, un vagabundo y uno retozón. Después quédate entre ellos y observa en silencio durante un rato. No los cazes, o la manada se dispersa y tendrás que empezar la observación de nuevo. Fíjate dónde se quedan las crías y qué hacen los mayores, y vuelve a contarme lo que viste.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T2_M_T2_REPORT (bot givervar)
 {
-		fyros_beastlore_t2_m_t2_report	[I watched the yubos.]
+		fyros_beastlore_t2_m_t2_report	[He observado a los yubos.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T2_P_BC_REPORT ()
 {
-		fyros_beastlore_t2_p_bc_report	[Then you saw how they keep to the herd, how the young stay in the middle and how the elders watch the dunes. A beast that feels safe lets you come near. Remember that.]
+		fyros_beastlore_t2_p_bc_report	[Entonces viste cómo se mantienen unidos en la manada, cómo las crías se quedan en el centro y cómo los mayores vigilan las dunas. Una bestia que se siente segura te deja acercarte. No lo olvides.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T2_O_WATCH (bot givervar)
 {
-		fyros_beastlore_t2_o_watch	[Stay among the yubos in their grazing grounds and watch them quietly until the time runs out. Do not hunt them: a kill scatters the herd.]
+		fyros_beastlore_t2_o_watch	[Quédate entre los yubos en sus pastos y obsérvalos en silencio hasta que se acabe el tiempo. No los cazes: una muerte dispersa la manada.]
 
 }
 
 FYROS_BEASTLORE_T2_O_WATCH_1 (creature_model c1, int q1, bot givervar)
 {
-		fyros_beastlore_t2_o_watch_1	[Stay among the yubos in their grazing grounds and watch them quietly until the time runs out. Do not hunt them: a kill scatters the herd.]
+		fyros_beastlore_t2_o_watch_1	[Quédate entre los yubos en sus pastos y obsérvalos en silencio hasta que se acabe el tiempo. No los cazes: una muerte dispersa la manada.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T2_P_STARTLED ()
 {
-		fyros_beastlore_t2_p_startled	[The herd scatters at the kill. Wait for the yubos to settle, then watch them again from the start.]
+		fyros_beastlore_t2_p_startled	[La manada se dispersa con la muerte. Espera a que los yubos se calmen y vuelve a observarlos desde el principio.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T2_P_QUIZ ()
 {
-		fyros_beastlore_t2_p_quiz	[So, what did you see? When the herd grazes, where do the young keep, and what do the elders do?]
+		fyros_beastlore_t2_p_quiz	[Entonces, ¿qué viste? Cuando la manada pasta, ¿dónde se quedan las crías y qué hacen los mayores?]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T2_A_RIGHT ()
 {
-		fyros_beastlore_t2_a_right	[The young keep in the middle of the herd, and the elders watch the dunes.]
+		fyros_beastlore_t2_a_right	[Las crías se quedan en el centro de la manada y los mayores vigilan las dunas.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T2_A_WRONG_1 ()
 {
-		fyros_beastlore_t2_a_wrong_1	[The young lead the herd across the dunes, and the elders follow behind.]
+		fyros_beastlore_t2_a_wrong_1	[Las crías guían a la manada por las dunas y los mayores las siguen por detrás.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T2_A_WRONG_2 ()
 {
-		fyros_beastlore_t2_a_wrong_2	[The young graze apart on their own, and the elders sleep.]
+		fyros_beastlore_t2_a_wrong_2	[Las crías pastan apartadas por su cuenta y los mayores duermen.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T2_P_BC_WRONG ()
 {
-		fyros_beastlore_t2_p_bc_wrong	[No, that is not how a herd lives. Go back to the yubos and watch them again, more closely this time.]
+		fyros_beastlore_t2_p_bc_wrong	[No, así no vive una manada. Vuelve con los yubos y obsérvalos de nuevo, esta vez con más atención.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T3_MIS_TITLE (bot giver)
 {
-		fyros_beastlore_t3_mis_title	[Beastlore: Yubo Hide]
+		fyros_beastlore_t3_mis_title	[Conocimiento de las bestias: Piel de yubo]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T3_MIS_DESC (bot giver)
 {
-		fyros_beastlore_t3_mis_desc	[Bring Ulyton Abygrian three fragments of yubo skin, so that he can show you how a herder judges a beast by its hide. Gather a fourth fragment as well: you will need it for the Way of the Tamer.]
+		fyros_beastlore_t3_mis_desc	[Llévale a Ulyton Abygrian tres fragmentos de piel de yubo, para que te enseñe cómo juzga un pastor a una bestia por su piel. Reúne también un cuarto fragmento: lo necesitarás para el Camino del Domador.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T3_P_LDF_INTRO ()
 {
-		fyros_beastlore_t3_p_ldf_intro	[A herder learns a great deal from the skin of a beast: its age, its health, how it was fed. Bring me three fragments of yubo skin from the herds near the city and I will show you what to look for. Then gather a fourth one, which I will ask you for at the end of your lessons: the Way of the Tamer needs it.]
+		fyros_beastlore_t3_p_ldf_intro	[Un pastor aprende mucho de la piel de una bestia: su edad, su salud, cómo se ha alimentado. Tráeme tres fragmentos de piel de yubo de las manadas cercanas a la ciudad y te enseñaré en qué fijarte. Después reúne un cuarto, que te pediré al final de tus lecciones: el Camino del Domador lo necesita.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T3_P_BC_SKIN ()
 {
-		fyros_beastlore_t3_p_bc_skin	[Good, thick skin. See how dense the hair is, with no scars from the claws of predators? The herd that lives here is healthy.\nGather one more fragment for later: when you are ready for the Way of the Tamer, I will ask you for it.]
+		fyros_beastlore_t3_p_bc_skin	[Una buena piel, gruesa. ¿Ves lo densa que es la pelambre, sin cicatrices de garras de depredadores? La manada que vive aquí está sana.\nReúne un fragmento más para después: cuando estés listo para el Camino del Domador, te lo pediré.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T4_MIS_TITLE (bot giver)
 {
-		fyros_beastlore_t4_mis_title	[Beastlore: Predators]
+		fyros_beastlore_t4_mis_title	[Conocimiento de las bestias: Depredadores]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T4_MIS_DESC (bot giver)
 {
-		fyros_beastlore_t4_mis_desc	[Help Abytheus Apocaps, the guard chief of Pyr, drive off the goaris that hunt the yubo herd, then tell Ulyton Abygrian.]
+		fyros_beastlore_t4_mis_desc	[Ayuda a Abytheus Apocaps, el jefe de la guardia de Pyr, a ahuyentar a los goaris que cazan a la manada de yubos, y luego díselo a Ulyton Abygrian.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T4_P_LDF_INTRO ()
 {
-		fyros_beastlore_t4_p_ldf_intro	[Whoever studies the herds must also know what hunts them. The guard chief of Pyr, Abytheus Apocaps, patrols the road and has seen every predator of the dunes. Go and ask him what he has learned.]
+		fyros_beastlore_t4_p_ldf_intro	[Quien estudia las manadas también debe saber qué las caza. El jefe de la guardia de Pyr, Abytheus Apocaps, patrulla el camino y ha visto a todos los depredadores de las dunas. Ve a preguntarle qué ha aprendido.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T4_M_T4_ASK (bot guard_chief)
 {
-		fyros_beastlore_t4_m_t4_ask	[Ulyton Abygrian sent me to ask about the predators.]
+		fyros_beastlore_t4_m_t4_ask	[Ulyton Abygrian me ha enviado a preguntar por los depredadores.]
 
 }
 
 // HASH_VALUE 0000000000000000
 FYROS_BEASTLORE_T4_P_BC_PREDATORS ()
 {
-		fyros_beastlore_t4_p_bc_predators	[So Ulyton sent you. The worst enemies of the yubos are the Vigorous Goaris that prowl around the herd, right by the stables. They wait for a yubo to stray, then strike the weakest.\nA tamer must know what hunts the beasts in his care. Bring down three Vigorous Goaris, then tell Ulyton that the herd is safer.]
+		fyros_beastlore_t4_p_bc_predators	[Así que te envía Ulyton. Los peores enemigos de los yubos son los Goaris Vigorosos que merodean alrededor de la manada, junto a los establos. Esperan a que un yubo se desgaje y atacan al más débil.\nUn domador debe saber qué caza a las bestias a su cargo. Abate a tres Goaris Vigorosos y dile a Ulyton que la manada está más segura.]
 
 }
 
 FYROS_BEASTLORE_T4_M_T4_REPORT (bot givervar)
 {
-		fyros_beastlore_t4_m_t4_report	[The goaris will not trouble the herd for a while.]
+		fyros_beastlore_t4_m_t4_report	[Los goaris no molestarán a la manada por un tiempo.]
 
 }
 
 FYROS_BEASTLORE_T4_P_BC_HUNTED ()
 {
-		fyros_beastlore_t4_p_bc_hunted	[Good. Now you know the herd from both sides: as the hunter sees it, and as the hunted fear it.\nOnce you have learned all four lessons, ask me for the Way of the Tamer. That is the rite that makes a tamer, and I will lead it myself.]
+		fyros_beastlore_t4_p_bc_hunted	[Bien. Ahora conoces la manada desde ambos lados: como la ve el cazador y como la teme el cazado.\nCuando hayas aprendido las cuatro lecciones, pídeme el Camino del Domador. Es el rito que hace a un domador, y yo mismo lo dirigiré.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_11_21_MIS_TITLE (bot giver)
 {
-		r_11_21_mis_title	[The Way of the Tamer]
+		r_11_21_mis_title	[El Camino del Domador]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_11_21_MIS_DESC (bot giver)
 {
-		r_11_21_mis_desc	[Show Ulyton Abygrian that you can walk among wild yubos without a fight, and present him a fragment of yubo skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to call your companion (Call Companion, Companion Loot, Companion Bond 1).]
+		r_11_21_mis_desc	[Demuestra a Ulyton Abygrian que puedes caminar entre yubos salvajes sin luchar, y entrégale un fragmento de piel de yubo.\nRequisitos: las cuatro lecciones de Conocimiento de las bestias completadas y nivel 25 en al menos una de las cuatro habilidades base (lucha, magia, recolección o artesanía).\nAprenderás a domar bestias (Domar), recibirás una Vara de Doma y aprenderás a llamar a tu compañero (Llamar al Compañero, Saqueo del Compañero, Vínculo de Compañero 1).]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_11_21_P_LDF_INTRO ()
 {
-		r_11_21_p_ldf_intro	[You have watched the herd, handled the skin and heard the guard chief speak of predators. Now comes the last lesson: a tamer does not fight the beast he wants to befriend.{break}Walk up to the herd north of the city, close enough to touch a yubo if you wished, and keep your weapon sheathed. Then bring me a fragment of yubo skin as proof that you know the beast, and I will give you the tools of a tamer.]
+		r_11_21_p_ldf_intro	[Has observado la manada, has examinado la piel y has oído al jefe de la guardia hablar de los depredadores. Ahora llega la última lección: un domador no combate a la bestia de la que quiere hacerse amigo.{break}Acércate a la manada del norte de la ciudad, lo bastante cerca para tocar a un yubo si quisieras, y mantén tu arma envainada. Después tráeme un fragmento de piel de yubo como prueba de que conoces a la bestia, y te daré las herramientas de un domador.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_11_21_M_RITE_REPORT (bot givervar)
 {
-		r_11_21_m_rite_report	[I walked among the yubos.]
+		r_11_21_m_rite_report	[Caminé entre los yubos.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_11_21_P_BC_ENDRITE ()
 {
-		r_11_21_p_bc_endrite	[You walked among the beasts and came back unmarked: that is the sign of a tamer. Take this Taming Stick. It commands the beasts that follow you, and with it come the first words of taming.\nUse it with respect. The Way of the Tamer is yours.]
+		r_11_21_p_bc_endrite	[Caminaste entre las bestias y volviste ileso: esa es la señal de un domador. Toma esta Vara de Doma. Da órdenes a las bestias que te siguen y con ella llegan las primeras palabras de la doma.\nÚsala con respeto. El Camino del Domador es tuyo.]
 
 }
 
@@ -79867,237 +79867,237 @@ R_11_21_UNLOCK_P_AUTO ()
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T1_MIS_TITLE (bot giver)
 {
-		matis_beastlore_t1_mis_title	[Beastlore: Wild Beasts]
+		matis_beastlore_t1_mis_title	[Conocimiento de las bestias: Bestias salvajes]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T1_MIS_DESC (bot giver)
 {
-		matis_beastlore_t1_mis_desc	[Varo Linia, the Stable Boy of the Yrkanis stables, offers to teach you how the wild beasts of the Majestic Garden live. Talk to him.]
+		matis_beastlore_t1_mis_desc	[Varo Linia, el mozo de los establos de Yrkanis, se ofrece a enseñarte cómo viven las bestias salvajes del Jardín Majestuoso. Habla con él.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T1_P_LDF_INTRO ()
 {
-		matis_beastlore_t1_p_ldf_intro	[Welcome, traveler. Anyone can buy a mount, but taming a beast is another matter. A tamer first learns to know the wild ones, and the stable hands of Yrkanis pass that lore on to those who ask.{break}Come and speak with me when you are ready, and I will tell you what every young herder learns.]
+		matis_beastlore_t1_p_ldf_intro	[Bienvenido, viajero. Cualquiera puede comprar una montura, pero domar una bestia es otra cosa. Un domador empieza por conocer a las bestias salvajes, y los encargados de los establos de Yrkanis transmiten ese saber a quien lo pide.{break}Ven a hablar conmigo cuando estés listo y te contaré lo que aprende todo joven pastor.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T1_M_T1_TALK (bot givervar)
 {
-		matis_beastlore_t1_m_t1_talk	[Tell me about the wild beasts.]
+		matis_beastlore_t1_m_t1_talk	[Háblame de las bestias salvajes.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T1_P_BC_LORE ()
 {
-		matis_beastlore_t1_p_bc_lore	[Wild beasts are not cruel, they are hungry. The caprynis graze in herds in the meadows north of the city and trust their numbers to protect them. The raguses hunt the stragglers.\nA tamer never forgets that every beast, however gentle, fights when it is cornered.\nYou have listened well. Come back when you wish to learn more: the herd north of the city has much to teach.]
+		matis_beastlore_t1_p_bc_lore	[Las bestias salvajes no son crueles, tienen hambre. Los caprynis pastan en manadas en los prados al norte de la ciudad y confían en su número para protegerse. Los ragus cazan a los rezagados.\nUn domador nunca olvida que toda bestia, por mansa que sea, lucha cuando se ve acorralada.\nHas escuchado bien. Vuelve cuando quieras aprender más: la manada del norte de la ciudad tiene mucho que enseñar.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T2_MIS_TITLE (bot giver)
 {
-		matis_beastlore_t2_mis_title	[Beastlore: Watching the Herd]
+		matis_beastlore_t2_mis_title	[Conocimiento de las bestias: Observar la manada]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T2_MIS_DESC (bot giver)
 {
-		matis_beastlore_t2_mis_desc	[Study the herd grazing north of Yrkanis, close to the stables: pick out its beasts, watch it quietly for a while, then tell Varo Linia what you saw.]
+		matis_beastlore_t2_mis_desc	[Estudia la manada que pasta al norte de Yrkanis, cerca de los establos: distingue a sus bestias, obsérvala en silencio durante un rato y cuéntale a Varo Linia lo que viste.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T2_P_LDF_INTRO ()
 {
-		matis_beastlore_t2_p_ldf_intro	[The best teacher of a tamer is the herd itself. Caprynis and yubos graze in the meadows just north of the city. First pick out a young capryni and a young yubo among them. Then stay among the herd and watch quietly for a while. Do not hunt them, or the herd scatters and you must start the watch again. Mark where the young keep and what the elders do, then come back and tell me what you saw.]
+		matis_beastlore_t2_p_ldf_intro	[El mejor maestro de un domador es la propia manada. Caprynis y yubos pastan en los prados justo al norte de la ciudad. Primero distingue entre ellos a un capryni joven y a un yubo joven. Después quédate entre la manada y observa en silencio durante un rato. No los cazes, o la manada se dispersa y tendrás que empezar la observación de nuevo. Fíjate dónde se quedan las crías y qué hacen los mayores, y vuelve a contarme lo que viste.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T2_M_T2_REPORT (bot givervar)
 {
-		matis_beastlore_t2_m_t2_report	[I watched the caprynis.]
+		matis_beastlore_t2_m_t2_report	[He observado a los caprynis.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T2_P_BC_REPORT ()
 {
-		matis_beastlore_t2_p_bc_report	[Then you saw how they keep to the herd, how the young stay in the middle and how the elders watch the thickets. A beast that feels safe lets you come near. Remember that.]
+		matis_beastlore_t2_p_bc_report	[Entonces viste cómo se mantienen unidos en la manada, cómo las crías se quedan en el centro y cómo los mayores vigilan los matorrales. Una bestia que se siente segura te deja acercarte. No lo olvides.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T2_O_WATCH (bot givervar)
 {
-		matis_beastlore_t2_o_watch	[Stay among the caprynis in their grazing grounds and watch them quietly until the time runs out. Do not hunt them: a kill scatters the herd.]
+		matis_beastlore_t2_o_watch	[Quédate entre los caprynis en sus pastos y obsérvalos en silencio hasta que se acabe el tiempo. No los cazes: una muerte dispersa la manada.]
 
 }
 
 MATIS_BEASTLORE_T2_O_WATCH_1 (creature_model c1, int q1, bot givervar)
 {
-		matis_beastlore_t2_o_watch_1	[Stay among the caprynis in their grazing grounds and watch them quietly until the time runs out. Do not hunt them: a kill scatters the herd.]
+		matis_beastlore_t2_o_watch_1	[Quédate entre los caprynis en sus pastos y obsérvalos en silencio hasta que se acabe el tiempo. No los cazes: una muerte dispersa la manada.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T2_P_STARTLED ()
 {
-		matis_beastlore_t2_p_startled	[The herd scatters at the kill. Wait for the beasts to settle, then watch them again from the start.]
+		matis_beastlore_t2_p_startled	[La manada se dispersa con la muerte. Espera a que las bestias se calmen y vuelve a observarlos desde el principio.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T2_P_QUIZ ()
 {
-		matis_beastlore_t2_p_quiz	[So, what did you see? When the herd grazes, where do the young keep, and what do the elders do?]
+		matis_beastlore_t2_p_quiz	[Entonces, ¿qué viste? Cuando la manada pasta, ¿dónde se quedan las crías y qué hacen los mayores?]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T2_A_RIGHT ()
 {
-		matis_beastlore_t2_a_right	[The young keep in the middle of the herd, and the elders watch the thickets.]
+		matis_beastlore_t2_a_right	[Las crías se quedan en el centro de la manada y los mayores vigilan los matorrales.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T2_A_WRONG_1 ()
 {
-		matis_beastlore_t2_a_wrong_1	[The young graze apart on their own, and the elders sleep.]
+		matis_beastlore_t2_a_wrong_1	[Las crías pastan apartadas por su cuenta y los mayores duermen.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T2_A_WRONG_2 ()
 {
-		matis_beastlore_t2_a_wrong_2	[The young lead the herd into the thickets, and the elders follow behind.]
+		matis_beastlore_t2_a_wrong_2	[Las crías guían a la manada hacia los matorrales y los mayores las siguen por detrás.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T2_P_BC_WRONG ()
 {
-		matis_beastlore_t2_p_bc_wrong	[No, that is not how a herd lives. Go back to the caprynis and watch them again, more closely this time.]
+		matis_beastlore_t2_p_bc_wrong	[No, así no vive una manada. Vuelve con los caprynis y obsérvalos de nuevo, esta vez con más atención.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T3_MIS_TITLE (bot giver)
 {
-		matis_beastlore_t3_mis_title	[Beastlore: Capryni Skin]
+		matis_beastlore_t3_mis_title	[Conocimiento de las bestias: Piel de capryni]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T3_MIS_DESC (bot giver)
 {
-		matis_beastlore_t3_mis_desc	[Bring Varo Linia three fragments of capryni skin, so that he can show you how a herder judges a beast by its hide. Gather a fourth fragment as well: you will need it for the Way of the Tamer.]
+		matis_beastlore_t3_mis_desc	[Llévale a Varo Linia tres fragmentos de piel de capryni, para que te enseñe cómo juzga un pastor a una bestia por su piel. Reúne también un cuarto fragmento: lo necesitarás para el Camino del Domador.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T3_P_LDF_INTRO ()
 {
-		matis_beastlore_t3_p_ldf_intro	[A herder learns a great deal from the skin of a beast: its age, its health, how it was fed. Bring me three fragments of capryni skin from the herds near the city and I will show you what to look for. Then gather a fourth one, which I will ask you for at the end of your lessons: the Way of the Tamer needs it.]
+		matis_beastlore_t3_p_ldf_intro	[Un pastor aprende mucho de la piel de una bestia: su edad, su salud, cómo se ha alimentado. Tráeme tres fragmentos de piel de capryni de las manadas cercanas a la ciudad y te enseñaré en qué fijarte. Después reúne un cuarto, que te pediré al final de tus lecciones: el Camino del Domador lo necesita.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T3_P_BC_SKIN ()
 {
-		matis_beastlore_t3_p_bc_skin	[Good, thick skin. See how dense the hair is, with no scars from the claws of predators? The herd that lives here is healthy.\nGather one more fragment for later: when you are ready for the Way of the Tamer, I will ask you for it.]
+		matis_beastlore_t3_p_bc_skin	[Una buena piel, gruesa. ¿Ves lo densa que es la pelambre, sin cicatrices de garras de depredadores? La manada que vive aquí está sana.\nReúne un fragmento más para después: cuando estés listo para el Camino del Domador, te lo pediré.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T4_MIS_TITLE (bot giver)
 {
-		matis_beastlore_t4_mis_title	[Beastlore: Predators]
+		matis_beastlore_t4_mis_title	[Conocimiento de las bestias: Depredadores]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T4_MIS_DESC (bot giver)
 {
-		matis_beastlore_t4_mis_desc	[Help Miaccia Stazzo, the guard chief of Yrkanis, drive off the Vigorous Raguses that hunt the capryni herd, then tell Varo Linia.]
+		matis_beastlore_t4_mis_desc	[Ayuda a Miaccia Stazzo, la jefa de la guardia de Yrkanis, a ahuyentar a los Ragus Vigorosos que cazan a la manada de caprynis, y luego díselo a Varo Linia.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T4_P_LDF_INTRO ()
 {
-		matis_beastlore_t4_p_ldf_intro	[Whoever studies the herds must also know what hunts them. The guard chief of Yrkanis, Miaccia Stazzo, patrols the road and has seen every predator of the Garden. Go and ask her what she has learned.]
+		matis_beastlore_t4_p_ldf_intro	[Quien estudia las manadas también debe saber qué las caza. La jefa de la guardia de Yrkanis, Miaccia Stazzo, patrulla el camino y ha visto a todos los depredadores del Jardín. Ve a preguntarle qué ha aprendido.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T4_M_T4_ASK (bot guard_chief)
 {
-		matis_beastlore_t4_m_t4_ask	[Varo Linia sent me to ask about the predators.]
+		matis_beastlore_t4_m_t4_ask	[Varo Linia me ha enviado a preguntar por los depredadores.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T4_P_BC_PREDATORS ()
 {
-		matis_beastlore_t4_p_bc_predators	[So Varo sent you. The worst enemies of the caprynis are the Vigorous Raguses that prowl around the herd, right by the stables. They wait for a capryni to stray, then strike the weakest.\nA tamer must know what hunts the beasts in his care. Bring down three Vigorous Raguses, then tell Varo that the herd is safer.]
+		matis_beastlore_t4_p_bc_predators	[Así que te envía Varo. Los peores enemigos de los caprynis son los Ragus Vigorosos que merodean alrededor de la manada, junto a los establos. Esperan a que un capryni se desgaje y atacan al más débil.\nUn domador debe saber qué caza a las bestias a su cargo. Abate a tres Ragus Vigorosos y dile a Varo que la manada está más segura.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T4_M_T4_REPORT (bot givervar)
 {
-		matis_beastlore_t4_m_t4_report	[The raguses will not trouble the herd for a while.]
+		matis_beastlore_t4_m_t4_report	[Los ragus no molestarán a la manada por un tiempo.]
 
 }
 
 // HASH_VALUE 0000000000000000
 MATIS_BEASTLORE_T4_P_BC_HUNTED ()
 {
-		matis_beastlore_t4_p_bc_hunted	[Good. Now you know the herd from both sides: as the hunter sees it, and as the hunted fear it.\nOnce you have learned all four lessons, ask me for the Way of the Tamer. That is the rite that makes a tamer, and I will lead it myself.]
+		matis_beastlore_t4_p_bc_hunted	[Bien. Ahora conoces la manada desde ambos lados: como la ve el cazador y como la teme el cazado.\nCuando hayas aprendido las cuatro lecciones, pídeme el Camino del Domador. Es el rito que hace a un domador, y yo mismo lo dirigiré.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_11_22_MIS_TITLE (bot giver)
 {
-		r_11_22_mis_title	[The Way of the Tamer]
+		r_11_22_mis_title	[El Camino del Domador]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_11_22_MIS_DESC (bot giver)
 {
-		r_11_22_mis_desc	[Show Varo Linia that you can walk among wild caprynis without a fight, and present him a fragment of capryni skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to call your companion (Call Companion, Companion Loot, Companion Bond 1).]
+		r_11_22_mis_desc	[Demuestra a Varo Linia que puedes caminar entre caprynis salvajes sin luchar, y entrégale un fragmento de piel de capryni.\nRequisitos: las cuatro lecciones de Conocimiento de las bestias completadas y nivel 25 en al menos una de las cuatro habilidades base (lucha, magia, recolección o artesanía).\nAprenderás a domar bestias (Domar), recibirás una Vara de Doma y aprenderás a llamar a tu compañero (Llamar al Compañero, Saqueo del Compañero, Vínculo de Compañero 1).]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_11_22_P_LDF_INTRO ()
 {
-		r_11_22_p_ldf_intro	[You have watched the herd, handled the skin and heard the guard chief speak of predators. Now comes the last lesson: a tamer does not fight the beast he wants to befriend.{break}Walk up to the herd north of the city, close enough to touch a capryni if you wished, and keep your weapon sheathed. Then bring me a fragment of capryni skin as proof that you know the beast, and I will give you the tools of a tamer.]
+		r_11_22_p_ldf_intro	[Has observado la manada, has examinado la piel y has oído al jefe de la guardia hablar de los depredadores. Ahora llega la última lección: un domador no combate a la bestia de la que quiere hacerse amigo.{break}Acércate a la manada del norte de la ciudad, lo bastante cerca para tocar a un capryni si quisieras, y mantén tu arma envainada. Después tráeme un fragmento de piel de capryni como prueba de que conoces a la bestia, y te daré las herramientas de un domador.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_11_22_M_RITE_REPORT (bot givervar)
 {
-		r_11_22_m_rite_report	[I walked among the caprynis.]
+		r_11_22_m_rite_report	[Caminé entre los caprynis.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_11_22_P_BC_ENDRITE ()
 {
-		r_11_22_p_bc_endrite	[You walked among the beasts and came back unmarked: that is the sign of a tamer. Take this Taming Stick. It commands the beasts that follow you, and with it come the first words of taming.\nUse it with respect. The Way of the Tamer is yours.]
+		r_11_22_p_bc_endrite	[Caminaste entre las bestias y volviste ileso: esa es la señal de un domador. Toma esta Vara de Doma. Da órdenes a las bestias que te siguen y con ella llegan las primeras palabras de la doma.\nÚsala con respeto. El Camino del Domador es tuyo.]
 
 }
 
@@ -80111,304 +80111,304 @@ R_11_22_UNLOCK_P_AUTO ()
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T1_MIS_TITLE (bot giver)
 {
-		tryker_beastlore_t1_mis_title	[Beastlore: Wild Beasts]
+		tryker_beastlore_t1_mis_title	[Conocimiento de las bestias: Bestias salvajes]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T1_MIS_DESC (bot giver)
 {
-		tryker_beastlore_t1_mis_desc	[O'Cauty Eoppie, the stable master of Fairhaven, offers to teach you how the wild beasts of the lakes live.]
+		tryker_beastlore_t1_mis_desc	[O'Cauty Eoppie, el maestro de los establos de Fairhaven, se ofrece a enseñarte cómo viven las bestias salvajes de los lagos.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T1_P_LDF_INTRO ()
 {
-		tryker_beastlore_t1_p_ldf_intro	[Welcome, traveler. Anyone can buy a mount, but taming a beast is another matter. A tamer first learns to know the wild ones, and the stable masters of Fairhaven pass that lore on to those who ask.{break}Come and speak with me when you are ready, and I will tell you what every young herder learns.]
+		tryker_beastlore_t1_p_ldf_intro	[Bienvenido, viajero. Cualquiera puede comprar una montura, pero domar una bestia es otra cosa. Un domador empieza por conocer a las bestias salvajes, y los maestros de los establos de Fairhaven transmiten ese saber a quien lo pide.{break}Ven a hablar conmigo cuando estés listo y te contaré lo que aprende todo joven pastor.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T1_M_T1_TALK (bot givervar)
 {
-		tryker_beastlore_t1_m_t1_talk	[Tell me about the wild beasts.]
+		tryker_beastlore_t1_m_t1_talk	[Háblame de las bestias salvajes.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T1_P_BC_LORE ()
 {
-		tryker_beastlore_t1_p_bc_lore	[Wild beasts are not cruel, they are hungry. The messabs graze in herds on the lakeshore north of the city and trust their numbers to protect them. The great predators hunt the stragglers.\nA tamer never forgets that every beast, however gentle, fights when it is cornered.\nYou have listened well. Come back when you wish to learn more: the herd north of the city has much to teach.]
+		tryker_beastlore_t1_p_bc_lore	[Las bestias salvajes no son crueles, tienen hambre. Los messabs pastan en manadas en la orilla del lago al norte de la ciudad y confían en su número para protegerse. Los grandes depredadores cazan a los rezagados.\nUn domador nunca olvida que toda bestia, por mansa que sea, lucha cuando se ve acorralada.\nHas escuchado bien. Vuelve cuando quieras aprender más: la manada del norte de la ciudad tiene mucho que enseñar.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T2_MIS_TITLE (bot giver)
 {
-		tryker_beastlore_t2_mis_title	[Beastlore: Watching the Herd]
+		tryker_beastlore_t2_mis_title	[Conocimiento de las bestias: Observar la manada]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T2_MIS_DESC (bot giver)
 {
-		tryker_beastlore_t2_mis_desc	[Study the messab herd grazing north of Fairhaven, close to the stables: pick out its beasts, watch it quietly for a while, then tell O'Cauty Eoppie what you saw.]
+		tryker_beastlore_t2_mis_desc	[Estudia la manada de messabs que pasta al norte de Fairhaven, cerca de los establos: distingue a sus bestias, obsérvala en silencio durante un rato y cuéntale a O'Cauty Eoppie lo que viste.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T2_P_LDF_INTRO ()
 {
-		tryker_beastlore_t2_p_ldf_intro	[The best teacher of a tamer is the herd itself. A herd of messabs grazes on the lakeshore just north of the city, with yubos not far away. First pick out a young messab in the herd, then a young yubo nearby. Then stay among the messabs and watch quietly for a while. Do not hunt them, or the herd scatters and you must start the watch again. Mark where the young keep and what the elders do, then come back and tell me what you saw.]
+		tryker_beastlore_t2_p_ldf_intro	[El mejor maestro de un domador es la propia manada. Una manada de messabs pasta en la orilla del lago justo al norte de la ciudad, con yubos no muy lejos. Primero distingue en la manada a un messab joven y después a un yubo joven cercano. Luego quédate entre los messabs y observa en silencio durante un rato. No los cazes, o la manada se dispersa y tendrás que empezar la observación de nuevo. Fíjate dónde se quedan las crías y qué hacen los mayores, y vuelve a contarme lo que viste.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T2_M_T2_REPORT (bot givervar)
 {
-		tryker_beastlore_t2_m_t2_report	[I watched the messabs.]
+		tryker_beastlore_t2_m_t2_report	[He observado a los messabs.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T2_P_BC_REPORT ()
 {
-		tryker_beastlore_t2_p_bc_report	[Then you saw how they keep to the herd, how the young stay in the middle and how the elders watch the water. A beast that feels safe lets you come near. Remember that.]
+		tryker_beastlore_t2_p_bc_report	[Entonces viste cómo se mantienen unidos en la manada, cómo las crías se quedan en el centro y cómo los mayores vigilan el agua. Una bestia que se siente segura te deja acercarte. No lo olvides.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T2_O_WATCH (bot givervar)
 {
-		tryker_beastlore_t2_o_watch	[Stay among the messabs on the lakeshore and watch them quietly until the time runs out. Do not hunt them: a kill scatters the herd.]
+		tryker_beastlore_t2_o_watch	[Quédate entre los messabs en la orilla del lago y obsérvalos en silencio hasta que se acabe el tiempo. No los cazes: una muerte dispersa la manada.]
 
 }
 
 TRYKER_BEASTLORE_T2_O_WATCH_1 (creature_model c1, int q1, bot givervar)
 {
-		tryker_beastlore_t2_o_watch_1	[Stay among the messabs on the lakeshore and watch them quietly until the time runs out. Do not hunt them: a kill scatters the herd.]
+		tryker_beastlore_t2_o_watch_1	[Quédate entre los messabs en la orilla del lago y obsérvalos en silencio hasta que se acabe el tiempo. No los cazes: una muerte dispersa la manada.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T2_P_STARTLED ()
 {
-		tryker_beastlore_t2_p_startled	[The herd scatters at the kill. Wait for the messabs to settle, then watch them again from the start.]
+		tryker_beastlore_t2_p_startled	[La manada se dispersa con la muerte. Espera a que los messabs se calmen y vuelve a observarlos desde el principio.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T2_P_QUIZ ()
 {
-		tryker_beastlore_t2_p_quiz	[So, what did you see? When the herd grazes, where do the young keep, and what do the elders do?]
+		tryker_beastlore_t2_p_quiz	[Entonces, ¿qué viste? Cuando la manada pasta, ¿dónde se quedan las crías y qué hacen los mayores?]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T2_A_RIGHT ()
 {
-		tryker_beastlore_t2_a_right	[The young keep in the middle of the herd, and the elders watch the water.]
+		tryker_beastlore_t2_a_right	[Las crías se quedan en el centro de la manada y los mayores vigilan el agua.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T2_A_WRONG_1 ()
 {
-		tryker_beastlore_t2_a_wrong_1	[The young swim out into the lake, and the elders stay on the shore.]
+		tryker_beastlore_t2_a_wrong_1	[Las crías se adentran nadando en el lago y los mayores se quedan en la orilla.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T2_A_WRONG_2 ()
 {
-		tryker_beastlore_t2_a_wrong_2	[The young graze apart on their own, and the elders sleep.]
+		tryker_beastlore_t2_a_wrong_2	[Las crías pastan apartadas por su cuenta y los mayores duermen.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T2_P_BC_WRONG ()
 {
-		tryker_beastlore_t2_p_bc_wrong	[No, that is not how a herd lives. Go back to the messabs and watch them again, more closely this time.]
+		tryker_beastlore_t2_p_bc_wrong	[No, así no vive una manada. Vuelve con los messabs y obsérvalos de nuevo, esta vez con más atención.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T3_MIS_TITLE (bot giver)
 {
-		tryker_beastlore_t3_mis_title	[Beastlore: Messab Hide]
+		tryker_beastlore_t3_mis_title	[Conocimiento de las bestias: Piel de messab]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T3_MIS_DESC (bot giver)
 {
-		tryker_beastlore_t3_mis_desc	[Bring O'Cauty Eoppie three fragments of messab skin, so that he can show you how a herder judges a beast by its hide.]
+		tryker_beastlore_t3_mis_desc	[Llévale a O'Cauty Eoppie tres fragmentos de piel de messab, para que te enseñe cómo juzga un pastor a una bestia por su piel.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T3_P_LDF_INTRO ()
 {
-		tryker_beastlore_t3_p_ldf_intro	[A herder learns a great deal from the skin of a beast: its age, its health, how it was fed. Bring me three fragments of messab skin from the herds near the city and I will show you what to look for.]
+		tryker_beastlore_t3_p_ldf_intro	[Un pastor aprende mucho de la piel de una bestia: su edad, su salud, cómo se ha alimentado. Tráeme tres fragmentos de piel de messab de las manadas cercanas a la ciudad y te enseñaré en qué fijarte.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T3_P_BC_SKIN ()
 {
-		tryker_beastlore_t3_p_bc_skin	[Good, thick skin. See how dense the hair is, with no scars from the claws of predators? The herd that lives here is healthy.\nGather one more fragment for later: when you are ready for the Way of the Tamer, I will ask you for it.]
+		tryker_beastlore_t3_p_bc_skin	[Una buena piel, gruesa. ¿Ves lo densa que es la pelambre, sin cicatrices de garras de depredadores? La manada que vive aquí está sana.\nReúne un fragmento más para después: cuando estés listo para el Camino del Domador, te lo pediré.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T4_MIS_TITLE (bot giver)
 {
-		tryker_beastlore_t4_mis_title	[Beastlore: Predators]
+		tryker_beastlore_t4_mis_title	[Conocimiento de las bestias: Depredadores]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T4_MIS_DESC (bot giver)
 {
-		tryker_beastlore_t4_mis_desc	[Help Mac'Cautty Deppan, the guard chief of Fairhaven, drive off the ybers that hunt the messab herd, then tell O'Cauty Eoppie.]
+		tryker_beastlore_t4_mis_desc	[Ayuda a Mac'Cautty Deppan, el jefe de la guardia de Fairhaven, a ahuyentar a los ybers que cazan a la manada de messabs, y luego díselo a O'Cauty Eoppie.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T4_P_LDF_INTRO ()
 {
-		tryker_beastlore_t4_p_ldf_intro	[Whoever studies the herds must also know what hunts them. The guard chief of Fairhaven, Mac'Cautty Deppan, watches the road and the shore and has seen every predator of the lakes. Go and ask him what he has learned.]
+		tryker_beastlore_t4_p_ldf_intro	[Quien estudia las manadas también debe saber qué las caza. El jefe de la guardia de Fairhaven, Mac'Cautty Deppan, vigila el camino y la orilla y ha visto a todos los depredadores de los lagos. Ve a preguntarle qué ha aprendido.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T4_M_T4_ASK (bot guard_chief)
 {
-		tryker_beastlore_t4_m_t4_ask	[O'Cauty Eoppie sent me to ask about the predators.]
+		tryker_beastlore_t4_m_t4_ask	[O'Cauty Eoppie me ha enviado a preguntar por los depredadores.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T4_P_BC_PREDATORS ()
 {
-		tryker_beastlore_t4_p_bc_predators	[So O'Cauty sent you. The worst enemies of the messabs are the Fledgling Ybers that circle the shore south-east of the city. They wait for a messab to stray, then strike the weakest.\nA tamer must know what hunts the beasts in his care. Bring down three Fledgling Ybers, then tell O'Cauty that the herd is safer.]
+		tryker_beastlore_t4_p_bc_predators	[Así que te envía O'Cauty. Los peores enemigos de los messabs son los Ybers Pichones que rondan la orilla al sureste de la ciudad. Esperan a que un messab se desgaje y atacan al más débil.\nUn domador debe saber qué caza a las bestias a su cargo. Abate a tres Ybers Pichones y dile a O'Cauty que la manada está más segura.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T4_M_T4_REPORT (bot givervar)
 {
-		tryker_beastlore_t4_m_t4_report	[The ybers will not trouble the herd for a while.]
+		tryker_beastlore_t4_m_t4_report	[Los ybers no molestarán a la manada por un tiempo.]
 
 }
 
 // HASH_VALUE 0000000000000000
 TRYKER_BEASTLORE_T4_P_BC_HUNTED ()
 {
-		tryker_beastlore_t4_p_bc_hunted	[Good. Now you know the herd from both sides: as the hunter sees it, and as the hunted fear it.\nOnce you have learned all four lessons, ask me for the Way of the Tamer. That is the rite that makes a tamer, and I will lead it myself.]
+		tryker_beastlore_t4_p_bc_hunted	[Bien. Ahora conoces la manada desde ambos lados: como la ve el cazador y como la teme el cazado.\nCuando hayas aprendido las cuatro lecciones, pídeme el Camino del Domador. Es el rito que hace a un domador, y yo mismo lo dirigiré.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_11_23_MIS_TITLE (bot giver)
 {
-		r_11_23_mis_title	[The Way of the Tamer]
+		r_11_23_mis_title	[El Camino del Domador]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_11_23_MIS_DESC (bot giver)
 {
-		r_11_23_mis_desc	[Show O'Cauty Eoppie that you can walk among wild messabs without a fight, and present him a fragment of messab skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to call your companion (Call Companion, Companion Loot, Companion Bond 1).]
+		r_11_23_mis_desc	[Demuestra a O'Cauty Eoppie que puedes caminar entre messabs salvajes sin luchar, y entrégale un fragmento de piel de messab.\nRequisitos: las cuatro lecciones de Conocimiento de las bestias completadas y nivel 25 en al menos una de las cuatro habilidades base (lucha, magia, recolección o artesanía).\nAprenderás a domar bestias (Domar), recibirás una Vara de Doma y aprenderás a llamar a tu compañero (Llamar al Compañero, Saqueo del Compañero, Vínculo de Compañero 1).]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_11_23_P_LDF_INTRO ()
 {
-		r_11_23_p_ldf_intro	[You have watched the herd, handled the skin and heard the guard chief speak of predators. Now comes the last lesson: a tamer does not fight the beast he wants to befriend.{break}Walk up to the herd north of the city, close enough to touch a messab if you wished, and keep your weapon sheathed. Then bring me a fragment of messab skin as proof that you know the beast, and I will give you the tools of a tamer.]
+		r_11_23_p_ldf_intro	[Has observado la manada, has examinado la piel y has oído al jefe de la guardia hablar de los depredadores. Ahora llega la última lección: un domador no combate a la bestia de la que quiere hacerse amigo.{break}Acércate a la manada del norte de la ciudad, lo bastante cerca para tocar a un messab si quisieras, y mantén tu arma envainada. Después tráeme un fragmento de piel de messab como prueba de que conoces a la bestia, y te daré las herramientas de un domador.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_11_23_M_RITE_REPORT (bot givervar)
 {
-		r_11_23_m_rite_report	[I walked among the messabs.]
+		r_11_23_m_rite_report	[Caminé entre los messabs.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_11_23_P_BC_ENDRITE ()
 {
-		r_11_23_p_bc_endrite	[You walked among the beasts and came back unmarked: that is the sign of a tamer. Take this Taming Stick. It commands the beasts that follow you, and with it come the first words of taming.\nUse it with respect. The Way of the Tamer is yours.]
+		r_11_23_p_bc_endrite	[Caminaste entre las bestias y volviste ileso: esa es la señal de un domador. Toma esta Vara de Doma. Da órdenes a las bestias que te siguen y con ella llegan las primeras palabras de la doma.\nÚsala con respeto. El Camino del Domador es tuyo.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_11_23_UNLOCK_P_AUTO ()
 {
-		r_11_23_unlock_p_auto	[Please teach me the ways of the beast master.]
+		r_11_23_unlock_p_auto	[Por favor, enséñame los caminos del maestro de bestias.]
 
 }
 
 // HASH_VALUE 0000000000000000
 ENCY_THM_TXT_BEASTLORE_TRYKER ()
 {
-			[The stable masters of Fairhaven say that a tamer must know a beast long before he lays a hand on it.\n\nThe messabs that graze on the lakeshore beyond the walls are the gentlest of the wild herds, yet even they flee from the predators that circle the water. Whoever watches them, learns what they eat and what they fear, and listens to the guards who watch the road, may follow the Way of the Tamer and carry a Taming Stick.]
+			[Los maestros de los establos de Fairhaven dicen que un domador debe conocer a una bestia mucho antes de ponerle una mano encima.\n\nLos messabs que pastan en la orilla del lago más allá de las murallas son las más mansas de las manadas salvajes, pero hasta ellos huyen de los depredadores que rondan el agua. Quien los observa, aprende qué comen y qué temen, y escucha a los guardias que vigilan el camino, puede seguir el Camino del Domador y portar una Vara de Doma.]
 
 }
 
 // HASH_VALUE 0000000000000000
 ENCY_THM_TXT_BEASTLORE_MATIS ()
 {
-			[The stable keepers of Yrkanis say that a tamer must know a beast long before he lays a hand on it.\n\nThe caprynis that graze in the glades beyond the city are the gentlest of the wild herds, yet even they flee from the ragus packs that hunt the forest. Whoever watches them, learns what they eat and what they fear, and listens to the guards who watch the road, may follow the Way of the Tamer and carry a Taming Stick.]
+			[Los encargados de los establos de Yrkanis dicen que un domador debe conocer a una bestia mucho antes de ponerle una mano encima.\n\nLos caprynis que pastan en los claros más allá de la ciudad son las más mansas de las manadas salvajes, pero hasta ellos huyen de las jaurías de ragus que cazan en el bosque. Quien los observa, aprende qué comen y qué temen, y escucha a los guardias que vigilan el camino, puede seguir el Camino del Domador y portar una Vara de Doma.]
 
 }
 
 // HASH_VALUE 0000000000000000
 ENCY_THM_TXT_BEASTLORE_ZORAI ()
 {
-			[The stable keepers of Zora say that a tamer must know a beast long before he lays a hand on it.\n\nThe grazers that wander the jungle beyond the city are the gentlest of the wild herds, yet even they flee from the javings that hunt beneath the canopy. Whoever watches them, learns what they eat and what they fear, and listens to the guards who watch the road, may follow the Way of the Tamer and carry a Taming Stick.]
+			[Los encargados de los establos de Zora dicen que un domador debe conocer a una bestia mucho antes de ponerle una mano encima.\n\nLos herbívoros que vagan por la selva más allá de la ciudad son las más mansas de las manadas salvajes, pero hasta ellos huyen de los javings que cazan bajo el dosel. Quien los observa, aprende qué comen y qué temen, y escucha a los guardias que vigilan el camino, puede seguir el Camino del Domador y portar una Vara de Doma.]
 
 }
 
 // HASH_VALUE 0000000000000000
 ENCY_THM_BEASTLORE ()
 {
-			[Beastlore]
+			[Conocimiento de las bestias]
 
 }
 
 // HASH_VALUE 0000000000000000
 ENCY_THM_TXT_BEASTLORE ()
 {
-			[The stable hands of Pyr say that a tamer must know a beast long before he lays a hand on it.\n\nThe yubos that graze beyond the walls are the gentlest of the wild herds, yet even they flee from the predators that hunt the dunes. Whoever watches them, learns what they eat and what they fear, and listens to the hunters who guard the road, may follow the Way of the Tamer and carry a Taming Stick.]
+			[Los mozos de cuadra de Pyr dicen que un domador debe conocer a una bestia mucho antes de ponerle una mano encima.\n\nLos yubos que pastan más allá de las murallas son las más mansas de las manadas salvajes, pero hasta ellos huyen de los depredadores que cazan en las dunas. Quien los observa, aprende qué comen y qué temen, y escucha a los cazadores que guardan el camino, puede seguir el Camino del Domador y portar una Vara de Doma.]
 
 }
 
 
 TAME_IN_COMBAT ()
 {
-			[&CHK&You cannot tame a beast while you are fighting.]
+			[&CHK&No puedes domar a una bestia mientras luchas.]
 
 }
 
 TAME_NEED_STICK ()
 {
-			[&CHK&You need a sound taming stick in the taming stick slot of your equipment. A worn out stick has to be replaced.]
+			[&CHK&Necesitas una vara de doma en buen estado en la ranura de vara de doma de tu equipo. Una vara desgastada hay que sustituirla.]
 
 }
 
 TAME_NEED_TARGET ()
 {
-			[&CHK&Select a beast to tame.]
+			[&CHK&Selecciona una bestia para domar.]
 
 }
 
 TAME_NOT_TAMEABLE ()
 {
-			[&CHK&This creature cannot be tamed.]
+			[&CHK&Esta criatura no se puede domar.]
 
 }
 
@@ -80420,326 +80420,326 @@ TAME_BEAST_LEAVING ()
 
 TAME_NEED_PREDATOR_LORE ()
 {
-			[&CHK&Taming a carnivore needs the Predator Lore option.]
+			[&CHK&Domar a un carnívoro requiere la opción Conocimiento de Depredadores.]
 
 }
 
 TAME_BEAST_HURT ()
 {
-			[&CHK&The beast is hurt or angry: it must be unhurt and calm to be tamed.]
+			[&CHK&La bestia está herida o furiosa: debe estar ilesa y tranquila para ser domada.]
 
 }
 
 TAME_BEAST_TOO_STRONG ()
 {
-			[&CHK&This beast is above your taming level.]
+			[&CHK&Esta bestia supera tu nivel de doma.]
 
 }
 
 TAME_BEAST_ABOVE_ACTION ()
 {
-			[&CHK&This beast is above the level this Tame action can tame.]
+			[&CHK&Esta bestia supera el nivel que puede domar esta acción de Domar.]
 
 }
 
 TAME_STICK_TOO_WEAK (int q, int l)
 {
-			[&CHK&Your stick is too weak for this beast.]
+			[&CHK&Tu vara es demasiado débil para esta bestia.]
 
 }
 
 TAME_TOO_FAR ()
 {
-			[&CHK&The beast is too far away.]
+			[&CHK&La bestia está demasiado lejos.]
 
 }
 
 TAME_INTERRUPTED ()
 {
-			[&CHK&The taming is interrupted.]
+			[&CHK&Se ha interrumpido la doma.]
 
 }
 
 TAME_BAG_FULL ()
 {
-			[&CHK&Your bag is full: make room for the ticket of the companion, and try again.]
+			[&CHK&Tu bolsa está llena: haz sitio para el billete del compañero e inténtalo de nuevo.]
 
 }
 
 TAME_SUCCESS_COMPANION ()
 {
-			[&SYS&The beast calms down: it is your companion now.]
+			[&SYS&La bestia se calma: ahora es tu compañero.]
 
 }
 
 TAME_SUCCESS_CANT_KEEP ()
 {
-			[&SYS&The beast calms down, but you cannot keep this kind of beast yet. It returns to the wild.]
+			[&SYS&La bestia se calma, pero todavía no puedes quedarte con este tipo de bestia. Vuelve a la naturaleza.]
 
 }
 
 TAME_FAILED ()
 {
-			[&CHK&The beast breaks free and attacks you!]
+			[&CHK&¡La bestia se libera y te ataca!]
 
 }
 
 TAME_KEEP_PENDING ()
 {
-			[&CHK&First choose whether you keep the beast you have just tamed.]
+			[&CHK&Primero elige si te quedas con la bestia que acabas de domar.]
 
 }
 
 TAME_SUCCESS_CALMED ()
 {
-			[&SYS&The beast calms down.]
+			[&SYS&La bestia se calma.]
 
 }
 
 TAME_KEEP_ASK (creature_model c)
 {
-			[Keep this $c$ as your companion?]
+			[¿Quedarte con este $c$ como compañero?]
 
 }
 
 TAME_KEPT (creature_model c)
 {
-			[&SYS&The $c$ is your companion now.]
+			[&SYS&El $c$ es ahora tu compañero.]
 
 }
 
 TAME_RELEASED (creature_model c)
 {
-			[&SYS&You release the $c$. It returns to the wild.]
+			[&SYS&Liberas al $c$. Vuelve a la naturaleza.]
 
 }
 
 TAME_KEEP_BAG_FULL (creature_model c)
 {
-			[&CHK&Your bag has no room for the ticket of the companion: you release the $c$. It returns to the wild.]
+			[&CHK&Tu bolsa no tiene sitio para el billete del compañero: liberas al $c$. Vuelve a la naturaleza.]
 
 }
 
 TAME_ALREADY_KNOWN (creature_model c)
 {
-			[&SYS&The beast calms down. You already have a $c$ in your bestiary: you let it go.]
+			[&SYS&La bestia se calma. Ya tienes un $c$ en tu bestiario: lo dejas marchar.]
 
 }
 
 ZORAI_BEASTLORE_T1_MIS_TITLE (bot giver)
 {
-		zorai_beastlore_t1_mis_title	[Beastlore: Wild Beasts]
+		zorai_beastlore_t1_mis_title	[Conocimiento de las bestias: Bestias salvajes]
 
 }
 
 ZORAI_BEASTLORE_T1_MIS_DESC (bot giver)
 {
-		zorai_beastlore_t1_mis_desc	[Vao Pa-Sang, the Stable Boy of the Zora stables, offers to teach you how the wild beasts of the jungle live. Talk to him.]
+		zorai_beastlore_t1_mis_desc	[Vao Pa-Sang, el mozo de los establos de Zora, se ofrece a enseñarte cómo viven las bestias salvajes de la selva. Habla con él.]
 
 }
 
 ZORAI_BEASTLORE_T1_P_LDF_INTRO ()
 {
-		zorai_beastlore_t1_p_ldf_intro	[Welcome, traveler. Anyone can buy a mount, but taming a beast is another matter. A tamer first learns to know the wild ones, and the stable hands of Zora pass that lore on to those who ask.{break}Come and speak with me when you are ready, and I will tell you what every young herder learns.]
+		zorai_beastlore_t1_p_ldf_intro	[Bienvenido, viajero. Cualquiera puede comprar una montura, pero domar una bestia es otra cosa. Un domador empieza por conocer a las bestias salvajes, y los mozos de cuadra de Zora transmiten ese saber a quien lo pide.{break}Ven a hablar conmigo cuando estés listo y te contaré lo que aprende todo joven pastor.]
 
 }
 
 ZORAI_BEASTLORE_T1_M_T1_TALK (bot givervar)
 {
-		zorai_beastlore_t1_m_t1_talk	[Tell me about the wild beasts.]
+		zorai_beastlore_t1_m_t1_talk	[Háblame de las bestias salvajes.]
 
 }
 
 ZORAI_BEASTLORE_T1_P_BC_LORE ()
 {
-		zorai_beastlore_t1_p_bc_lore	[Welcome, traveler. Anyone can buy a mount, but taming a beast is another matter. A tamer must first learn to know the wild ones.\nWild beasts are not cruel, they are hungry. The yubos and the other grazers wander in herds through the jungle east of the city and trust their numbers to protect them. The great predators hunt the stragglers.\nA tamer never forgets that every beast, however gentle, fights when it is cornered.\nYou have listened well. Come back when you wish to learn more: the herds east of the city have much to teach.]
+		zorai_beastlore_t1_p_bc_lore	[Bienvenido, viajero. Cualquiera puede comprar una montura, pero domar una bestia es otra cosa. Un domador debe empezar por conocer a las bestias salvajes.\nLas bestias salvajes no son crueles, tienen hambre. Los yubos y los demás herbívoros vagan en manadas por la selva al este de la ciudad y confían en su número para protegerse. Los grandes depredadores cazan a los rezagados.\nUn domador nunca olvida que toda bestia, por mansa que sea, lucha cuando se ve acorralada.\nHas escuchado bien. Vuelve cuando quieras aprender más: las manadas del este de la ciudad tienen mucho que enseñar.]
 
 }
 
 ZORAI_BEASTLORE_T2_MIS_TITLE (bot giver)
 {
-		zorai_beastlore_t2_mis_title	[Beastlore: Watching the Herd]
+		zorai_beastlore_t2_mis_title	[Conocimiento de las bestias: Observar la manada]
 
 }
 
 ZORAI_BEASTLORE_T2_MIS_DESC (bot giver)
 {
-		zorai_beastlore_t2_mis_desc	[Study the herds grazing in the jungle east of Zora: pick out a mektoub and one of the izams that circle above it, watch the herd quietly for a while, then tell Vao Pa-Sang what you saw.]
+		zorai_beastlore_t2_mis_desc	[Estudia las manadas que pastan en la selva al este de Zora: distingue a un mektoub y a uno de los izams que lo sobrevuelan, observa la manada en silencio durante un rato y cuéntale a Vao Pa-Sang lo que viste.]
 
 }
 
 ZORAI_BEASTLORE_T2_P_LDF_INTRO ()
 {
-		zorai_beastlore_t2_p_ldf_intro	[The best teacher of a tamer is the herd itself. Herds of mektoubs feed in the jungle just east of the city, and izams circle above them. First pick out a mektoub in the herd, then one of the izams that watch it from the sky. Then stay among the mektoubs and watch quietly for a while. Do not hunt them, or the herd scatters and you must start the watch again. Mark where the young keep and what the elders do, then come back and tell me what you saw.]
+		zorai_beastlore_t2_p_ldf_intro	[El mejor maestro de un domador es la propia manada. Manadas de mektoubs se alimentan en la selva justo al este de la ciudad, y los izams vuelan en círculos sobre ellas. Primero distingue a un mektoub de la manada y después a uno de los izams que lo vigilan desde el cielo. Luego quédate entre los mektoubs y observa en silencio durante un rato. No los cazes, o la manada se dispersa y tendrás que empezar la observación de nuevo. Fíjate dónde se quedan las crías y qué hacen los mayores, y vuelve a contarme lo que viste.]
 
 }
 
 ZORAI_BEASTLORE_T2_M_T2_REPORT (bot givervar)
 {
-		zorai_beastlore_t2_m_t2_report	[I watched the herds.]
+		zorai_beastlore_t2_m_t2_report	[He observado a las manadas.]
 
 }
 
 ZORAI_BEASTLORE_T2_P_BC_REPORT ()
 {
-		zorai_beastlore_t2_p_bc_report	[Then you saw how they keep to the herd, how the young stay in the middle and how the elders watch the undergrowth. A beast that feels safe lets you come near. Remember that.]
+		zorai_beastlore_t2_p_bc_report	[Entonces viste cómo se mantienen unidos en la manada, cómo las crías se quedan en el centro y cómo los mayores vigilan la maleza. Una bestia que se siente segura te deja acercarte. No lo olvides.]
 
 }
 
 // HASH_VALUE 0000000000000000
 ZORAI_BEASTLORE_T2_O_WATCH (bot givervar)
 {
-		zorai_beastlore_t2_o_watch	[Stay among the mektoubs in their grazing grounds and watch them quietly until the time runs out. Do not hunt them: a kill scatters the herd.]
+		zorai_beastlore_t2_o_watch	[Quédate entre los mektoubs en sus pastos y obsérvalos en silencio hasta que se acabe el tiempo. No los cazes: una muerte dispersa la manada.]
 
 }
 
 ZORAI_BEASTLORE_T2_O_WATCH_1 (creature_model c1, int q1, bot givervar)
 {
-		zorai_beastlore_t2_o_watch_1	[Stay among the mektoubs in their grazing grounds and watch them quietly until the time runs out. Do not hunt them: a kill scatters the herd.]
+		zorai_beastlore_t2_o_watch_1	[Quédate entre los mektoubs en sus pastos y obsérvalos en silencio hasta que se acabe el tiempo. No los cazes: una muerte dispersa la manada.]
 
 }
 
 // HASH_VALUE 0000000000000000
 ZORAI_BEASTLORE_T2_P_STARTLED ()
 {
-		zorai_beastlore_t2_p_startled	[The herd scatters at the kill. Wait for the mektoubs to settle, then watch them again from the start.]
+		zorai_beastlore_t2_p_startled	[La manada se dispersa con la muerte. Espera a que los mektoubs se calmen y vuelve a observarlos desde el principio.]
 
 }
 
 // HASH_VALUE 0000000000000000
 ZORAI_BEASTLORE_T2_P_QUIZ ()
 {
-		zorai_beastlore_t2_p_quiz	[So, what did you see? When the herd grazes, where do the young keep, and what do the elders do?]
+		zorai_beastlore_t2_p_quiz	[Entonces, ¿qué viste? Cuando la manada pasta, ¿dónde se quedan las crías y qué hacen los mayores?]
 
 }
 
 // HASH_VALUE 0000000000000000
 ZORAI_BEASTLORE_T2_A_RIGHT ()
 {
-		zorai_beastlore_t2_a_right	[The young keep in the middle of the herd, and the elders watch the undergrowth.]
+		zorai_beastlore_t2_a_right	[Las crías se quedan en el centro de la manada y los mayores vigilan la maleza.]
 
 }
 
 // HASH_VALUE 0000000000000000
 ZORAI_BEASTLORE_T2_A_WRONG_1 ()
 {
-		zorai_beastlore_t2_a_wrong_1	[The young graze apart on their own, and the elders sleep.]
+		zorai_beastlore_t2_a_wrong_1	[Las crías pastan apartadas por su cuenta y los mayores duermen.]
 
 }
 
 // HASH_VALUE 0000000000000000
 ZORAI_BEASTLORE_T2_A_WRONG_2 ()
 {
-		zorai_beastlore_t2_a_wrong_2	[The young chase the izams, and the elders follow behind.]
+		zorai_beastlore_t2_a_wrong_2	[Las crías persiguen a los izams y los mayores las siguen por detrás.]
 
 }
 
 // HASH_VALUE 0000000000000000
 ZORAI_BEASTLORE_T2_P_BC_WRONG ()
 {
-		zorai_beastlore_t2_p_bc_wrong	[No, that is not how a herd lives. Go back to the mektoubs and watch them again, more closely this time.]
+		zorai_beastlore_t2_p_bc_wrong	[No, así no vive una manada. Vuelve con los mektoubs y obsérvalos de nuevo, esta vez con más atención.]
 
 }
 
 ZORAI_BEASTLORE_T3_MIS_TITLE (bot giver)
 {
-		zorai_beastlore_t3_mis_title	[Beastlore: Yubo Hide]
+		zorai_beastlore_t3_mis_title	[Conocimiento de las bestias: Piel de yubo]
 
 }
 
 ZORAI_BEASTLORE_T3_MIS_DESC (bot giver)
 {
-		zorai_beastlore_t3_mis_desc	[Bring Vao Pa-Sang three fragments of yubo skin, so that he can show you how a herder judges a beast by its hide. Gather a fourth fragment as well: you will need it for the Way of the Tamer.]
+		zorai_beastlore_t3_mis_desc	[Llévale a Vao Pa-Sang tres fragmentos de piel de yubo, para que te enseñe cómo juzga un pastor a una bestia por su piel. Reúne también un cuarto fragmento: lo necesitarás para el Camino del Domador.]
 
 }
 
 ZORAI_BEASTLORE_T3_P_LDF_INTRO ()
 {
-		zorai_beastlore_t3_p_ldf_intro	[A herder learns a great deal from the skin of a beast: its age, its health, how it was fed. Bring me three fragments of yubo skin from the herds near the city and I will show you what to look for. Then gather a fourth one, which I will ask you for at the end of your lessons: the Way of the Tamer needs it.]
+		zorai_beastlore_t3_p_ldf_intro	[Un pastor aprende mucho de la piel de una bestia: su edad, su salud, cómo se ha alimentado. Tráeme tres fragmentos de piel de yubo de las manadas cercanas a la ciudad y te enseñaré en qué fijarte. Después reúne un cuarto, que te pediré al final de tus lecciones: el Camino del Domador lo necesita.]
 
 }
 
 ZORAI_BEASTLORE_T3_P_BC_SKIN ()
 {
-		zorai_beastlore_t3_p_bc_skin	[Good, thick skin. See how dense the hair is, with no scars from the claws of predators? The herds that live here are healthy.\nGather one more fragment for later: when you are ready for the Way of the Tamer, I will ask you for it.]
+		zorai_beastlore_t3_p_bc_skin	[Una buena piel, gruesa. ¿Ves lo densa que es la pelambre, sin cicatrices de garras de depredadores? Las manadas que viven aquí están sanas.\nReúne un fragmento más para después: cuando estés listo para el Camino del Domador, te lo pediré.]
 
 }
 
 ZORAI_BEASTLORE_T4_MIS_TITLE (bot giver)
 {
-		zorai_beastlore_t4_mis_title	[Beastlore: Predators]
+		zorai_beastlore_t4_mis_title	[Conocimiento de las bestias: Depredadores]
 
 }
 
 ZORAI_BEASTLORE_T4_MIS_DESC (bot giver)
 {
-		zorai_beastlore_t4_mis_desc	[Help Shuai-Chon Vao, the guard chief of Zora, drive off the izams that hunt the herds, then tell Vao Pa-Sang.]
+		zorai_beastlore_t4_mis_desc	[Ayuda a Shuai-Chon Vao, el jefe de la guardia de Zora, a ahuyentar a los izams que cazan a las manadas, y luego díselo a Vao Pa-Sang.]
 
 }
 
 ZORAI_BEASTLORE_T4_P_LDF_INTRO ()
 {
-		zorai_beastlore_t4_p_ldf_intro	[Whoever studies the herds must also know what hunts them. The guard chief of Zora, Shuai-Chon Vao, watches over the city and has seen every predator of the jungle. Go and ask what has been learned.]
+		zorai_beastlore_t4_p_ldf_intro	[Quien estudia las manadas también debe saber qué las caza. El jefe de la guardia de Zora, Shuai-Chon Vao, vela por la ciudad y ha visto a todos los depredadores de la selva. Ve a preguntarle qué ha aprendido.]
 
 }
 
 ZORAI_BEASTLORE_T4_M_T4_ASK (bot guard_chief)
 {
-		zorai_beastlore_t4_m_t4_ask	[Vao Pa-Sang sent me to ask about the predators.]
+		zorai_beastlore_t4_m_t4_ask	[Vao Pa-Sang me ha enviado a preguntar por los depredadores.]
 
 }
 
 ZORAI_BEASTLORE_T4_P_BC_PREDATORS ()
 {
-		zorai_beastlore_t4_p_bc_predators	[So Vao Pa-Sang sent you. The worst enemies of the herds are the Gorged Izams that circle above the grazing grounds, east of the city. They wait for a beast to stray, then strike the weakest.\nA tamer must know what hunts the beasts in his care. Bring down three Gorged Izams, then tell Vao Pa-Sang that the herds are safer.]
+		zorai_beastlore_t4_p_bc_predators	[Así que te envía Vao Pa-Sang. Los peores enemigos de las manadas son los Izams Hartados que vuelan en círculos sobre los pastos, al este de la ciudad. Esperan a que una bestia se desgaje y atacan a la más débil.\nUn domador debe saber qué caza a las bestias a su cargo. Abate a tres Izams Hartados y dile a Vao Pa-Sang que las manadas están más seguras.]
 
 }
 
 ZORAI_BEASTLORE_T4_M_T4_REPORT (bot givervar)
 {
-		zorai_beastlore_t4_m_t4_report	[The izams will not trouble the herds for a while.]
+		zorai_beastlore_t4_m_t4_report	[Los izams no molestarán a las manadas por un tiempo.]
 
 }
 
 ZORAI_BEASTLORE_T4_P_BC_HUNTED ()
 {
-		zorai_beastlore_t4_p_bc_hunted	[Good. Now you know the herd from both sides: as the hunter sees it, and as the hunted fear it.\nOnce you have learned all four lessons, ask me for the Way of the Tamer. That is the rite that makes a tamer, and I will lead it myself.]
+		zorai_beastlore_t4_p_bc_hunted	[Bien. Ahora conoces la manada desde ambos lados: como la ve el cazador y como la teme el cazado.\nCuando hayas aprendido las cuatro lecciones, pídeme el Camino del Domador. Es el rito que hace a un domador, y yo mismo lo dirigiré.]
 
 }
 
 R_11_24_MIS_TITLE (bot giver)
 {
-		r_11_24_mis_title	[The Way of the Tamer]
+		r_11_24_mis_title	[El Camino del Domador]
 
 }
 
 R_11_24_MIS_DESC (bot giver)
 {
-		r_11_24_mis_desc	[Show Vao Pa-Sang that you can walk among wild beasts without a fight, and present him a fragment of yubo skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to call your companion (Call Companion, Companion Loot, Companion Bond 1).]
+		r_11_24_mis_desc	[Demuestra a Vao Pa-Sang que puedes caminar entre bestias salvajes sin luchar, y entrégale un fragmento de piel de yubo.\nRequisitos: las cuatro lecciones de Conocimiento de las bestias completadas y nivel 25 en al menos una de las cuatro habilidades base (lucha, magia, recolección o artesanía).\nAprenderás a domar bestias (Domar), recibirás una Vara de Doma y aprenderás a llamar a tu compañero (Llamar al Compañero, Saqueo del Compañero, Vínculo de Compañero 1).]
 
 }
 
 R_11_24_P_LDF_INTRO ()
 {
-		r_11_24_p_ldf_intro	[You have watched the herds, handled the skin and heard the guard chief speak of predators. Now comes the last lesson: a tamer does not fight the beast he wants to befriend.{break}Walk up to the herds east of the city, close enough to touch a yubo if you wished, and keep your weapon sheathed. Then bring me a fragment of yubo skin as proof that you know the beast, and I will give you the tools of a tamer.]
+		r_11_24_p_ldf_intro	[Has observado la manada, has examinado la piel y has oído al jefe de la guardia hablar de los depredadores. Ahora llega la última lección: un domador no combate a la bestia de la que quiere hacerse amigo.{break}Acércate a las manadas del este de la ciudad, lo bastante cerca para tocar a un yubo si quisieras, y mantén tu arma envainada. Después tráeme un fragmento de piel de yubo como prueba de que conoces a la bestia, y te daré las herramientas de un domador.]
 
 }
 
 R_11_24_M_RITE_REPORT (bot givervar)
 {
-		r_11_24_m_rite_report	[I walked among the beasts.]
+		r_11_24_m_rite_report	[Caminé entre las bestias.]
 
 }
 
 R_11_24_P_BC_ENDRITE ()
 {
-		r_11_24_p_bc_endrite	[You walked among the beasts and came back unmarked: that is the sign of a tamer. Take this Taming Stick. It commands the beasts that follow you, and with it come the first words of taming.\nUse it with respect. The Way of the Tamer is yours.]
+		r_11_24_p_bc_endrite	[Caminaste entre las bestias y volviste ileso: esa es la señal de un domador. Toma esta Vara de Doma. Da órdenes a las bestias que te siguen y con ella llegan las primeras palabras de la doma.\nÚsala con respeto. El Camino del Domador es tuyo.]
 
 }
 
 R_11_24_UNLOCK_P_AUTO ()
 {
-		r_11_24_unlock_p_auto	[Please teach me the ways of the beast master.]
+		r_11_24_unlock_p_auto	[Por favor, enséñame los caminos del maestro de bestias.]
 
 }
 
