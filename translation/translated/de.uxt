@@ -10522,6 +10522,7 @@ uihelpItemTamingToolFormat	[@{FFF9}@{HuittInfoOrigin}Design: @{H}@{T12}@{FFFF}%o
 	@{FFF9}@{HuittInfoBulk}Volumen: @{H}@{T12}@{FFFF}%bulk\n
 	@{FFF9}@{HuittInfoHP}Haltbarkeit: @{H}@{T12}@{FFFF}%hp / %hpmax\n
 	@{FFF9}@{HuittInfoItemSkill}Fertigkeit: @{H}@{T12}@{FFFF}%skill\n
+	%taming
 	%cansell\n
 	\n
 	@{FFFF}%desc%custom_text]
@@ -29336,6 +29337,11 @@ uihelpItemCompanion	[Companion: %companion_species\nName: %companion_name%compan
 uihelpCompanionRowLoot	[Loot: level %level]
 uihelpCompanionRowHeal	[Heal: level %level]
 uihelpCompanionRowCare	[Care: level %level]
+
+uihelpTamingStickStats	[@{FFF9}Tiere bis:@{T10}@{FFFF}Stufe %maxlevel\n
+	@{FFF9}Wirkzeit:@{T10}@{FFFF}-%quick s\n
+	@{FFF9}Chance:@{T10}@{FFFF}+%steady%\n
+	@{FFF9}-%penalty% Chance für jede Stufe des Tieres über der Qualität des Stabs.\n]
 
 uihelpCompanionNoName	[(none)]
 

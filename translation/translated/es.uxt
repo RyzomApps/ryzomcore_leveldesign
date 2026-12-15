@@ -10528,6 +10528,7 @@ uihelpItemTamingToolFormat	[@{FFF9}@{HuittInfoOrigin}Orígen:@{H}@{T12}@{FFFF}%o
 	@{FFF9}@{HuittInfoBulk}Volumen:@{H}@{T12}@{FFFF}%bulk\n
 	@{FFF9}@{HuittInfoHP}Puntos de Salud:@{H}@{T12}@{FFFF}%hp / %hpmax\n
 	@{FFF9}@{HuittInfoItemSkill}Habilidad:@{H}@{T12}@{FFFF}%skill\n
+	%taming
 	%cansell\n
 	\n
 	@{FFFF}%desc%custom_text]
@@ -29355,6 +29356,11 @@ uihelpItemCompanion	[Companion: %companion_species\nName: %companion_name%compan
 uihelpCompanionRowLoot	[Loot: level %level]
 uihelpCompanionRowHeal	[Heal: level %level]
 uihelpCompanionRowCare	[Care: level %level]
+
+uihelpTamingStickStats	[@{FFF9}Bestias hasta:@{T10}@{FFFF}nivel %maxlevel\n
+	@{FFF9}Lanzamiento:@{T10}@{FFFF}-%quick s\n
+	@{FFF9}Probabilidad:@{T10}@{FFFF}+%steady%\n
+	@{FFF9}-%penalty% de probabilidad por cada nivel de la bestia por encima de la calidad del bastón.\n]
 
 uihelpCompanionNoName	[(none)]
 

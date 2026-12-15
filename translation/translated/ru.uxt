@@ -10525,6 +10525,7 @@ uihelpItemTamingToolFormat	[@{FFF9}@{HuittInfoOrigin}Происхождение:
 	@{FFF9}@{HuittInfoBulk}Объем:@{H}@{T10}@{FFFF}%bulk\n
 	@{FFF9}@{HuittInfoHP}Прочность:@{H}@{T10}@{FFFF}%hp / %hpmax\n
 	@{FFF9}@{HuittInfoItemSkill}Умение:@{H}@{T10}@{FFFF}%skill\n
+	%taming
 	%cansell\n
 	\n
 	@{FFFF}%desc%custom_text]
@@ -29349,6 +29350,11 @@ uihelpItemCompanion	[Companion: %companion_species\nName: %companion_name%compan
 uihelpCompanionRowLoot	[Loot: level %level]
 uihelpCompanionRowHeal	[Heal: level %level]
 uihelpCompanionRowCare	[Care: level %level]
+
+uihelpTamingStickStats	[@{FFF9}Звери до:@{T10}@{FFFF}уровня %maxlevel\n
+	@{FFF9}Время:@{T10}@{FFFF}-%quick с\n
+	@{FFF9}Шанс:@{T10}@{FFFF}+%steady%\n
+	@{FFF9}-%penalty% шанса за каждый уровень зверя выше качества посоха.\n]
 
 uihelpCompanionNoName	[(none)]
 

@@ -10034,7 +10034,8 @@ uihelpItemHarvestToolFormat	[@{FFF9}@{HuittInfoOrigin}出自：@{H}@{T10}@{FFFF}
 
 // HASH_VALUE AB833BD0D048F9BB
 // INDEX 2495
-uihelpItemTamingToolFormat	[@{FFF9}@{HuittInfoOrigin}出自：@{H}@{T10}@{FFFF}%origin\n@{FFF9}@{HuittInfoToolQuality}品質：@{H}@{T10}@{FFFF}%quality\n@{FFF9}@{HuittInfoWeight}重量：@{H}@{T10}@{FFFF}%weight kg\n@{FFF9}@{HuittInfoBulk}容積：@{H}@{T10}@{FFFF}%bulk\n@{FFF9}@{HuittInfoHP}耐久値：@{H}@{T10}@{FFFF}%hp/%hpmax\n@{FFF9}@{HuittInfoItemSkill}スキル：@{H}@{T10}@{FFFF}%skill\n%cansell\n\n@{FFFF}%desc%custom_text]
+uihelpItemTamingToolFormat	[@{FFF9}@{HuittInfoOrigin}出自：@{H}@{T10}@{FFFF}%origin\n@{FFF9}@{HuittInfoToolQuality}品質：@{H}@{T10}@{FFFF}%quality\n@{FFF9}@{HuittInfoWeight}重量：@{H}@{T10}@{FFFF}%weight kg\n@{FFF9}@{HuittInfoBulk}容積：@{H}@{T10}@{FFFF}%bulk\n@{FFF9}@{HuittInfoHP}耐久値：@{H}@{T10}@{FFFF}%hp/%hpmax\n@{FFF9}@{HuittInfoItemSkill}スキル：@{H}@{T10}@{FFFF}%skill\n
+	%taming%cansell\n\n@{FFFF}%desc%custom_text]
 
 // HASH_VALUE C6ED74E2DF2FE4E5
 // INDEX 2496
@@ -27209,6 +27210,11 @@ uihelpItemCompanion	[Companion: %companion_species\nName: %companion_name%compan
 uihelpCompanionRowLoot	[Loot: level %level]
 uihelpCompanionRowHeal	[Heal: level %level]
 uihelpCompanionRowCare	[Care: level %level]
+
+uihelpTamingStickStats	[@{FFF9}Beasts up to:@{T10}@{FFFF}level %maxlevel\n
+	@{FFF9}Cast time:@{T10}@{FFFF}-%quick s\n
+	@{FFF9}Chance:@{T10}@{FFFF}+%steady%\n
+	@{FFF9}-%penalty% chance for each level of the beast above the quality of the stick.\n]
 
 uihelpCompanionNoName	[(none)]
 

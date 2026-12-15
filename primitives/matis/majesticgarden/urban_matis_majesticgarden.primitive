@@ -14743,7 +14743,6 @@
                   <STRING>decl : bot : giver</STRING>
                   <STRING>decl : bot : player</STRING>
                   <STRING>decl : bot : enys</STRING>
-                  <STRING>decl : place : mission_beastlore_capryni_herd</STRING>
                   <STRING></STRING>
                   <STRING>#pre-requisites</STRING>
                   <STRING>req_skill : SF 15 250; SM 15 250; SH 15 250; SC 15 250</STRING>
@@ -14757,14 +14756,12 @@
                   <STRING>fail</STRING>
                   <STRING>jump_point : ldf_intro_resp</STRING>
                   <STRING># t2_study</STRING>
-                  <STRING>add_compass_place : mission_beastlore_capryni_herd</STRING>
-                  <STRING>target_fauna : chcfa1;chdfa1 : mission_beastlore_capryni_herd</STRING>
+                  <STRING>target_fauna : chcfa1;chdfa1</STRING>
                   <STRING># t2_watch</STRING>
                   <STRING>jump_point : t2_watch</STRING>
                   <STRING>failure</STRING>
                   <STRING>	jump : t2_watched</STRING>
                   <STRING>/failure</STRING>
-                  <STRING>inside : mission_beastlore_capryni_herd : 1200</STRING>
                   <STRING>timer : 600</STRING>
                   <STRING>any</STRING>
                   <STRING>	set_obj : MATIS_BEASTLORE_T2_O_WATCH</STRING>
@@ -14777,8 +14774,6 @@
                   <STRING>jump : t2_watch</STRING>
                   <STRING># t2_watched</STRING>
                   <STRING>jump_point : t2_watched</STRING>
-                  <STRING>cancel_inside : mission_beastlore_capryni_herd</STRING>
-                  <STRING>remove_compass_place : mission_beastlore_capryni_herd</STRING>
                   <STRING># t2_report</STRING>
                   <STRING>jump_point : t2_report</STRING>
                   <STRING>add_compass_npc : enys</STRING>
@@ -14885,7 +14880,6 @@
                   <STRING>decl : bot : enys</STRING>
                   <STRING>decl : bot : yrkanis_guard_chief</STRING>
                   <STRING>decl : creature_model : ccefb1</STRING>
-                  <STRING>decl : place : mission_beastlore_capryni_herd</STRING>
                   <STRING></STRING>
                   <STRING>#pre-requisites</STRING>
                   <STRING>req_skill : SF 15 250; SM 15 250; SH 15 250; SC 15 250</STRING>
@@ -14904,9 +14898,7 @@
                   <STRING>bot_chat : tell : yrkanis_guard_chief : MATIS_BEASTLORE_T4_P_BC_PREDATORS</STRING>
                   <STRING>remove_compass_npc : yrkanis_guard_chief</STRING>
                   <STRING># t4_hunt</STRING>
-                  <STRING>add_compass_place : mission_beastlore_capryni_herd</STRING>
                   <STRING>kill_fauna : ccefb1 3</STRING>
-                  <STRING>remove_compass_place : mission_beastlore_capryni_herd</STRING>
                   <STRING># t4_report</STRING>
                   <STRING>add_compass_npc : enys</STRING>
                   <STRING>talk_to : enys : MATIS_BEASTLORE_T4_M_T4_REPORT</STRING>
@@ -14946,7 +14938,6 @@
                   <STRING>decl : bot : giver</STRING>
                   <STRING>decl : bot : player</STRING>
                   <STRING>decl : bot : enys</STRING>
-                  <STRING>decl : place : mission_beastlore_capryni_herd</STRING>
                   <STRING>decl : item : m0518chcca01</STRING>
                   <STRING>decl : item : ittamingstick</STRING>
                   <STRING>decl : sbrick : bttr01</STRING>
@@ -14968,8 +14959,6 @@
                   <STRING>fail</STRING>
                   <STRING>jump_point : ldf_intro_resp</STRING>
                   <STRING># rite_approach</STRING>
-                  <STRING>add_compass_place : mission_beastlore_capryni_herd</STRING>
-                  <STRING>visit : mission_beastlore_capryni_herd</STRING>
                   <STRING># rite_report</STRING>
                   <STRING>add_compass_npc : enys</STRING>
                   <STRING>talk_to : enys : R_11_22_M_RITE_REPORT</STRING>

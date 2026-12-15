@@ -10525,6 +10525,7 @@ uihelpItemTamingToolFormat	[@{FFF9}@{HuittInfoOrigin}Origine :@{H}@{T12}@{FFFF}%
 	@{FFF9}@{HuittInfoBulk}Volume :@{H}@{T12}@{FFFF}%bulk\n
 	@{FFF9}@{HuittInfoHP}Points de Vie :@{H}@{T12}@{FFFF}%hp / %hpmax\n
 	@{FFF9}@{HuittInfoItemSkill}Compétence :@{H}@{T12}@{FFFF}%skill\n
+	%taming
 	%cansell\n
 	\n
 	@{FFFF}%desc%custom_text]
@@ -29139,6 +29140,11 @@ uihelpItemCompanion	[Companion: %companion_species\nName: %companion_name%compan
 uihelpCompanionRowLoot	[Loot: level %level]
 uihelpCompanionRowHeal	[Heal: level %level]
 uihelpCompanionRowCare	[Care: level %level]
+
+uihelpTamingStickStats	[@{FFF9}Beasts up to:@{T10}@{FFFF}level %maxlevel\n
+	@{FFF9}Cast time:@{T10}@{FFFF}-%quick s\n
+	@{FFF9}Chance:@{T10}@{FFFF}+%steady%\n
+	@{FFF9}-%penalty% chance for each level of the beast above the quality of the stick.\n]
 
 uihelpCompanionNoName	[(none)]
 

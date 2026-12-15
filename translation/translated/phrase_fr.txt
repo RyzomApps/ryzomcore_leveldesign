@@ -81826,6 +81826,12 @@ TAME_NOT_TAMEABLE ()
 
 }
 
+TAME_BEAST_LEAVING ()
+{
+			[&CHK&Cette bête a déjà été apaisée et s'en va.]
+
+}
+
 TAME_NEED_PREDATOR_LORE ()
 {
 			[&CHK&Taming a carnivore needs the Predator Lore option.]
