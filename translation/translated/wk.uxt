@@ -26814,6 +26814,8 @@ uiShowReticle	[Show Target Reticle]
 uittShowReticle	[If checked, show a target reticle on mouseover and selection of target.]
 uiShowStanzaUnlock	[Show level up stanzas notification]
 uittShowStanzaUnlock	[If checked, a small notification at the top of the screen lists the stanzas a skill level up has unlocked. The list is always written in the system info chat.]
+uiShowCompanionXp	[Show companion XP in the skill tracker]
+uittShowCompanionXp	[Shows the XP bar of your equipped companion under your own XP bar]
 uiAutoMemorizeBought	[Put bought actions on the action bar]
 uittAutoMemorizeBought	[If checked, an action bought from a trainer is put in the first free slot of the action bars.]
 
@@ -29140,6 +29142,7 @@ uihelpItemCompanion	[Companion: %companion_species\nName: %companion_name%compan
 uihelpCompanionRowLoot	[Loot: level %level]
 uihelpCompanionRowHeal	[Heal: level %level]
 uihelpCompanionRowCare	[Care: level %level]
+uihelpCompanionBeastLevel	[Level %level]
 
 uihelpTamingStickStats	[@{FFF9}Beasts up to:@{T10}@{FFFF}level %maxlevel\n
 	@{FFF9}Cast time:@{T10}@{FFFF}-%quick s\n
@@ -29165,4 +29168,6 @@ uittCompanionRoleLoot	[Loot role: your companion runs to the corpses of your kil
 uittCompanionRoleHeal	[Heal role: your companion heals your hit points when you are hurt.\nEach level makes its heals stronger, up to what a healer of your level heals at its highest level. A stronger beast heals a little more.\nIt gains levels with the hit points it heals. The highest level depends on the beast.]
 
 uittCompanionRoleCare	[Care role: while you extract from a forage source, your companion tends it, adding to its preservation and stability.\nEach level makes its care stronger (3, up to 9 per care) and more frequent (every 3 s, down to every 2 s). Your own forage skill counts too.\nIt gains levels as it cares. The highest level depends on the beast.]
+
+uittCompanionCatchUp	[Learns quickly]
 

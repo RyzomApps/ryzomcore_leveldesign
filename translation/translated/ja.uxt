@@ -27210,6 +27210,7 @@ uihelpItemCompanion	[Companion: %companion_species\nName: %companion_name%compan
 uihelpCompanionRowLoot	[Loot: level %level]
 uihelpCompanionRowHeal	[Heal: level %level]
 uihelpCompanionRowCare	[Care: level %level]
+uihelpCompanionBeastLevel	[Level %level]
 
 uihelpTamingStickStats	[@{FFF9}Beasts up to:@{T10}@{FFFF}level %maxlevel\n
 	@{FFF9}Cast time:@{T10}@{FFFF}-%quick s\n
@@ -27236,3 +27237,7 @@ uittCompanionRoleHeal	[Heal role: your companion heals your hit points when you 
 
 uittCompanionRoleCare	[Care role: while you extract from a forage source, your companion tends it, adding to its preservation and stability.\nEach level makes its care stronger (3, up to 9 per care) and more frequent (every 3 s, down to every 2 s). Your own forage skill counts too.\nIt gains levels as it cares. The highest level depends on the beast.]
 
+uiShowCompanionXp	[Show companion XP in the skill tracker]
+uittShowCompanionXp	[Shows the XP bar of your equipped companion under your own XP bar]
+
+uittCompanionCatchUp	[Learns quickly]

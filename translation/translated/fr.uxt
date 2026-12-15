@@ -27019,6 +27019,8 @@ uiShowReticle	[Afficher le réticule autour de la cible]
 uittShowReticle	[Si coché, affiche le réticule autour de la cible quand vous mettez la souris sur la cible.]
 uiShowStanzaUnlock	[Afficher la notification des briques de montée de niveau]
 uittShowStanzaUnlock	[Si coché, une petite notification en haut de l'écran liste les briques débloquées par une montée de niveau. La liste est toujours écrite dans le canal d'informations système.]
+uiShowCompanionXp	[Afficher l'XP du compagnon dans le suivi de compétence]
+uittShowCompanionXp	[Affiche sous votre barre d'XP la barre d'XP du compagnon équipé]
 uiAutoMemorizeBought	[Placer les actions achetées dans la barre d'actions]
 uittAutoMemorizeBought	[Si coché, une action achetée à un entraîneur est placée dans le premier emplacement libre des barres d'actions.]
 
@@ -29345,6 +29347,7 @@ uihelpItemCompanion	[Compagnon : %companion_species\nNom : %companion_name%compa
 uihelpCompanionRowLoot	[Butin : niveau %level]
 uihelpCompanionRowHeal	[Soins : niveau %level]
 uihelpCompanionRowCare	[Entretien : niveau %level]
+uihelpCompanionBeastLevel	[Niveau %level]
 
 uihelpTamingStickStats	[@{FFF9}Bêtes jusqu'au :@{T10}@{FFFF}niveau %maxlevel\n
 	@{FFF9}Incantation :@{T10}@{FFFF}-%quick s\n
@@ -29370,4 +29373,6 @@ uittCompanionRoleLoot	[Rôle Butin : votre compagnon court jusqu'aux cadavres de
 uittCompanionRoleHeal	[Rôle Soins : votre compagnon vous soigne quand vous êtes blessé.\nChaque niveau renforce ses soins, jusqu'à égaler ce que soigne un soigneur de votre niveau à son plus haut niveau. Une bête plus forte soigne un peu plus.\nIl gagne des niveaux avec les points de vie qu'il soigne. Le niveau maximal dépend de la bête.]
 
 uittCompanionRoleCare	[Rôle Entretien : pendant que vous extrayez une source de prospection, votre compagnon s'en occupe et augmente sa conservation et sa stabilité.\nChaque niveau renforce ses soins (3, jusqu'à 9 par soin) et les rend plus fréquents (toutes les 3 s, jusqu'à toutes les 2 s). Votre propre compétence de prospection compte aussi.\nIl gagne des niveaux en s'occupant de la source. Le niveau maximal dépend de la bête.]
+
+uittCompanionCatchUp	[Apprend vite]
 

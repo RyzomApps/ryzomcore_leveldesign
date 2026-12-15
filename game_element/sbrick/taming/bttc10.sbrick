@@ -8,7 +8,7 @@
       <ATOM Name="SPCost" Value="50"/>
       <ATOM Name="Property 0" Value="FOCUS: 100"/>
       <ATOM Name="Skill" Value="STB"/>
-      <ATOM Name="LearnRequiresOneOfSkills" Value="STB 210"/>
+      <ATOM Name="LearnRequiresOneOfSkills" Value="STB 180"/>
       <ATOM Name="LearnRequiresBricks" Value="BTTR01"/>
     </STRUCT>
     <STRUCT Name="Client">

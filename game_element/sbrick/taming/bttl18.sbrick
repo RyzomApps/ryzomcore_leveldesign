@@ -4,7 +4,7 @@
   <STRUCT>
     <STRUCT Name="Basics">
       <ATOM Name="IndexInFamily" Value="18"/>
-      <ATOM Name="SabrinaCost" Value="72"/>
+      <ATOM Name="SabrinaCost" Value="36"/>
       <ATOM Name="SPCost" Value="76"/>
       <ATOM Name="Property 0" Value="TAME_LEVEL: 180"/>
       <ATOM Name="Skill" Value="STB"/>

@@ -27010,6 +27010,8 @@ uiShowReticle	[Zeige Zielmarkierung]
 uittShowReticle	[Wenn aktiviert, wird eine Zielmarkierung bei Mouse-Over und einer Zielauswahl angezeigt.]
 uiShowStanzaUnlock	[Benachrichtigung über Stanzas beim Stufenaufstieg anzeigen]
 uittShowStanzaUnlock	[Wenn aktiviert, listet eine kleine Benachrichtigung oben am Bildschirm die Stanzas auf, die ein Fertigkeitsaufstieg freigeschaltet hat. Die Liste steht immer auch im Systeminfo-Chat.]
+uiShowCompanionXp	[Gefährten-EP im Fertigkeits-Tracker anzeigen]
+uittShowCompanionXp	[Zeigt den EP-Balken deines ausgerüsteten Gefährten unter deinem eigenen EP-Balken an]
 uiAutoMemorizeBought	[Gekaufte Aktionen in die Aktionsleiste legen]
 uittAutoMemorizeBought	[Wenn aktiviert, wird eine bei einem Trainer gekaufte Aktion in den ersten freien Platz der Aktionsleisten gelegt.]
 
@@ -29337,6 +29339,7 @@ uihelpItemCompanion	[Begleiter: %companion_species\nName: %companion_name%compan
 uihelpCompanionRowLoot	[Beute: Stufe %level]
 uihelpCompanionRowHeal	[Heilung: Stufe %level]
 uihelpCompanionRowCare	[Pflege: Stufe %level]
+uihelpCompanionBeastLevel	[Stufe %level]
 
 uihelpTamingStickStats	[@{FFF9}Tiere bis:@{T10}@{FFFF}Stufe %maxlevel\n
 	@{FFF9}Wirkzeit:@{T10}@{FFFF}-%quick s\n
@@ -29362,4 +29365,6 @@ uittCompanionRoleLoot	[Rolle Beute: Dein Begleiter läuft zu den Kadavern deiner
 uittCompanionRoleHeal	[Rolle Heilung: Dein Begleiter heilt deine Trefferpunkte, wenn du verletzt bist.\nMit jeder Stufe heilt er stärker, bis zu dem, was ein Heiler deiner Stufe auf seiner höchsten Stufe heilt. Ein stärkeres Tier heilt etwas mehr.\nEr steigt mit den Trefferpunkten, die er heilt, in Stufen auf. Die höchste Stufe hängt vom Tier ab.]
 
 uittCompanionRoleCare	[Rolle Pflege: Während du an einer Sammelquelle extrahierst, kümmert sich dein Begleiter um sie und erhöht ihre Haltbarkeit und Stabilität.\nMit jeder Stufe wird seine Pflege stärker (3, bis zu 9 pro Pflege) und häufiger (alle 3 s, bis hinunter zu alle 2 s). Auch deine eigene Sammelfertigkeit zählt.\nEr steigt mit jeder Pflege in Stufen auf. Die höchste Stufe hängt vom Tier ab.]
+
+uittCompanionCatchUp	[Lernt schnell]
 
