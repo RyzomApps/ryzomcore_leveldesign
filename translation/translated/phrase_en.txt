@@ -28659,6 +28659,12 @@ FORAGE_TOOL_QUALITY_TOO_LOW ()
 
 }
 
+FORAGE_TOOL_QUALITY_CAP (int cap)
+{
+			[&CHK&Your pick limits the quality you can extract to $cap$.]
+
+}
+
 // HASH_VALUE 08EB580ADC75619F
 FORAGE_TOO_FAR_FROM_SOURCE ()
 {

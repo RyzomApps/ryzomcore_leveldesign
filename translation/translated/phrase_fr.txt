@@ -29549,6 +29549,12 @@ FORAGE_TOOL_QUALITY_TOO_LOW ()
 
 }
 
+FORAGE_TOOL_QUALITY_CAP (int cap)
+{
+			[&CHK&Votre pioche limite la qualité que vous pouvez extraire à $cap$.]
+
+}
+
 // HASH_VALUE 08EB580ADC75619F
 FORAGE_TOO_FAR_FROM_SOURCE ()
 {

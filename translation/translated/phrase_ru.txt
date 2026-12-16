@@ -6784,7 +6784,7 @@ CRAFT_NEED_CRAFTING_TOOL ()
 // HASH_VALUE F5B43331E6ACE67F
 CRAFT_NEED_RECOMMENDED_CRAFTING_TOOL ()
 {
-		craft_need_recommended_crafting_tool	[&CHK&Your quality crafting tool is too low to craft this item.]
+		craft_need_recommended_crafting_tool	[&CHK&Качество вашего инструмента ремесленника слишком низкое для создания этого предмета.]
 
 }
 
@@ -29776,7 +29776,13 @@ FORAGE_SOURCE_SITE_DEPLETED ()
 // HASH_VALUE EC777BA0970DF7B6
 FORAGE_TOOL_QUALITY_TOO_LOW ()
 {
-		forage_tool_quality_too_low	[&CHK&Your quality pick is too low to be used on this forage source.]
+		forage_tool_quality_too_low	[&CHK&Качество вашей кирки слишком низкое для этого источника.]
+
+}
+
+FORAGE_TOOL_QUALITY_CAP (int cap)
+{
+			[&CHK&Ваша кирка ограничивает качество добычи до $cap$.]
 
 }
 
