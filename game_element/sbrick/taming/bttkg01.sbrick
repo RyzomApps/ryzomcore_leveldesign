@@ -8,7 +8,7 @@
       <ATOM Name="SPCost" Value="50"/>
       <ATOM Name="Property 0" Value="COMPANION_ROLE: guard"/>
       <ATOM Name="Skill" Value="ST"/>
-      <ATOM Name="LearnRequiresOneOfSkills" Value="STB 120"/>
+      <ATOM Name="LearnRequiresOneOfSkills" Value="STB 100"/>
       <ATOM Name="LearnRequiresBricks" Value="BTTK01"/>
     </STRUCT>
     <STRUCT Name="Client">

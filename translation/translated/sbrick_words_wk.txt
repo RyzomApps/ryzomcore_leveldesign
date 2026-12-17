@@ -4511,7 +4511,7 @@ _2E6EF5BBD71C7AE4	BTTKH01	Command Heal	a	the				Role: the companion heals you.
 _B62C2D860F98DE84	BTTKH02	Command Heal: Alternate	a	the				Role: the companion heals you, like Command Heal, but works on two stats you choose: each cast goes to the lower of the two (as a share of its maximum). Takes two stats in the slots to its right. Learned at Taming 125.	
 _4E6B837C0BAA4D9C	BTTKH03	Command Heal: Shared	a	the				Role: the companion heals you, like Command Heal, but works on two different stats at once: each cast is shared 60/40 in favour of the lower one. Takes two stats in the slots to its right. Learned at Taming 150.	
 _637B286BDAAF071E	BTTKC01	Command Care	a	the				Role: the companion tends the forage sources you extract.	
-_BEC7F4CE5A96F71B	BTTKC03	Command Care: Shared	a	the				Role: the companion tends the forage sources you extract, like Command Care, but works on both bars at once: each care is shared 60/40 in favour of the one closer to running out. Learned at Taming 150.	
+_BEC7F4CE5A96F71B	BTTKC03	Command Care: Shared	a	the				Role: the companion tends the forage sources you extract, like Command Care, but works on both bars at once: each care is shared 60/40 in favour of the one closer to running out. Learned at Taming 50.	
 _ED87E20CF1043364	BTTKB01	Companion Bond 1	a	the				Lets a Command Companion action hold 1 role (Loot, Heal or Care; a predator: Loot or Guard).	
 _7E1F2C3FEA2B8915	BTTKB02	Companion Bond 2	a	the				Lets a Command Companion action hold 2 roles (Loot, Heal or Care; a predator: Loot or Guard).	
 _C63C9FD65742722C	BTTKB03	Companion Bond 3	a	the				Lets a Command Companion action hold 3 roles (Loot, Heal or Care; a predator: Loot or Guard).	
