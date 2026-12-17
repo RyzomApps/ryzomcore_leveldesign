@@ -3986,6 +3986,7 @@ _7D00B44A79A0A9D3	absp_speeding_up_03	<GEN>absp_speeding_up_03
 _7D20B44A79A0A9D3	absp_speeding_up_04	<GEN>absp_speeding_up_04							
 _7D40B44A79A0A9D3	absp_speeding_up_05	<GEN>absp_speeding_up_05							
 _A23B442031816978	ABTTR01	Tame		a	the				Tames a beast of level 10 or less and makes it your companion. Includes the Tame and beast level 10 stanzas and a focus credit.
+_1BF0F7B31D9ADEF6	ABTTR02	Subdue		a	the				Subdues a weakened predator of level 10 or less and makes it your companion. Includes the Subdue and beast level 10 stanzas and a focus credit.
 _4CD5BE958671E323	ABTTL02	Tame Beast lv 20		a	the				Tames beasts up to level 20.
 _4CD5BE958681E724	ABTTL03	Tame Beast lv 30		a	the				Tames beasts up to level 30.
 _4CD5BE958691EB25	ABTTL04	Tame Beast lv 40		a	the				Tames beasts up to level 40.
@@ -4042,11 +4043,20 @@ _4AC66F5C245CF63F	ABTTOE02	Ecosystem Lore: Forest		a	the				Adds 15% to the chan
 _480C082B7456B557	ABTTOE03	Ecosystem Lore: Lakes		a	the				Adds 15% to the chance of taming beasts of the Lakes.
 _C9E69760A56B9E3A	ABTTOE04	Ecosystem Lore: Jungle		a	the				Adds 15% to the chance of taming beasts of the Jungle.
 _D5B4D6B6EE2544A5	ABTTOE05	Ecosystem Lore: Prime Roots		a	the				Adds 15% to the chance of taming beasts of the Prime Roots.
-_0000000000000000	ABTTK01	Call Companion		a	the				Calls your companion out to your side, with the Loot role and a Companion Bond.
-_A65227FDEC135C18	ABTTKH01	Companion Heal		a	the				Role: the companion heals you. Costs 10, paid by a Companion Bond.
-_345B5C735BE245F7	ABTTKC01	Companion Care		a	the				Role: the companion tends the forage sources you extract. Costs 10, paid by a Companion Bond.
-_B4321DA191D05F86	ABTTKB02	Companion Bond 2		a	the				Pays for 2 companion roles in a Call Companion stanza.
-_D21DF24079B2CA5F	ABTTKB03	Companion Bond 3		a	the				Pays for 3 companion roles in a Call Companion stanza.
+_0000000000000000	ABTTK01	Command Companion		a	the				Commands your companion to your side, with the Loot role, a Companion Bond and a Focus Credit.
+_A65227FDEC135C18	ABTTKH01	Command Heal		a	the				Role: the companion heals you.
+_B4225DC6392681D1	ABTTKH02	Command Heal: Alternate		a	the				Role: the companion heals you, like Command Heal, but works on two stats you choose: each cast goes to the lower of the two (as a share of its maximum). Takes two stats in the slots to its right. Learned at Taming 125.
+_9068F62ABAC85C4A	ABTTKH03	Command Heal: Shared		a	the				Role: the companion heals you, like Command Heal, but works on two different stats at once: each cast is shared 60/40 in favour of the lower one. Takes two stats in the slots to its right. Learned at Taming 150.
+_345B5C735BE245F7	ABTTKC01	Command Care		a	the				Role: the companion tends the forage sources you extract.
+_F6D5A6746FC084E5	ABTTKC03	Command Care: Shared		a	the				Role: the companion tends the forage sources you extract, like Command Care, but works on both bars at once: each care is shared 60/40 in favour of the one closer to running out. Learned at Taming 150.
+_B4321DA191D05F86	ABTTKB02	Companion Bond 2		a	the				Lets a Command Companion action hold 2 roles (Loot, Heal or Care; a predator: Loot or Guard).
+_D21DF24079B2CA5F	ABTTKB03	Companion Bond 3		a	the				Lets a Command Companion action hold 3 roles (Loot, Heal or Care; a predator: Loot or Guard).
+_497FC3E7D762E727	ABTTKPC02	Stability		a	the				Stat: the Care role works on the stability of the source (its explosion risk). Goes in the slot to the right of the Care role. Learned at Taming 50.
+_6976659492497702	ABTTKPH02	Sap		a	the				Stat: the Heal role restores your sap. Goes in the slot to the right of the Heal role. Learned at Taming 80.
+_7A1E0EDAA569DA9E	ABTTKPH03	Stamina		a	the				Stat: the Heal role restores your stamina. Goes in the slot to the right of the Heal role. Learned at Taming 80.
+_F6F2DD7876FEC670	ABTTKG01	Command Guard		a	the				Role: your predator companion attacks whatever attacks you. It never starts a fight and does not draw the enemy's attention.
+_0D5D8D2C4AE05BE5	ABTTOL02	Killing Blow		a	the				Option of a Command Companion action: add it to the right of Command Guard (it does nothing without it). Once the Guard hit of your predator companion leaves a creature almost beaten, it may deliver a killing blow and finish it off. A boss must first be under 5% of its life. Never works on named creatures.
+_32837AA43BB21C55	ABTTKT01	Taunt		a	the				Option of a Command Companion action: add it to the right of Command Guard (it does nothing without it). Every 3 seconds your predator companion taunts the creature you are fighting, and it may turn on your companion instead of you. A boss or a named creature resists more often. Each taunt costs energy.
 _A682BCF84684C460	abcfmea40_fts	Fyros Taming Stick Plan - Basic Quality		a	the				Crafting plan for Fyros taming sticks.
 _1ACE5DB4C1A87C7E	abcfmea41_fts_2	Fyros Taming Stick Plan - Medium Quality		a	the				Crafting plan for medium quality Fyros taming sticks.
 _E6FC9C09FD418E66	abcfmea42_fts_3	Fyros Taming Stick Plan - High Quality		a	the				Crafting plan for high quality Fyros taming sticks.

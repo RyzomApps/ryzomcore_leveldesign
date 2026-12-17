@@ -4267,12 +4267,12 @@
                   <STRING>jump : wait</STRING>
                   <STRING># step_dyn_more_2</STRING>
                   <STRING>jump_point : step_dyn_more_2</STRING>
-                  <STRING>dyn_chat : dyron_welcomer_f1 : YRKANIS_CITY_WELCOMER_1_P_DC_WELCOMER_MORE_2 : step_answer_sage YRKANIS_CITY_WELCOMER_2_P_DA_SAGE : step_answer_barman YRKANIS_CITY_WELCOMER_2_P_DA_BARMAN : step_answer_intendant YRKANIS_CITY_WELCOMER_2_P_DA_INTENDANT_1 : step_answer_guard_chief YRKANIS_CITY_WELCOMER_2_P_DA_GUARD_CHIEF_1 : step_reset YRKANIS_CITY_WELCOMER_1_P_DA_ABANDON_1 : dc_intro_guide YRKANIS_CITY_WELCOMER_1_P_DA_BACK_1</STRING>
+                  <STRING>dyn_chat : dyron_welcomer_f1 : YRKANIS_CITY_WELCOMER_1_P_DC_WELCOMER_MORE_2 : step_answer_sage YRKANIS_CITY_WELCOMER_2_P_DA_SAGE_1 : step_answer_barman YRKANIS_CITY_WELCOMER_2_P_DA_BARMAN_1 : step_answer_intendant YRKANIS_CITY_WELCOMER_2_P_DA_INTENDANT_1 : step_answer_guard_chief YRKANIS_CITY_WELCOMER_2_P_DA_GUARDCHIEF_1 : step_reset YRKANIS_CITY_WELCOMER_1_P_DA_ABANDON_1 : dc_intro_guide YRKANIS_CITY_WELCOMER_1_P_DA_BACK_1</STRING>
                   <STRING># jump to abandon 6</STRING>
                   <STRING>jump : step_abandon</STRING>
                   <STRING># step_answer_sage</STRING>
                   <STRING>jump_point : step_answer_sage</STRING>
-                  <STRING>bot_chat : tell : dyron_welcomer_f1 : YRKANIS_CITY_WELCOMER_2_P_BC_ANSWER_SAGE_1; dyron_sage</STRING>
+                  <STRING>bot_chat : tell : dyron_welcomer_f1 : YRKANIS_CITY_WELCOMER_2_P_BC_SAGE_1; dyron_sage</STRING>
                   <STRING>remove_compass_npc : dyron_sage</STRING>
                   <STRING>add_compass_npc : dyron_sage</STRING>
                   <STRING># jump to wait</STRING>

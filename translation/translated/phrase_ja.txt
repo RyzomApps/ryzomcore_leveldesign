@@ -12118,6 +12118,42 @@ EGS_COMPANION_CARE_START ()
 
 }
 
+EGS_COMPANION_TIRED ()
+{
+			[&SYS&Your companion is too tired to keep going. It needs a moment to catch its breath.]
+
+}
+
+CALL_COMPANION_GUARD_PREDATOR_ONLY ()
+{
+			[&CHK&Only a predator companion can guard.]
+
+}
+
+CALL_COMPANION_PREDATOR_NO_HEAL ()
+{
+			[&CHK&A predator companion cannot heal or care.]
+
+}
+
+COMPANION_KNOCKED_OUT (int n)
+{
+			[&SYS&Your companion is knocked out! You can call it again in $n$ minutes.]
+
+}
+
+CALL_COMPANION_KNOCKED_OUT (int n)
+{
+			[&CHK&Your companion is still recovering. You can call it again in $n$ seconds.]
+
+}
+
+EGS_COMPANION_GUARD_LEVEL (int level)
+{
+			[&SYS&Your companion's Guard skill is now level $level$.]
+
+}
+
 // HASH_VALUE 7B2438D04B0B3990
 EGS_ALREADY_HAVE_MOUNT ()
 {
@@ -70770,7 +70806,7 @@ R_11_21_MIS_TITLE (bot giver)
 // HASH_VALUE 0000000000000000
 R_11_21_MIS_DESC (bot giver)
 {
-		r_11_21_mis_desc	[Show Ulyton Abygrian that you can walk among wild yubos without a fight, and present him a fragment of yubo skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to call your companion (Call Companion, Companion Loot, Companion Bond 1).]
+		r_11_21_mis_desc	[Show Ulyton Abygrian that you can walk among wild yubos without a fight, and present him a fragment of yubo skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to command your companion (Command Companion, Command Loot, Companion Bond 1).]
 
 }
 
@@ -71013,7 +71049,7 @@ R_11_22_MIS_TITLE (bot giver)
 // HASH_VALUE 0000000000000000
 R_11_22_MIS_DESC (bot giver)
 {
-		r_11_22_mis_desc	[Show Varo Linia that you can walk among wild caprynis without a fight, and present him a fragment of capryni skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to call your companion (Call Companion, Companion Loot, Companion Bond 1).]
+		r_11_22_mis_desc	[Show Varo Linia that you can walk among wild caprynis without a fight, and present him a fragment of capryni skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to command your companion (Command Companion, Command Loot, Companion Bond 1).]
 
 }
 
@@ -71257,7 +71293,7 @@ R_11_23_MIS_TITLE (bot giver)
 // HASH_VALUE 0000000000000000
 R_11_23_MIS_DESC (bot giver)
 {
-		r_11_23_mis_desc	[Show O'Cauty Eoppie that you can walk among wild messabs without a fight, and present him a fragment of messab skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to call your companion (Call Companion, Companion Loot, Companion Bond 1).]
+		r_11_23_mis_desc	[Show O'Cauty Eoppie that you can walk among wild messabs without a fight, and present him a fragment of messab skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to command your companion (Command Companion, Command Loot, Companion Bond 1).]
 
 }
 
@@ -71526,7 +71562,7 @@ R_11_24_MIS_TITLE (bot giver)
 
 R_11_24_MIS_DESC (bot giver)
 {
-		r_11_24_mis_desc	[Show Vao Pa-Sang that you can walk among wild beasts without a fight, and present him a fragment of yubo skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to call your companion (Call Companion, Companion Loot, Companion Bond 1).]
+		r_11_24_mis_desc	[Show Vao Pa-Sang that you can walk among wild beasts without a fight, and present him a fragment of yubo skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to command your companion (Command Companion, Command Loot, Companion Bond 1).]
 
 }
 

@@ -4323,6 +4323,7 @@ uiRepeatEmotesOff	[Los emotes ya no se repiten.]
 uiMissionNextStep	[Después:]
 uiMissionReward	[Recompensa:]
 uiMissionRewardXp	[XP]
+uiMissionRewardXpUpTo	[hasta %xp XP (menos con objetivos más débiles)]
 uiMissionRewardFame	[%amount fama %faction]
 uiMissionType_Craft	[Fabricar]
 uiMissionType_Hunt	[Caza]
@@ -7280,6 +7281,7 @@ uitabInvPAPacker3	[CARGADOR 4]
 // HASH_VALUE 04D037238240F22D
 // INDEX 1739
 uitabInvPADemon3	[DEMONIO 4]
+uitabInvPADemon4	[Bolsa del compañero]
 
 // HASH_VALUE CB21A82C8BA1B420
 // INDEX 1740
@@ -9225,6 +9227,7 @@ uimCristalReload	[RECARGAR MANO DERECHA]
 // HASH_VALUE 7691EC4EBF01B44D
 // INDEX 2220
 uimTeleportUse	[USAR TELEPORTADOR]
+uimTeleportUsePrice	[USAR TELEPORTADOR (%price dappers)]
 
 // HASH_VALUE 0370002437E0F836
 // INDEX 2221
@@ -19724,6 +19727,9 @@ uiPABagTitleDemon2	[DEMONIO 3]
 // HASH_VALUE 7BAEC02588AF76E6
 // INDEX 4723
 uiPABagTitleDemon3	[DEMONIO 4]
+uiPABagTitleMount9	[Bolsa del compañero]
+uiPABagTitlePacker9	[Bolsa del compañero]
+uiPABagTitleDemon9	[Bolsa del compañero]
 
 // HASH_VALUE E6E73C38AB06C7B5
 // INDEX 4724
@@ -19784,6 +19790,7 @@ uimMtPaDemon2	[DEMONIO 3]
 // HASH_VALUE 7BAEC02588AF76E6
 // INDEX 4738
 uimMtPaDemon3	[DEMONIO 4]
+uimMtPaDemon4	[Bolsa del compañero]
 
 // HASH_VALUE CB21A82C8BA1B420
 // INDEX 4739
@@ -24726,6 +24733,8 @@ uiQuickEmote	[/hola]
 // INDEX 5840
 uimChatTab	[Pestañas]
 
+uimChatLangChannels	[Canales de idioma]
+
 // HASH_VALUE 9E5240C6E7967FBD
 // INDEX 5841
 uiDefaultChatInput	[** Pulsa ENTER para chatear **]
@@ -26800,6 +26809,7 @@ uittConsiderTargetNoSelection	[Ningún objetivo seleccionado]
 // HASH_VALUE 650D15C4888305BE
 // INDEX 6337
 uittConsiderTargetLevel	[@{6F6F}Nivel@{FFFF} del objetivo]
+uittConsiderTooStrong	[El objetivo es @{F00F}mucho más fuerte@{FFFF} que tú: más de 10 niveles por encima del tuyo (10 más por cada jugador de tu equipo).]
 
 // HASH_VALUE 0AB7FA32A8511BE3
 // INDEX 6338
@@ -29358,6 +29368,7 @@ uihelpItemCompanion	[Compañero: %companion_species\nNombre: %companion_name%com
 uihelpCompanionRowLoot	[Saqueo: nivel %level]
 uihelpCompanionRowHeal	[Curación: nivel %level]
 uihelpCompanionRowCare	[Cuidado: nivel %level]
+uihelpCompanionRowGuard	[Guardia: nivel %level]
 uihelpCompanionBeastLevel	[Nivel %level]
 
 uihelpTamingStickStats	[@{FFF9}Bestias hasta:@{T10}@{FFFF}nivel %maxlevel\n
@@ -29369,7 +29380,7 @@ uihelpCompanionNoName	[(ninguno)]
 
 uihelpCompanionRoles	[Roles activos: %roles]
 
-uihelpCompanionNotCalled	[No ha sido llamado. Una estancia de Llamar al Compañero lo llama.]
+uihelpCompanionNotCalled	[No está fuera. Una estancia de Ordenar al Compañero lo hace salir.]
 
 uihelpCompanionRoleNone	[ninguno]
 
@@ -29379,11 +29390,22 @@ uihelpCompanionRoleHeal	[Curación]
 
 uihelpCompanionRoleCare	[Cuidado]
 
+uihelpCompanionRoleGuard	[Guardia]
+
 uittCompanionRoleLoot	[Rol de Saqueo: tu compañero corre hacia los cadáveres de tus presas y te trae su botín y sus materias primas.\nCada nivel lo hace recoger más rápido (un objeto cada 1,2 s, hasta uno cada 0,4 s) y buscar más lejos (15 m, hasta 20 m).\nSube de nivel a medida que saquea. El nivel máximo depende de la bestia.]
 
 uittCompanionRoleHeal	[Rol de Curación: tu compañero te cura los puntos de golpe cuando estás herido.\nCada nivel hace sus curaciones más potentes, hasta lo que cura un sanador de tu nivel en su nivel más alto. Una bestia más fuerte cura un poco más.\nSube de nivel con los puntos de golpe que cura. El nivel máximo depende de la bestia.]
 
 uittCompanionRoleCare	[Rol de Cuidado: mientras extraes de una fuente de recolección, tu compañero la atiende y aumenta su conservación y su estabilidad.\nCada nivel hace sus cuidados más potentes (de 3 hasta 9 por cuidado) y más frecuentes (cada 3 s, hasta cada 2 s). Tu propia habilidad de recolección también cuenta.\nSube de nivel a medida que cuida. El nivel máximo depende de la bestia.]
 
+uittCompanionRoleGuard	[Rol de Guardia: cuando una criatura te ataca, tu compañero depredador la ataca.\nCada nivel hace sus golpes más fuertes, hasta lo que golpea un combatiente cuerpo a cuerpo de tu nivel en su nivel más alto. Una bestia más fuerte golpea un poco más.\nSube de nivel con el daño que causa. El nivel máximo depende de la bestia. Cada golpe gasta energía: cuando se le acaba, tu compañero descansa hasta recuperar el aliento.]
+
 uittCompanionCatchUp	[Aprende rápido]
+
+uittCompanionBar	[@{E42F}Vida @{FFFF}- @{EB2F}Energía]
+uiCompanionEnergy	[Energía]
+uittCompanionHp	[La salud de tu compañero]
+uittCompanionEnergy	[La energía de tu compañero. Sus acciones de Curación, Cuidado y Guardia la gastan; se recarga mientras descansa. Cuando se agota, tu compañero se tumba hasta tener suficiente de nuevo.]
+uittCompanionFear	[Asustado: tu compañero está inquieto en las Raíces Primarias y es un %pct más débil. Domar en las Raíces Primarias lo calma.]
+uittSkillTrackerDeathPenalty	[Penalización por muerte: queda %pct. La experiencia que ganas la paga primero.]
 

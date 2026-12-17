@@ -3986,6 +3986,7 @@ absp_speeding_up_03	<GEN>absp_speeding_up_03
 absp_speeding_up_04	<GEN>absp_speeding_up_04							
 absp_speeding_up_05	<GEN>absp_speeding_up_05							
 abttr01	Tame		a	the				Tames a beast of level 10 or less and makes it your companion. Includes the Tame and beast level 10 stanzas and a focus credit.
+abttr02	Subdue		a	the				Subdues a weakened predator of level 10 or less and makes it your companion. Includes the Subdue and beast level 10 stanzas and a focus credit.
 abttl02	Tame Beast lv 20		a	the				Tames beasts up to level 20.
 abttl03	Tame Beast lv 30		a	the				Tames beasts up to level 30.
 abttl04	Tame Beast lv 40		a	the				Tames beasts up to level 40.
@@ -4037,7 +4038,6 @@ abttoq02	Quick Hands 2		a	the				Shortens the taming by 2 s.
 abttos01	Steady Hand 1		a	the				Adds 5% to the chance of taming the beast.
 abttos02	Steady Hand 2		a	the				Adds 10% to the chance of taming the beast.
 abttos03	Steady Hand 3		a	the				Adds 15% to the chance of taming the beast.
-abttol01	Predator Lore		a	the				Lets you tame carnivores. Without it only herbivores can be tamed.
 abttoe01	Ecosystem Lore: Desert		a	the				Adds 15% to the chance of taming beasts of the Desert.
 abttoe02	Ecosystem Lore: Forest		a	the				Adds 15% to the chance of taming beasts of the Forest.
 abttoe03	Ecosystem Lore: Lakes		a	the				Adds 15% to the chance of taming beasts of the Lakes.

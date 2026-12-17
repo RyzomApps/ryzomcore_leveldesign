@@ -4322,6 +4322,7 @@ uiRepeatEmotesOff	[Emotes no longer repeat.]
 uiMissionNextStep	[Then:]
 uiMissionReward	[Reward:]
 uiMissionRewardXp	[XP]
+uiMissionRewardXpUpTo	[up to %xp XP (less for weaker targets)]
 uiMissionRewardFame	[%amount %faction fame]
 uiMissionType_Craft	[Craft]
 uiMissionType_Hunt	[Hunt]
@@ -7279,6 +7280,7 @@ uitabInvPAPacker3	[PACK 4]
 // HASH_VALUE 04D037238240F22D
 // INDEX 1739
 uitabInvPADemon3	[DEMON 4]
+uitabInvPADemon4	[Companion bag]
 
 // HASH_VALUE CB21A82C8BA1B420
 // INDEX 1740
@@ -9224,6 +9226,7 @@ uimCristalReload	[RECHARGE RIGHT HAND]
 // HASH_VALUE 7691EC4EBF01B44D
 // INDEX 2220
 uimTeleportUse	[USE TELEPORT]
+uimTeleportUsePrice	[USE TELEPORT (%price dappers)]
 
 // HASH_VALUE 0370002437E0F836
 // INDEX 2221
@@ -19722,6 +19725,9 @@ uiPABagTitleDemon2	[DEMON 3]
 // HASH_VALUE 7BAEC02588AF76E6
 // INDEX 4723
 uiPABagTitleDemon3	[DEMON 4]
+uiPABagTitleMount9	[Companion bag]
+uiPABagTitlePacker9	[Companion bag]
+uiPABagTitleDemon9	[Companion bag]
 
 // HASH_VALUE E6E73C38AB06C7B5
 // INDEX 4724
@@ -19782,6 +19788,7 @@ uimMtPaDemon2	[DEMON 3]
 // HASH_VALUE 7BAEC02588AF76E6
 // INDEX 4738
 uimMtPaDemon3	[DEMON 4]
+uimMtPaDemon4	[Companion bag]
 
 // HASH_VALUE CB21A82C8BA1B420
 // INDEX 4739
@@ -24724,6 +24731,8 @@ uiQuickEmote	[/hello]
 // INDEX 5840
 uimChatTab	[Tabs]
 
+uimChatLangChannels	[Language channels]
+
 // HASH_VALUE 9E5240C6E7967FBD
 // INDEX 5841
 uiDefaultChatInput	[** Press ENTER to chat **]
@@ -26798,6 +26807,7 @@ uittConsiderTargetNoSelection	[No target selected]
 // HASH_VALUE 650D15C4888305BE
 // INDEX 6337
 uittConsiderTargetLevel	[@{6F6F}Level@{FFFF} of the target]
+uittConsiderTooStrong	[The target is @{F00F}much stronger@{FFFF} than you: more than 10 levels above your level (10 more for each player in your team).]
 
 // HASH_VALUE 0AB7FA32A8511BE3
 // INDEX 6338
@@ -29356,6 +29366,7 @@ uihelpItemCompanion	[Companion: %companion_species\nName: %companion_name%compan
 uihelpCompanionRowLoot	[Loot: level %level]
 uihelpCompanionRowHeal	[Heal: level %level]
 uihelpCompanionRowCare	[Care: level %level]
+uihelpCompanionRowGuard	[Guard: level %level]
 uihelpCompanionBeastLevel	[Level %level]
 
 uihelpTamingStickStats	[@{FFF9}Beasts up to:@{T10}@{FFFF}level %maxlevel\n
@@ -29367,7 +29378,7 @@ uihelpCompanionNoName	[(none)]
 
 uihelpCompanionRoles	[Active roles: %roles]
 
-uihelpCompanionNotCalled	[Not called. A Call Companion stanza calls it out.]
+uihelpCompanionNotCalled	[Not out. A Command Companion stanza brings it out.]
 
 uihelpCompanionRoleNone	[none]
 
@@ -29377,11 +29388,22 @@ uihelpCompanionRoleHeal	[Heal]
 
 uihelpCompanionRoleCare	[Care]
 
+uihelpCompanionRoleGuard	[Guard]
+
 uittCompanionRoleLoot	[Loot role: your companion runs to the corpses of your kills and brings you their loot and raw materials.\nEach level makes it pick faster (one item every 1.2 s, down to one every 0.4 s) and fetch from further away (15 m, up to 20 m).\nIt gains levels as it loots. The highest level depends on the beast.]
 
 uittCompanionRoleHeal	[Heal role: your companion heals your hit points when you are hurt.\nEach level makes its heals stronger, up to what a healer of your level heals at its highest level. A stronger beast heals a little more.\nIt gains levels with the hit points it heals. The highest level depends on the beast.]
 
 uittCompanionRoleCare	[Care role: while you extract from a forage source, your companion tends it, adding to its preservation and stability.\nEach level makes its care stronger (3, up to 9 per care) and more frequent (every 3 s, down to every 2 s). Your own forage skill counts too.\nIt gains levels as it cares. The highest level depends on the beast.]
 
+uittCompanionRoleGuard	[Guard role: when a creature attacks you, your predator companion attacks it.\nEach level makes its hits stronger, up to what a melee fighter of your level hits for at its highest level. A stronger beast hits a little harder.\nIt gains levels with the damage it deals. The highest level depends on the beast. Each hit uses energy: when it runs out, your companion rests until it has caught its breath.]
+
 uittCompanionCatchUp	[Learns quickly]
+
+uittCompanionBar	[@{E42F}Life @{FFFF}- @{EB2F}Energy]
+uiCompanionEnergy	[Energy]
+uittCompanionHp	[Your companion's health]
+uittCompanionEnergy	[Your companion's energy. Its Heal, Care and Guard actions use it up; it refills while it rests. When it runs out, your companion lies down until it has enough again.]
+uittCompanionFear	[Afraid: your companion is uneasy in the Prime Roots and %pct weaker. Taming in the Prime Roots eases it.]
+uittSkillTrackerDeathPenalty	[Death penalty: %pct left. The experience you earn pays it off first.]
 

@@ -12297,21 +12297,63 @@ EGS_COMPANION_CARE_START ()
 
 }
 
+EGS_COMPANION_TIRED ()
+{
+			[&SYS&Tu compañero está demasiado cansado para continuar. Necesita un momento para recuperar el aliento.]
+
+}
+
+CALL_COMPANION_GUARD_PREDATOR_ONLY ()
+{
+			[&CHK&Solo un compañero depredador puede hacer guardia.]
+
+}
+
+CALL_COMPANION_PREDATOR_NO_HEAL ()
+{
+			[&CHK&Un compañero depredador no puede curar ni cuidar.]
+
+}
+
+COMPANION_KNOCKED_OUT (int n)
+{
+			[&SYS&¡Tu compañero ha quedado fuera de combate! Podrás llamarlo de nuevo dentro de $n$ minutos.]
+
+}
+
+CALL_COMPANION_KNOCKED_OUT (int n)
+{
+			[&CHK&Tu compañero todavía se está recuperando. Podrás llamarlo de nuevo dentro de $n$ segundos.]
+
+}
+
+EGS_COMPANION_GUARD_LEVEL (int level)
+{
+			[&SYS&La habilidad de Guardia de tu compañero ahora es de nivel $level$.]
+
+}
+
 CALL_COMPANION_IN_COMBAT ()
 {
-			[&CHK&No puedes llamar a tu compañero mientras luchas.]
+			[&CHK&No puedes dar órdenes a tu compañero mientras luchas.]
 
 }
 
 CALL_COMPANION_BOND (int n)
 {
-			[&CHK&Esta estancia da $n$ roles a tu compañero: hace falta un Vínculo de Compañero que pague $n$ roles.]
+			[&CHK&Esta estancia tiene $n$ roles: añade un Vínculo de Compañero que los admita (cada nivel de Vínculo admite un rol: Vínculo 1 un rol, Vínculo 2 dos, Vínculo 3 tres).]
 
 }
 
 CALL_COMPANION_NO_ROLE ()
 {
 			[&CHK&Esta estancia no da ningún rol a tu compañero: añade un Vínculo de Compañero y al menos un rol (Saqueo, Curación o Cuidado).]
+
+}
+
+CALL_COMPANION_NO_FOCUS ()
+{
+			[&CHK&Curación y Cuidado necesitan sus estadísticas: añade en el compositor de acciones un ladrillo de estadística en la ranura a la derecha del rol (PV, Savia o Resistencia para Curación, Vida o Estabilidad para Cuidado): una para Orden: Curación y Orden: Cuidado, dos distintas para Curación alterna y Curación compartida. Cuidado compartido no necesita ninguna.]
 
 }
 
@@ -12323,7 +12365,7 @@ CALL_COMPANION_NO_ITEM ()
 
 CALL_COMPANION_INTERRUPTED ()
 {
-			[&CHK&Se ha interrumpido la llamada a tu compañero.]
+			[&CHK&Se ha interrumpido la orden a tu compañero.]
 
 }
 
@@ -76772,6 +76814,12 @@ TELEPORTER_NOT_ENOUGH_MONEY (money m)
 
 }
 
+TELEPORT_TICKET_PAID (money m)
+{
+			[&SYS&El billete de teletransporte te ha costado $m$ dappers.]
+
+}
+
 TELEPORTER_FAME_TOO_LOW ()
 {
 			[&CHK&Tu lealtad o tu fama no son suficientes para usar este altar de teletransporte.]
@@ -79839,7 +79887,7 @@ R_11_21_MIS_TITLE (bot giver)
 // HASH_VALUE 0000000000000000
 R_11_21_MIS_DESC (bot giver)
 {
-		r_11_21_mis_desc	[Demuestra a Ulyton Abygrian que puedes caminar entre yubos salvajes sin luchar, y entrégale un fragmento de piel de yubo.\nRequisitos: las cuatro lecciones de Conocimiento de las bestias completadas y nivel 25 en al menos una de las cuatro habilidades base (lucha, magia, recolección o artesanía).\nAprenderás a domar bestias (Domar), recibirás una Vara de Doma y aprenderás a llamar a tu compañero (Llamar al Compañero, Saqueo del Compañero, Vínculo de Compañero 1).]
+		r_11_21_mis_desc	[Demuestra a Ulyton Abygrian que puedes caminar entre yubos salvajes sin luchar, y entrégale un fragmento de piel de yubo.\nRequisitos: las cuatro lecciones de Conocimiento de las bestias completadas y nivel 25 en al menos una de las cuatro habilidades base (lucha, magia, recolección o artesanía).\nAprenderás a domar bestias (Domar), recibirás una Vara de Doma y aprenderás a dar órdenes a tu compañero (Ordenar al Compañero, Orden: Saqueo, Vínculo de Compañero 1).]
 
 }
 
@@ -80082,7 +80130,7 @@ R_11_22_MIS_TITLE (bot giver)
 // HASH_VALUE 0000000000000000
 R_11_22_MIS_DESC (bot giver)
 {
-		r_11_22_mis_desc	[Demuestra a Varo Linia que puedes caminar entre caprynis salvajes sin luchar, y entrégale un fragmento de piel de capryni.\nRequisitos: las cuatro lecciones de Conocimiento de las bestias completadas y nivel 25 en al menos una de las cuatro habilidades base (lucha, magia, recolección o artesanía).\nAprenderás a domar bestias (Domar), recibirás una Vara de Doma y aprenderás a llamar a tu compañero (Llamar al Compañero, Saqueo del Compañero, Vínculo de Compañero 1).]
+		r_11_22_mis_desc	[Demuestra a Varo Linia que puedes caminar entre caprynis salvajes sin luchar, y entrégale un fragmento de piel de capryni.\nRequisitos: las cuatro lecciones de Conocimiento de las bestias completadas y nivel 25 en al menos una de las cuatro habilidades base (lucha, magia, recolección o artesanía).\nAprenderás a domar bestias (Domar), recibirás una Vara de Doma y aprenderás a dar órdenes a tu compañero (Ordenar al Compañero, Orden: Saqueo, Vínculo de Compañero 1).]
 
 }
 
@@ -80326,7 +80374,7 @@ R_11_23_MIS_TITLE (bot giver)
 // HASH_VALUE 0000000000000000
 R_11_23_MIS_DESC (bot giver)
 {
-		r_11_23_mis_desc	[Demuestra a O'Cauty Eoppie que puedes caminar entre messabs salvajes sin luchar, y entrégale un fragmento de piel de messab.\nRequisitos: las cuatro lecciones de Conocimiento de las bestias completadas y nivel 25 en al menos una de las cuatro habilidades base (lucha, magia, recolección o artesanía).\nAprenderás a domar bestias (Domar), recibirás una Vara de Doma y aprenderás a llamar a tu compañero (Llamar al Compañero, Saqueo del Compañero, Vínculo de Compañero 1).]
+		r_11_23_mis_desc	[Demuestra a O'Cauty Eoppie que puedes caminar entre messabs salvajes sin luchar, y entrégale un fragmento de piel de messab.\nRequisitos: las cuatro lecciones de Conocimiento de las bestias completadas y nivel 25 en al menos una de las cuatro habilidades base (lucha, magia, recolección o artesanía).\nAprenderás a domar bestias (Domar), recibirás una Vara de Doma y aprenderás a dar órdenes a tu compañero (Ordenar al Compañero, Orden: Saqueo, Vínculo de Compañero 1).]
 
 }
 
@@ -80424,12 +80472,6 @@ TAME_BEAST_LEAVING ()
 
 }
 
-TAME_NEED_PREDATOR_LORE ()
-{
-			[&CHK&Domar a un carnívoro requiere la opción Conocimiento de Depredadores.]
-
-}
-
 TAME_BEAST_HURT ()
 {
 			[&CHK&La bestia está herida o furiosa: debe estar ilesa y tranquila para ser domada.]
@@ -80490,6 +80532,12 @@ TAME_FAILED ()
 
 }
 
+TAMING_SP_REFUND (int n)
+{
+			[&CHK&Los precios de Domesticación han bajado: se te han devuelto $n$ puntos de habilidad por los ladrillos de Domesticación que ya conoces.]
+
+}
+
 TAME_KEEP_PENDING ()
 {
 			[&CHK&Primero elige si te quedas con la bestia que acabas de domar.]
@@ -80529,6 +80577,73 @@ TAME_KEEP_BAG_FULL (creature_model c)
 TAME_ALREADY_KNOWN (creature_model c)
 {
 			[&SYS&La bestia se calma. Ya tienes un $c$ en tu bestiario: lo dejas marchar.]
+
+}
+
+PREDATOR_WEAKENED (creature_model c)
+{
+			[&SYS&El $c$ está debilitado: ¡somételo ahora!]
+
+}
+
+COMPANION_SCUFFLE_START (creature_model c, player p, creature_model b)
+{
+			[&SYS&¡Tu compañero $c$ y el compañero $b$ de $p$ empiezan una pelea!]
+
+}
+
+COMPANION_SCUFFLE_END ()
+{
+			[&SYS&La pelea ha terminado.]
+
+}
+
+COMPANION_KILLING_BLOW (creature_model c)
+{
+			[&SYS&¡Tu compañero $c$ asesta un golpe mortal!]
+
+}
+
+COMPANION_PR_UNEASY (creature_model c)
+{
+			[&SYS&Tu compañero $c$ está inquieto en las Raíces Primarias.]
+
+}
+
+COMPANION_PR_BOLT (creature_model c)
+{
+			[&SYS&¡Tu compañero $c$ entra en pánico y huye!]
+
+}
+
+COMPANION_PR_CALM (creature_model c)
+{
+			[&SYS&Tu compañero $c$ se calma.]
+
+}
+
+
+TAME_PREDATOR_USE_SUBDUE ()
+{
+			[&CHK&Un depredador no se puede domar: debilítalo y luego somételo.]
+
+}
+
+SUBDUE_NOT_WEAKENED ()
+{
+			[&CHK&La bestia no está lo bastante debilitada para ser sometida.]
+
+}
+
+SUBDUE_FAILED (creature_model c)
+{
+			[&SYS&¡El $c$ se resiste y ya no se le puede someter!]
+
+}
+
+SUBDUE_RESISTED ()
+{
+			[&CHK&Esta bestia ya no se puede someter.]
 
 }
 
@@ -80721,7 +80836,7 @@ R_11_24_MIS_TITLE (bot giver)
 
 R_11_24_MIS_DESC (bot giver)
 {
-		r_11_24_mis_desc	[Demuestra a Vao Pa-Sang que puedes caminar entre bestias salvajes sin luchar, y entrégale un fragmento de piel de yubo.\nRequisitos: las cuatro lecciones de Conocimiento de las bestias completadas y nivel 25 en al menos una de las cuatro habilidades base (lucha, magia, recolección o artesanía).\nAprenderás a domar bestias (Domar), recibirás una Vara de Doma y aprenderás a llamar a tu compañero (Llamar al Compañero, Saqueo del Compañero, Vínculo de Compañero 1).]
+		r_11_24_mis_desc	[Demuestra a Vao Pa-Sang que puedes caminar entre bestias salvajes sin luchar, y entrégale un fragmento de piel de yubo.\nRequisitos: las cuatro lecciones de Conocimiento de las bestias completadas y nivel 25 en al menos una de las cuatro habilidades base (lucha, magia, recolección o artesanía).\nAprenderás a domar bestias (Domar), recibirás una Vara de Doma y aprenderás a dar órdenes a tu compañero (Ordenar al Compañero, Orden: Saqueo, Vínculo de Compañero 1).]
 
 }
 

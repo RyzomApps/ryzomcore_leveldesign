@@ -4322,6 +4322,7 @@ uiRepeatEmotesOff	[Эмоции больше не повторяются.]
 uiMissionNextStep	[Затем:]
 uiMissionReward	[Награда:]
 uiMissionRewardXp	[Опыт]
+uiMissionRewardXpUpTo	[до %xp опыта (меньше за более слабые цели)]
 uiMissionRewardFame	[%amount славы: %faction]
 uiMissionType_Craft	[Создание]
 uiMissionType_Hunt	[Охота]
@@ -7278,6 +7279,7 @@ uitabInvPAPacker3	[ВЬЮК 4]
 // HASH_VALUE 04D037238240F22D
 // INDEX 1739
 uitabInvPADemon3	[ДЕМОН 4]
+uitabInvPADemon4	[Сумка спутника]
 
 // HASH_VALUE CB21A82C8BA1B420
 // INDEX 1740
@@ -9223,6 +9225,7 @@ uimCristalReload	[ПЕРЕЗАРЯДИТЬ ПРЕДМЕТ В ПРАВОЙ РУК
 // HASH_VALUE 7691EC4EBF01B44D
 // INDEX 2220
 uimTeleportUse	[ВОСПОЛЬЗОВАТЬСЯ ТЕЛЕПОРТАЦИЕЙ]
+uimTeleportUsePrice	[ВОСПОЛЬЗОВАТЬСЯ ТЕЛЕПОРТАЦИЕЙ (%price дэпперов)]
 
 // HASH_VALUE 0370002437E0F836
 // INDEX 2221
@@ -19721,6 +19724,9 @@ uiPABagTitleDemon2	[ДЕМОН 3]
 // HASH_VALUE 7BAEC02588AF76E6
 // INDEX 4723
 uiPABagTitleDemon3	[ДЕМОН 4]
+uiPABagTitleMount9	[Сумка спутника]
+uiPABagTitlePacker9	[Сумка спутника]
+uiPABagTitleDemon9	[Сумка спутника]
 
 // HASH_VALUE E6E73C38AB06C7B5
 // INDEX 4724
@@ -19781,6 +19787,7 @@ uimMtPaDemon2	[ДЕМОН 3]
 // HASH_VALUE 7BAEC02588AF76E6
 // INDEX 4738
 uimMtPaDemon3	[ДЕМОН 4]
+uimMtPaDemon4	[Сумка спутника]
 
 // HASH_VALUE CB21A82C8BA1B420
 // INDEX 4739
@@ -24722,6 +24729,8 @@ uiQuickEmote	[/hello]
 // INDEX 5840
 uimChatTab	[Каналы]
 
+uimChatLangChannels	[Языковые каналы]
+
 // HASH_VALUE 9E5240C6E7967FBD
 // INDEX 5841
 uiDefaultChatInput	[Нажмите ENTER, чтобы войти в чат]
@@ -26796,6 +26805,7 @@ uittConsiderTargetNoSelection	[Цель не указана]
 // HASH_VALUE 650D15C4888305BE
 // INDEX 6337
 uittConsiderTargetLevel	[@{6F6F}Уровень@{FFFF} цели]
+uittConsiderTooStrong	[Цель @{F00F}намного сильнее@{FFFF} вас: более чем на 10 уровней выше вашего (ещё 10 за каждого игрока вашей команды).]
 
 // HASH_VALUE 0AB7FA32A8511BE3
 // INDEX 6338
@@ -29324,7 +29334,7 @@ uiTameRelease	[Отпустить]
 
 uiTameNotTameable	[&CHK&Это существо нельзя приручить.]
 uiTamedCreatureName	[Приручено: %name]
-uiCompanionTicketName	[Компаньон: %beast]
+uiCompanionTicketName	[Спутник: %beast]
 
 mpstatTamingCalming	[Успокоение]
 
@@ -29336,7 +29346,7 @@ uittTamingStickQuickHands	[Ловкие руки: сокращают время 
 
 uittTamingStickDurability	[Прочность: каждое приручение немного изнашивает жезл; более прочный жезл выдерживает больше приручений.]
 
-uittCompanion	[Компаньон]
+uittCompanion	[Спутник]
 
 uimRenameCompanion	[ПЕРЕИМЕНОВАТЬ]
 
@@ -29346,12 +29356,13 @@ uimShowTamingStick	[ДОСТАТЬ ЖЕЗЛ]
 
 uimHideTamingStick	[УБРАТЬ]
 
-uiRenameCompanionTitle	[Имя компаньона]
+uiRenameCompanionTitle	[Имя спутника]
 
-uihelpItemCompanion	[Компаньон: %companion_species\nИмя: %companion_name%companion_rows%companion_roles\n\n%cansell\n%desc%custom_text]
+uihelpItemCompanion	[Спутник: %companion_species\nИмя: %companion_name%companion_rows%companion_roles\n\n%cansell\n%desc%custom_text]
 uihelpCompanionRowLoot	[Трофеи: уровень %level]
 uihelpCompanionRowHeal	[Лечение: уровень %level]
 uihelpCompanionRowCare	[Забота: уровень %level]
+uihelpCompanionRowGuard	[Охрана: уровень %level]
 uihelpCompanionBeastLevel	[Уровень %level]
 
 uihelpTamingStickStats	[@{FFF9}Звери до:@{T10}@{FFFF}уровня %maxlevel\n
@@ -29363,7 +29374,7 @@ uihelpCompanionNoName	[(нет)]
 
 uihelpCompanionRoles	[Активные роли: %roles]
 
-uihelpCompanionNotCalled	[Не призван. Призвать компаньона можно действием «Призвать компаньона».]
+uihelpCompanionNotCalled	[Не рядом. Действие «Командовать спутником» вызывает его.]
 
 uihelpCompanionRoleNone	[нет]
 
@@ -29373,11 +29384,22 @@ uihelpCompanionRoleHeal	[Лечение]
 
 uihelpCompanionRoleCare	[Забота]
 
-uittCompanionRoleLoot	[Роль «Трофеи»: ваш компаньон бежит к телам убитых вами существ и приносит вам их трофеи и сырье.\nС каждым уровнем он собирает быстрее (один предмет за 1,2 с, вплоть до одного за 0,4 с) и подбегает с большего расстояния (15 м, вплоть до 20 м).\nОн получает уровни, собирая трофеи. Максимальный уровень зависит от зверя.]
+uihelpCompanionRoleGuard	[Охрана]
 
-uittCompanionRoleHeal	[Роль «Лечение»: ваш компаньон восстанавливает ваши очки здоровья, когда вы ранены.\nС каждым уровнем лечение становится сильнее, вплоть до того, что лечит целитель вашего уровня на высшем уровне. Более сильный зверь лечит чуть больше.\nОн получает уровни за восстановленные очки здоровья. Максимальный уровень зависит от зверя.]
+uittCompanionRoleLoot	[Роль «Трофеи»: ваш спутник бежит к телам убитых вами существ и приносит вам их трофеи и сырье.\nС каждым уровнем он собирает быстрее (один предмет за 1,2 с, вплоть до одного за 0,4 с) и подбегает с большего расстояния (15 м, вплоть до 20 м).\nОн получает уровни, собирая трофеи. Максимальный уровень зависит от зверя.]
 
-uittCompanionRoleCare	[Роль «Забота»: пока вы добываете сырье из источника, ваш компаньон ухаживает за ним, повышая его сохранность и стабильность.\nС каждым уровнем забота становится сильнее (от 3 до 9 за раз) и чаще (раз в 3 с, вплоть до раза в 2 с). Учитывается и ваш собственный навык добычи.\nОн получает уровни, ухаживая за источниками. Максимальный уровень зависит от зверя.]
+uittCompanionRoleHeal	[Роль «Лечение»: ваш спутник восстанавливает ваши очки здоровья, когда вы ранены.\nС каждым уровнем лечение становится сильнее, вплоть до того, что лечит целитель вашего уровня на высшем уровне. Более сильный зверь лечит чуть больше.\nОн получает уровни за восстановленные очки здоровья. Максимальный уровень зависит от зверя.]
+
+uittCompanionRoleCare	[Роль «Забота»: пока вы добываете сырье из источника, ваш спутник ухаживает за ним, повышая его сохранность и стабильность.\nС каждым уровнем забота становится сильнее (от 3 до 9 за раз) и чаще (раз в 3 с, вплоть до раза в 2 с). Учитывается и ваш собственный навык добычи.\nОн получает уровни, ухаживая за источниками. Максимальный уровень зависит от зверя.]
+
+uittCompanionRoleGuard	[Роль «Охрана»: когда существо нападает на вас, ваш спутник-хищник нападает на него.\nС каждым уровнем его удары становятся сильнее, вплоть до того, что бьет боец ближнего боя вашего уровня на высшем уровне. Более сильный зверь бьет чуть сильнее.\nОн получает уровни за нанесенный урон. Максимальный уровень зависит от зверя. Каждый удар тратит энергию: когда она кончается, ваш спутник отдыхает, пока не переведет дух.]
 
 uittCompanionCatchUp	[Быстро учится]
+
+uittCompanionBar	[@{E42F}Здоровье @{FFFF}- @{EB2F}Энергия]
+uiCompanionEnergy	[Энергия]
+uittCompanionHp	[Здоровье вашего спутника]
+uittCompanionEnergy	[Энергия вашего спутника. Её тратят действия Лечение, Забота и Охрана; она восполняется, пока он отдыхает. Когда она кончается, спутник ложится, пока не восстановит достаточно.]
+uittCompanionFear	[Испуган: вашему спутнику не по себе в Изначальных Корнях, он слабее на %pct. Приручение в Изначальных Корнях успокаивает его.]
+uittSkillTrackerDeathPenalty	[Штраф за смерть: осталось %pct. Получаемый опыт сначала идёт на его погашение.]
 

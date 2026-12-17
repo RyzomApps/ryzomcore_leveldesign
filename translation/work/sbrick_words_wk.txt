@@ -4445,7 +4445,8 @@ bctaea22	Tryker Light Panties Craft Pattern		a	the				Brick Craftman's plan for 
 bctaea23	Tryker Light Bra Craft Pattern		a	the				Brick Craftman's plan for tryker light bra		
 bczaea22	Zorai Light Panties Craft Pattern		a	the				Brick Craftman's plan for zorai light panties		
 bczaea23	Zorai Light Bra Craft Pattern		a	the				Brick Craftman's plan for zorai light bra		
-BTTR01	Tame		a	the				Calm a wild beast of the fauna and make it your companion. You need a taming stick in your hand, a beast stanza and a focus credit.		
+BTTR01	Tame		a	the				Calm a wild beast of the fauna and make it your companion. You need a taming stick in your hand, a beast stanza and a focus credit. It does not work on predators: weaken them and use Subdue.		
+BTTR02	Subdue		a	the				Subdue a weakened predator in the middle of the fight and make it your companion. It is instant and works only on a carnivore that is weakened (low on life). You need a taming stick in the Taming Stick slot of your equipment, a beast stanza and a focus credit. The chance is half the Tame chance, and a beast that resists can never be subdued again.		
 BTTL01	Tame Beast lv 10		a	the				Tames beasts up to level 10.		
 BTTL02	Tame Beast lv 20		a	the				Tames beasts up to level 20.		
 BTTL03	Tame Beast lv 30		a	the				Tames beasts up to level 30.		
@@ -4499,7 +4500,6 @@ BTTOQ02	Quick Hands 2		a	the				Shortens the taming by 2 s.
 BTTOS01	Steady Hand 1		a	the				Adds 5% to the chance of taming the beast.		
 BTTOS02	Steady Hand 2		a	the				Adds 10% to the chance of taming the beast.		
 BTTOS03	Steady Hand 3		a	the				Adds 15% to the chance of taming the beast.		
-BTTOL01	Predator Lore		a	the				Lets you tame carnivores. Without it only herbivores can be tamed.		
 BTTOE01	Ecosystem Lore: Desert		a	the				Adds 15% to the chance of taming beasts of the Desert.		
 BTTOE02	Ecosystem Lore: Forest		a	the				Adds 15% to the chance of taming beasts of the Forest.		
 BTTOE03	Ecosystem Lore: Lakes		a	the				Adds 15% to the chance of taming beasts of the Lakes.		

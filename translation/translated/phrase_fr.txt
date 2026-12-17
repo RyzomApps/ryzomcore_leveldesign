@@ -12424,21 +12424,63 @@ EGS_COMPANION_CARE_START ()
 
 }
 
+EGS_COMPANION_TIRED ()
+{
+			[&SYS&Votre compagnon est trop fatigué pour continuer. Il a besoin d'un instant pour reprendre son souffle.]
+
+}
+
+CALL_COMPANION_GUARD_PREDATOR_ONLY ()
+{
+			[&CHK&Seul un compagnon prédateur peut monter la garde.]
+
+}
+
+CALL_COMPANION_PREDATOR_NO_HEAL ()
+{
+			[&CHK&Un compagnon prédateur ne peut ni soigner ni entretenir.]
+
+}
+
+COMPANION_KNOCKED_OUT (int n)
+{
+			[&SYS&Votre compagnon est assommé ! Vous pourrez le rappeler dans $n$ minutes.]
+
+}
+
+CALL_COMPANION_KNOCKED_OUT (int n)
+{
+			[&CHK&Votre compagnon est encore en convalescence. Vous pourrez le rappeler dans $n$ secondes.]
+
+}
+
+EGS_COMPANION_GUARD_LEVEL (int level)
+{
+			[&SYS&La compétence Garde de votre compagnon est maintenant au niveau $level$.]
+
+}
+
 CALL_COMPANION_IN_COMBAT ()
 {
-			[&CHK&Vous ne pouvez pas appeler votre compagnon pendant un combat.]
+			[&CHK&Vous ne pouvez pas donner d'ordres à votre compagnon pendant un combat.]
 
 }
 
 CALL_COMPANION_BOND (int n)
 {
-			[&CHK&Cette action donne $n$ rôles à votre compagnon : il faut un Lien du compagnon qui paie $n$ rôles.]
+			[&CHK&Cette action compte $n$ rôles : ajoutez un Lien du compagnon qui les contient (chaque niveau de Lien contient un rôle : Lien 1 un rôle, Lien 2 deux, Lien 3 trois).]
 
 }
 
 CALL_COMPANION_NO_ROLE ()
 {
 			[&CHK&Cette action ne donne aucun rôle à votre compagnon : ajoutez un Lien du compagnon et au moins un rôle (Butin, Soins ou Entretien).]
+
+}
+
+CALL_COMPANION_NO_FOCUS ()
+{
+			[&CHK&Soins et Entretien ont besoin de leurs statistiques : ajoutez, dans le compositeur d'actions, une brique de statistique dans l'emplacement à droite du rôle (PV, Sève ou Endurance pour Soins, Vie ou Stabilité pour Entretien) : une pour Ordre : Soins et Ordre : Entretien, deux différentes pour Soins alterné et Soins partagé. Entretien partagé n'en a pas besoin.]
 
 }
 
@@ -12450,7 +12492,7 @@ CALL_COMPANION_NO_ITEM ()
 
 CALL_COMPANION_INTERRUPTED ()
 {
-			[&CHK&L'appel de votre compagnon est interrompu.]
+			[&CHK&L'ordre donné à votre compagnon est interrompu.]
 
 }
 
@@ -78186,6 +78228,12 @@ TELEPORTER_NOT_ENOUGH_MONEY (money m)
 
 }
 
+TELEPORT_TICKET_PAID (money m)
+{
+			[&SYS&Le ticket de téléportation vous a coûté $m$ dappers.]
+
+}
+
 TELEPORTER_FAME_TOO_LOW ()
 {
 			[&CHK&Votre allégeance ou votre renommée n'est pas assez élevée pour utiliser cet autel de téléportation.]
@@ -81253,7 +81301,7 @@ R_11_21_MIS_TITLE (bot giver)
 // HASH_VALUE 0000000000000000
 R_11_21_MIS_DESC (bot giver)
 {
-		r_11_21_mis_desc	[Montrez à Ulyton Abygrian que vous pouvez marcher parmi des yubos sauvages sans combattre, et présentez-lui un fragment de peau de yubo.\nRequis : les quatre leçons du Savoir des bêtes terminées, et le niveau 25 dans au moins une des quatre compétences de base (combat, magie, récolte ou artisanat).\nVous apprendrez à apprivoiser les bêtes (Apprivoiser), recevrez un bâton d'apprivoisement et apprendrez à appeler votre compagnon (Appel du compagnon, Compagnon : Butin, Lien du compagnon 1).]
+		r_11_21_mis_desc	[Montrez à Ulyton Abygrian que vous pouvez marcher parmi des yubos sauvages sans combattre, et présentez-lui un fragment de peau de yubo.\nRequis : les quatre leçons du Savoir des bêtes terminées, et le niveau 25 dans au moins une des quatre compétences de base (combat, magie, récolte ou artisanat).\nVous apprendrez à apprivoiser les bêtes (Apprivoiser), recevrez un bâton d'apprivoisement et apprendrez à donner des ordres à votre compagnon (Ordre au compagnon, Ordre : Butin, Lien du compagnon 1).]
 
 }
 
@@ -81496,7 +81544,7 @@ R_11_22_MIS_TITLE (bot giver)
 // HASH_VALUE 0000000000000000
 R_11_22_MIS_DESC (bot giver)
 {
-		r_11_22_mis_desc	[Montrez à Varo Linia que vous pouvez marcher parmi des caprynis sauvages sans combattre, et présentez-lui un fragment de peau de capryni.\nRequis : les quatre leçons du Savoir des bêtes terminées, et le niveau 25 dans au moins une des quatre compétences de base (combat, magie, récolte ou artisanat).\nVous apprendrez à apprivoiser les bêtes (Apprivoiser), recevrez un bâton d'apprivoisement et apprendrez à appeler votre compagnon (Appel du compagnon, Compagnon : Butin, Lien du compagnon 1).]
+		r_11_22_mis_desc	[Montrez à Varo Linia que vous pouvez marcher parmi des caprynis sauvages sans combattre, et présentez-lui un fragment de peau de capryni.\nRequis : les quatre leçons du Savoir des bêtes terminées, et le niveau 25 dans au moins une des quatre compétences de base (combat, magie, récolte ou artisanat).\nVous apprendrez à apprivoiser les bêtes (Apprivoiser), recevrez un bâton d'apprivoisement et apprendrez à donner des ordres à votre compagnon (Ordre au compagnon, Ordre : Butin, Lien du compagnon 1).]
 
 }
 
@@ -81740,7 +81788,7 @@ R_11_23_MIS_TITLE (bot giver)
 // HASH_VALUE 0000000000000000
 R_11_23_MIS_DESC (bot giver)
 {
-		r_11_23_mis_desc	[Montrez à O'Cauty Eoppie que vous pouvez marcher parmi des messabs sauvages sans combattre, et présentez-lui un fragment de peau de messab.\nRequis : les quatre leçons du Savoir des bêtes terminées, et le niveau 25 dans au moins une des quatre compétences de base (combat, magie, récolte ou artisanat).\nVous apprendrez à apprivoiser les bêtes (Apprivoiser), recevrez un bâton d'apprivoisement et apprendrez à appeler votre compagnon (Appel du compagnon, Compagnon : Butin, Lien du compagnon 1).]
+		r_11_23_mis_desc	[Montrez à O'Cauty Eoppie que vous pouvez marcher parmi des messabs sauvages sans combattre, et présentez-lui un fragment de peau de messab.\nRequis : les quatre leçons du Savoir des bêtes terminées, et le niveau 25 dans au moins une des quatre compétences de base (combat, magie, récolte ou artisanat).\nVous apprendrez à apprivoiser les bêtes (Apprivoiser), recevrez un bâton d'apprivoisement et apprendrez à donner des ordres à votre compagnon (Ordre au compagnon, Ordre : Butin, Lien du compagnon 1).]
 
 }
 
@@ -81838,12 +81886,6 @@ TAME_BEAST_LEAVING ()
 
 }
 
-TAME_NEED_PREDATOR_LORE ()
-{
-			[&CHK&Apprivoiser un carnivore nécessite l'option Savoir des prédateurs.]
-
-}
-
 TAME_BEAST_HURT ()
 {
 			[&CHK&La bête est blessée ou en colère : elle doit être indemne et calme pour être apprivoisée.]
@@ -81904,6 +81946,12 @@ TAME_FAILED ()
 
 }
 
+TAMING_SP_REFUND (int n)
+{
+			[&CHK&Les prix d'Apprivoisement ont baissé : $n$ points de compétence vous ont été rendus pour les briques d'Apprivoisement que vous connaissez déjà.]
+
+}
+
 TAME_KEEP_PENDING ()
 {
 			[&CHK&Choisissez d'abord si vous gardez la bête que vous venez d'apprivoiser.]
@@ -81943,6 +81991,73 @@ TAME_KEEP_BAG_FULL (creature_model c)
 TAME_ALREADY_KNOWN (creature_model c)
 {
 			[&SYS&La bête se calme. Vous avez déjà un $c$ dans votre bestiaire : vous le laissez partir.]
+
+}
+
+PREDATOR_WEAKENED (creature_model c)
+{
+			[&SYS&Le $c$ est affaibli : soumettez-le maintenant !]
+
+}
+
+COMPANION_SCUFFLE_START (creature_model c, player p, creature_model b)
+{
+			[&SYS&Votre compagnon $c$ et le compagnon $b$ de $p$ se bagarrent !]
+
+}
+
+COMPANION_SCUFFLE_END ()
+{
+			[&SYS&La bagarre est terminée.]
+
+}
+
+COMPANION_KILLING_BLOW (creature_model c)
+{
+			[&SYS&Votre compagnon $c$ porte un coup fatal !]
+
+}
+
+COMPANION_PR_UNEASY (creature_model c)
+{
+			[&SYS&Votre compagnon $c$ est mal à l'aise dans les Primes Racines.]
+
+}
+
+COMPANION_PR_BOLT (creature_model c)
+{
+			[&SYS&Votre compagnon $c$ panique et s'enfuit !]
+
+}
+
+COMPANION_PR_CALM (creature_model c)
+{
+			[&SYS&Votre compagnon $c$ se calme.]
+
+}
+
+
+TAME_PREDATOR_USE_SUBDUE ()
+{
+			[&CHK&Un prédateur ne peut pas être apprivoisé : affaiblissez-le, puis soumettez-le.]
+
+}
+
+SUBDUE_NOT_WEAKENED ()
+{
+			[&CHK&La bête n'est pas assez affaiblie pour être soumise.]
+
+}
+
+SUBDUE_FAILED (creature_model c)
+{
+			[&SYS&Le $c$ résiste et ne peut plus être soumis !]
+
+}
+
+SUBDUE_RESISTED ()
+{
+			[&CHK&Cette bête ne peut plus être soumise.]
 
 }
 
@@ -82135,7 +82250,7 @@ R_11_24_MIS_TITLE (bot giver)
 
 R_11_24_MIS_DESC (bot giver)
 {
-		r_11_24_mis_desc	[Montrez à Vao Pa-Sang que vous pouvez marcher parmi des bêtes sauvages sans combattre, et présentez-lui un fragment de peau de yubo.\nRequis : les quatre leçons du Savoir des bêtes terminées, et le niveau 25 dans au moins une des quatre compétences de base (combat, magie, récolte ou artisanat).\nVous apprendrez à apprivoiser les bêtes (Apprivoiser), recevrez un bâton d'apprivoisement et apprendrez à appeler votre compagnon (Appel du compagnon, Compagnon : Butin, Lien du compagnon 1).]
+		r_11_24_mis_desc	[Montrez à Vao Pa-Sang que vous pouvez marcher parmi des bêtes sauvages sans combattre, et présentez-lui un fragment de peau de yubo.\nRequis : les quatre leçons du Savoir des bêtes terminées, et le niveau 25 dans au moins une des quatre compétences de base (combat, magie, récolte ou artisanat).\nVous apprendrez à apprivoiser les bêtes (Apprivoiser), recevrez un bâton d'apprivoisement et apprendrez à donner des ordres à votre compagnon (Ordre au compagnon, Ordre : Butin, Lien du compagnon 1).]
 
 }
 

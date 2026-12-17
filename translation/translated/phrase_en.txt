@@ -12297,21 +12297,63 @@ EGS_COMPANION_CARE_START ()
 
 }
 
+EGS_COMPANION_TIRED ()
+{
+			[&SYS&Your companion is too tired to keep going. It needs a moment to catch its breath.]
+
+}
+
+CALL_COMPANION_GUARD_PREDATOR_ONLY ()
+{
+			[&CHK&Only a predator companion can guard.]
+
+}
+
+CALL_COMPANION_PREDATOR_NO_HEAL ()
+{
+			[&CHK&A predator companion cannot heal or care.]
+
+}
+
+COMPANION_KNOCKED_OUT (int n)
+{
+			[&SYS&Your companion is knocked out! You can call it again in $n$ minutes.]
+
+}
+
+CALL_COMPANION_KNOCKED_OUT (int n)
+{
+			[&CHK&Your companion is still recovering. You can call it again in $n$ seconds.]
+
+}
+
+EGS_COMPANION_GUARD_LEVEL (int level)
+{
+			[&SYS&Your companion's Guard skill is now level $level$.]
+
+}
+
 CALL_COMPANION_IN_COMBAT ()
 {
-			[&CHK&You cannot call your companion while you are fighting.]
+			[&CHK&You cannot command your companion while you are fighting.]
 
 }
 
 CALL_COMPANION_BOND (int n)
 {
-			[&CHK&This stanza gives your companion $n$ roles: a Companion Bond that pays for $n$ roles is needed.]
+			[&CHK&This stanza has $n$ roles: add a Companion Bond that holds them (each Bond level holds one role: Bond 1 one role, Bond 2 two, Bond 3 three).]
 
 }
 
 CALL_COMPANION_NO_ROLE ()
 {
 			[&CHK&This stanza gives your companion no role: add a Companion Bond and at least one role (Loot, Heal or Care).]
+
+}
+
+CALL_COMPANION_NO_FOCUS ()
+{
+			[&CHK&Heal and Care need their stats: add a stat brick in the slot to the right of the role in the action composer (HP, Sap or Stamina for Heal, Life or Stability for Care): one for Command Heal and Command Care, two different ones for Heal: Alternate and Heal: Shared. Care: Shared needs none.]
 
 }
 
@@ -12323,7 +12365,7 @@ CALL_COMPANION_NO_ITEM ()
 
 CALL_COMPANION_INTERRUPTED ()
 {
-			[&CHK&Calling your companion is interrupted.]
+			[&CHK&Commanding your companion is interrupted.]
 
 }
 
@@ -76797,6 +76839,12 @@ TELEPORTER_NOT_ENOUGH_MONEY (money m)
 
 }
 
+TELEPORT_TICKET_PAID (money m)
+{
+			[&SYS&The teleport ticket cost you $m$ dappers.]
+
+}
+
 TELEPORTER_FAME_TOO_LOW ()
 {
 			[&CHK&Your allegiance or fame is not high enough to use this teleporter altar.]
@@ -79864,7 +79912,7 @@ R_11_21_MIS_TITLE (bot giver)
 // HASH_VALUE 1E0643979563F4F7
 R_11_21_MIS_DESC (bot giver)
 {
-		r_11_21_mis_desc	[Show Ulyton Abygrian that you can walk among wild yubos without a fight, and present him a fragment of yubo skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to call your companion (Call Companion, Companion Loot, Companion Bond 1).]
+		r_11_21_mis_desc	[Show Ulyton Abygrian that you can walk among wild yubos without a fight, and present him a fragment of yubo skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to command your companion (Command Companion, Command Loot, Companion Bond 1).]
 
 }
 
@@ -80107,7 +80155,7 @@ R_11_22_MIS_TITLE (bot giver)
 // HASH_VALUE 3C68F79D770E0EA1
 R_11_22_MIS_DESC (bot giver)
 {
-		r_11_22_mis_desc	[Show Varo Linia that you can walk among wild caprynis without a fight, and present him a fragment of capryni skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to call your companion (Call Companion, Companion Loot, Companion Bond 1).]
+		r_11_22_mis_desc	[Show Varo Linia that you can walk among wild caprynis without a fight, and present him a fragment of capryni skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to command your companion (Command Companion, Command Loot, Companion Bond 1).]
 
 }
 
@@ -80351,7 +80399,7 @@ R_11_23_MIS_TITLE (bot giver)
 // HASH_VALUE 0000000000000000
 R_11_23_MIS_DESC (bot giver)
 {
-		r_11_23_mis_desc	[Show O'Cauty Eoppie that you can walk among wild messabs without a fight, and present him a fragment of messab skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to call your companion (Call Companion, Companion Loot, Companion Bond 1).]
+		r_11_23_mis_desc	[Show O'Cauty Eoppie that you can walk among wild messabs without a fight, and present him a fragment of messab skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to command your companion (Command Companion, Command Loot, Companion Bond 1).]
 
 }
 
@@ -80449,12 +80497,6 @@ TAME_BEAST_LEAVING ()
 
 }
 
-TAME_NEED_PREDATOR_LORE ()
-{
-			[&CHK&Taming a carnivore needs the Predator Lore option.]
-
-}
-
 TAME_BEAST_HURT ()
 {
 			[&CHK&The beast is hurt or angry: it must be unhurt and calm to be tamed.]
@@ -80515,6 +80557,12 @@ TAME_FAILED ()
 
 }
 
+TAMING_SP_REFUND (int n)
+{
+			[&CHK&Taming prices have been lowered: $n$ skill points were given back to you for the Taming bricks you already know.]
+
+}
+
 TAME_KEEP_PENDING ()
 {
 			[&CHK&First choose whether you keep the beast you have just tamed.]
@@ -80554,6 +80602,73 @@ TAME_KEEP_BAG_FULL (creature_model c)
 TAME_ALREADY_KNOWN (creature_model c)
 {
 			[&SYS&The beast calms down. You already have a $c$ in your bestiary: you let it go.]
+
+}
+
+PREDATOR_WEAKENED (creature_model c)
+{
+			[&SYS&The $c$ is weakened: subdue it now!]
+
+}
+
+COMPANION_SCUFFLE_START (creature_model c, player p, creature_model b)
+{
+			[&SYS&Your $c$ and $p$'s $b$ start a scuffle!]
+
+}
+
+COMPANION_SCUFFLE_END ()
+{
+			[&SYS&The scuffle is over.]
+
+}
+
+COMPANION_KILLING_BLOW (creature_model c)
+{
+			[&SYS&Your $c$ delivers a killing blow!]
+
+}
+
+COMPANION_PR_UNEASY (creature_model c)
+{
+			[&SYS&Your $c$ is uneasy in the Prime Roots.]
+
+}
+
+COMPANION_PR_BOLT (creature_model c)
+{
+			[&SYS&Your $c$ panics and bolts!]
+
+}
+
+COMPANION_PR_CALM (creature_model c)
+{
+			[&SYS&Your $c$ calms down.]
+
+}
+
+
+TAME_PREDATOR_USE_SUBDUE ()
+{
+			[&CHK&A predator cannot be tamed: weaken it, then subdue it.]
+
+}
+
+SUBDUE_NOT_WEAKENED ()
+{
+			[&CHK&The beast is not weakened enough to be subdued.]
+
+}
+
+SUBDUE_FAILED (creature_model c)
+{
+			[&SYS&The $c$ resists and can no longer be subdued!]
+
+}
+
+SUBDUE_RESISTED ()
+{
+			[&CHK&This beast can no longer be subdued.]
 
 }
 
@@ -80746,7 +80861,7 @@ R_11_24_MIS_TITLE (bot giver)
 
 R_11_24_MIS_DESC (bot giver)
 {
-		r_11_24_mis_desc	[Show Vao Pa-Sang that you can walk among wild beasts without a fight, and present him a fragment of yubo skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to call your companion (Call Companion, Companion Loot, Companion Bond 1).]
+		r_11_24_mis_desc	[Show Vao Pa-Sang that you can walk among wild beasts without a fight, and present him a fragment of yubo skin.\nRequires: the four Beastlore lessons completed, and level 25 in at least one of the four base skills (fight, magic, harvest or craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to command your companion (Command Companion, Command Loot, Companion Bond 1).]
 
 }
 

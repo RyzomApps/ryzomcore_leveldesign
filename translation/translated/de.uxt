@@ -4322,6 +4322,7 @@ uiRepeatEmotesOff	[Emotes werden nicht mehr wiederholt.]
 uiMissionNextStep	[Danach:]
 uiMissionReward	[Belohnung:]
 uiMissionRewardXp	[XP]
+uiMissionRewardXpUpTo	[bis zu %xp XP (weniger für schwächere Ziele)]
 uiMissionRewardFame	[%amount Ruhm bei %faction]
 uiMissionType_Craft	[Herstellen]
 uiMissionType_Hunt	[Jagd]
@@ -7276,6 +7277,7 @@ uitabInvPAPacker3	[PACKTIER 4]
 // HASH_VALUE 04D037238240F22D
 // INDEX 1739
 uitabInvPADemon3	[DÄMON 4]
+uitabInvPADemon4	[Begleitertasche]
 
 // HASH_VALUE CB21A82C8BA1B420
 // INDEX 1740
@@ -9221,6 +9223,7 @@ uimCristalReload	[Gegenstand in rechter Hand aufladen]
 // HASH_VALUE 7691EC4EBF01B44D
 // INDEX 2220
 uimTeleportUse	[Teleportieren]
+uimTeleportUsePrice	[Teleportieren (%price Dapper)]
 
 // HASH_VALUE 0370002437E0F836
 // INDEX 2221
@@ -19707,6 +19710,9 @@ uiPABagTitleDemon2	[DÄMON 3]
 // HASH_VALUE 7BAEC02588AF76E6
 // INDEX 4723
 uiPABagTitleDemon3	[DÄMON 4]
+uiPABagTitleMount9	[Begleitertasche]
+uiPABagTitlePacker9	[Begleitertasche]
+uiPABagTitleDemon9	[Begleitertasche]
 
 // HASH_VALUE E6E73C38AB06C7B5
 // INDEX 4724
@@ -19767,6 +19773,7 @@ uimMtPaDemon2	[DÄMON 3]
 // HASH_VALUE 7BAEC02588AF76E6
 // INDEX 4738
 uimMtPaDemon3	[DÄMON 4]
+uimMtPaDemon4	[Begleitertasche]
 
 // HASH_VALUE CB21A82C8BA1B420
 // INDEX 4739
@@ -24709,6 +24716,8 @@ uiQuickEmote	[Hallo!]
 // INDEX 5840
 uimChatTab	[Tab]
 
+uimChatLangChannels	[Sprachkanäle]
+
 // HASH_VALUE 9E5240C6E7967FBD
 // INDEX 5841
 uiDefaultChatInput	[** Klicke auf ENTER, um zu chatten **]
@@ -26782,6 +26791,7 @@ uittConsiderTargetNoSelection	[Kein Ziel ausgewählt]
 // HASH_VALUE 650D15C4888305BE
 // INDEX 6337
 uittConsiderTargetLevel	[Stufe des ausgewählten Ziels\n
+uittConsiderTooStrong	[Das Ziel ist @{F00F}viel stärker@{FFFF} als du: mehr als 10 Stufen über deiner (10 mehr für jeden Spieler deines Teams).]
 	Die @{FFFE}Farbe des Kreises@{FFFF} zeigt die Stufe der Region an. Rechtsklick und Klick auf 'Hilfe' erklärt mehr.\n
 	Die @{FFFE}Stufe des Ziels@{FFFF} ist nur bis zu 10 Stufen über deiner erkennbar; plus je 10 Stufen für jedes Teammitglied. @{FFFE}Kampfstufen von Spielern@{FFFF} sind nur im PvP-Modus sichtbar.]
 
@@ -29339,6 +29349,7 @@ uihelpItemCompanion	[Begleiter: %companion_species\nName: %companion_name%compan
 uihelpCompanionRowLoot	[Beute: Stufe %level]
 uihelpCompanionRowHeal	[Heilung: Stufe %level]
 uihelpCompanionRowCare	[Pflege: Stufe %level]
+uihelpCompanionRowGuard	[Wache: Stufe %level]
 uihelpCompanionBeastLevel	[Stufe %level]
 
 uihelpTamingStickStats	[@{FFF9}Tiere bis:@{T10}@{FFFF}Stufe %maxlevel\n
@@ -29350,7 +29361,7 @@ uihelpCompanionNoName	[(keiner)]
 
 uihelpCompanionRoles	[Aktive Rollen: %roles]
 
-uihelpCompanionNotCalled	[Nicht gerufen. Eine Stanza „Begleiter rufen“ ruft ihn herbei.]
+uihelpCompanionNotCalled	[Nicht draußen. Eine Stanza „Begleiter befehligen“ holt ihn heraus.]
 
 uihelpCompanionRoleNone	[keine]
 
@@ -29360,11 +29371,22 @@ uihelpCompanionRoleHeal	[Heilung]
 
 uihelpCompanionRoleCare	[Pflege]
 
+uihelpCompanionRoleGuard	[Wache]
+
 uittCompanionRoleLoot	[Rolle Beute: Dein Begleiter läuft zu den Kadavern deiner Opfer und bringt dir deren Beute und Rohmaterialien.\nMit jeder Stufe sammelt er schneller (ein Gegenstand alle 1,2 s, bis hinunter zu einem alle 0,4 s) und holt auch aus größerer Entfernung (15 m, bis zu 20 m).\nEr steigt beim Plündern in Stufen auf. Die höchste Stufe hängt vom Tier ab.]
 
 uittCompanionRoleHeal	[Rolle Heilung: Dein Begleiter heilt deine Trefferpunkte, wenn du verletzt bist.\nMit jeder Stufe heilt er stärker, bis zu dem, was ein Heiler deiner Stufe auf seiner höchsten Stufe heilt. Ein stärkeres Tier heilt etwas mehr.\nEr steigt mit den Trefferpunkten, die er heilt, in Stufen auf. Die höchste Stufe hängt vom Tier ab.]
 
 uittCompanionRoleCare	[Rolle Pflege: Während du an einer Sammelquelle extrahierst, kümmert sich dein Begleiter um sie und erhöht ihre Haltbarkeit und Stabilität.\nMit jeder Stufe wird seine Pflege stärker (3, bis zu 9 pro Pflege) und häufiger (alle 3 s, bis hinunter zu alle 2 s). Auch deine eigene Sammelfertigkeit zählt.\nEr steigt mit jeder Pflege in Stufen auf. Die höchste Stufe hängt vom Tier ab.]
 
+uittCompanionRoleGuard	[Rolle Wache: Wenn dich eine Kreatur angreift, greift dein Raubtier-Begleiter sie an.\nMit jeder Stufe werden seine Treffer stärker, bis zu dem, was ein Nahkämpfer deiner Stufe auf seiner höchsten Stufe austeilt. Ein stärkeres Tier schlägt etwas härter zu.\nEr steigt mit dem Schaden, den er verursacht, in Stufen auf. Die höchste Stufe hängt vom Tier ab. Jeder Treffer kostet Energie: Ist sie aufgebraucht, ruht sich dein Begleiter aus, bis er wieder zu Atem gekommen ist.]
+
 uittCompanionCatchUp	[Lernt schnell]
+
+uittCompanionBar	[@{E42F}Leben @{FFFF}- @{EB2F}Energie]
+uiCompanionEnergy	[Energie]
+uittCompanionHp	[Die Gesundheit deines Begleiters]
+uittCompanionEnergy	[Die Energie deines Begleiters. Seine Aktionen Heilung, Pflege und Wache verbrauchen sie; sie füllt sich wieder auf, wenn er ruht. Ist sie leer, legt sich dein Begleiter hin, bis er wieder genug hat.]
+uittCompanionFear	[Verängstigt: Dein Begleiter fühlt sich in den Urwurzeln unwohl und ist %pct schwächer. Zähmen in den Urwurzeln mildert das.]
+uittSkillTrackerDeathPenalty	[Todesstrafe: noch %pct. Die Erfahrung, die du sammelst, tilgt sie zuerst.]
 

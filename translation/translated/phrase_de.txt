@@ -12527,21 +12527,63 @@ EGS_COMPANION_CARE_START ()
 
 }
 
+EGS_COMPANION_TIRED ()
+{
+			[&SYS&Dein Begleiter ist zu müde, um weiterzumachen. Er braucht einen Moment, um zu Atem zu kommen.]
+
+}
+
+CALL_COMPANION_GUARD_PREDATOR_ONLY ()
+{
+			[&CHK&Nur ein Raubtier-Begleiter kann Wache halten.]
+
+}
+
+CALL_COMPANION_PREDATOR_NO_HEAL ()
+{
+			[&CHK&Ein Raubtier-Begleiter kann weder heilen noch pflegen.]
+
+}
+
+COMPANION_KNOCKED_OUT (int n)
+{
+			[&SYS&Dein Begleiter ist außer Gefecht gesetzt! Du kannst ihn in $n$ Minuten wieder rufen.]
+
+}
+
+CALL_COMPANION_KNOCKED_OUT (int n)
+{
+			[&CHK&Dein Begleiter erholt sich noch. Du kannst ihn in $n$ Sekunden wieder rufen.]
+
+}
+
+EGS_COMPANION_GUARD_LEVEL (int level)
+{
+			[&SYS&Die Fertigkeit Wache deines Begleiters ist jetzt auf Stufe $level$.]
+
+}
+
 CALL_COMPANION_IN_COMBAT ()
 {
-			[&CHK&Du kannst deinen Begleiter nicht rufen, solange du kämpfst.]
+			[&CHK&Du kannst deinem Begleiter keine Befehle geben, solange du kämpfst.]
 
 }
 
 CALL_COMPANION_BOND (int n)
 {
-			[&CHK&Diese Stanza gibt deinem Begleiter $n$ Rollen: Du brauchst eine Begleiter-Bindung, die $n$ Rollen bezahlt.]
+			[&CHK&Diese Stanza hat $n$ Rollen: Füge eine Begleiter-Bindung hinzu, die sie aufnimmt (jede Stufe der Bindung nimmt eine Rolle auf: Bindung 1 eine Rolle, Bindung 2 zwei, Bindung 3 drei).]
 
 }
 
 CALL_COMPANION_NO_ROLE ()
 {
 			[&CHK&Diese Stanza gibt deinem Begleiter keine Rolle: Füge eine Begleiter-Bindung und mindestens eine Rolle (Beute, Heilung oder Pflege) hinzu.]
+
+}
+
+CALL_COMPANION_NO_FOCUS ()
+{
+			[&CHK&Heilung und Pflege brauchen ihre Werte: Füge im Aktionseditor im Platz rechts neben der Rolle einen Wert-Baustein hinzu (Trefferpunkte, Saft oder Ausdauer für Heilung, Leben oder Stabilität für Pflege): einen für Befehl: Heilung und Befehl: Pflege, zwei verschiedene für Heilung abwechselnd und Heilung geteilt. Pflege geteilt braucht keinen.]
 
 }
 
@@ -12553,7 +12595,7 @@ CALL_COMPANION_NO_ITEM ()
 
 CALL_COMPANION_INTERRUPTED ()
 {
-			[&CHK&Das Rufen deines Begleiters wird unterbrochen.]
+			[&CHK&Der Befehl an deinen Begleiter wird unterbrochen.]
 
 }
 
@@ -77308,6 +77350,12 @@ TELEPORTER_NOT_ENOUGH_MONEY (money m)
 
 }
 
+TELEPORT_TICKET_PAID (money m)
+{
+			[&SYS&Das Teleportticket hat dich $m$ Dapper gekostet.]
+
+}
+
 TELEPORTER_FAME_TOO_LOW ()
 {
 			[&CHK&Deine Zugehörigkeit oder dein Ansehen reicht nicht aus, um diesen Teleporter-Altar zu benutzen.]
@@ -80375,7 +80423,7 @@ R_11_21_MIS_TITLE (bot giver)
 // HASH_VALUE 0000000000000000
 R_11_21_MIS_DESC (bot giver)
 {
-		r_11_21_mis_desc	[Zeige Ulyton Abygrian, dass du ohne Kampf unter wilden Yubos wandeln kannst, und übergib ihm ein Yubo-Hautstück.\nVoraussetzung: die vier Tierkunde-Lektionen abgeschlossen und Stufe 25 in mindestens einer der vier Grundfertigkeiten (Kampf, Magie, Rohstoffernte oder Handwerk).\nDu lernst, Tiere zu zähmen (Zähmen), erhältst einen Zähmstab und lernst, deinen Begleiter zu rufen (Begleiter rufen, Begleiter-Beute, Begleiter-Bindung 1).]
+		r_11_21_mis_desc	[Zeige Ulyton Abygrian, dass du ohne Kampf unter wilden Yubos wandeln kannst, und übergib ihm ein Yubo-Hautstück.\nVoraussetzung: die vier Tierkunde-Lektionen abgeschlossen und Stufe 25 in mindestens einer der vier Grundfertigkeiten (Kampf, Magie, Rohstoffernte oder Handwerk).\nDu lernst, Tiere zu zähmen (Zähmen), erhältst einen Zähmstab und lernst, deinem Begleiter Befehle zu geben (Begleiter befehligen, Befehl: Beute, Begleiter-Bindung 1).]
 
 }
 
@@ -80618,7 +80666,7 @@ R_11_22_MIS_TITLE (bot giver)
 // HASH_VALUE 0000000000000000
 R_11_22_MIS_DESC (bot giver)
 {
-		r_11_22_mis_desc	[Zeige Varo Linia, dass du ohne Kampf unter wilden Caprynis wandeln kannst, und übergib ihm ein Capryni-Hautstück.\nVoraussetzung: die vier Tierkunde-Lektionen abgeschlossen und Stufe 25 in mindestens einer der vier Grundfertigkeiten (Kampf, Magie, Rohstoffernte oder Handwerk).\nDu lernst, Tiere zu zähmen (Zähmen), erhältst einen Zähmstab und lernst, deinen Begleiter zu rufen (Begleiter rufen, Begleiter-Beute, Begleiter-Bindung 1).]
+		r_11_22_mis_desc	[Zeige Varo Linia, dass du ohne Kampf unter wilden Caprynis wandeln kannst, und übergib ihm ein Capryni-Hautstück.\nVoraussetzung: die vier Tierkunde-Lektionen abgeschlossen und Stufe 25 in mindestens einer der vier Grundfertigkeiten (Kampf, Magie, Rohstoffernte oder Handwerk).\nDu lernst, Tiere zu zähmen (Zähmen), erhältst einen Zähmstab und lernst, deinem Begleiter Befehle zu geben (Begleiter befehligen, Befehl: Beute, Begleiter-Bindung 1).]
 
 }
 
@@ -80862,7 +80910,7 @@ R_11_23_MIS_TITLE (bot giver)
 // HASH_VALUE 0000000000000000
 R_11_23_MIS_DESC (bot giver)
 {
-		r_11_23_mis_desc	[Zeige O'Cauty Eoppie, dass du ohne Kampf unter wilden Messabs wandeln kannst, und übergib ihm ein Messab-Hautstück.\nVoraussetzung: die vier Tierkunde-Lektionen abgeschlossen und Stufe 25 in mindestens einer der vier Grundfertigkeiten (Kampf, Magie, Rohstoffernte oder Handwerk).\nDu lernst, Tiere zu zähmen (Zähmen), erhältst einen Zähmstab und lernst, deinen Begleiter zu rufen (Begleiter rufen, Begleiter-Beute, Begleiter-Bindung 1).]
+		r_11_23_mis_desc	[Zeige O'Cauty Eoppie, dass du ohne Kampf unter wilden Messabs wandeln kannst, und übergib ihm ein Messab-Hautstück.\nVoraussetzung: die vier Tierkunde-Lektionen abgeschlossen und Stufe 25 in mindestens einer der vier Grundfertigkeiten (Kampf, Magie, Rohstoffernte oder Handwerk).\nDu lernst, Tiere zu zähmen (Zähmen), erhältst einen Zähmstab und lernst, deinem Begleiter Befehle zu geben (Begleiter befehligen, Befehl: Beute, Begleiter-Bindung 1).]
 
 }
 
@@ -80960,12 +81008,6 @@ TAME_BEAST_LEAVING ()
 
 }
 
-TAME_NEED_PREDATOR_LORE ()
-{
-			[&CHK&Um ein Raubtier zu zähmen, brauchst du die Option Raubtierkunde.]
-
-}
-
 TAME_BEAST_HURT ()
 {
 			[&CHK&Das Tier ist verletzt oder wütend: Es muss unverletzt und ruhig sein, um gezähmt zu werden.]
@@ -81026,6 +81068,12 @@ TAME_FAILED ()
 
 }
 
+TAMING_SP_REFUND (int n)
+{
+			[&CHK&Die Preise für Zähmen wurden gesenkt: Für die Zähmen-Bausteine, die du schon kennst, wurden dir $n$ Fertigkeitspunkte zurückgegeben.]
+
+}
+
 TAME_KEEP_PENDING ()
 {
 			[&CHK&Entscheide zuerst, ob du das Tier behältst, das du gerade gezähmt hast.]
@@ -81065,6 +81113,73 @@ TAME_KEEP_BAG_FULL (creature_model c)
 TAME_ALREADY_KNOWN (creature_model c)
 {
 			[&SYS&Das Tier beruhigt sich. Du hast bereits einen $c$ in deinem Bestiarium: Du lässt ihn gehen.]
+
+}
+
+PREDATOR_WEAKENED (creature_model c)
+{
+			[&SYS&Der $c$ ist geschwächt: Bezwinge ihn jetzt!]
+
+}
+
+COMPANION_SCUFFLE_START (creature_model c, player p, creature_model b)
+{
+			[&SYS&Dein Begleiter $c$ und der Begleiter $b$ von $p$ beginnen eine Rauferei!]
+
+}
+
+COMPANION_SCUFFLE_END ()
+{
+			[&SYS&Die Rauferei ist vorbei.]
+
+}
+
+COMPANION_KILLING_BLOW (creature_model c)
+{
+			[&SYS&Dein Begleiter $c$ versetzt den Todesstoß!]
+
+}
+
+COMPANION_PR_UNEASY (creature_model c)
+{
+			[&SYS&Dein Begleiter $c$ fühlt sich in den Urwurzeln unwohl.]
+
+}
+
+COMPANION_PR_BOLT (creature_model c)
+{
+			[&SYS&Dein Begleiter $c$ gerät in Panik und rennt davon!]
+
+}
+
+COMPANION_PR_CALM (creature_model c)
+{
+			[&SYS&Dein Begleiter $c$ beruhigt sich.]
+
+}
+
+
+TAME_PREDATOR_USE_SUBDUE ()
+{
+			[&CHK&Ein Raubtier kann nicht gezähmt werden: Schwäche es und bezwinge es dann.]
+
+}
+
+SUBDUE_NOT_WEAKENED ()
+{
+			[&CHK&Das Tier ist nicht geschwächt genug, um bezwungen zu werden.]
+
+}
+
+SUBDUE_FAILED (creature_model c)
+{
+			[&SYS&Der $c$ wehrt sich und kann nicht mehr bezwungen werden!]
+
+}
+
+SUBDUE_RESISTED ()
+{
+			[&CHK&Dieses Tier kann nicht mehr bezwungen werden.]
 
 }
 
@@ -81257,7 +81372,7 @@ R_11_24_MIS_TITLE (bot giver)
 
 R_11_24_MIS_DESC (bot giver)
 {
-		r_11_24_mis_desc	[Zeige Vao Pa-Sang, dass du ohne Kampf unter wilden Tieren wandeln kannst, und übergib ihm ein Yubo-Hautstück.\nVoraussetzung: die vier Tierkunde-Lektionen abgeschlossen und Stufe 25 in mindestens einer der vier Grundfertigkeiten (Kampf, Magie, Rohstoffernte oder Handwerk).\nDu lernst, Tiere zu zähmen (Zähmen), erhältst einen Zähmstab und lernst, deinen Begleiter zu rufen (Begleiter rufen, Begleiter-Beute, Begleiter-Bindung 1).]
+		r_11_24_mis_desc	[Zeige Vao Pa-Sang, dass du ohne Kampf unter wilden Tieren wandeln kannst, und übergib ihm ein Yubo-Hautstück.\nVoraussetzung: die vier Tierkunde-Lektionen abgeschlossen und Stufe 25 in mindestens einer der vier Grundfertigkeiten (Kampf, Magie, Rohstoffernte oder Handwerk).\nDu lernst, Tiere zu zähmen (Zähmen), erhältst einen Zähmstab und lernst, deinem Begleiter Befehle zu geben (Begleiter befehligen, Befehl: Beute, Begleiter-Bindung 1).]
 
 }
 

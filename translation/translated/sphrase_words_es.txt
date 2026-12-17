@@ -3986,6 +3986,7 @@ _0000000000000000	abckarsea01	Grade 1 Karavaneer Shield Pattern		a	the				Plan F
 _0000000000000000	abckarsea02	Grade 2 Karavaneer Shield Pattern		a	the				Plan For Grade 2 Karavaneer Shield
 _0000000000000000	abckarsea03	Grade 3 Karavaneer Shield Pattern		a	the				Plan For Grade 3 Karavaneer Shield
 _A23B442031816978	ABTTR01	Domar		un	el				Doma a una bestia de nivel 10 o inferior y la convierte en tu compañero. Incluye las estancias Domar y bestia de nivel 10 y un crédito de concentración.
+_1BF0F7B31D9ADEF6	ABTTR02	Someter		un	el				Somete a un depredador debilitado de nivel 10 o inferior y lo convierte en tu compañero. Incluye las estancias Someter y bestia de nivel 10 y un crédito de concentración.
 _4CD5BE958671E323	ABTTL02	Domar Bestia nv 20		una	la				Doma bestias hasta el nivel 20.
 _4CD5BE958681E724	ABTTL03	Domar Bestia nv 30		una	la				Doma bestias hasta el nivel 30.
 _4CD5BE958691EB25	ABTTL04	Domar Bestia nv 40		una	la				Doma bestias hasta el nivel 40.
@@ -4042,11 +4043,20 @@ _4AC66F5C245CF63F	ABTTOE02	Conocimiento del Ecosistema: Bosque		un	el				Añade 
 _480C082B7456B557	ABTTOE03	Conocimiento del Ecosistema: Lagos		un	el				Añade un 15% a la probabilidad de domar bestias de los Lagos.
 _C9E69760A56B9E3A	ABTTOE04	Conocimiento del Ecosistema: Selva		un	el				Añade un 15% a la probabilidad de domar bestias de la Selva.
 _D5B4D6B6EE2544A5	ABTTOE05	Conocimiento del Ecosistema: Raíces Primarias		un	el				Añade un 15% a la probabilidad de domar bestias de las Raíces Primarias.
-_0000000000000000	ABTTK01	Llamar al Compañero		un	el				Llama a tu compañero a tu lado, con el rol de Saqueo y un Vínculo de Compañero.
-_A65227FDEC135C18	ABTTKH01	Curación del Compañero		una	la				Rol: el compañero te cura. Cuesta 10, pagados por un Vínculo de Compañero.
-_345B5C735BE245F7	ABTTKC01	Cuidado del Compañero		un	el				Rol: el compañero atiende las fuentes de recolección que extraes. Cuesta 10, pagados por un Vínculo de Compañero.
-_B4321DA191D05F86	ABTTKB02	Vínculo de Compañero 2		un	el				Paga 2 roles de compañero en una estancia de Llamar al Compañero.
-_D21DF24079B2CA5F	ABTTKB03	Vínculo de Compañero 3		un	el				Paga 3 roles de compañero en una estancia de Llamar al Compañero.
+_0000000000000000	ABTTK01	Ordenar al Compañero		un	el				Da órdenes a tu compañero, con el rol de Saqueo, un Vínculo de Compañero y un Crédito de Concentración.
+_A65227FDEC135C18	ABTTKH01	Orden: Curación		una	la				Rol: el compañero te cura.
+_B4225DC6392681D1	ABTTKH02	Orden: Curación alterna		una	la				Rol: el compañero te cura como Orden: Curación, pero actúa sobre dos estadísticas que eliges: cada lanzamiento va a la más baja de las dos (en proporción a su máximo). Lleva dos estadísticas en las ranuras a su derecha. Se aprende en Domesticación 125.
+_9068F62ABAC85C4A	ABTTKH03	Orden: Curación compartida		una	la				Rol: el compañero te cura como Orden: Curación, pero actúa sobre dos estadísticas distintas a la vez: cada lanzamiento se reparte 60/40 a favor de la más baja. Lleva dos estadísticas en las ranuras a su derecha. Se aprende en Domesticación 150.
+_345B5C735BE245F7	ABTTKC01	Orden: Cuidado		una	la				Rol: el compañero atiende las fuentes de recolección que extraes.
+_F6D5A6746FC084E5	ABTTKC03	Orden: Cuidado compartido		una	la				Rol: el compañero atiende, como Orden: Cuidado, las fuentes de recolección que extraes, pero sobre las dos barras a la vez: cada cuidado se reparte 60/40 a favor de la más cercana a agotarse. Se aprende en Domesticación 150.
+_B4321DA191D05F86	ABTTKB02	Vínculo de Compañero 2		un	el				Permite que una estancia de Ordenar al Compañero tenga 2 roles (Saqueo, Curación o Cuidado; un depredador: Saqueo o Guardia).
+_D21DF24079B2CA5F	ABTTKB03	Vínculo de Compañero 3		un	el				Permite que una estancia de Ordenar al Compañero tenga 3 roles (Saqueo, Curación o Cuidado; un depredador: Saqueo o Guardia).
+_497FC3E7D762E727	ABTTKPC02	Estabilidad		un	el				Estadística: el rol de Cuidado atiende la estabilidad de la fuente (su riesgo de explosión). Va en la ranura a la derecha del rol de Cuidado. Se aprende en Domesticación 50.
+_6976659492497702	ABTTKPH02	Savia		un	el				Estadística: el rol de Curación restaura tu savia. Va en la ranura a la derecha del rol de Curación. Se aprende en Domesticación 80.
+_7A1E0EDAA569DA9E	ABTTKPH03	Resistencia		un	el				Estadística: el rol de Curación restaura tu resistencia. Va en la ranura a la derecha del rol de Curación. Se aprende en Domesticación 80.
+_F6F2DD7876FEC670	ABTTKG01	Orden: Guardia		una	la				Rol: tu compañero depredador ataca a todo lo que te ataque. Nunca empieza una pelea y no atrae la atención del enemigo.
+_0D5D8D2C4AE05BE5	ABTTOL02	Golpe mortal		un	el				Opción de una acción Ordenar al Compañero, que se añade a la derecha de Orden: Guardia (sin Guardia no hace nada). Cuando el golpe de tu compañero depredador en Guardia deja a una criatura casi vencida, puede asestarle un golpe mortal y acabar con ella. Un jefe debe estar antes por debajo del 5 % de su vida. No funciona con criaturas con nombre.
+_32837AA43BB21C55	ABTTKT01	Provocar		un	el				Opción de una acción Ordenar al Compañero, que se añade a la derecha de Orden: Guardia (sin Guardia no hace nada). Cada 3 segundos, tu compañero depredador provoca a la criatura con la que luchas, y esta puede volverse contra tu compañero en lugar de contra ti. Un jefe o una criatura con nombre se resiste más a menudo. Cada provocación cuesta energía.
 _A682BCF84684C460	abcfmea40_fts	Plan de Vara de Doma Fyros - Calidad Básica		un	el				Plan de fabricación de varas de doma Fyros.
 _1ACE5DB4C1A87C7E	abcfmea41_fts_2	Plan de Vara de Doma Fyros - Calidad Media		un	el				Plan de fabricación de varas de doma Fyros de calidad media.
 _E6FC9C09FD418E66	abcfmea42_fts_3	Plan de Vara de Doma Fyros - Calidad Alta		un	el				Plan de fabricación de varas de doma Fyros de calidad alta.

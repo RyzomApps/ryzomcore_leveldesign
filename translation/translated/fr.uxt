@@ -4322,6 +4322,7 @@ uiRepeatEmotesOff	[Les emotes ne se répètent plus.]
 uiMissionNextStep	[Ensuite :]
 uiMissionReward	[Récompense :]
 uiMissionRewardXp	[XP]
+uiMissionRewardXpUpTo	[jusqu'à %xp XP (moins pour des cibles plus faibles)]
 uiMissionRewardFame	[%amount renommée %faction]
 uiMissionType_Craft	[Fabrication]
 uiMissionType_Hunt	[Chasse]
@@ -7276,6 +7277,7 @@ uitabInvPAPacker3	[MEKTOUB 4]
 // HASH_VALUE 04D037238240F22D
 // INDEX 1739
 uitabInvPADemon3	[DÉMON 4]
+uitabInvPADemon4	[Sac du compagnon]
 
 // HASH_VALUE CB21A82C8BA1B420
 // INDEX 1740
@@ -9221,6 +9223,7 @@ uimCristalReload	[Recharger l'arme de la main droite]
 // HASH_VALUE 7691EC4EBF01B44D
 // INDEX 2220
 uimTeleportUse	[Utiliser le téléporteur]
+uimTeleportUsePrice	[Utiliser le téléporteur (%price dappers)]
 
 // HASH_VALUE 0370002437E0F836
 // INDEX 2221
@@ -19709,6 +19712,9 @@ uiPABagTitleDemon2	[DÉMON 3]
 // HASH_VALUE 7BAEC02588AF76E6
 // INDEX 4723
 uiPABagTitleDemon3	[DÉMON 4]
+uiPABagTitleMount9	[Sac du compagnon]
+uiPABagTitlePacker9	[Sac du compagnon]
+uiPABagTitleDemon9	[Sac du compagnon]
 
 // HASH_VALUE E6E73C38AB06C7B5
 // INDEX 4724
@@ -19769,6 +19775,7 @@ uimMtPaDemon2	[Démon 3]
 // HASH_VALUE 7BAEC02588AF76E6
 // INDEX 4738
 uimMtPaDemon3	[Démon 4]
+uimMtPaDemon4	[Sac du compagnon]
 
 // HASH_VALUE CB21A82C8BA1B420
 // INDEX 4739
@@ -24717,6 +24724,8 @@ uiQuickEmote	[/hello]
 // INDEX 5840
 uimChatTab	[Onglets]
 
+uimChatLangChannels	[Canaux de langue]
+
 // HASH_VALUE 9E5240C6E7967FBD
 // INDEX 5841
 uiDefaultChatInput	[** Appuyez sur ENTRÉE pour discuter **]
@@ -26791,6 +26800,7 @@ uittConsiderTargetNoSelection	[Aucune cible séléctionnée]
 // HASH_VALUE 650D15C4888305BE
 // INDEX 6337
 uittConsiderTargetLevel	[@{6F6F}Niveau@{FFFF} de la cible séléctionnée]
+uittConsiderTooStrong	[La cible est @{F00F}bien plus forte@{FFFF} que vous : plus de 10 niveaux au-dessus du vôtre (10 de plus par joueur de votre équipe).]
 
 // HASH_VALUE 0AB7FA32A8511BE3
 // INDEX 6338
@@ -29347,6 +29357,7 @@ uihelpItemCompanion	[Compagnon : %companion_species\nNom : %companion_name%compa
 uihelpCompanionRowLoot	[Butin : niveau %level]
 uihelpCompanionRowHeal	[Soins : niveau %level]
 uihelpCompanionRowCare	[Entretien : niveau %level]
+uihelpCompanionRowGuard	[Garde : niveau %level]
 uihelpCompanionBeastLevel	[Niveau %level]
 
 uihelpTamingStickStats	[@{FFF9}Bêtes jusqu'au :@{T10}@{FFFF}niveau %maxlevel\n
@@ -29358,7 +29369,7 @@ uihelpCompanionNoName	[(aucun)]
 
 uihelpCompanionRoles	[Rôles actifs : %roles]
 
-uihelpCompanionNotCalled	[Non appelé. Une action Appel du compagnon le fait venir.]
+uihelpCompanionNotCalled	[Non sorti. Une action Ordre au compagnon le fait venir.]
 
 uihelpCompanionRoleNone	[aucun]
 
@@ -29368,11 +29379,22 @@ uihelpCompanionRoleHeal	[Soins]
 
 uihelpCompanionRoleCare	[Entretien]
 
+uihelpCompanionRoleGuard	[Garde]
+
 uittCompanionRoleLoot	[Rôle Butin : votre compagnon court jusqu'aux cadavres de vos victimes et vous rapporte leur butin et leurs matières premières.\nChaque niveau le rend plus rapide (un objet toutes les 1,2 s, jusqu'à un toutes les 0,4 s) et l'envoie chercher plus loin (15 m, jusqu'à 20 m).\nIl gagne des niveaux en ramassant du butin. Le niveau maximal dépend de la bête.]
 
 uittCompanionRoleHeal	[Rôle Soins : votre compagnon vous soigne quand vous êtes blessé.\nChaque niveau renforce ses soins, jusqu'à égaler ce que soigne un soigneur de votre niveau à son plus haut niveau. Une bête plus forte soigne un peu plus.\nIl gagne des niveaux avec les points de vie qu'il soigne. Le niveau maximal dépend de la bête.]
 
 uittCompanionRoleCare	[Rôle Entretien : pendant que vous extrayez une source de prospection, votre compagnon s'en occupe et augmente sa conservation et sa stabilité.\nChaque niveau renforce ses soins (3, jusqu'à 9 par soin) et les rend plus fréquents (toutes les 3 s, jusqu'à toutes les 2 s). Votre propre compétence de prospection compte aussi.\nIl gagne des niveaux en s'occupant de la source. Le niveau maximal dépend de la bête.]
 
+uittCompanionRoleGuard	[Rôle Garde : quand une créature vous attaque, votre compagnon prédateur l'attaque.\nChaque niveau renforce ses coups, jusqu'à égaler ce que frappe un combattant de mêlée de votre niveau à son plus haut niveau. Une bête plus forte frappe un peu plus fort.\nIl gagne des niveaux avec les dégâts qu'il inflige. Le niveau maximal dépend de la bête. Chaque coup consomme de l'énergie : quand il n'en a plus, votre compagnon se repose jusqu'à reprendre son souffle.]
+
 uittCompanionCatchUp	[Apprend vite]
+
+uittCompanionBar	[@{E42F}Vie @{FFFF}- @{EB2F}Énergie]
+uiCompanionEnergy	[Énergie]
+uittCompanionHp	[La santé de votre compagnon]
+uittCompanionEnergy	[L'énergie de votre compagnon. Ses actions Soins, Entretien et Garde la consomment ; elle se recharge quand il se repose. À court d'énergie, votre compagnon se couche jusqu'à en avoir assez.]
+uittCompanionFear	[Effrayé : votre compagnon est mal à l'aise dans les Primes Racines et %pct plus faible. L'apprivoisement dans les Primes Racines l'apaise.]
+uittSkillTrackerDeathPenalty	[Pénalité de mort : %pct restant. L'expérience que vous gagnez la rembourse d'abord.]
 

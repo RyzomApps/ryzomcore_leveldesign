@@ -3986,6 +3986,7 @@ _0000000000000000	abckarsea01	Grade 1 Karavaneer Shield Pattern		a	the				Plan F
 _0000000000000000	abckarsea02	Grade 2 Karavaneer Shield Pattern		a	the				Plan For Grade 2 Karavaneer Shield
 _0000000000000000	abckarsea03	Grade 3 Karavaneer Shield Pattern		a	the				Plan For Grade 3 Karavaneer Shield
 _A23B442031816978	ABTTR01	Apprivoiser		un	l'\d				Apprivoise une bête de niveau 10 ou moins et en fait votre compagnon. Comprend les briques Apprivoiser et niveau de bête 10, et un crédit de Concentration.
+_1BF0F7B31D9ADEF6	ABTTR02	Soumettre		un	le				Soumet un prédateur affaibli de niveau 10 ou moins et en fait votre compagnon. Comprend les briques Soumettre et niveau de bête 10, et un crédit de Concentration.
 _4CD5BE958671E323	ABTTL02	Apprivoiser bête niv. 20		un	l'\d				Apprivoise les bêtes jusqu'au niveau 20.
 _4CD5BE958681E724	ABTTL03	Apprivoiser bête niv. 30		un	l'\d				Apprivoise les bêtes jusqu'au niveau 30.
 _4CD5BE958691EB25	ABTTL04	Apprivoiser bête niv. 40		un	l'\d				Apprivoise les bêtes jusqu'au niveau 40.
@@ -4042,11 +4043,20 @@ _4AC66F5C245CF63F	ABTTOE02	Savoir de l'écosystème : Forêt		un	le				Ajoute 15
 _480C082B7456B557	ABTTOE03	Savoir de l'écosystème : Lacs		un	le				Ajoute 15 % aux chances d'apprivoiser les bêtes des Lacs.
 _C9E69760A56B9E3A	ABTTOE04	Savoir de l'écosystème : Jungle		un	le				Ajoute 15 % aux chances d'apprivoiser les bêtes de la Jungle.
 _D5B4D6B6EE2544A5	ABTTOE05	Savoir de l'écosystème : Primes Racines		un	le				Ajoute 15 % aux chances d'apprivoiser les bêtes des Primes Racines.
-_0000000000000000	ABTTK01	Appel du compagnon		un	l'\d				Appelle votre compagnon à vos côtés, avec le rôle Butin et un Lien du compagnon.
-_A65227FDEC135C18	ABTTKH01	Compagnon : Soins		un	le				Rôle : le compagnon vous soigne. Coûte 10, payé par un Lien du compagnon.
-_345B5C735BE245F7	ABTTKC01	Compagnon : Entretien		un	le				Rôle : le compagnon s'occupe des sources de matières premières que vous extrayez. Coûte 10, payé par un Lien du compagnon.
-_B4321DA191D05F86	ABTTKB02	Lien du compagnon 2		un	le				Paie 2 rôles du compagnon dans une action Appel du compagnon.
-_D21DF24079B2CA5F	ABTTKB03	Lien du compagnon 3		un	le				Paie 3 rôles du compagnon dans une action Appel du compagnon.
+_0000000000000000	ABTTK01	Ordre au compagnon		un	l'\d				Donne des ordres à votre compagnon, avec le rôle Butin, un Lien du compagnon et un Crédit de Concentration.
+_A65227FDEC135C18	ABTTKH01	Ordre : Soins		un	le				Rôle : le compagnon vous soigne.
+_B4225DC6392681D1	ABTTKH02	Ordre : Soins alternés		un	le				Rôle : le compagnon vous soigne, comme Ordre : Soins, mais agit sur deux statistiques de votre choix : chaque soin va à la plus basse des deux (en proportion de son maximum). Prend deux statistiques dans les emplacements à sa droite. Appris à Apprivoisement 125.
+_9068F62ABAC85C4A	ABTTKH03	Ordre : Soins partagés		un	le				Rôle : le compagnon vous soigne, comme Ordre : Soins, mais agit sur deux statistiques différentes à la fois : chaque soin est partagé 60/40 en faveur de la plus basse. Prend deux statistiques dans les emplacements à sa droite. Appris à Apprivoisement 150.
+_345B5C735BE245F7	ABTTKC01	Ordre : Entretien		un	le				Rôle : le compagnon s'occupe des sources de matières premières que vous extrayez.
+_F6D5A6746FC084E5	ABTTKC03	Ordre : Entretien partagé		un	le				Rôle : le compagnon s'occupe des sources de matières premières que vous extrayez, comme Ordre : Entretien, mais agit sur les deux jauges à la fois : chaque entretien est partagé 60/40 en faveur de la plus proche de la fin. Appris à Apprivoisement 150.
+_B4321DA191D05F86	ABTTKB02	Lien du compagnon 2		un	le				Permet à une action Ordre au compagnon de contenir 2 rôles (Butin, Soins ou Entretien ; un prédateur : Butin ou Garde).
+_D21DF24079B2CA5F	ABTTKB03	Lien du compagnon 3		un	le				Permet à une action Ordre au compagnon de contenir 3 rôles (Butin, Soins ou Entretien ; un prédateur : Butin ou Garde).
+_497FC3E7D762E727	ABTTKPC02	Stabilité		un	le				Statistique : le rôle Entretien s'occupe de la stabilité de la source (son risque d'explosion). Se place dans l'emplacement à droite du rôle Entretien. Appris à Apprivoisement 50.
+_6976659492497702	ABTTKPH02	Sève		un	le				Statistique : le rôle Soins restaure votre sève. Se place dans l'emplacement à droite du rôle Soins. Appris à Apprivoisement 80.
+_7A1E0EDAA569DA9E	ABTTKPH03	Endurance		un	le				Statistique : le rôle Soins restaure votre endurance. Se place dans l'emplacement à droite du rôle Soins. Appris à Apprivoisement 80.
+_F6F2DD7876FEC670	ABTTKG01	Ordre : Garde		un	le				Rôle : votre compagnon prédateur attaque tout ce qui vous attaque. Il ne déclenche jamais un combat et n'attire pas l'attention de l'ennemi.
+_0D5D8D2C4AE05BE5	ABTTOL02	Coup fatal		un	le				Option d'une action Ordre au compagnon, à ajouter à droite d'Ordre : Garde (sans Garde, elle reste sans effet). Quand le coup de votre compagnon prédateur en Garde laisse une créature presque vaincue, il peut lui porter un coup fatal et l'achever. Un boss doit d'abord être sous 5 % de sa vie. Sans effet sur les créatures nommées.
+_32837AA43BB21C55	ABTTKT01	Provocation		une	la				Option d'une action Ordre au compagnon, à ajouter à droite d'Ordre : Garde (sans Garde, elle reste sans effet). Toutes les 3 secondes, votre compagnon prédateur provoque la créature que vous combattez, qui peut alors se retourner contre lui plutôt que contre vous. Un boss ou une créature nommée y résiste plus souvent. Chaque provocation coûte de l'énergie.
 _A682BCF84684C460	abcfmea40_fts	Plan de bâton d'apprivoisement fyros		un	le				Plan pour bâton d'apprivoisement fyros.
 _1ACE5DB4C1A87C7E	abcfmea41_fts_2	Plan de bâton d'apprivoisement fyros/Qlt Moyenne		un	le				Plan pour bâton d'apprivoisement fyros de qualité moyenne.
 _E6FC9C09FD418E66	abcfmea42_fts_3	Plan de bâton d'apprivoisement fyros/Qlt Haute		un	le				Plan pour bâton d'apprivoisement fyros de qualité haute.
