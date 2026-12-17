@@ -5,10 +5,17 @@
     <STRUCT Name="Basics">
       <ATOM Name="IndexInFamily" Value="1"/>
       <ATOM Name="SabrinaCost" Value="5"/>
-      <ATOM Name="SPCost" Value="10"/>
+      <ATOM Name="SPCost" Value="5"/>
       <ATOM Name="Property 0" Value="TA_TAME"/>
       <ATOM Name="Skill" Value="ST"/>
       <ATOM Name="LearnRequiresOneOfSkills" Value="ST 0"/>
+    </STRUCT>
+    <STRUCT Name="Optional">
+      <ATOM Name="f0" Value="BTTOP"/>
+      <ATOM Name="f1" Value="BTTOR"/>
+      <ATOM Name="f2" Value="BTTOQ"/>
+      <ATOM Name="f3" Value="BTTOS"/>
+      <ATOM Name="f4" Value="BTTOE"/>
     </STRUCT>
     <STRUCT Name="Client">
       <ATOM Name="Icon" Value="ico_tame_root.tga"/>

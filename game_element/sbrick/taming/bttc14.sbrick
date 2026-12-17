@@ -5,10 +5,10 @@
     <STRUCT Name="Basics">
       <ATOM Name="IndexInFamily" Value="14"/>
       <ATOM Name="SabrinaCost" Value="-140"/>
-      <ATOM Name="SPCost" Value="70"/>
+      <ATOM Name="SPCost" Value="51"/>
       <ATOM Name="Property 0" Value="FOCUS: 140"/>
       <ATOM Name="Skill" Value="STB"/>
-      <ATOM Name="LearnRequiresOneOfSkills" Value="STB 250"/>
+      <ATOM Name="LearnRequiresOneOfSkills" Value="STB 230"/>
       <ATOM Name="LearnRequiresBricks" Value="BTTR01"/>
     </STRUCT>
     <STRUCT Name="Client">

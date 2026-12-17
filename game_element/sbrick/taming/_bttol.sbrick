@@ -4,9 +4,10 @@
     <STRUCT Name="Basics">
       <ATOM Name="FamilyId" Value="BTTOL"/>
       <ATOM Name="Skill" Value="ST"/>
+      <ATOM Name="Level" Value="0"/>
     </STRUCT>
     <STRUCT Name="Client">
-      <ATOM Name="IconBack" Value="OP_Back.tga"/>
+      <ATOM Name="IconBack" Value="PA_Back.tga"/>
     </STRUCT>
   </STRUCT>
 </FORM>

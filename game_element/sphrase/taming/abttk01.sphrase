@@ -2,8 +2,9 @@
 <FORM Revision="$Revision: 1.1 $" State="modified">
   <STRUCT>
     <ATOM Name="brick 0" Value="bttk01.sbrick"/>
-    <ATOM Name="brick 1" Value="bttkl01.sbrick"/>
-    <ATOM Name="brick 2" Value="bttkb01.sbrick"/>
+    <ATOM Name="brick 1" Value="bttkb01.sbrick"/>
+    <ATOM Name="brick 2" Value="bttkl01.sbrick"/>
+    <ATOM Name="brick 3" Value="bttc01.sbrick"/>
   </STRUCT>
   <STRUCT/>
   <STRUCT/>

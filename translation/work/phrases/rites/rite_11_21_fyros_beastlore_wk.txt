@@ -94,7 +94,7 @@ FYROS_BEASTLORE_T4_M_T4_ASK (bot guard_chief)
 FYROS_BEASTLORE_T4_P_BC_PREDATORS ()
 {
 	fyros_beastlore_t4_p_bc_predators	[So Ulyton sent you. Know this: the enemies of the yubos hunt in the open sand and strike the weakest. Learn to read their tracks, their bite and their habits, and you will learn to avoid them.\n
-The hunters keep a Predator Lore for those who wish to follow it. Come back to me once you have learned the Way of the Tamer.]
+Subdue is how a tamer takes such a beast. Come back to me once you have learned the Way of the Tamer.]
 }
 
 R_11_21_MIS_TITLE (bot giver)

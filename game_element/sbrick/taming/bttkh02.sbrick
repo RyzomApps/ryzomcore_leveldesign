@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<FORM Version="4.0" State="modified">
+  <PARENT Filename="_bttkh.sbrick"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="IndexInFamily" Value="2"/>
+      <ATOM Name="SabrinaCost" Value="20"/>
+      <ATOM Name="SPCost" Value="30"/>
+      <ATOM Name="Property 0" Value="COMPANION_ROLE: heal_alt"/>
+      <ATOM Name="Skill" Value="ST"/>
+      <ATOM Name="LearnRequiresOneOfSkills" Value="ST 125"/>
+      <ATOM Name="LearnRequiresBricks" Value="BTTKH01"/>
+    </STRUCT>
+    <STRUCT Name="Client">
+      <ATOM Name="Icon" Value="ico_tame_role_heal_alternate.tga"/>
+    </STRUCT>
+    <STRUCT Name="Parameter">
+      <ATOM Name="f0" Value="BTTKPH"/>
+      <ATOM Name="f1" Value="BTTKPH"/>
+    </STRUCT>
+  </STRUCT>
+</FORM>

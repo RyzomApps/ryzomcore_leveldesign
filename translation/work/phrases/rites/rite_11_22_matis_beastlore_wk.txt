@@ -117,7 +117,7 @@ R_11_22_MIS_DESC (bot giver)
 {
 	r_11_22_mis_desc	[Show Varo Linia that you can walk among wild caprynis without a fight, and present him a fragment of capryni skin.\n
 Requires: the four Beastlore lessons completed, and level 25 in all four base skills (fight, magic, harvest, craft).\n
-You will learn to tame beasts (Tame), receive a Taming Stick, and learn to call your companion (Call Companion, Companion Loot, Companion Bond 1).]
+You will learn to tame beasts (Tame), receive a Taming Stick, and learn to command your companion (Command Companion, Command Loot, Companion Bond 1).]
 }
 
 R_11_22_P_LDF_INTRO ()

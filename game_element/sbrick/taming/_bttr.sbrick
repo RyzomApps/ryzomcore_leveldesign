@@ -13,14 +13,6 @@
     <STRUCT Name="Mandatory">
       <ATOM Name="f0" Value="BTTL"/>
     </STRUCT>
-    <STRUCT Name="Optional">
-      <ATOM Name="f0" Value="BTTOP"/>
-      <ATOM Name="f1" Value="BTTOR"/>
-      <ATOM Name="f2" Value="BTTOQ"/>
-      <ATOM Name="f3" Value="BTTOS"/>
-      <ATOM Name="f4" Value="BTTOL"/>
-      <ATOM Name="f5" Value="BTTOE"/>
-    </STRUCT>
     <STRUCT Name="Credit">
       <ATOM Name="f0" Value="BTTC"/>
     </STRUCT>

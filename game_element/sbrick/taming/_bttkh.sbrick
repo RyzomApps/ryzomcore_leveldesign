@@ -3,10 +3,16 @@
   <STRUCT>
     <STRUCT Name="Basics">
       <ATOM Name="FamilyId" Value="BTTKH"/>
+      <ATOM Name="ForbiddenDef" Value="COMPANION_HEALCARE"/>
+      <ATOM Name="ForbiddenExclude" Value="COMPANION_GUARD"/>
       <ATOM Name="Skill" Value="ST"/>
+      <ATOM Name="Level" Value="0"/>
     </STRUCT>
     <STRUCT Name="Client">
       <ATOM Name="IconBack" Value="OP_Back.tga"/>
+    </STRUCT>
+    <STRUCT Name="Parameter">
+      <ATOM Name="f0" Value="BTTKPH"/>
     </STRUCT>
   </STRUCT>
 </FORM>

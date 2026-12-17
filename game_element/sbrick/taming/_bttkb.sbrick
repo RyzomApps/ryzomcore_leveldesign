@@ -6,7 +6,7 @@
       <ATOM Name="Skill" Value="ST"/>
     </STRUCT>
     <STRUCT Name="Client">
-      <ATOM Name="IconBack" Value="CP_Back.tga"/>
+      <ATOM Name="IconBack" Value="EF_Back.tga"/>
     </STRUCT>
   </STRUCT>
 </FORM>

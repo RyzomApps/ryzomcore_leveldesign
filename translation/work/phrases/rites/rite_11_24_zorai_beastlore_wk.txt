@@ -110,7 +110,7 @@ R_11_24_MIS_TITLE (bot giver)
 
 R_11_24_MIS_DESC (bot giver)
 {
-	r_11_24_mis_desc	[Show Vao Pa-Sang that you can walk among wild beasts without a fight, and present him a fragment of yubo skin.\nRequires: the four Beastlore lessons completed, and level 25 in all four base skills (fight, magic, harvest, craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to call your companion (Call Companion, Companion Loot, Companion Bond 1).]
+	r_11_24_mis_desc	[Show Vao Pa-Sang that you can walk among wild beasts without a fight, and present him a fragment of yubo skin.\nRequires: the four Beastlore lessons completed, and level 25 in all four base skills (fight, magic, harvest, craft).\nYou will learn to tame beasts (Tame), receive a Taming Stick, and learn to command your companion (Command Companion, Command Loot, Companion Bond 1).]
 }
 
 R_11_24_P_LDF_INTRO ()

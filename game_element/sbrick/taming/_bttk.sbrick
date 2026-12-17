@@ -10,13 +10,19 @@
     <STRUCT Name="Client">
       <ATOM Name="IconBack" Value="FO_Back.tga"/>
     </STRUCT>
+    <STRUCT Name="Mandatory">
+      <ATOM Name="f0" Value="BTTKB"/>
+    </STRUCT>
     <STRUCT Name="Optional">
       <ATOM Name="f0" Value="BTTKL"/>
       <ATOM Name="f1" Value="BTTKH"/>
       <ATOM Name="f2" Value="BTTKC"/>
+      <ATOM Name="f3" Value="BTTKG"/>
+      <ATOM Name="f4" Value="BTTOL"/>
+      <ATOM Name="f5" Value="BTTKT"/>
     </STRUCT>
     <STRUCT Name="Credit">
-      <ATOM Name="f0" Value="BTTKB"/>
+      <ATOM Name="f0" Value="BTTC"/>
     </STRUCT>
   </STRUCT>
 </FORM>

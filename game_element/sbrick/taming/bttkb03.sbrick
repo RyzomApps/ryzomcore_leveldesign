@@ -4,8 +4,8 @@
   <STRUCT>
     <STRUCT Name="Basics">
       <ATOM Name="IndexInFamily" Value="3"/>
-      <ATOM Name="SabrinaCost" Value="-30"/>
-      <ATOM Name="SPCost" Value="80"/>
+      <ATOM Name="SabrinaCost" Value="0"/>
+      <ATOM Name="SPCost" Value="90"/>
       <ATOM Name="Property 0" Value="COMPANION_BOND: 3"/>
       <ATOM Name="Skill" Value="ST"/>
       <ATOM Name="LearnRequiresOneOfSkills" Value="ST 200"/>

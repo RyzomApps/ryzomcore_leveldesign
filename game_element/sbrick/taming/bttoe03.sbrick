@@ -5,7 +5,7 @@
     <STRUCT Name="Basics">
       <ATOM Name="IndexInFamily" Value="3"/>
       <ATOM Name="SabrinaCost" Value="10"/>
-      <ATOM Name="SPCost" Value="15"/>
+      <ATOM Name="SPCost" Value="10"/>
       <ATOM Name="Property 0" Value="FG_ECT_SPC: Lacustre"/>
       <ATOM Name="Skill" Value="STB"/>
       <ATOM Name="LearnRequiresOneOfSkills" Value="STB 25"/>
