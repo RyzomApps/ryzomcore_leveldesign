@@ -8425,3 +8425,5 @@ _9FDE41BB63B664A1	nexus_neck_1	ネクサスの首肉			ネクサスの首肉
 _DFDE41BB63B664A1	nexus_neck_2	ネクサスの首肉			ネクサスの首肉			
 _1FDE41BB63B664A1	nexus_neck_3	ネクサスの首肉			ネクサスの首肉			
 _60DE41BB63B664A1	nexus_neck_4	ネクサスの首肉			ネクサスの首肉			
+_A201B711B40C352E	it_fishing_rod	釣竿			釣竿			釣りのためのシンプルな竿。
+_803EA12C9662CA51	it_fishing_bait	釣り餌			釣り餌			釣り餌として使う幼虫。

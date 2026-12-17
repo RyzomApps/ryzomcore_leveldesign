@@ -8425,3 +8425,5 @@ _0000000000000000	ictauwp	Tryker Light Panties	Tryker Light Panties
 _0000000000000000	ictauwv	Tryker Light Bra	Tryker Light Bras				
 _0000000000000000	iczauwp	Zorai Light Panties	Zorai Light Panties				
 _0000000000000000	iczauwv	Zorai Light Bra	Zorai Light Bras				
+_A201B711B40C352E	it_fishing_rod	Удочка	Удочки	Простая удочка для ловли рыбы в стоячей воде.			
+_803EA12C9662CA51	it_fishing_bait	Наживка	Наживки	Сочная личинка, используемая как наживка для рыбалки.			

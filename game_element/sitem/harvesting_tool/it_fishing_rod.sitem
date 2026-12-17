@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<FORM Version="0.0" State="modified">
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="Fishing Rod"/>
+      <ATOM Name="family" Value="harvest tool"/>
+      <ATOM Name="ItemType" Value="Shears"/>
+      <ATOM Name="Drop or Sell" Value="false"/>
+      <ATOM Name="Saleable" Value="false"/>
+      <ATOM Name="Price" Value="1000"/>
+      <ATOM Name="Bulk" Value="10"/>
+      <ATOM Name="Time to Equip In Ticks" Value="20"/>
+      <STRUCT Name="EquipmentInfo">
+        <ARRAY Name="EquipmentSlots">
+          <ATOM Name="right_hand" Value="Right Hand"/>
+        </ARRAY>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="harvest tool">
+      <ATOM Name="skill" Value="SFI"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="shape" Value="GE_Kmec_stick_A.shape"/>
+      <ATOM Name="shape_female" Value="GE_Kmec_stick_A.shape"/>
+      <ATOM Name="icon" Value="TO_fishing_rod.png"/>
+      <ATOM Name="icon background" Value="BK_generic.tga"/>
+      <ATOM Name="anim_set" Value="Pickaxe"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+</FORM>

@@ -3985,3 +3985,4 @@ _7D7BB330E9E9B5F4	abckamsea03	Grade 3 Kamist Shield Pattern		a	the				Plan For G
 _21081181BB08D15F	abckarsea01	Grade 1 Karavaneer Shield Pattern		a	the				Plan For Grade 1 Karavaneer Shield
 _21181581FB08D15F	abckarsea02	Grade 2 Karavaneer Shield Pattern		a	the				Plan For Grade 2 Karavaneer Shield
 _212819813B08D15F	abckarsea03	Grade 3 Karavaneer Shield Pattern		a	the				Plan For Grade 3 Karavaneer Shield
+_9B857CA69ED4877C	abfia01	Fishing							Fishing.

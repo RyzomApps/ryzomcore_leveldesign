@@ -8425,3 +8425,5 @@ _0000000000000000	ictauwp	Tryker Light Panties	a	the	Tryker Light Panties		the
 _0000000000000000	ictauwv	Tryker Light Bra	a	the	Tryker Light Bras		the	
 _0000000000000000	iczauwp	Zorai Light Panties	a	the	Zorai Light Panties		the	
 _0000000000000000	iczauwv	Zorai Light Bra	a	the	Zorai Light Bras		the	
+_A201B711B40C352E	it_fishing_rod	Caña de pesca	una	la	Cañas de pesca		las	Una caña sencilla para pescar en aguas tranquilas.
+_803EA12C9662CA51	it_fishing_bait	Cebo de pesca	un	el	Cebos de pesca		los	Una larva jugosa usada como cebo de pesca.

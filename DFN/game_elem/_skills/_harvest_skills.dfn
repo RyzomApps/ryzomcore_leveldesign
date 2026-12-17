@@ -22,4 +22,5 @@
   <ELEMENT Name="SHFPA" Type="Type" Filename="creature_stat.typ"/>
   <ELEMENT Name="SHFPAE" Type="Type" Filename="creature_stat.typ"/>
   <ELEMENT Name="SHFPAEM" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFI" Type="Type" Filename="creature_stat.typ"/>
 </DFN>

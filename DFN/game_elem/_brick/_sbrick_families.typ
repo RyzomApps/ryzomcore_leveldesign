@@ -460,6 +460,7 @@
   <DEFINITION Label="BTSAP" Value="BTSAP"/>
   <DEFINITION Label="BTSTA" Value="BTSTA"/>
   <DEFINITION Label="BAPA" Value="BAPA"/>
+  <DEFINITION Label="BFIA" Value="BFIA"/>
   <LOG>Wed Jan 14 19:26:40 2004 (fleury) Type Predef = 
 Thu Jan 15 11:28:54 2004 (fleury) Type Predef = 
 Wed Feb 11 18:21:53 2004 (fleury) Type Predef = 

@@ -28412,3 +28412,7 @@ uiConfigSystemInfoVideoNotKnown	[Неизвестно: ни один 3D-драй
 // INDEX 6765
 uiConfigSystemInfoSoftwareRenderer	[%s (программная отрисовка)]
 
+// HASH_VALUE 9C400C3175CBFD87
+// INDEX 6766
+msgNoCastWhileSwimming	[&CHK&Нельзя рыбачить, пока вы плывёте.]
+

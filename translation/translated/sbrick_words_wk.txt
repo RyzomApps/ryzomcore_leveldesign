@@ -4445,3 +4445,4 @@ _E4531481F8196B89	bcbmea44_hbm2sa_3	Crafting Plan / High Quality Long Axe of the
 _B97A5E9C8BDC4B53	bcbmea45_hbm1ps_2	Crafting Plan / Medium Quality Spear of the High Tribes	a	the				Crafting Plan / Medium Quality Spear of the High Tribes.	
 _33762E7BBC3E6EED	bcbmea46_hbm1ps_3	Crafting Plan / High Quality Spear of the High Tribes	a	the				Crafting Plan / High Quality Spear of the High Tribes.	
 _FD1A7A9C88ED7F4C	bcbmea47_hbm1ss_2	Crafting Plan / Medium Quality Sword of the High Tribes	a	the				Crafting Plan / Medium Quality Sword of the High Tribes.	
+_2C6EE662396EAC2A	bfia01	Begin Fishing	a	the				Begin Fishing brick	

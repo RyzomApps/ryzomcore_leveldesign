@@ -77153,6 +77153,7 @@
  id: 2813230 file: mdobcbwoo01.sitem
  id: 2813441 file: jewelryhammer_lvl_11_15.item
  id: 2813474 file: slaughter_week_title_02.sbrick
+ id: 2813475 file: abfia01.sphrase
  id: 2813481 file: ccdjc3.creature
  id: 2813486 file: mdobccexk01.sitem
  id: 2813697 file: jewelryhammer_lvl_16_20.item
@@ -82991,6 +82992,7 @@
  id: 3186985 file: cuthroat_f_melee_nuke_z_f.creature
  id: 3186990 file: mduecfreo01.sitem
  id: 3187201 file: msh.item
+ id: 3187234 file: bfia01.sbrick
  id: 3187241 file: cuthroat_f_range_a_f_f.creature
  id: 3187246 file: mduecfsaf01.sitem
  id: 3187457 file: msi.item
@@ -128985,7 +128987,9 @@
  id: 9013289 file: tcm_karavan_medic_m.creature
  id: 9013294 file: m0627ccfpd01.sitem
  id: 9013545 file: tcm_karavan_officer.creature
+ id: 9013550 file: it_fishing_rod.sitem
  id: 9013801 file: tcm_karavan_rookie_f.creature
+ id: 9013806 file: it_fishing_bait.sitem
  id: 9014057 file: tcm_karavan_rookie_m.creature
  id: 9014313 file: tcm_karavan_squadleader_f.creature
  id: 9014569 file: tcm_karavan_squadleader_m.creature

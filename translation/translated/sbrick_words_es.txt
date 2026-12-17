@@ -4445,3 +4445,4 @@ _0000000000000000	bcbmea44_hbm2sa_3	Crafting Plan / High Quality Long Axe of the
 _0000000000000000	bcbmea45_hbm1ps_2	Crafting Plan / Medium Quality Spear of the High Tribes	a	the				Crafting Plan / Medium Quality Spear of the High Tribes.	
 _0000000000000000	bcbmea46_hbm1ps_3	Crafting Plan / High Quality Spear of the High Tribes	a	the				Crafting Plan / High Quality Spear of the High Tribes.	
 _0000000000000000	bcbmea47_hbm1ss_2	Crafting Plan / Medium Quality Sword of the High Tribes	a	the				Crafting Plan / Medium Quality Sword of the High Tribes.	
+_2C6EE662396EAC2A	bfia01	Pesca	un	el				Estancia de pesca.	

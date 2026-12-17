@@ -8425,3 +8425,5 @@ _8FAFC3ED18B11DD5	ictauwp	Tryker Light Panties	a	the	Tryker Light Panties		the
 _0474FD6A28944D76	ictauwv	Tryker Light Bra	a	the	Tryker Light Bras		the	
 _9CF6CAFE1795D218	iczauwp	Zorai Light Panties	a	the	Zorai Light Panties		the	
 _51212E5530CD9852	iczauwv	Zorai Light Bra	a	the	Zorai Light Bras		the	
+_A201B711B40C352E	it_fishing_rod	Fishing Rod	a	the	Fishing Rods		the	A simple rod for fishing in standing water.
+_803EA12C9662CA51	it_fishing_bait	Fishing Bait	a	the	Fishing Baits		the	A juicy larva used as fishing bait.

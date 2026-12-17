@@ -3985,3 +3985,4 @@ _0000000000000000	abckamsea03	Grade 3 Kamist Shield Pattern			Plan For Grade 3 K
 _0000000000000000	abckarsea01	Grade 1 Karavaneer Shield Pattern			Plan For Grade 1 Karavaneer Shield
 _0000000000000000	abckarsea02	Grade 2 Karavaneer Shield Pattern			Plan For Grade 2 Karavaneer Shield
 _0000000000000000	abckarsea03	Grade 3 Karavaneer Shield Pattern			Plan For Grade 3 Karavaneer Shield
+_9B857CA69ED4877C	abfia01	Рыбная ловля			Рыбалка.

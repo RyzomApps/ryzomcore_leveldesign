@@ -28418,3 +28418,7 @@ uiConfigSystemInfoVideoNotKnown	[Desconocido: no se inició ningún driver 3D]
 // INDEX 6765
 uiConfigSystemInfoSoftwareRenderer	[%s (renderizado por software)]
 
+// HASH_VALUE 9C400C3175CBFD87
+// INDEX 6766
+msgNoCastWhileSwimming	[&CHK&No puedes pescar mientras nadas.]
+

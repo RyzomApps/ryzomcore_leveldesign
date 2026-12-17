@@ -76763,3 +76763,80 @@ EGS_ENCHANTMENT_INVALID ()
 			[&CHK&L'enchantement de cet objet n'est pas une action valide, il ne peut pas être utilisé.]
 
 }
+// HASH_VALUE 076AFD7002DE2EAF
+FISHING_NEED_ROD ()
+{
+			[&CHK&Vous avez besoin d'une canne à pêche dans la main droite pour pêcher.]
+
+}
+
+// HASH_VALUE 484B221791010EF2
+FISHING_IN_WATER ()
+{
+			[&CHK&Vous ne pouvez pas pêcher lorsque vous êtes dans l'eau.]
+
+}
+
+// HASH_VALUE 4149D1396638F6A3
+FISHING_NO_SPOT ()
+{
+			[&CHK&Il n'y a pas de zone de pêche à proximité.]
+
+}
+
+// HASH_VALUE A3778D73DAB59478
+FISHING_SPOT_EMPTY ()
+{
+			[&CHK&Cette zone de pêche est vide.]
+
+}
+
+// HASH_VALUE 7C801DB589B0CF32
+FISHING_TOO_FAR ()
+{
+			[&CHK&Vous êtes trop loin de la zone de pêche.]
+
+}
+
+// HASH_VALUE D6A42B02786EEC6B
+FISHING_ROD_WORNED ()
+{
+			[&CHK&Votre canne à pêche est trop usée pour être utilisée.]
+
+}
+
+// HASH_VALUE D3FB8AF2A0F0CFAB
+FISHING_NEED_BAIT ()
+{
+			[&CHK&Vous avez besoin d'un appât dans la main gauche pour pêcher.]
+
+}
+
+// HASH_VALUE 4F36F8E3E0ECD65B
+FISHING_BITE ()
+{
+			[&CHK&Un poisson aboie ! Ferrez maintenant !]
+
+}
+
+// HASH_VALUE 300022ABE4AFC1F9
+FISHING_SPOOKED ()
+{
+			[&CHK&Vous avez raté la ferrée. Le poisson s'est échappé.]
+
+}
+
+// HASH_VALUE 11B250D4DB068647
+FISHING_REELED_IN ()
+{
+			[&CHK&Vous rentrez votre ligne.]
+
+}
+
+// HASH_VALUE D4A6182420B277D1
+FISHING_CAUGHT ()
+{
+			[&CHK&Vous avez attrapé un poisson !]
+
+}
+

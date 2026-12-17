@@ -8425,3 +8425,5 @@ nexus_neck_1	Nexu Neck	a	the	Nexus Neck
 nexus_neck_2	Nexu Neck	a	the	Nexus Neck
 nexus_neck_3	Nexu Neck	a	the	Nexus Neck
 nexus_neck_4	Nexu Neck	a	the	Nexus Neck
+it_fishing_rod	Fishing Rod	a	the	Fishing Rods		the	A simple rod for fishing in standing water.
+it_fishing_bait	Fishing Bait	a	the	Fishing Baits		the	A juicy larva used as fishing bait.

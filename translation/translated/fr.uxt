@@ -28402,3 +28402,7 @@ uiConfigSystemInfoVideoNotKnown	[Inconnu : aucun pilote 3D n'a démarré]
 // INDEX 6765
 uiConfigSystemInfoSoftwareRenderer	[%s (rendu logiciel)]
 
+// HASH_VALUE 9C400C3175CBFD87
+// INDEX 6766
+msgNoCastWhileSwimming	[&CHK&Impossible de pêcher lorsque vous nagez.]
+

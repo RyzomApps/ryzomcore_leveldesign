@@ -730,3 +730,4 @@ _D7BBEEF5702B51E0	SCMC	Magieverstärker-Herstellung	Magieverstärker-Herstellung
 _80C9965548175036	SCMCA	Erfahren im Magieverstärker-Herstellung	Fortgeschrittene Magieverstärker-Herstellung	ein	der	Fortgeschrittene in Magieverstärker-Herstellung	Fortgeschrittenen in Magieverstärker-Herstellung	\d	die	fortgeschrittene Zauberverstärker-Herstellung
 _7CF7AC665E6FB8A3	SCMCAE	Experte in Magieverstärker-Herstellung	Experte in Magieverstärker-Herstellung	ein	der	Experten in Magieverstärker-Herstellung	Experten in Magieverstärker-Herstellung	\d	die	Fachmännische Zauberverstärker-Herstellung
 _5FDB6AB40ED68708	SCMCAEM	Meister Magieverstärker-Herstellung	Meister Magieverstärker-Herstellung	ein	der	Meister Magieverstärker-Herstellung	Meister in Magieverstärker-Herstellung	\d	die	Meisterliche Zauberverstärker-Herstellung
+_6377FC7AE1E6ECA1	SFI	Angeln	Angeln	das	dem	Angeln	dem	die	den	Angeln

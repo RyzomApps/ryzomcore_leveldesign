@@ -78785,3 +78785,80 @@ EGS_ENCHANTMENT_INVALID ()
 			[&CHK&Зачарование этого предмета не является допустимым действием, его нельзя использовать.]
 
 }
+// HASH_VALUE 076AFD7002DE2EAF
+FISHING_NEED_ROD ()
+{
+			[&CHK&Для рыбалки нужна удочка в правой руке.]
+
+}
+
+// HASH_VALUE 484B221791010EF2
+FISHING_IN_WATER ()
+{
+			[&CHK&Стоя в воде, рыбачить нельзя.]
+
+}
+
+// HASH_VALUE 4149D1396638F6A3
+FISHING_NO_SPOT ()
+{
+			[&CHK&Поблизости нет места для рыбалки.]
+
+}
+
+// HASH_VALUE A3778D73DAB59478
+FISHING_SPOT_EMPTY ()
+{
+			[&CHK&Это место для рыбалки пусто.]
+
+}
+
+// HASH_VALUE 7C801DB589B0CF32
+FISHING_TOO_FAR ()
+{
+			[&CHK&Вы слишком далеко от места рыбалки.]
+
+}
+
+// HASH_VALUE D6A42B02786EEC6B
+FISHING_ROD_WORNED ()
+{
+			[&CHK&Удочка слишком изношена и не может быть использована.]
+
+}
+
+// HASH_VALUE D3FB8AF2A0F0CFAB
+FISHING_NEED_BAIT ()
+{
+			[&CHK&Для рыбалки нужна наживка в левой руке.]
+
+}
+
+// HASH_VALUE 4F36F8E3E0ECD65B
+FISHING_BITE ()
+{
+			[&CHK&Клюёт! Подсекай!]
+
+}
+
+// HASH_VALUE 300022ABE4AFC1F9
+FISHING_SPOOKED ()
+{
+			[&CHK&Подсечка не удалась. Рыба ушла.]
+
+}
+
+// HASH_VALUE 11B250D4DB068647
+FISHING_REELED_IN ()
+{
+			[&CHK&Вы подмотали леску.]
+
+}
+
+// HASH_VALUE D4A6182420B277D1
+FISHING_CAUGHT ()
+{
+			[&CHK&Вы поймали рыбу!]
+
+}
+
