@@ -752,3 +752,4 @@ _8116E33222313853	STBP	Apprivoisement des Primes Racines	un	l'\d	Apprivoisements
 _858A2BAF6EE367B1	STBPA	Initié en apprivoisement des Primes Racines	un	l'\d	Initiés en apprivoisement des Primes Racines	des	les	Initié en apprivoisement des Primes Racines
 _451D0602B1F38F78	STBPAE	Expert en apprivoisement des Primes Racines	un	l'\d	Experts en apprivoisement des Primes Racines	des	les	Expert en apprivoisement des Primes Racines
 _2EEEAFB7C400F3BD	STBPAEM	Maître en apprivoisement des Primes Racines	un	le	Maîtres en apprivoisement des Primes Racines	des	les	Maître en apprivoisement des Primes Racines
+_6377FC7AE1E6ECA1	SFI	Pêche			Pêche			Pêche

@@ -27241,3 +27241,7 @@ uiShowCompanionXp	[Show companion XP in the skill tracker]
 uittShowCompanionXp	[Shows the XP bar of your equipped companion under your own XP bar]
 
 uittCompanionCatchUp	[Learns quickly]
+// HASH_VALUE 9C400C3175CBFD87
+// INDEX 6766
+msgNoCastWhileSwimming	[&CHK&泳ぎながら釣りはできません。]
+

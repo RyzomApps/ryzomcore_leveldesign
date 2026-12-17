@@ -2122,6 +2122,13 @@
           <ATOM Name="Type of Stage" Value="0"/>
           <ATOM Name="ParentSkill" Value="SMOEAE"/>
         </STRUCT>
+        <STRUCT Name="SFI">
+          <ATOM Name="Skill" Value="SFI"/>
+          <ATOM Name="SkillCode" Value="SFI"/>
+          <ATOM Name="MaxSkillValue" Value="20"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value=""/>
+        </STRUCT>
         <STRUCT Name="ST">
           <ATOM Name="Skill" Value="ST"/>
           <ATOM Name="SkillCode" Value="ST"/>

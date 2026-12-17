@@ -4059,3 +4059,4 @@ _BC44A3884092BD8F	abctmea42_tts_3	Tryker Taming Stick Plan - High Quality		a	the
 _CDC5F2EA815D9F27	abczmea40_zts	Zoraï Taming Stick Plan - Basic Quality		a	the				Crafting plan for Zoraï taming sticks.
 _A14AC9BD889A5245	abczmea41_zts_2	Zoraï Taming Stick Plan - Medium Quality		a	the				Crafting plan for medium quality Zoraï taming sticks.
 _4064DEBC27D956EF	abczmea42_zts_3	Zoraï Taming Stick Plan - High Quality		a	the				Crafting plan for high quality Zoraï taming sticks.
+_9B857CA69ED4877C	abfia01	Fishing							Fishing.

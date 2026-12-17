@@ -29385,3 +29385,7 @@ uittCompanionRoleCare	[Care role: while you extract from a forage source, your c
 
 uittCompanionCatchUp	[Learns quickly]
 
+// HASH_VALUE 9C400C3175CBFD87
+// INDEX 6766
+msgNoCastWhileSwimming	[&CHK&You cannot fish while swimming.]
+

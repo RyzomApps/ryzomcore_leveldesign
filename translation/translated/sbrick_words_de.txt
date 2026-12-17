@@ -4523,3 +4523,4 @@ _E83BFE56A08A57E3	bctmea42_tts_3	Zähmstab - Hohe Qualität	Zähmstab - Hohe Qua
 _3BF318A0786146B8	bczmea40_zts	Zähmstab - Basisqualität	Zähmstab - Basisqualität	Zähmstab - Basisqualität	Zähmstab - Basisqualität	ein	der		die	Handwerksplan für Zoraï-Zähmstäbe.	
 _2678367DAD04F093	bczmea41_zts_2	Zähmstab - Mittlere Qualität	Zähmstab - Mittlere Qualität	Zähmstab - Mittlere Qualität	Zähmstab - Mittlere Qualität	ein	der		die	Handwerksplan für Zoraï-Zähmstäbe in mittlere Qualität.	
 _867BC036795537AC	bczmea42_zts_3	Zähmstab - Hohe Qualität	Zähmstab - Hohe Qualität	Zähmstab - Hohe Qualität	Zähmstab - Hohe Qualität	ein	der		die	Handwerksplan für Zoraï-Zähmstäbe in hohe Qualität.	
+_2C6EE662396EAC2A	bfia01	Angeln	Angeln	Angeln	Angeln	ein	das		 	Stanza zum Angeln	

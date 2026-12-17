@@ -4523,3 +4523,4 @@ _E83BFE56A08A57E3	bctmea42_tts_3	Vara de Doma - Calidad Alta	una	la			las	Plan d
 _3BF318A0786146B8	bczmea40_zts	Vara de Doma - Calidad Básica	una	la			las	Plan de fabricación de varas de doma Zoraï.	
 _2678367DAD04F093	bczmea41_zts_2	Vara de Doma - Calidad Media	una	la			las	Plan de fabricación de varas de doma Zoraï de calidad media.	
 _867BC036795537AC	bczmea42_zts_3	Vara de Doma - Calidad Alta	una	la			las	Plan de fabricación de varas de doma Zoraï de calidad alta.	
+_2C6EE662396EAC2A	bfia01	Pesca	un	el				Estancia de pesca.	

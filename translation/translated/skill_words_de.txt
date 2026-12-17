@@ -752,3 +752,4 @@ _8116E33222313853	STBP	Urwurzelzähmen	Urwurzelzähmen	ein	das	Urwurzelzähmen	U
 _858A2BAF6EE367B1	STBPA	Fortgeschrittenes Urwurzelzähmen	Fortgeschrittenes Urwurzelzähmen	ein	das	Fortgeschrittenes Urwurzelzähmen	Fortgeschrittenes Urwurzelzähmen	\d	die	
 _451D0602B1F38F78	STBPAE	Erfahrenes Urwurzelzähmen	Erfahrenes Urwurzelzähmen	ein	das	Erfahrenes Urwurzelzähmen	Erfahrenes Urwurzelzähmen	\d	die	
 _2EEEAFB7C400F3BD	STBPAEM	Meister-Urwurzelzähmen	Meister-Urwurzelzähmen	ein	das	Meister-Urwurzelzähmen	Meister-Urwurzelzähmen	\d	die	
+_6377FC7AE1E6ECA1	SFI	Angeln	Angeln	das	dem	Angeln	dem	die	den	Angeln

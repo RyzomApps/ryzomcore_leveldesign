@@ -225,4 +225,5 @@
   <DEFINITION Label="SMOEA" Value="SMOEA"/>
   <DEFINITION Label="SMOEAE" Value="SMOEAE"/>
   <DEFINITION Label="SMOEAEM" Value="SMOEAEM"/>
+  <DEFINITION Label="SFI" Value="SFI"/>
 </TYPE>

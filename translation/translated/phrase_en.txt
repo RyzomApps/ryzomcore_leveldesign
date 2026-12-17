@@ -80774,3 +80774,80 @@ R_11_24_UNLOCK_P_AUTO ()
 
 }
 
+// HASH_VALUE 076AFD7002DE2EAF
+FISHING_NEED_ROD ()
+{
+			[&CHK&You need a fishing rod in your right hand to fish.]
+
+}
+
+// HASH_VALUE 484B221791010EF2
+FISHING_IN_WATER ()
+{
+			[&CHK&You cannot fish while standing in the water.]
+
+}
+
+// HASH_VALUE 4149D1396638F6A3
+FISHING_NO_SPOT ()
+{
+			[&CHK&There is no fishing spot nearby.]
+
+}
+
+// HASH_VALUE A3778D73DAB59478
+FISHING_SPOT_EMPTY ()
+{
+			[&CHK&This fishing spot is empty.]
+
+}
+
+// HASH_VALUE 7C801DB589B0CF32
+FISHING_TOO_FAR ()
+{
+			[&CHK&You are too far from the fishing spot.]
+
+}
+
+// HASH_VALUE D6A42B02786EEC6B
+FISHING_ROD_WORNED ()
+{
+			[&CHK&Your fishing rod is too worn to be used.]
+
+}
+
+// HASH_VALUE D3FB8AF2A0F0CFAB
+FISHING_NEED_BAIT ()
+{
+			[&CHK&You need bait in your left hand to fish.]
+
+}
+
+// HASH_VALUE 4F36F8E3E0ECD65B
+FISHING_BITE ()
+{
+			[&CHK&A fish is biting! Strike now!]
+
+}
+
+// HASH_VALUE 300022ABE4AFC1F9
+FISHING_SPOOKED ()
+{
+			[&CHK&You missed the strike. The fish got away.]
+
+}
+
+// HASH_VALUE 11B250D4DB068647
+FISHING_REELED_IN ()
+{
+			[&CHK&You reel in your line.]
+
+}
+
+// HASH_VALUE D4A6182420B277D1
+FISHING_CAUGHT ()
+{
+			[&CHK&You have caught a fish!]
+
+}
+

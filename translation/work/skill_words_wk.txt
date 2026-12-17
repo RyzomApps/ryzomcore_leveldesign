@@ -730,3 +730,4 @@ SCMC	Magic Amplifier Crafting	a	the	Magic Amplifier Crafting		the	Magic Amplifie
 SCMCA	Advanced Magic Amplifier Crafting	a	the	Advanced Magic Amplifier Crafting		the	Advanced Magic Amplifier Crafting
 SCMCAE	Expert Magic Amplifier Crafting	a	the	Expert Magic Amplifier Crafting		the	Expert Magic Amplifier Crafting
 SCMCAEM	Master Magic Amplifier Crafting	a	the	Master Magic Amplifier Crafting		the	Master Magic Amplifier Crafting
+SFI	Fishing	a	the	Fishing		the	Fishing

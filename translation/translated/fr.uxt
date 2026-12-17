@@ -29376,3 +29376,7 @@ uittCompanionRoleCare	[Rôle Entretien : pendant que vous extrayez une source de
 
 uittCompanionCatchUp	[Apprend vite]
 
+// HASH_VALUE 9C400C3175CBFD87
+// INDEX 6766
+msgNoCastWhileSwimming	[&CHK&Impossible de pêcher lorsque vous nagez.]
+

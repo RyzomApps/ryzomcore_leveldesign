@@ -23,4 +23,5 @@
   <DEFINITION Label="SHFPA" Value="SHFPA"/>
   <DEFINITION Label="SHFPAE" Value="SHFPAE"/>
   <DEFINITION Label="SHFPAEM" Value="SHFPAEM"/>
+  <DEFINITION Label="SFI" Value="SFI"/>
 </TYPE>

@@ -4523,3 +4523,4 @@ _E83BFE56A08A57E3	bctmea42_tts_3	Taming Stick - High Quality	a	the				Crafting p
 _3BF318A0786146B8	bczmea40_zts	Taming Stick - Basic Quality	a	the				Crafting plan for Zoraï taming sticks.	
 _2678367DAD04F093	bczmea41_zts_2	Taming Stick - Medium Quality	a	the				Crafting plan for Medium Quality Zoraï taming sticks.	
 _867BC036795537AC	bczmea42_zts_3	Taming Stick - High Quality	a	the				Crafting plan for High Quality Zoraï taming sticks.	
+_2C6EE662396EAC2A	bfia01	Begin Fishing	a	the				Begin Fishing stanza.	

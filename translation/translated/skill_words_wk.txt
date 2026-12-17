@@ -752,3 +752,4 @@ _8116E33222313853	STBP	Prime Roots Taming	a	the	Prime Roots Taming	\d	the	Prime 
 _858A2BAF6EE367B1	STBPA	Advanced Prime Roots Taming	an	the	Advanced Prime Roots Taming	\d	the	Advanced Prime Roots Taming
 _451D0602B1F38F78	STBPAE	Expert Prime Roots Taming	an	the	Expert Prime Roots Taming	\d	the	Expert Prime Roots Taming
 _2EEEAFB7C400F3BD	STBPAEM	Master Prime Roots Taming	a	the	Master Prime Roots Taming	\d	the	Master Prime Roots Taming
+_6377FC7AE1E6ECA1	SFI	Fishing	a	the	Fishing		the	Fishing

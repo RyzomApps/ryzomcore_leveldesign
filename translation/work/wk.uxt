@@ -13990,3 +13990,5 @@ uiConfigSystemInfoVideoNotKnown	[Not known: no 3D driver started]
 
 uiConfigSystemInfoSoftwareRenderer	[%s (software renderer)]
 
+msgNoCastWhileSwimming		[&CHK&Impossible de pêcher lorsque vous nagez.]
+

@@ -4043,3 +4043,4 @@ abttoe02	Ecosystem Lore: Forest		a	the				Adds 15% to the chance of taming beast
 abttoe03	Ecosystem Lore: Lakes		a	the				Adds 15% to the chance of taming beasts of the Lakes.
 abttoe04	Ecosystem Lore: Jungle		a	the				Adds 15% to the chance of taming beasts of the Jungle.
 abttoe05	Ecosystem Lore: Prime Roots		a	the				Adds 15% to the chance of taming beasts of the Prime Roots.
+abfia01	Fishing							Fishing

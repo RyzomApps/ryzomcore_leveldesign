@@ -29368,3 +29368,7 @@ uittCompanionRoleCare	[Rolle Pflege: Während du an einer Sammelquelle extrahier
 
 uittCompanionCatchUp	[Lernt schnell]
 
+// HASH_VALUE 9C400C3175CBFD87
+// INDEX 6766
+msgNoCastWhileSwimming	[&CHK&Du kannst nicht angeln, während du schwimmst.]
+

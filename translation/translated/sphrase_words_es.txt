@@ -4059,3 +4059,4 @@ _BC44A3884092BD8F	abctmea42_tts_3	Plan de Vara de Doma Tryker - Calidad Alta		un
 _CDC5F2EA815D9F27	abczmea40_zts	Plan de Vara de Doma Zoraï - Calidad Básica		un	el				Plan de fabricación de varas de doma Zoraï.
 _A14AC9BD889A5245	abczmea41_zts_2	Plan de Vara de Doma Zoraï - Calidad Media		un	el				Plan de fabricación de varas de doma Zoraï de calidad media.
 _4064DEBC27D956EF	abczmea42_zts_3	Plan de Vara de Doma Zoraï - Calidad Alta		un	el				Plan de fabricación de varas de doma Zoraï de calidad alta.
+_9B857CA69ED4877C	abfia01	Pesca							Pesca.
