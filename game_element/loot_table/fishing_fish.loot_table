@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<FORM Revision="" State="modified">
+  <STRUCT>
+    <ARRAY Name="Items">
+      <STRUCT Name="arrowfish">
+        <ATOM Name="LootSet" Value="fishing_arrowfish.loot_set"/>
+        <ATOM Name="Probability" Value="70"/>
+      </STRUCT>
+      <STRUCT Name="stingfish">
+        <ATOM Name="LootSet" Value="fishing_stingfish.loot_set"/>
+        <ATOM Name="Probability" Value="30"/>
+      </STRUCT>
+    </ARRAY>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG></LOG>
+</FORM>

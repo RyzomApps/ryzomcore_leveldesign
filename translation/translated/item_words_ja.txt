@@ -8442,3 +8442,5 @@ _492D7196940D8206	iczts_2	Zoraï Fine Taming Stick	a	the	Zoraï Fine Taming Stic
 _8AE969051BD8E1F2	iczts_3	Zoraï Superior Taming Stick	a	the	Zoraï Superior Taming Sticks		the	A stick to calm the beasts of Atys, crafted in the Zoraï way (high quality). The closer its quality to the level of the beast, the better its chance; it refuses beasts more than 20 levels above its quality.
 _A201B711B40C352E	it_fishing_rod	釣竿			釣竿			釣りのためのシンプルな竿。
 _803EA12C9662CA51	it_fishing_bait	釣り餌			釣り餌			釣り餌として使う幼虫。
+_38CBABC60CC96779	it_fishing_arrowfish	アローフィッシュ			アローフィッシュ			矢のように素早い、細身の魚。
+_585BDF32E0F202E9	it_fishing_stingfish	スティングフィッシュ			スティングフィッシュ			銳いヒレを持つ魚。扱うときは注意が必要。

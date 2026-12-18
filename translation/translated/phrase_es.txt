@@ -80826,3 +80826,17 @@ FISHING_CAUGHT ()
 
 }
 
+// HASH_VALUE 940424524C92ACD4
+FISHING_NO_BITE ()
+{
+			[&CHK&Ningún pez muerde el anzuelo.]
+
+}
+
+// HASH_VALUE 5C88DA5A6EF1D02A
+FISHING_BAG_FULL ()
+{
+			[&CHK&Tu saco está lleno: no hay sitio para el pez.]
+
+}
+

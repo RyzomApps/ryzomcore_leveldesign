@@ -8431,3 +8431,5 @@ ittamingstick	Taming Stick	a	the	Taming Sticks		the	A stick used to command the 
 
 it_fishing_rod	Fishing Rod	a	the	Fishing Rods		the	A simple rod for fishing in standing water.
 it_fishing_bait	Fishing Bait	a	the	Fishing Baits		the	A juicy larva used as fishing bait.
+it_fishing_arrowfish	Arrowfish	an	the	Arrowfish		the	A slender arrowfish, quick as the arrow it is named for.
+it_fishing_stingfish	Stingfish	a	the	Stingfish		the	A stingfish with sharp fins; handle it carefully.

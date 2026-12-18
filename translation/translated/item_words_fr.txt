@@ -8442,3 +8442,5 @@ _492D7196940D8206	iczts_2	Bâton d'apprivoisement zoraï / Qualité moyenne	un	l
 _8AE969051BD8E1F2	iczts_3	Bâton d'apprivoisement zoraï / Qualité haute	un	le	Bâtons d'apprivoisement zoraï / Qualité haute	des	les	Un bâton pour apaiser les bêtes d'Atys, fabriqué à la manière zoraï (haute qualité). Plus sa qualité est proche du niveau de la bête, meilleures sont ses chances ; il refuse les bêtes dont le niveau dépasse sa qualité de plus de 20.
 _A201B711B40C352E	it_fishing_rod	Canne à pêche	un	l'	Cannes à pêche	des	les	Une canne simple pour pêcher en eau calme.
 _803EA12C9662CA51	it_fishing_bait	Appât de pêche	un	l'	Appâts de pêche	des	les	Une larve juteuse utilisée comme appât de pêche.
+_38CBABC60CC96779	it_fishing_arrowfish	Poisson-flèche	un	le	Poissons-flèche	des	les	Un poisson-flèche élancé, aussi vif que la flèche dont il porte le nom.
+_585BDF32E0F202E9	it_fishing_stingfish	Poisson-vive	un	le	Poissons-vive	des	les	Un poisson-vive aux nageoires coupantes ; il faut le manipuler avec précaution.

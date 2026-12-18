@@ -82475,3 +82475,17 @@ FISHING_CAUGHT ()
 
 }
 
+// HASH_VALUE 940424524C92ACD4
+FISHING_NO_BITE ()
+{
+			[&CHK&Ни одна рыба не берёт приманку.]
+
+}
+
+// HASH_VALUE 5C88DA5A6EF1D02A
+FISHING_BAG_FULL ()
+{
+			[&CHK&Сумка полна: для рыбы нет места.]
+
+}
+
