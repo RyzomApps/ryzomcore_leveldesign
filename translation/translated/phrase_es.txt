@@ -80840,3 +80840,31 @@ FISHING_BAG_FULL ()
 
 }
 
+// HASH_VALUE FEA78889ACEABB0F
+FISHING_FIGHT_PULL ()
+{
+			[&CHK&¡El pez tira! ¡Vuelve a golpear!]
+
+}
+
+// HASH_VALUE 0F14774F5E61845B
+FISHING_FIGHT_LINE ()
+{
+			[&CHK&¡Tu línea se tensa!]
+
+}
+
+// HASH_VALUE AA2D7F7F68E887C0
+FISHING_FIGHT_LOST ()
+{
+			[&CHK&¡La línea se rompe — el pez se ha ido!]
+
+}
+
+// HASH_VALUE 2E6E81F4C8E83760
+FISHING_FIGHT_WEAK ()
+{
+			[&CHK&El pez se agota. ¡Golpea ahora!]
+
+}
+

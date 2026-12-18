@@ -1162,3 +1162,23 @@ FISHING_BAG_FULL ()
 	[&CHK&Your bag is full: there is no room for the fish.]
 }
 
+FISHING_FIGHT_PULL ()
+{
+	[&CHK&The fish pulls! Strike again!]
+}
+
+FISHING_FIGHT_LINE ()
+{
+	[&CHK&Your line strains!]
+}
+
+FISHING_FIGHT_LOST ()
+{
+	[&CHK&The line snaps — the fish is gone.]
+}
+
+FISHING_FIGHT_WEAK ()
+{
+	[&CHK&The fish is tiring. Strike now!]
+}
+
