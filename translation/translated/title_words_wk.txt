@@ -2059,3 +2059,10 @@ _5DC5DA595596DE54	Title00179	Rider	Rider
 _BD8AAC649BE5B40D	Title00180	Seasoned Homin	Seasoned Homin
 _24369A5F177167AC	Title00181	Lair Walker	Lair Walker
 _024A1020DE01D00F	Title00182	Master's Touch	Master's Touch
+_E17B7D28BC9D4CD9	Title00183	Companion Master	Companion Master
+_028EE86395017C10	Title00184	Taming Scholar	Taming Scholar
+_6A8764849B43AB5D	Title00185	Master Tamer	Master Tamer
+_9948C348CF21DE6C	Title00186	Herder	Herder
+_A10707480F211E68	Title00187	Hunter	Hunter
+_3B7BA49D71C7F766	Title00188	Tamer of Atys	Tamer of Atys
+_258827609BF667AB	Title00189	Beastmaster	Beastmaster

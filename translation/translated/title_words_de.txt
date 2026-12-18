@@ -2059,3 +2059,10 @@ _5DC5DA595596DE54	Title00179	Reiter	Reiterin
 _BD8AAC649BE5B40D	Title00180	Erprobter Homin	Erprobte Homin
 _24369A5F177167AC	Title00181	Bauwanderer	Bauwanderin
 _024A1020DE01D00F	Title00182	Meisterhand	Meisterhand
+_E17B7D28BC9D4CD9	Title00183	Gefährtenmeister	Gefährtenmeisterin
+_028EE86395017C10	Title00184	Zähmungsgelehrter	Zähmungsgelehrte
+_6A8764849B43AB5D	Title00185	Meisterzähmer	Meisterzähmerin
+_9948C348CF21DE6C	Title00186	Hirte	Hirtin
+_A10707480F211E68	Title00187	Jäger	Jägerin
+_3B7BA49D71C7F766	Title00188	Zähmer von Atys	Zähmerin von Atys
+_258827609BF667AB	Title00189	Herr der Tiere	Herrin der Tiere

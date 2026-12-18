@@ -2059,3 +2059,10 @@ _5DC5DA595596DE54	Title00179	Cavalier	Cavalière
 _BD8AAC649BE5B40D	Title00180	Homin éprouvé	Homin éprouvée
 _24369A5F177167AC	Title00181	Marcheur du repaire	Marcheuse du repaire
 _024A1020DE01D00F	Title00182	Touche de maître	Touche de maître
+_E17B7D28BC9D4CD9	Title00183	Maître des compagnons	Maîtresse des compagnons
+_028EE86395017C10	Title00184	Érudit de l'apprivoisement	Érudite de l'apprivoisement
+_6A8764849B43AB5D	Title00185	Maître apprivoiseur	Maîtresse apprivoiseuse
+_9948C348CF21DE6C	Title00186	Berger	Bergère
+_A10707480F211E68	Title00187	Chasseur	Chasseuse
+_3B7BA49D71C7F766	Title00188	Apprivoiseur d'Atys	Apprivoiseuse d'Atys
+_258827609BF667AB	Title00189	Maître des bêtes	Maîtresse des bêtes

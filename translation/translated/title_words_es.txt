@@ -2059,3 +2059,10 @@ _5DC5DA595596DE54	Title00179	Jinete	Jinete
 _BD8AAC649BE5B40D	Title00180	Homin curtido	Homin curtida
 _24369A5F177167AC	Title00181	Caminante de la guarida	Caminante de la guarida
 _024A1020DE01D00F	Title00182	Toque de maestro	Toque de maestro
+_E17B7D28BC9D4CD9	Title00183	Maestro de compañeros	Maestra de compañeros
+_028EE86395017C10	Title00184	Erudito de la domesticación	Erudita de la domesticación
+_6A8764849B43AB5D	Title00185	Maestro domador	Maestra domadora
+_9948C348CF21DE6C	Title00186	Pastor	Pastora
+_A10707480F211E68	Title00187	Cazador	Cazadora
+_3B7BA49D71C7F766	Title00188	Domador de Atys	Domadora de Atys
+_258827609BF667AB	Title00189	Maestro de bestias	Maestra de bestias
