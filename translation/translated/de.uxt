@@ -29375,6 +29375,7 @@ uihelpTamingStickStats	[@{FFF9}Tiere bis:@{T10}@{FFFF}Stufe %maxlevel\n
 uihelpCompanionNoName	[(keiner)]
 
 uihelpCompanionRoles	[Aktive Rollen: %roles]
+uihelpCompanionKills	[Erlegt: %kills]
 
 uihelpCompanionNotCalled	[Nicht draußen. Eine Stanza „Begleiter befehligen“ holt ihn heraus.]
 

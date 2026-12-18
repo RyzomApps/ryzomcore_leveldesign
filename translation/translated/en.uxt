@@ -29392,6 +29392,7 @@ uihelpTamingStickStats	[@{FFF9}Beasts up to:@{T10}@{FFFF}level %maxlevel\n
 uihelpCompanionNoName	[(none)]
 
 uihelpCompanionRoles	[Active roles: %roles]
+uihelpCompanionKills	[Kills: %kills]
 
 uihelpCompanionNotCalled	[Not out. A Command Companion stanza brings it out.]
 

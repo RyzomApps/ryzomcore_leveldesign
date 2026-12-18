@@ -29383,6 +29383,7 @@ uihelpTamingStickStats	[@{FFF9}Bêtes jusqu'au :@{T10}@{FFFF}niveau %maxlevel\n
 uihelpCompanionNoName	[(aucun)]
 
 uihelpCompanionRoles	[Rôles actifs : %roles]
+uihelpCompanionKills	[Victimes : %kills]
 
 uihelpCompanionNotCalled	[Non sorti. Une action Ordre au compagnon le fait venir.]
 

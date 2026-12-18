@@ -29388,6 +29388,7 @@ uihelpTamingStickStats	[@{FFF9}Звери до:@{T10}@{FFFF}уровня %maxlev
 uihelpCompanionNoName	[(нет)]
 
 uihelpCompanionRoles	[Активные роли: %roles]
+uihelpCompanionKills	[Убито: %kills]
 
 uihelpCompanionNotCalled	[Не рядом. Действие «Командовать спутником» вызывает его.]
 

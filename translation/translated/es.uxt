@@ -29394,6 +29394,7 @@ uihelpTamingStickStats	[@{FFF9}Bestias hasta:@{T10}@{FFFF}nivel %maxlevel\n
 uihelpCompanionNoName	[(ninguno)]
 
 uihelpCompanionRoles	[Roles activos: %roles]
+uihelpCompanionKills	[Presas abatidas: %kills]
 
 uihelpCompanionNotCalled	[No está fuera. Una estancia de Ordenar al Compañero lo hace salir.]
 
