@@ -8427,3 +8427,5 @@ _0000000000000000	iczauwp	Zorai Light Panties			Zorai Light Panties			the	a	the
 _0000000000000000	iczauwv	Zorai Light Bra			Zorai Light Bras			the	a	the	
 _A201B711B40C352E	it_fishing_rod	Angelrute	Angelrute	Angelrute	Angelruten	Angelruten	eine	die	eine	die	Eine einfache Angelrute zum Angeln an Angelstellen.
 _803EA12C9662CA51	it_fishing_bait	Angelköder	Angelköder	Angelköder	Angelköder	Angelködern	eine	dem	ein	der	Eine saftige Made als Angelköder.
+_38CBABC60CC96779	it_fishing_arrowfish	Pfeilfisch	Pfeilfisch	Pfeilfisch	Pfeilfische	Pfeilfischen	eine	die	ein	der	Ein schlanker Pfeilfisch, so schnell wie der Pfeil, der ihm den Namen gab.
+_585BDF32E0F202E9	it_fishing_stingfish	Stichfisch	Stichfisch	Stichfisch	Stichfische	Stichfischen	eine	die	ein	der	Ein Stichfisch mit scharfen Flossen; geh behutsam mit ihm um.

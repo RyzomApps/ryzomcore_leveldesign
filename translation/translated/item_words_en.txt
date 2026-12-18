@@ -8427,3 +8427,5 @@ _9CF6CAFE1795D218	iczauwp	Zorai Light Panties	a	the	Zorai Light Panties		the
 _51212E5530CD9852	iczauwv	Zorai Light Bra	a	the	Zorai Light Bras		the	
 _A201B711B40C352E	it_fishing_rod	Fishing Rod	a	the	Fishing Rods		the	A simple rod for fishing in standing water.
 _803EA12C9662CA51	it_fishing_bait	Fishing Bait	a	the	Fishing Baits		the	A juicy larva used as fishing bait.
+_38CBABC60CC96779	it_fishing_arrowfish	Arrowfish	an	the	Arrowfish		the	A slender arrowfish, quick as the arrow it is named for.
+_585BDF32E0F202E9	it_fishing_stingfish	Stingfish	a	the	Stingfish		the	A stingfish with sharp fins; handle it carefully.

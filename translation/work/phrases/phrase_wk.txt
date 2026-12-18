@@ -1152,3 +1152,13 @@ FISHING_CAUGHT ()
 	[&CHK&You have caught a fish!]
 }
 
+FISHING_NO_BITE ()
+{
+	[&CHK&No fish takes the bait.]
+}
+
+FISHING_BAG_FULL ()
+{
+	[&CHK&Your bag is full: there is no room for the fish.]
+}
+

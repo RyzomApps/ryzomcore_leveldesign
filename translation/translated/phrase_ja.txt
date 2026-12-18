@@ -68258,3 +68258,17 @@ FISHING_CAUGHT ()
 
 }
 
+// HASH_VALUE 940424524C92ACD4
+FISHING_NO_BITE ()
+{
+			[&CHK&魚は飽に食い付かない。]
+
+}
+
+// HASH_VALUE 5C88DA5A6EF1D02A
+FISHING_BAG_FULL ()
+{
+			[&CHK&かばんがいっぱいで、魚を入れる場所がない。]
+
+}
+
