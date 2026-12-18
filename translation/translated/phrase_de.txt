@@ -75478,3 +75478,31 @@ FISHING_BAG_FULL ()
 
 }
 
+// HASH_VALUE FEA78889ACEABB0F
+FISHING_FIGHT_PULL ()
+{
+			[&CHK&Der Fisch zieht! Schlage erneut zu!]
+
+}
+
+// HASH_VALUE 0F14774F5E61845B
+FISHING_FIGHT_LINE ()
+{
+			[&CHK&Deine Schnur spannt sich!]
+
+}
+
+// HASH_VALUE AA2D7F7F68E887C0
+FISHING_FIGHT_LOST ()
+{
+			[&CHK&Die Schnur reißt — der Fisch ist weg.]
+
+}
+
+// HASH_VALUE 2E6E81F4C8E83760
+FISHING_FIGHT_WEAK ()
+{
+			[&CHK&Der Fisch wird müde. Jetzt zuschlagen!]
+
+}
+
