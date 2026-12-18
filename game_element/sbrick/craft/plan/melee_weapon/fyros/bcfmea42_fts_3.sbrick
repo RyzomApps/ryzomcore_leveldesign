@@ -14,6 +14,8 @@
       <ATOM Name="IconOver2" Value=""/>
     </STRUCT>
     <STRUCT Name="faber">
+      <ATOM Name="DMG Factor" Value="1"/>
+      <ATOM Name="Speed Factor" Value="1"/>
       <ATOM Name="Durability Factor" Value="2"/>
       <STRUCT Name="Create">
         <ATOM Name="Crafted Item" Value="icfts_3.sitem"/>
@@ -28,6 +30,8 @@
         <ATOM Name="Quantity 4" Value="0"/>
         <ATOM Name="MP 5" Value=""/>
         <ATOM Name="Quantity 5" Value="0"/>
+        <ATOM Name="MP formula 1" Value="m0465ccgpe01.sitem"/>
+        <ATOM Name="Quantity formula 1" Value="1"/>
       </STRUCT>
     </STRUCT>
   </STRUCT>
