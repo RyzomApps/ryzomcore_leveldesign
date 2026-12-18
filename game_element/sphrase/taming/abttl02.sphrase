@@ -3,7 +3,7 @@
   <STRUCT>
     <ATOM Name="brick 0" Value="bttr01.sbrick"/>
     <ATOM Name="brick 1" Value="bttl02.sbrick"/>
-    <ATOM Name="brick 2" Value="bttc02.sbrick"/>
+    <ATOM Name="brick 2" Value="bttc01.sbrick"/>
   </STRUCT>
   <STRUCT/>
   <STRUCT/>
