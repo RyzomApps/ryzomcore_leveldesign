@@ -8,7 +8,7 @@
       <ATOM Name="SPCost" Value="70"/>
       <ATOM Name="Property 0" Value="COMPANION_ROLE: taunt"/>
       <ATOM Name="Skill" Value="STB"/>
-      <ATOM Name="LearnRequiresOneOfSkills" Value="STB 150"/>
+      <ATOM Name="LearnRequiresOneOfSkills" Value="STB 125"/>
       <ATOM Name="LearnRequiresBricks" Value="BTTKG01"/>
     </STRUCT>
     <STRUCT Name="Client">

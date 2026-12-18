@@ -11,11 +11,14 @@
       <ATOM Name="LearnRequiresOneOfSkills" Value="ST 0"/>
     </STRUCT>
     <STRUCT Name="Optional">
+      <ATOM Name="f0" Value="BTTOR"/>
+      <ATOM Name="f1" Value="BTTOQ"/>
+      <ATOM Name="f2" Value="BTTOS"/>
+      <ATOM Name="f3" Value="BTTOE"/>
+    </STRUCT>
+    <STRUCT Name="Credit">
       <ATOM Name="f0" Value="BTTOP"/>
-      <ATOM Name="f1" Value="BTTOR"/>
-      <ATOM Name="f2" Value="BTTOQ"/>
-      <ATOM Name="f3" Value="BTTOS"/>
-      <ATOM Name="f4" Value="BTTOE"/>
+      <ATOM Name="f1" Value="BTTC"/>
     </STRUCT>
     <STRUCT Name="Client">
       <ATOM Name="Icon" Value="ico_tame_root.tga"/>

@@ -12387,6 +12387,12 @@ COMPANION_REST_IN_FIGHT ()
 
 }
 
+COMPANION_ORDER_ALONE ()
+{
+			[&CHK&Ataque y Descanso son acciones propias: Mandar, un Vínculo y una sola orden, sin rol.]
+
+}
+
 COMPANION_REST_FULL ()
 {
 			[&CHK&Tu compañero está completamente descansado.]

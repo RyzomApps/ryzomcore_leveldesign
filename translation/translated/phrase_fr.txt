@@ -12514,6 +12514,12 @@ COMPANION_REST_IN_FIGHT ()
 
 }
 
+COMPANION_ORDER_ALONE ()
+{
+			[&CHK&Attaque et Repos sont des actions à part : Commander, un Lien et un seul ordre, sans rôle.]
+
+}
+
 COMPANION_REST_FULL ()
 {
 			[&CHK&Votre compagnon est parfaitement reposé.]

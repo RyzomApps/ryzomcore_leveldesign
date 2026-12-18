@@ -12617,6 +12617,12 @@ COMPANION_REST_IN_FIGHT ()
 
 }
 
+COMPANION_ORDER_ALONE ()
+{
+			[&CHK&Angriff und Rast sind eigene Aktionen: Befehl, ein Band und ein einziger Befehl, ohne Rolle.]
+
+}
+
 COMPANION_REST_FULL ()
 {
 			[&CHK&Dein Begleiter ist völlig ausgeruht.]

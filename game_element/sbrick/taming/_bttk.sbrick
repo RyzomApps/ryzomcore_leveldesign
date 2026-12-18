@@ -6,6 +6,7 @@
       <ATOM Name="Skill" Value="ST"/>
       <ATOM Name="MinCastTime" Value="20"/>
       <ATOM Name="MaxCastTime" Value="20"/>
+      <ATOM Name="Property 1" Value="needed_brick_flag: CompanionKnockout"/>
     </STRUCT>
     <STRUCT Name="Client">
       <ATOM Name="IconBack" Value="FO_Back.tga"/>
