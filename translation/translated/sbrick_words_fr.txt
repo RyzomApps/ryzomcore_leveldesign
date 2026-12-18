@@ -4514,7 +4514,7 @@ _637B286BDAAF071E	BTTKC01	Ordre : Entretien	un	le				Rôle : le compagnon s'occu
 _BEC7F4CE5A96F71B	BTTKC03	Ordre : Entretien partagé	un	le				Rôle : le compagnon s'occupe des sources de matières premières que vous extrayez, comme Ordre : Entretien, mais agit sur les deux jauges à la fois : chaque entretien est partagé 60/40 en faveur de la plus proche de la fin. Appris à Apprivoisement 50.	
 _ED87E20CF1043364	BTTKB01	Lien du compagnon 1	un	le				Permet à une action Ordre au compagnon de contenir 1 rôle (Butin, Soins ou Entretien ; un prédateur : Butin ou Garde).	
 _7E1F2C3FEA2B8915	BTTKB02	Lien du compagnon 2	un	le				Permet à une action Ordre au compagnon de contenir 2 rôles (Butin, Soins ou Entretien ; un prédateur : Butin ou Garde).	
-_C63C9FD65742722C	BTTKB03	Lien du compagnon 3	un	le				Permet à une action Ordre au compagnon de contenir 3 rôles (Butin, Soins ou Entretien ; un prédateur : Butin ou Garde).	
+_C63C9FD65742722C	BTTKB03	Lien du compagnon 3	un	le				Permet à une action Ordre au compagnon de contenir 3 rôles (Butin, Soins et Entretien, pour un herbivore ; un prédateur n'a que deux rôles, Butin et Garde, et n'a besoin que du Lien 2).	
 _228F039A09058993	BTTKPC01	Vie	un	le				Statistique : le rôle Entretien s'occupe de la vie de la source (sa durée). Se place dans l'emplacement à droite du rôle Entretien. Fourni avec le rôle Entretien.	
 _A6768A784DCB71FF	BTTKPC02	Stabilité	un	le				Statistique : le rôle Entretien s'occupe de la stabilité de la source (son risque d'explosion). Se place dans l'emplacement à droite du rôle Entretien. Appris à Apprivoisement 50.	
 _0AFA6442F61B3CFE	BTTKPH01	PV	un	le				Statistique : le rôle Soins restaure vos points de vie. Se place dans l'emplacement à droite du rôle Soins. Fourni avec le rôle Soins.	

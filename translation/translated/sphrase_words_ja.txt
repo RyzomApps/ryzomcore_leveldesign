@@ -4050,7 +4050,7 @@ _9068F62ABAC85C4A	ABTTKH03	Command Heal: Shared		a	the				Role: the companion he
 _345B5C735BE245F7	ABTTKC01	Command Care		a	the				Role: the companion tends the forage sources you extract.
 _F6D5A6746FC084E5	ABTTKC03	Command Care: Shared		a	the				Role: the companion tends the forage sources you extract, like Command Care, but works on both bars at once: each care is shared 60/40 in favour of the one closer to running out. Learned at Taming 150.
 _B4321DA191D05F86	ABTTKB02	Companion Bond 2		a	the				Lets a Command Companion action hold 2 roles (Loot, Heal or Care; a predator: Loot or Guard).
-_D21DF24079B2CA5F	ABTTKB03	Companion Bond 3		a	the				Lets a Command Companion action hold 3 roles (Loot, Heal or Care; a predator: Loot or Guard).
+_D21DF24079B2CA5F	ABTTKB03	Companion Bond 3		a	the				Lets a Command Companion action hold 3 roles (Loot, Heal and Care, for a plant-eater; a predator has only two roles, Loot and Guard, and needs only Bond 2).
 _497FC3E7D762E727	ABTTKPC02	Stability		a	the				Stat: the Care role works on the stability of the source (its explosion risk). Goes in the slot to the right of the Care role. Learned at Taming 50.
 _6976659492497702	ABTTKPH02	Sap		a	the				Stat: the Heal role restores your sap. Goes in the slot to the right of the Heal role. Learned at Taming 80.
 _7A1E0EDAA569DA9E	ABTTKPH03	Stamina		a	the				Stat: the Heal role restores your stamina. Goes in the slot to the right of the Heal role. Learned at Taming 80.

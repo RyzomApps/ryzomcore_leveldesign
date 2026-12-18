@@ -4050,7 +4050,7 @@ _9068F62ABAC85C4A	ABTTKH03	Orden: Curación compartida		una	la				Rol: el compa�
 _345B5C735BE245F7	ABTTKC01	Orden: Cuidado		una	la				Rol: el compañero atiende las fuentes de recolección que extraes.
 _F6D5A6746FC084E5	ABTTKC03	Orden: Cuidado compartido		una	la				Rol: el compañero atiende, como Orden: Cuidado, las fuentes de recolección que extraes, pero sobre las dos barras a la vez: cada cuidado se reparte 60/40 a favor de la más cercana a agotarse. Se aprende en Domesticación 150.
 _B4321DA191D05F86	ABTTKB02	Vínculo de Compañero 2		un	el				Permite que una estancia de Ordenar al Compañero tenga 2 roles (Saqueo, Curación o Cuidado; un depredador: Saqueo o Guardia).
-_D21DF24079B2CA5F	ABTTKB03	Vínculo de Compañero 3		un	el				Permite que una estancia de Ordenar al Compañero tenga 3 roles (Saqueo, Curación o Cuidado; un depredador: Saqueo o Guardia).
+_D21DF24079B2CA5F	ABTTKB03	Vínculo de Compañero 3		un	el				Permite que una estancia de Ordenar al Compañero tenga 3 roles (Saqueo, Curación y Cuidado, para un herbívoro; un depredador solo tiene dos roles, Saqueo y Guardia, y solo necesita el Vínculo 2).
 _497FC3E7D762E727	ABTTKPC02	Estabilidad		un	el				Estadística: el rol de Cuidado atiende la estabilidad de la fuente (su riesgo de explosión). Va en la ranura a la derecha del rol de Cuidado. Se aprende en Domesticación 50.
 _6976659492497702	ABTTKPH02	Savia		un	el				Estadística: el rol de Curación restaura tu savia. Va en la ranura a la derecha del rol de Curación. Se aprende en Domesticación 80.
 _7A1E0EDAA569DA9E	ABTTKPH03	Resistencia		un	el				Estadística: el rol de Curación restaura tu resistencia. Va en la ranura a la derecha del rol de Curación. Se aprende en Domesticación 80.

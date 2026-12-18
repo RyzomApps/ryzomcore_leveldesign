@@ -4050,7 +4050,7 @@ _9068F62ABAC85C4A	ABTTKH03	Ordre : Soins partagés		un	le				Rôle : le compagno
 _345B5C735BE245F7	ABTTKC01	Ordre : Entretien		un	le				Rôle : le compagnon s'occupe des sources de matières premières que vous extrayez.
 _F6D5A6746FC084E5	ABTTKC03	Ordre : Entretien partagé		un	le				Rôle : le compagnon s'occupe des sources de matières premières que vous extrayez, comme Ordre : Entretien, mais agit sur les deux jauges à la fois : chaque entretien est partagé 60/40 en faveur de la plus proche de la fin. Appris à Apprivoisement 150.
 _B4321DA191D05F86	ABTTKB02	Lien du compagnon 2		un	le				Permet à une action Ordre au compagnon de contenir 2 rôles (Butin, Soins ou Entretien ; un prédateur : Butin ou Garde).
-_D21DF24079B2CA5F	ABTTKB03	Lien du compagnon 3		un	le				Permet à une action Ordre au compagnon de contenir 3 rôles (Butin, Soins ou Entretien ; un prédateur : Butin ou Garde).
+_D21DF24079B2CA5F	ABTTKB03	Lien du compagnon 3		un	le				Permet à une action Ordre au compagnon de contenir 3 rôles (Butin, Soins et Entretien, pour un herbivore ; un prédateur n'a que deux rôles, Butin et Garde, et n'a besoin que du Lien 2).
 _497FC3E7D762E727	ABTTKPC02	Stabilité		un	le				Statistique : le rôle Entretien s'occupe de la stabilité de la source (son risque d'explosion). Se place dans l'emplacement à droite du rôle Entretien. Appris à Apprivoisement 50.
 _6976659492497702	ABTTKPH02	Sève		un	le				Statistique : le rôle Soins restaure votre sève. Se place dans l'emplacement à droite du rôle Soins. Appris à Apprivoisement 80.
 _7A1E0EDAA569DA9E	ABTTKPH03	Endurance		un	le				Statistique : le rôle Soins restaure votre endurance. Se place dans l'emplacement à droite du rôle Soins. Appris à Apprivoisement 80.
