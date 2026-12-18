@@ -12,6 +12,9 @@
       <ATOM Name="Ecosystem" Value="Desert"/>
       <ATOM Name="Tp Price" Value="2500"/>
     </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="text overlay" Value="PYR"/>
+    </STRUCT>
   </STRUCT>
   <STRUCT/>
   <STRUCT/>

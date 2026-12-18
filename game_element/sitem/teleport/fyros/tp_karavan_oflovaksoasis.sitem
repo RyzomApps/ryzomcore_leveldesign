@@ -9,6 +9,9 @@
       <ATOM Name="SpawnZone" Value="spawn_karavan_oflovaksoasis"/>
       <ATOM Name="Ecosystem" Value="Desert"/>
     </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="text overlay" Value="OFLOVAK"/>
+    </STRUCT>
   </STRUCT>
   <STRUCT/>
   <STRUCT/>

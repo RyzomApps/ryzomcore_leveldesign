@@ -10,6 +10,9 @@
       <ATOM Name="X" Value="7984"/>
       <ATOM Name="Y" Value="-2463"/>
     </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="text overlay" Value="DEMENTIA"/>
+    </STRUCT>
   </STRUCT>
   <STRUCT/>
   <STRUCT/>

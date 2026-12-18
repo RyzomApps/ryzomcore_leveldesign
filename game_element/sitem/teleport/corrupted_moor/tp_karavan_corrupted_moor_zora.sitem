@@ -11,6 +11,7 @@
       <ATOM Name="Tp Price" Value="50000"/>
     </STRUCT>
     <STRUCT Name="3d">
+      <ATOM Name="text overlay" Value="ZORA"/>
       <ATOM Name="icon background" Value="BK_goo.tga"/>
     </STRUCT>
   </STRUCT>

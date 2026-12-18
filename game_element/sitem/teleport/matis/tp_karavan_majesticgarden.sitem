@@ -12,6 +12,7 @@
       <ATOM Name="Ecosystem" Value="Forest"/>
     </STRUCT>
     <STRUCT Name="3d">
+      <ATOM Name="text overlay" Value="MAJESTIC"/>
       <ATOM Name="icon" Value="TP_caravane.tga"/>
     </STRUCT>
   </STRUCT>

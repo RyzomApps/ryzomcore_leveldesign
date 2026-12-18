@@ -11,6 +11,9 @@
       <ATOM Name="Y" Value="-3321"/>
       <ATOM Name="Tp Price" Value="2500"/>
     </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="text overlay" Value="YRKANIS"/>
+    </STRUCT>
   </STRUCT>
   <STRUCT/>
   <STRUCT/>

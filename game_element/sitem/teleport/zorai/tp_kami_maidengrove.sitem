@@ -11,6 +11,9 @@
       <ATOM Name="Y" Value="-3473"/>
       <ATOM Name="Ecosystem" Value="Jungle"/>
     </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="text overlay" Value="MAIDEN"/>
+    </STRUCT>
   </STRUCT>
   <STRUCT/>
   <STRUCT/>

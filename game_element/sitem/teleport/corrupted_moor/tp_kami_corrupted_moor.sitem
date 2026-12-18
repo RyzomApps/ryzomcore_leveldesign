@@ -10,6 +10,7 @@
       <ATOM Name="Ecosystem" Value="Goo"/>
     </STRUCT>
     <STRUCT Name="3d">
+      <ATOM Name="text overlay" Value="MOOR"/>
       <ATOM Name="icon background" Value="BK_goo.tga"/>
     </STRUCT>
   </STRUCT>
