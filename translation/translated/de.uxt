@@ -26791,9 +26791,9 @@ uittConsiderTargetNoSelection	[Kein Ziel ausgewählt]
 // HASH_VALUE 650D15C4888305BE
 // INDEX 6337
 uittConsiderTargetLevel	[Stufe des ausgewählten Ziels\n
-uittConsiderTooStrong	[Das Ziel ist @{F00F}viel stärker@{FFFF} als du: mehr als 10 Stufen über deiner (10 mehr für jeden Spieler deines Teams).]
 	Die @{FFFE}Farbe des Kreises@{FFFF} zeigt die Stufe der Region an. Rechtsklick und Klick auf 'Hilfe' erklärt mehr.\n
 	Die @{FFFE}Stufe des Ziels@{FFFF} ist nur bis zu 10 Stufen über deiner erkennbar; plus je 10 Stufen für jedes Teammitglied. @{FFFE}Kampfstufen von Spielern@{FFFF} sind nur im PvP-Modus sichtbar.]
+uittConsiderTooStrong	[Das Ziel ist @{F00F}viel stärker@{FFFF} als du: mehr als 10 Stufen über deiner (10 mehr für jeden Spieler deines Teams).]
 
 // HASH_VALUE 0AB7FA32A8511BE3
 // INDEX 6338
