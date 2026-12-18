@@ -12339,6 +12339,60 @@ CALL_COMPANION_IN_COMBAT ()
 
 }
 
+COMPANION_ORDER_NOT_OUT ()
+{
+			[&CHK&Your companion is not out. Call it first.]
+
+}
+
+COMPANION_ORDER_TOO_FAR ()
+{
+			[&CHK&Your companion is too far from you.]
+
+}
+
+COMPANION_ATTACK_NO_GUARD ()
+{
+			[&CHK&Only a companion with the Guard role can attack.]
+
+}
+
+COMPANION_ATTACK_BUSY ()
+{
+			[&CHK&Your companion cannot attack right now.]
+
+}
+
+COMPANION_ATTACK_NO_TARGET ()
+{
+			[&CHK&Select a target for your companion to attack.]
+
+}
+
+COMPANION_ATTACK_BAD_TARGET ()
+{
+			[&CHK&Your companion cannot attack that target.]
+
+}
+
+COMPANION_ATTACK_TOO_FAR ()
+{
+			[&CHK&The target is too far away for your companion.]
+
+}
+
+COMPANION_REST_IN_FIGHT ()
+{
+			[&CHK&Your companion can't rest during a fight.]
+
+}
+
+COMPANION_REST_FULL ()
+{
+			[&CHK&Your companion is fully rested.]
+
+}
+
 CALL_COMPANION_BOND (int n)
 {
 			[&CHK&This stanza has $n$ roles: add a Companion Bond that holds them (each Bond level holds one role: Bond 1 one role, Bond 2 two, Bond 3 three).]

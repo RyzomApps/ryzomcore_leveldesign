@@ -12466,6 +12466,60 @@ CALL_COMPANION_IN_COMBAT ()
 
 }
 
+COMPANION_ORDER_NOT_OUT ()
+{
+			[&CHK&Votre compagnon n'est pas sorti. Appelez-le d'abord.]
+
+}
+
+COMPANION_ORDER_TOO_FAR ()
+{
+			[&CHK&Votre compagnon est trop loin de vous.]
+
+}
+
+COMPANION_ATTACK_NO_GUARD ()
+{
+			[&CHK&Seul un compagnon avec le rôle de garde peut attaquer.]
+
+}
+
+COMPANION_ATTACK_BUSY ()
+{
+			[&CHK&Votre compagnon ne peut pas attaquer pour le moment.]
+
+}
+
+COMPANION_ATTACK_NO_TARGET ()
+{
+			[&CHK&Sélectionnez une cible que votre compagnon doit attaquer.]
+
+}
+
+COMPANION_ATTACK_BAD_TARGET ()
+{
+			[&CHK&Votre compagnon ne peut pas attaquer cette cible.]
+
+}
+
+COMPANION_ATTACK_TOO_FAR ()
+{
+			[&CHK&La cible est trop loin pour votre compagnon.]
+
+}
+
+COMPANION_REST_IN_FIGHT ()
+{
+			[&CHK&Votre compagnon ne peut pas se reposer pendant un combat.]
+
+}
+
+COMPANION_REST_FULL ()
+{
+			[&CHK&Votre compagnon est parfaitement reposé.]
+
+}
+
 CALL_COMPANION_BOND (int n)
 {
 			[&CHK&Cette action compte $n$ rôles : ajoutez un Lien du compagnon qui les contient (chaque niveau de Lien contient un rôle : Lien 1 un rôle, Lien 2 deux, Lien 3 trois).]

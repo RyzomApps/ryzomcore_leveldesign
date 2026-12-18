@@ -4057,6 +4057,8 @@ _7A1E0EDAA569DA9E	ABTTKPH03	Endurance		un	le				Statistique : le rôle Soins res
 _F6F2DD7876FEC670	ABTTKG01	Ordre : Garde		un	le				Rôle : votre compagnon prédateur attaque tout ce qui vous attaque. Il ne déclenche jamais un combat et n'attire pas l'attention de l'ennemi.
 _0D5D8D2C4AE05BE5	ABTTOL02	Coup fatal		un	le				Option d'une action Ordre au compagnon, à ajouter à droite d'Ordre : Garde (sans Garde, elle reste sans effet). Quand le coup de votre compagnon prédateur en Garde laisse une créature presque vaincue, il peut lui porter un coup fatal et l'achever. Un boss doit d'abord être sous 5 % de sa vie. Sans effet sur les créatures nommées.
 _32837AA43BB21C55	ABTTKT01	Provocation		une	la				Option d'une action Ordre au compagnon, à ajouter à droite d'Ordre : Garde (sans Garde, elle reste sans effet). Toutes les 3 secondes, votre compagnon prédateur provoque la créature que vous combattez, qui peut alors se retourner contre lui plutôt que contre vous. Un boss ou une créature nommée y résiste plus souvent. Chaque provocation coûte de l'énergie.
+_819C96F611F63503	ABTTKA01	Attaque		une	la				Votre compagnon de garde attaque votre cible.
+_700242DB13B05A8B	ABTTKR01	Repos		un	le				Votre compagnon se couche pour récupérer énergie et santé.
 _A682BCF84684C460	abcfmea40_fts	Plan de bâton d'apprivoisement fyros		un	le				Plan pour bâton d'apprivoisement fyros.
 _1ACE5DB4C1A87C7E	abcfmea41_fts_2	Plan de bâton d'apprivoisement fyros/Qlt Moyenne		un	le				Plan pour bâton d'apprivoisement fyros de qualité moyenne.
 _E6FC9C09FD418E66	abcfmea42_fts_3	Plan de bâton d'apprivoisement fyros/Qlt Haute		un	le				Plan pour bâton d'apprivoisement fyros de qualité haute.

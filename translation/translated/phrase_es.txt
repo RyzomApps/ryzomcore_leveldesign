@@ -12339,6 +12339,60 @@ CALL_COMPANION_IN_COMBAT ()
 
 }
 
+COMPANION_ORDER_NOT_OUT ()
+{
+			[&CHK&Tu compañero no está fuera. Llámalo primero.]
+
+}
+
+COMPANION_ORDER_TOO_FAR ()
+{
+			[&CHK&Tu compañero está demasiado lejos de ti.]
+
+}
+
+COMPANION_ATTACK_NO_GUARD ()
+{
+			[&CHK&Solo un compañero con el papel de guardia puede atacar.]
+
+}
+
+COMPANION_ATTACK_BUSY ()
+{
+			[&CHK&Tu compañero no puede atacar ahora.]
+
+}
+
+COMPANION_ATTACK_NO_TARGET ()
+{
+			[&CHK&Selecciona un objetivo para que tu compañero ataque.]
+
+}
+
+COMPANION_ATTACK_BAD_TARGET ()
+{
+			[&CHK&Tu compañero no puede atacar a ese objetivo.]
+
+}
+
+COMPANION_ATTACK_TOO_FAR ()
+{
+			[&CHK&El objetivo está demasiado lejos para tu compañero.]
+
+}
+
+COMPANION_REST_IN_FIGHT ()
+{
+			[&CHK&Tu compañero no puede descansar durante un combate.]
+
+}
+
+COMPANION_REST_FULL ()
+{
+			[&CHK&Tu compañero está completamente descansado.]
+
+}
+
 CALL_COMPANION_BOND (int n)
 {
 			[&CHK&Esta estancia tiene $n$ roles: añade un Vínculo de Compañero que los admita (cada nivel de Vínculo admite un rol: Vínculo 1 un rol, Vínculo 2 dos, Vínculo 3 tres).]

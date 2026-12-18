@@ -4057,6 +4057,8 @@ _7A1E0EDAA569DA9E	ABTTKPH03	Stamina		a	the				Stat: the Heal role restores your 
 _F6F2DD7876FEC670	ABTTKG01	Command Guard		a	the				Role: your predator companion attacks whatever attacks you. It never starts a fight and does not draw the enemy's attention.
 _0D5D8D2C4AE05BE5	ABTTOL02	Killing Blow		a	the				Option of a Command Companion action: add it to the right of Command Guard (it does nothing without it). Once the Guard hit of your predator companion leaves a creature almost beaten, it may deliver a killing blow and finish it off. A boss must first be under 5% of its life. Never works on named creatures.
 _32837AA43BB21C55	ABTTKT01	Taunt		a	the				Option of a Command Companion action: add it to the right of Command Guard (it does nothing without it). Every 3 seconds your predator companion taunts the creature you are fighting, and it may turn on your companion instead of you. A boss or a named creature resists more often. Each taunt costs energy.
+_819C96F611F63503	ABTTKA01	Attack		a	the				Your Guard companion attacks your target.
+_700242DB13B05A8B	ABTTKR01	Rest		a	the				Your companion lies down to recover energy and health.
 _A682BCF84684C460	abcfmea40_fts	Fyros Taming Stick Plan - Basic Quality		a	the				Crafting plan for Fyros taming sticks.
 _1ACE5DB4C1A87C7E	abcfmea41_fts_2	Fyros Taming Stick Plan - Medium Quality		a	the				Crafting plan for medium quality Fyros taming sticks.
 _E6FC9C09FD418E66	abcfmea42_fts_3	Fyros Taming Stick Plan - High Quality		a	the				Crafting plan for high quality Fyros taming sticks.

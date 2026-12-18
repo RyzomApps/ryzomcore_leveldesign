@@ -4523,6 +4523,8 @@ _8179F8FEBDD97CB7	BTTKPH03	Resistencia	un	el			los	Estadística: el rol de Curac
 _4FEBF8A38180D208	BTTKG01	Orden: Guardia	una	la			las	Rol: tu compañero depredador ataca a todo lo que te ataque. Nunca empieza una pelea y no atrae la atención del enemigo.	
 _5FD22531ABBEEAB7	BTTOL02	Golpe mortal	un	el			los	Opción de una acción Ordenar al Compañero, que se añade a la derecha de Orden: Guardia (sin Guardia no hace nada). Cuando el golpe de tu compañero depredador en Guardia deja a una criatura casi vencida, puede asestarle un golpe mortal y acabar con ella. Un jefe debe estar antes por debajo del 5 % de su vida. No funciona con criaturas con nombre.	
 _8B824B974C84167F	BTTKT01	Provocar	un	el			los	Opción de una acción Ordenar al Compañero, que se añade a la derecha de Orden: Guardia (sin Guardia no hace nada). Cada 3 segundos, tu compañero depredador provoca a la criatura con la que luchas, y esta puede volverse contra tu compañero en lugar de contra ti. Un jefe o una criatura con nombre se resiste más a menudo. Cada provocación cuesta energía.	
+_0E5EC72B30216100	BTTKA01	Atacar	un	el			los	Tu compañero de guardia ataca a tu objetivo.	
+_02E68A87D28FE7AA	BTTKR01	Descansar	un	el			los	Tu compañero se tumba para recuperar energía y salud.	
 _06558F87796F8E18	bcfmea40_fts	Vara de Doma - Calidad Básica	una	la			las	Plan de fabricación de varas de doma Fyros.	
 _DF50DC099B5DA4C0	bcfmea41_fts_2	Vara de Doma - Calidad Media	una	la			las	Plan de fabricación de varas de doma Fyros de calidad media.	
 _0E9E5306FA90BD72	bcfmea42_fts_3	Vara de Doma - Calidad Alta	una	la			las	Plan de fabricación de varas de doma Fyros de calidad alta.	

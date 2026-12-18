@@ -12569,6 +12569,60 @@ CALL_COMPANION_IN_COMBAT ()
 
 }
 
+COMPANION_ORDER_NOT_OUT ()
+{
+			[&CHK&Dein Begleiter ist nicht draußen. Rufe ihn zuerst.]
+
+}
+
+COMPANION_ORDER_TOO_FAR ()
+{
+			[&CHK&Dein Begleiter ist zu weit von dir entfernt.]
+
+}
+
+COMPANION_ATTACK_NO_GUARD ()
+{
+			[&CHK&Nur ein Begleiter mit der Rolle Wache kann angreifen.]
+
+}
+
+COMPANION_ATTACK_BUSY ()
+{
+			[&CHK&Dein Begleiter kann gerade nicht angreifen.]
+
+}
+
+COMPANION_ATTACK_NO_TARGET ()
+{
+			[&CHK&Wähle ein Ziel, das dein Begleiter angreifen soll.]
+
+}
+
+COMPANION_ATTACK_BAD_TARGET ()
+{
+			[&CHK&Dein Begleiter kann dieses Ziel nicht angreifen.]
+
+}
+
+COMPANION_ATTACK_TOO_FAR ()
+{
+			[&CHK&Das Ziel ist zu weit weg für deinen Begleiter.]
+
+}
+
+COMPANION_REST_IN_FIGHT ()
+{
+			[&CHK&Dein Begleiter kann sich während eines Kampfes nicht ausruhen.]
+
+}
+
+COMPANION_REST_FULL ()
+{
+			[&CHK&Dein Begleiter ist völlig ausgeruht.]
+
+}
+
 CALL_COMPANION_BOND (int n)
 {
 			[&CHK&Diese Stanza hat $n$ Rollen: Füge eine Begleiter-Bindung hinzu, die sie aufnimmt (jede Stufe der Bindung nimmt eine Rolle auf: Bindung 1 eine Rolle, Bindung 2 zwei, Bindung 3 drei).]

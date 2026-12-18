@@ -20,6 +20,8 @@
       <ATOM Name="f3" Value="BTTKG"/>
       <ATOM Name="f4" Value="BTTOL"/>
       <ATOM Name="f5" Value="BTTKT"/>
+      <ATOM Name="f6" Value="BTTKA"/>
+      <ATOM Name="f7" Value="BTTKR"/>
     </STRUCT>
     <STRUCT Name="Credit">
       <ATOM Name="f0" Value="BTTC"/>
