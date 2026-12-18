@@ -14,5 +14,8 @@
     <STRUCT Name="Client">
       <ATOM Name="Icon" Value="ico_tame_role_care.tga"/>
     </STRUCT>
+    <STRUCT Name="Parameter">
+      <ATOM Name="f0" Value="BTTKPC"/>
+    </STRUCT>
   </STRUCT>
 </FORM>

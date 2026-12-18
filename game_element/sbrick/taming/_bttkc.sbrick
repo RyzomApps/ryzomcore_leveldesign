@@ -11,8 +11,5 @@
     <STRUCT Name="Client">
       <ATOM Name="IconBack" Value="OP_Back.tga"/>
     </STRUCT>
-    <STRUCT Name="Parameter">
-      <ATOM Name="f0" Value="BTTKPC"/>
-    </STRUCT>
   </STRUCT>
 </FORM>
