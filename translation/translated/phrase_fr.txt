@@ -34910,6 +34910,60 @@ ITEM_SERVICE_NOT_AVAILABLE (item service)
 
 }
 
+RESALE_SET_PUT (literal name, int price)
+{
+			[&ITM&Vous mettez en vente l'ensemble "$name$" pour $price$ dappers.]
+
+}
+
+RESALE_SET_LIMIT_REACHED (int qty)
+{
+			[&CHK&Vous avez atteint le maximum de $qty$ ensembles que vous pouvez mettre en vente en même temps.]
+
+}
+
+RESALE_SET_CANT_BE_SOLD ()
+{
+			[&CHK&Cet ensemble ne peut pas être mis en vente.]
+
+}
+
+RESALE_SET_NOT_AVAILABLE ()
+{
+			[&CHK&Cet ensemble n'est plus en vente.]
+
+}
+
+RESALE_SET_NO_ROOM (int qty)
+{
+			[&CHK&Il vous faut de la place dans votre sac pour les $qty$ pièces de cet ensemble.]
+
+}
+
+RESALE_SET_BOUGHT (literal name, int price)
+{
+			[&ITM&Vous achetez l'ensemble "$name$" pour $price$ dappers.]
+
+}
+
+RESALE_SET_TAKEN_BACK (literal name)
+{
+			[&ITM&Vous reprenez votre ensemble "$name$".]
+
+}
+
+RESALE_SET_SOLD (literal name, entity buyer, int price)
+{
+			[&ITM&$buyer$ a acheté votre ensemble "$name$" et vous recevez $price$ dappers.]
+
+}
+
+RESALE_SET_EXPIRED (literal name)
+{
+			[&ITM&Votre ensemble "$name$" n'est plus en vente. Ses pièces sont de retour dans votre sac.]
+
+}
+
 // HASH_VALUE 1A6AD9B7EDC20493
 ITEM_SHOP_LIMIT_REACHED ( int qty )
 {

@@ -35280,6 +35280,60 @@ ITEM_SERVICE_NOT_AVAILABLE (item service)
 
 }
 
+RESALE_SET_PUT (literal name, int price)
+{
+			[&ITM&Вы выставляете набор «$name$» на продажу за $price$ даппер.]
+
+}
+
+RESALE_SET_LIMIT_REACHED (int qty)
+{
+			[&CHK&Вы достигли максимума: $qty$ наборов, которые можно продавать одновременно.]
+
+}
+
+RESALE_SET_CANT_BE_SOLD ()
+{
+			[&CHK&Этот набор нельзя выставить на продажу.]
+
+}
+
+RESALE_SET_NOT_AVAILABLE ()
+{
+			[&CHK&Этот набор больше не продаётся.]
+
+}
+
+RESALE_SET_NO_ROOM (int qty)
+{
+			[&CHK&В вашей сумке должно быть место для всех предметов этого набора ($qty$).]
+
+}
+
+RESALE_SET_BOUGHT (literal name, int price)
+{
+			[&ITM&Вы покупаете набор «$name$» за $price$ даппер.]
+
+}
+
+RESALE_SET_TAKEN_BACK (literal name)
+{
+			[&ITM&Вы забираете свой набор «$name$».]
+
+}
+
+RESALE_SET_SOLD (literal name, entity buyer, int price)
+{
+			[&ITM&$buyer$ купил(а) ваш набор «$name$», вы получаете $price$ даппер.]
+
+}
+
+RESALE_SET_EXPIRED (literal name)
+{
+			[&ITM&Ваш набор «$name$» больше не продаётся. Его предметы вернулись в вашу сумку.]
+
+}
+
 // HASH_VALUE 1A6AD9B7EDC20493
 ITEM_SHOP_LIMIT_REACHED ( int qty )
 {

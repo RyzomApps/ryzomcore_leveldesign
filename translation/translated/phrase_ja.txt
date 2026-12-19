@@ -29836,6 +29836,60 @@ ITEM_SERVICE_NOT_AVAILABLE (item service)
 
 }
 
+RESALE_SET_PUT (literal name, int price)
+{
+			[&ITM&セット「$name$」を$price$ダッパーで出品しました。]
+
+}
+
+RESALE_SET_LIMIT_REACHED (int qty)
+{
+			[&CHK&同時に出品できるセットの上限($qty$個)に達しました。]
+
+}
+
+RESALE_SET_CANT_BE_SOLD ()
+{
+			[&CHK&このセットは出品できません。]
+
+}
+
+RESALE_SET_NOT_AVAILABLE ()
+{
+			[&CHK&このセットはもう販売されていません。]
+
+}
+
+RESALE_SET_NO_ROOM (int qty)
+{
+			[&CHK&このセットの$qty$点すべてを入れるには、バッグに空きが必要です。]
+
+}
+
+RESALE_SET_BOUGHT (literal name, int price)
+{
+			[&ITM&セット「$name$」を$price$ダッパーで購入しました。]
+
+}
+
+RESALE_SET_TAKEN_BACK (literal name)
+{
+			[&ITM&セット「$name$」を取り戻しました。]
+
+}
+
+RESALE_SET_SOLD (literal name, entity buyer, int price)
+{
+			[&ITM&$buyer$があなたのセット「$name$」を購入し、$price$ダッパーを受け取りました。]
+
+}
+
+RESALE_SET_EXPIRED (literal name)
+{
+			[&ITM&あなたのセット「$name$」の出品期間が終了しました。ピースはバッグに戻りました。]
+
+}
+
 // HASH_VALUE E61122E29E296CE5
 ITEM_SHOP_LIMIT_REACHED ( int qty )
 {
