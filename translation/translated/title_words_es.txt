@@ -457,7 +457,7 @@ _5FD1130608EF5476	Novice_Warrior	Aprendiz de Luchador	Aprendiz de Luchador
 _A77AD8BADDD4704B	Novice_Harvester	Aprendiz de Recolector	Aprendiz de Recolector 
 _2B787170835462F5	Novice_Magician	Aprendiz de Mago	Aprendiz de Mago
 _A6121B911E679EAF	Artisan_Apprentice	Aprendiz de Artesano	Aprendiz de Artesano
-_E1D997A261BCDE41	Warrior_Apprentice	Aprendiz de Artesano	Aprendiz de Artesano
+_E1D997A261BCDE41	Warrior_Apprentice	Aprendiz de Guerrero	Aprendiz de Guerrera
 _5E3BBF1E7588AF84	Magician_Apprentice	Aprendiz de Mago	Aprendiz de Mago
 _F72B78A052A04DDB	Fyros_Artisan_Apprentice	Aprendiz de Artesano Fyros	Aprendiz de Artesano Fyros
 _F13A34A752A035D7	Matis_Artisan_Apprentice	Aprendiz de Artesano Matis	Aprendiz de Artesano Matis
