@@ -29420,8 +29420,8 @@ uittCompanionFear	[Испуган: вашему спутнику не по се�
 uittSkillTrackerDeathPenalty	[Штраф за смерть: осталось %pct. Получаемый опыт сначала идёт на его погашение.]
 
 uiHofWindowTitle	[ЗАЛ СЛАВЫ]
-uiHofTabFirst	[Первыми достигли]
-uiHofTabFastest	[Быстрее всех достигли]
+uiHofTabFirst	[Первые]
+uiHofTabFastest	[Быстрейшие]
 uiHofAny	[Все]
 uiHofLevel	[Уровень]
 uiHofSkill	[Навык]

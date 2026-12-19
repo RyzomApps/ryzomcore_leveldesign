@@ -29426,8 +29426,8 @@ uittCompanionFear	[Asustado: tu compañero está inquieto en las Raíces Primari
 uittSkillTrackerDeathPenalty	[Penalización por muerte: queda %pct. La experiencia que ganas la paga primero.]
 
 uiHofWindowTitle	[SALÓN DE LA FAMA]
-uiHofTabFirst	[Primeros en alcanzarlo]
-uiHofTabFastest	[Más rápidos en alcanzarlo]
+uiHofTabFirst	[Primeros]
+uiHofTabFastest	[Más rápidos]
 uiHofAny	[Cualquiera]
 uiHofLevel	[Nivel]
 uiHofSkill	[Habilidad]

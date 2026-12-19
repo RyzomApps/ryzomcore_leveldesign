@@ -29407,8 +29407,8 @@ uittCompanionFear	[Verängstigt: Dein Begleiter fühlt sich in den Urwurzeln unw
 uittSkillTrackerDeathPenalty	[Todesstrafe: noch %pct. Die Erfahrung, die du sammelst, tilgt sie zuerst.]
 
 uiHofWindowTitle	[RUHMESHALLE]
-uiHofTabFirst	[Zuerst erreicht]
-uiHofTabFastest	[Am schnellsten erreicht]
+uiHofTabFirst	[Erste]
+uiHofTabFastest	[Schnellste]
 uiHofAny	[Alle]
 uiHofLevel	[Stufe]
 uiHofSkill	[Fertigkeit]

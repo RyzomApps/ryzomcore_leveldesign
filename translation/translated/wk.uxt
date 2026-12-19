@@ -29210,8 +29210,8 @@ uittCompanionFear	[Afraid: your companion is uneasy in the Prime Roots and %pct 
 uittSkillTrackerDeathPenalty	[Death penalty: %pct left. The experience you earn pays it off first.]
 
 uiHofWindowTitle	[HALL OF FAME]
-uiHofTabFirst	[First to reach]
-uiHofTabFastest	[Fastest to reach]
+uiHofTabFirst	[First]
+uiHofTabFastest	[Fastest]
 uiHofAny	[Any]
 uiHofLevel	[Level]
 uiHofSkill	[Skill]
