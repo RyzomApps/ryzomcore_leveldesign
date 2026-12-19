@@ -29844,7 +29844,7 @@ RESALE_SET_PUT (literal name, int price)
 
 RESALE_SET_LIMIT_REACHED (int qty)
 {
-			[&CHK&同時に出品できるセットの上限($qty$個)に達しました。]
+			[&CHK&この種類のセットはすでに$qty$個出品しています(同時出品の上限)。]
 
 }
 

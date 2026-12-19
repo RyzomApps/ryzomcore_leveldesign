@@ -32413,7 +32413,7 @@ RESALE_SET_PUT (literal name, int price)
 
 RESALE_SET_LIMIT_REACHED (int qty)
 {
-			[&CHK&Você atingiu o máximo de $qty$ conjuntos que pode ter à venda ao mesmo tempo.]
+			[&CHK&Você já tem $qty$ conjuntos deste tipo à venda, o máximo ao mesmo tempo.]
 
 }
 

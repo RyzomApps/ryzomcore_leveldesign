@@ -35288,7 +35288,7 @@ RESALE_SET_PUT (literal name, int price)
 
 RESALE_SET_LIMIT_REACHED (int qty)
 {
-			[&CHK&Вы достигли максимума: $qty$ наборов, которые можно продавать одновременно.]
+			[&CHK&У вас уже продаётся $qty$ наборов этого вида — это максимум.]
 
 }
 
