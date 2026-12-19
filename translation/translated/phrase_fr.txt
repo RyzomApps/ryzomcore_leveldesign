@@ -12520,6 +12520,12 @@ COMPANION_ORDER_ALONE ()
 
 }
 
+MENU_HALL_OF_FAME ()
+{
+			[Consulter le Panthéon]
+
+}
+
 COMPANION_REST_FULL ()
 {
 			[&CHK&Votre compagnon est parfaitement reposé.]
