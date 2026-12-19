@@ -915,6 +915,7 @@
  id: 4243 file: avinash_wood_11.mp
  id: 4248 file: curse_melee_madness_c.aiaction
  id: 4255 file: link_acid.animation_fx
+ id: 4267 file: fishing_spot.forage_source
  id: 4303 file:  magic_projectile_shockwave_chain.animation_fx_set
  id: 4304 file: cute.attack_list
  id: 4346 file: factionstribe_dune_riders.faction
