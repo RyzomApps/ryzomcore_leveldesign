@@ -11225,7 +11225,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="18812.634766" Y="-24342.298828" Z="0.000000"/>
+              <PT X="18826.345703" Y="-24333.455078" Z="-6.361000"/>
               <ANGLE VALUE="-3.426300"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
@@ -29606,8 +29606,8 @@
               </PROPERTY>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="18834.697266" Y="-24331.574219" Z="0.000000"/>
-              <ANGLE VALUE="-15.904419"/>
+              <PT X="18852.146484" Y="-24333.398438" Z="-6.363000"/>
+              <ANGLE VALUE="-15.904400"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
                 <STRING>4769796</STRING>
@@ -29660,8 +29660,8 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="18836.765" Y="-24327.147" Z="0.000000"/>
-              <ANGLE VALUE="-2.994"/>
+              <PT X="18829.558594" Y="-24315.455078" Z="-6.361000"/>
+              <ANGLE VALUE="4.909200"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
                 <STRING>4769800</STRING>
@@ -29705,8 +29705,8 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="18838.826172" Y="-24322.716797" Z="0.000000"/>
-              <ANGLE VALUE="-2.650722"/>
+              <PT X="18847.410156" Y="-24347.156250" Z="-6.363000"/>
+              <ANGLE VALUE="-2.650700"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
                 <STRING>4769797</STRING>
@@ -29759,8 +29759,8 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="18833.056641" Y="-24335.962891" Z="0.000000"/>
-              <ANGLE VALUE="-10.131624"/>
+              <PT X="18843.837891" Y="-24351.634766" Z="-6.364000"/>
+              <ANGLE VALUE="2.554800"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
                 <STRING>4769798</STRING>
@@ -29813,8 +29813,8 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="18834.894531" Y="-24316.800781" Z="0.000000"/>
-              <ANGLE VALUE="-2.267838"/>
+              <PT X="18850.656250" Y="-24336.847656" Z="-6.354000"/>
+              <ANGLE VALUE="2.695400"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
                 <STRING>4769799</STRING>
@@ -29848,6 +29848,657 @@
               </PROPERTY>
               <CHILD TYPE="CPrimAlias">
                 <ALIAS VALUE="1223"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>353967407</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pyr_training_magic</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="2668"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>353967408</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_group_parameters</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>parameters</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="18852.185547" Y="-24355.232422" Z="-6.361000"/>
+              <ANGLE VALUE="1.932000"/>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>353967404</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>equipment</NAME>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>is_stuck</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>level</NAME>
+                <STRING>10</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>Dexos</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>chhfx2</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_server</NAME>
+                <STRING>botsheet_civil</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="2665"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="18845.429688" Y="-24355.082031" Z="-6.361000"/>
+              <ANGLE VALUE="0.177600"/>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>353967405</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>equipment</NAME>
+                <STRING>CL: 3</STRING>
+                <STRING>CU: 3</STRING>
+                <STRING>ANIMS : rest,sit | wait 10-30</STRING>
+                <STRING>FAUNA_BOT_USE_BOTNAME</STRING>
+                <STRING>TRAIN : cast_off Dexos | silent</STRING>
+                <STRING>RI : icfm2ms.sitem</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>is_stuck</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>level</NAME>
+                <STRING>10</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>Abytheus Cekian$Magician_Apprentice$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>fyhc2</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_server</NAME>
+                <STRING>botsheet_civil</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="2666"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="18848.736328" Y="-24352.746094" Z="-6.361000"/>
+              <ANGLE VALUE="4.437600"/>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>353967406</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>equipment</NAME>
+                <STRING>CL: 6</STRING>
+                <STRING>CU: 6</STRING>
+                <STRING>TRAIN : cast_heal Abytheus Cekian$Magician_Apprentice$ | silent</STRING>
+                <STRING>RI : icfm2ms.sitem</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>is_stuck</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>level</NAME>
+                <STRING>10</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>Aela Zessen$Magician_Apprentice$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>fyfc2</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_server</NAME>
+                <STRING>botsheet_civil</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="2667"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>353967412</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pyr_training_fight</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="2672"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>353967413</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_group_parameters</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>parameters</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="18854.912109" Y="-24350.544922" Z="-6.354000"/>
+              <ANGLE VALUE="3.093600"/>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>353967410</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>equipment</NAME>
+                <STRING>CL: 1</STRING>
+                <STRING>CU: 1</STRING>
+                <STRING>TRAIN : melee Abyan Krinn$Warrior_Apprentice$ | silent</STRING>
+                <STRING>RI : icfm1ss.sitem</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>is_stuck</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>level</NAME>
+                <STRING>10</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>Abyros Eubus$Warrior_Apprentice$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>fyhc1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_server</NAME>
+                <STRING>botsheet_civil</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="2670"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="18852.759766" Y="-24351.021484" Z="-6.362000"/>
+              <ANGLE VALUE="6.177600"/>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>353967411</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>equipment</NAME>
+                <STRING>CL: 4</STRING>
+                <STRING>CU: 4</STRING>
+                <STRING>TRAIN : melee Abyros Eubus$Warrior_Apprentice$ | silent</STRING>
+                <STRING>RI : icfm1ss.sitem</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>is_stuck</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>level</NAME>
+                <STRING>10</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>Abyan Krinn$Warrior_Apprentice$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>fyfc1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_server</NAME>
+                <STRING>botsheet_civil</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="2671"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>353967416</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pyr_training_craft</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="2675"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>353967417</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_group_parameters</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>parameters</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="18857.101562" Y="-24335.091797" Z="-6.363000"/>
+              <ANGLE VALUE="3.141600"/>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>353967414</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>equipment</NAME>
+                <STRING>CL: 5</STRING>
+                <STRING>CU: 5</STRING>
+                <STRING>RI: itarmor.sitem</STRING>
+                <STRING>TRAIN : craft</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>is_stuck</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>level</NAME>
+                <STRING>10</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>Aeseus Tindix$Artisan_Apprentice$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>fyhc1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_server</NAME>
+                <STRING>botsheet_civil</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="2673"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="18854.976562" Y="-24336.640625" Z="-6.354000"/>
+              <ANGLE VALUE="1.821200"/>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>353967415</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>equipment</NAME>
+                <STRING>CL: 2</STRING>
+                <STRING>CU: 2</STRING>
+                <STRING>RI: ittool.sitem</STRING>
+                <STRING>TRAIN : repair</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>is_stuck</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>level</NAME>
+                <STRING>10</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>Abyla Cekian$Artisan_Apprentice$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>fyfc3</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_server</NAME>
+                <STRING>botsheet_civil</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="2674"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>353967420</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pyr_training_forage</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="2678"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>353967421</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_group_parameters</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>parameters</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="18862.640625" Y="-24337.535156" Z="-6.354000"/>
+              <ANGLE VALUE="2.217600"/>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>353967418</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>equipment</NAME>
+                <STRING>CL: 0</STRING>
+                <STRING>CU: 0</STRING>
+                <STRING>RI: itforage.sitem</STRING>
+                <STRING>TRAIN : forage</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>is_stuck</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>level</NAME>
+                <STRING>10</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>Abykos Eubus$Forager_Apprentice$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>fyhc2</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_server</NAME>
+                <STRING>botsheet_civil</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="2676"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="18861.488281" Y="-24335.152344" Z="-6.354000"/>
+              <ANGLE VALUE="4.833600"/>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>353967419</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>equipment</NAME>
+                <STRING>CL: 7</STRING>
+                <STRING>CU: 7</STRING>
+                <STRING>RI: itforage.sitem</STRING>
+                <STRING>TRAIN : forage pyr_training_node</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>is_stuck</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>level</NAME>
+                <STRING>10</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>Abyan Mekops$Forager_Apprentice$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>fyfc2</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_server</NAME>
+                <STRING>botsheet_civil</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="2677"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="18861.886719" Y="-24336.294922" Z="-6.366000"/>
+              <ANGLE VALUE="0.446400"/>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>353967422</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>equipment</NAME>
+                <STRING>CLIENT_SHEET : 0_0.forage_source</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>is_stuck</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>level</NAME>
+                <STRING>10</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>pyr_training_node</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>chhfx2</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_server</NAME>
+                <STRING>botsheet_civil</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="2679"/>
                 <PROPERTY TYPE="string">
                   <NAME>class</NAME>
                   <STRING>alias</STRING>

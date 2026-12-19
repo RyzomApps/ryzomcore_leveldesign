@@ -2219,8 +2219,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18839.560547" Y="-24320.527344" Z="0.000000"/>
-            <ANGLE VALUE="-15.354533"/>
+            <PT X="18859.796875" Y="-24318.566406" Z="-6.360000"/>
+            <ANGLE VALUE="4.563100"/>
             <PROPERTY TYPE="string">
               <NAME>alias</NAME>
               <STRING>96566792</STRING>
@@ -2254,7 +2254,7 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18836.620000" Y="-24330.120000" Z="0.000000"/>
+            <PT X="18841.695312" Y="-24354.246094" Z="-6.363000"/>
             <ANGLE VALUE="-3.194000"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
@@ -2460,7 +2460,7 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18837.900000" Y="-24329.000000" Z="0.000000"/>
+            <PT X="18830.599609" Y="-24315.060547" Z="-6.361000"/>
             <ANGLE VALUE="-2.994000"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
@@ -2478,6 +2478,10 @@
               <NAME>sheet_client</NAME>
               <STRING>object_yubo_decor</STRING>
             </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>equipment</NAME>
+              <STRING>ANIMS : rest,alert</STRING>
+            </PROPERTY>
             <CHILD TYPE="CPrimAlias">
               <ALIAS VALUE="2484"/>
               <PROPERTY TYPE="string">
@@ -2491,8 +2495,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18828.560547" Y="-24345.998047" Z="0.000000"/>
-            <ANGLE VALUE="-4.231333"/>
+            <PT X="18841.171875" Y="-24357.806641" Z="-6.361000"/>
+            <ANGLE VALUE="5.947100"/>
             <PROPERTY TYPE="string">
               <NAME>alias</NAME>
               <STRING>96327409</STRING>
@@ -2596,8 +2600,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18825.259766" Y="-24341.392578" Z="0.000000"/>
-            <ANGLE VALUE="-10.445796"/>
+            <PT X="18824.515625" Y="-24345.474609" Z="-6.362000"/>
+            <ANGLE VALUE="3.272600"/>
             <PROPERTY TYPE="string">
               <NAME>alias</NAME>
               <STRING>96451039</STRING>
@@ -2911,8 +2915,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18821.511719" Y="-24353.042969" Z="0.000000"/>
-            <ANGLE VALUE="-9.405144"/>
+            <PT X="18821.503906" Y="-24353.056641" Z="-6.354000"/>
+            <ANGLE VALUE="4.889300"/>
             <PROPERTY TYPE="string">
               <NAME>alias</NAME>
               <STRING>96172789</STRING>
@@ -2946,8 +2950,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18783.736328" Y="-24365.146484" Z="0.000000"/>
-            <ANGLE VALUE="-11.339187"/>
+            <PT X="18783.728516" Y="-24365.152344" Z="-6.393000"/>
+            <ANGLE VALUE="1.119200"/>
             <PROPERTY TYPE="string">
               <NAME>alias</NAME>
               <STRING>96184448</STRING>
@@ -2981,8 +2985,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18841.244141" Y="-24315.611328" Z="0.000000"/>
-            <ANGLE VALUE="-15.334900"/>
+            <PT X="18849.392578" Y="-24312.287109" Z="-6.354000"/>
+            <ANGLE VALUE="4.594700"/>
             <PROPERTY TYPE="string">
               <NAME>alias</NAME>
               <STRING>96421138</STRING>
@@ -3016,8 +3020,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18844.785156" Y="-24322.898438" Z="0.000000"/>
-            <ANGLE VALUE="-15.403623"/>
+            <PT X="18855.519531" Y="-24342.000000" Z="-6.354000"/>
+            <ANGLE VALUE="1.826000"/>
             <PROPERTY TYPE="string">
               <NAME>alias</NAME>
               <STRING>96434698</STRING>
@@ -3040,72 +3044,6 @@
             </PROPERTY>
             <CHILD TYPE="CPrimAlias">
               <ALIAS VALUE="238"/>
-              <PROPERTY TYPE="string">
-                <NAME>class</NAME>
-                <STRING>alias</STRING>
-              </PROPERTY>
-              <PROPERTY TYPE="string">
-                <NAME>name</NAME>
-                <STRING>alias</STRING>
-              </PROPERTY>
-            </CHILD>
-          </CHILD>
-          <CHILD TYPE="CPrimPoint">
-            <PT X="18839.078125" Y="-24334.929688" Z="0.000000"/>
-            <ANGLE VALUE="-16.130116"/>
-            <PROPERTY TYPE="string">
-              <NAME>alias</NAME>
-              <STRING>96441472</STRING>
-            </PROPERTY>
-            <PROPERTY TYPE="string">
-              <NAME>class</NAME>
-              <STRING>npc_bot</STRING>
-            </PROPERTY>
-            <PROPERTY TYPE="string">
-              <NAME>is_stuck</NAME>
-              <STRING>true</STRING>
-            </PROPERTY>
-            <PROPERTY TYPE="string">
-              <NAME>name</NAME>
-              <STRING>tent_pmlq_pyr_12</STRING>
-            </PROPERTY>
-            <PROPERTY TYPE="string">
-              <NAME>sheet_client</NAME>
-              <STRING>object_tent_fyros</STRING>
-            </PROPERTY>
-            <CHILD TYPE="CPrimAlias">
-              <ALIAS VALUE="237"/>
-              <PROPERTY TYPE="string">
-                <NAME>class</NAME>
-                <STRING>alias</STRING>
-              </PROPERTY>
-              <PROPERTY TYPE="string">
-                <NAME>name</NAME>
-                <STRING>alias</STRING>
-              </PROPERTY>
-            </CHILD>
-          </CHILD>
-          <CHILD TYPE="CPrimPoint">
-            <PT X="18842.000000" Y="-24328.800000" Z="0.000000"/>
-            <ANGLE VALUE="-3.194000"/>
-            <PROPERTY TYPE="string">
-              <NAME>class</NAME>
-              <STRING>npc_bot</STRING>
-            </PROPERTY>
-            <PROPERTY TYPE="string">
-              <NAME>is_stuck</NAME>
-              <STRING>true</STRING>
-            </PROPERTY>
-            <PROPERTY TYPE="string">
-              <NAME>name</NAME>
-              <STRING>tent_tamer_pyr_1</STRING>
-            </PROPERTY>
-            <PROPERTY TYPE="string">
-              <NAME>sheet_client</NAME>
-              <STRING>object_tent_fyros</STRING>
-            </PROPERTY>
-            <CHILD TYPE="CPrimAlias">
-              <ALIAS VALUE="2482"/>
               <PROPERTY TYPE="string">
                 <NAME>class</NAME>
                 <STRING>alias</STRING>
@@ -3326,8 +3264,8 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18835.970703" Y="-24319.701172" Z="0.000000"/>
-            <ANGLE VALUE="-8.344856"/>
+            <PT X="18858.246094" Y="-24319.662109" Z="-6.360000"/>
+            <ANGLE VALUE="-8.344900"/>
             <PROPERTY TYPE="string">
               <NAME>alias</NAME>
               <STRING>96472537</STRING>
@@ -3361,8 +3299,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18833.015625" Y="-24333.728516" Z="0.000000"/>
-            <ANGLE VALUE="-3.612832"/>
+            <PT X="18842.228516" Y="-24352.845703" Z="-6.365000"/>
+            <ANGLE VALUE="-3.612800"/>
             <PROPERTY TYPE="string">
               <NAME>alias</NAME>
               <STRING>96535254</STRING>
@@ -3396,8 +3334,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18836.041016" Y="-24318.396484" Z="0.000000"/>
-            <ANGLE VALUE="-2.444552"/>
+            <PT X="18850.287109" Y="-24344.267578" Z="-6.363000"/>
+            <ANGLE VALUE="-2.444600"/>
             <PROPERTY TYPE="string">
               <NAME>alias</NAME>
               <STRING>96507066</STRING>
@@ -3708,8 +3646,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18831.583984" Y="-24337.593750" Z="0.000000"/>
-            <ANGLE VALUE="-2.434734"/>
+            <PT X="18846.626953" Y="-24358.410156" Z="-6.362000"/>
+            <ANGLE VALUE="4.196500"/>
             <PROPERTY TYPE="string">
               <NAME>alias</NAME>
               <STRING>1852917</STRING>
@@ -3743,8 +3681,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18829.041016" Y="-24339.931641" Z="0.000000"/>
-            <ANGLE VALUE="-2.434734"/>
+            <PT X="18836.349609" Y="-24309.191406" Z="-6.360000"/>
+            <ANGLE VALUE="-2.434700"/>
             <PROPERTY TYPE="string">
               <NAME>alias</NAME>
               <STRING>1858598</STRING>
@@ -3883,8 +3821,8 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18829.070313" Y="-24309.953125" Z="0.000000"/>
-            <ANGLE VALUE="-1.934043"/>
+            <PT X="18829.042969" Y="-24310.503906" Z="-6.361000"/>
+            <ANGLE VALUE="-1.568300"/>
             <PROPERTY TYPE="string">
               <NAME>alias</NAME>
               <STRING>1182394</STRING>
@@ -3953,8 +3891,8 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18841.533203" Y="-24319.312500" Z="0.000000"/>
-            <ANGLE VALUE="-2.611449"/>
+            <PT X="18852.695312" Y="-24335.171875" Z="-6.361000"/>
+            <ANGLE VALUE="-2.611400"/>
             <PROPERTY TYPE="string">
               <NAME>alias</NAME>
               <STRING>14716170</STRING>
@@ -4187,41 +4125,6 @@
             </PROPERTY>
             <CHILD TYPE="CPrimAlias">
               <ALIAS VALUE="205"/>
-              <PROPERTY TYPE="string">
-                <NAME>class</NAME>
-                <STRING>alias</STRING>
-              </PROPERTY>
-              <PROPERTY TYPE="string">
-                <NAME>name</NAME>
-                <STRING>alias</STRING>
-              </PROPERTY>
-            </CHILD>
-          </CHILD>
-          <CHILD TYPE="CPrimPoint">
-            <PT X="18834.933594" Y="-24315.117188" Z="0.000000"/>
-            <ANGLE VALUE="-15.168002"/>
-            <PROPERTY TYPE="string">
-              <NAME>alias</NAME>
-              <STRING>13733760</STRING>
-            </PROPERTY>
-            <PROPERTY TYPE="string">
-              <NAME>class</NAME>
-              <STRING>npc_bot</STRING>
-            </PROPERTY>
-            <PROPERTY TYPE="string">
-              <NAME>is_stuck</NAME>
-              <STRING>true</STRING>
-            </PROPERTY>
-            <PROPERTY TYPE="string">
-              <NAME>name</NAME>
-              <STRING>bag_a_pmlq_pyr_4</STRING>
-            </PROPERTY>
-            <PROPERTY TYPE="string">
-              <NAME>sheet_client</NAME>
-              <STRING>object_bag_a</STRING>
-            </PROPERTY>
-            <CHILD TYPE="CPrimAlias">
-              <ALIAS VALUE="204"/>
               <PROPERTY TYPE="string">
                 <NAME>class</NAME>
                 <STRING>alias</STRING>
