@@ -28233,10 +28233,6 @@ uiBuilderLookSlot_feet	[Füße]
 uiBuilderLookSlot_right	[Rechte Hand]
 uiBuilderLookSlot_left	[Linke Hand]
 uiBuilderLookAllRaces	[Alle Völker]
-uiBuilderLookFyros	[Fyros]
-uiBuilderLookMatis	[Matis]
-uiBuilderLookTryker	[Tryker]
-uiBuilderLookZorai	[Zorai]
 uiBuilderLookCommon	[Allgemein / andere]
 uiBuilderLookAllTypes	[Alle Arten]
 uiBuilderLookLight	[Leicht]
@@ -29389,6 +29385,7 @@ uihelpCompanionRoleHeal	[Heilung]
 uihelpCompanionRoleCare	[Pflege]
 
 uihelpCompanionRoleGuard	[Wache]
+uihelpCompanionTamed	[Gezähmt am: %date]
 
 uittCompanionRoleLoot	[Rolle Beute: Dein Begleiter läuft zu den Kadavern deiner Opfer und bringt dir deren Beute und Rohmaterialien.\nMit jeder Stufe sammelt er schneller (ein Gegenstand alle 1,2 s, bis hinunter zu einem alle 0,4 s) und holt auch aus größerer Entfernung (15 m, bis zu 20 m).\nEr steigt beim Plündern in Stufen auf. Die höchste Stufe hängt vom Tier ab.]
 

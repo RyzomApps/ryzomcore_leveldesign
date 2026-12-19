@@ -28241,10 +28241,6 @@ uiBuilderLookSlot_feet	[Pieds]
 uiBuilderLookSlot_right	[Main droite]
 uiBuilderLookSlot_left	[Main gauche]
 uiBuilderLookAllRaces	[Toutes races]
-uiBuilderLookFyros	[Fyros]
-uiBuilderLookMatis	[Matis]
-uiBuilderLookTryker	[Tryker]
-uiBuilderLookZorai	[Zoraï]
 uiBuilderLookCommon	[Commun / autre]
 uiBuilderLookAllTypes	[Tous types]
 uiBuilderLookLight	[Légère]
@@ -29397,6 +29393,7 @@ uihelpCompanionRoleHeal	[Soins]
 uihelpCompanionRoleCare	[Entretien]
 
 uihelpCompanionRoleGuard	[Garde]
+uihelpCompanionTamed	[Apprivoisé le : %date]
 
 uittCompanionRoleLoot	[Rôle Butin : votre compagnon court jusqu'aux cadavres de vos victimes et vous rapporte leur butin et leurs matières premières.\nChaque niveau le rend plus rapide (un objet toutes les 1,2 s, jusqu'à un toutes les 0,4 s) et l'envoie chercher plus loin (15 m, jusqu'à 20 m).\nIl gagne des niveaux en ramassant du butin. Le niveau maximal dépend de la bête.]
 

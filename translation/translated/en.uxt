@@ -28250,10 +28250,6 @@ uiBuilderLookSlot_feet	[Feet]
 uiBuilderLookSlot_right	[Right hand]
 uiBuilderLookSlot_left	[Left hand]
 uiBuilderLookAllRaces	[All races]
-uiBuilderLookFyros	[Fyros]
-uiBuilderLookMatis	[Matis]
-uiBuilderLookTryker	[Tryker]
-uiBuilderLookZorai	[Zorai]
 uiBuilderLookCommon	[Common / other]
 uiBuilderLookAllTypes	[All types]
 uiBuilderLookLight	[Light]
@@ -29406,6 +29402,7 @@ uihelpCompanionRoleHeal	[Heal]
 uihelpCompanionRoleCare	[Care]
 
 uihelpCompanionRoleGuard	[Guard]
+uihelpCompanionTamed	[Tamed: %date]
 
 uittCompanionRoleLoot	[Loot role: your companion runs to the corpses of your kills and brings you their loot and raw materials.\nEach level makes it pick faster (one item every 1.2 s, down to one every 0.4 s) and fetch from further away (15 m, up to 20 m).\nIt gains levels as it loots. The highest level depends on the beast.]
 

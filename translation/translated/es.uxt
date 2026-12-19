@@ -28252,10 +28252,6 @@ uiBuilderLookSlot_feet	[Pies]
 uiBuilderLookSlot_right	[Mano derecha]
 uiBuilderLookSlot_left	[Mano izquierda]
 uiBuilderLookAllRaces	[Todas las razas]
-uiBuilderLookFyros	[Fyros]
-uiBuilderLookMatis	[Matis]
-uiBuilderLookTryker	[Tryker]
-uiBuilderLookZorai	[Zorai]
 uiBuilderLookCommon	[Común / otra]
 uiBuilderLookAllTypes	[Todos los tipos]
 uiBuilderLookLight	[Ligera]
@@ -29408,6 +29404,7 @@ uihelpCompanionRoleHeal	[Curación]
 uihelpCompanionRoleCare	[Cuidado]
 
 uihelpCompanionRoleGuard	[Guardia]
+uihelpCompanionTamed	[Domado el: %date]
 
 uittCompanionRoleLoot	[Rol de Saqueo: tu compañero corre hacia los cadáveres de tus presas y te trae su botín y sus materias primas.\nCada nivel lo hace recoger más rápido (un objeto cada 1,2 s, hasta uno cada 0,4 s) y buscar más lejos (15 m, hasta 20 m).\nSube de nivel a medida que saquea. El nivel máximo depende de la bestia.]
 

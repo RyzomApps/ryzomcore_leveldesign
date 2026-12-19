@@ -28218,10 +28218,6 @@ uiBuilderConfirmDeleteMsg	[Нажмите «Подтвердить удален�
 uiBuilderMoreHidden	[(ещё %d не показано)]
 uiBuilderSelectTarget	[Выбрать цель]
 uiBuilderTabLook	[Внешность]
-uiBuilderLookFyros	[Фирос]
-uiBuilderLookMatis	[Мати]
-uiBuilderLookTryker	[Трикер]
-uiBuilderLookZorai	[Зорай]
 uiBuilderLookMale	[Мужской]
 uiBuilderLookFemale	[Женский]
 uiBuilderLookRandom	[Случайно]
@@ -29402,6 +29398,7 @@ uihelpCompanionRoleHeal	[Лечение]
 uihelpCompanionRoleCare	[Забота]
 
 uihelpCompanionRoleGuard	[Охрана]
+uihelpCompanionTamed	[Приручён: %date]
 
 uittCompanionRoleLoot	[Роль «Трофеи»: ваш спутник бежит к телам убитых вами существ и приносит вам их трофеи и сырье.\nС каждым уровнем он собирает быстрее (один предмет за 1,2 с, вплоть до одного за 0,4 с) и подбегает с большего расстояния (15 м, вплоть до 20 м).\nОн получает уровни, собирая трофеи. Максимальный уровень зависит от зверя.]
 
