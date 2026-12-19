@@ -8859,6 +8859,7 @@ uiShortCutTT	[Leg eine Kampfaktion oder Magieaktion (Zauberspruch) hier ab]
 // HASH_VALUE 2D19632A97548F17
 // INDEX 2129
 uiQestionQuit	[Wohin möchtest du gehen?]
+uiQuitConf	[Konf.]
 
 // HASH_VALUE 1365D0771A40629D
 // INDEX 2130

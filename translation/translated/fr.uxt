@@ -8859,6 +8859,7 @@ uiShortCutTT	[Glissez ici un sort de combat ou de magie]
 // HASH_VALUE 2D19632A97548F17
 // INDEX 2129
 uiQestionQuit	[Où voulez-vous aller ?]
+uiQuitConf	[Config]
 
 // HASH_VALUE 1365D0771A40629D
 // INDEX 2130

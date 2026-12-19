@@ -8856,6 +8856,7 @@ uiShortCutTT	[Drag here a combat or magic spell]
 // HASH_VALUE 2D19632A97548F17
 // INDEX 2129
 uiQestionQuit	[Where do you want to go ?]
+uiQuitConf	[Conf]
 
 // HASH_VALUE 1365D0771A40629D
 // INDEX 2130
