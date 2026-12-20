@@ -82398,3 +82398,153 @@ R_11_24_UNLOCK_P_AUTO ()
 
 }
 
+CARAVAN_COMING_FYROS_1 ()
+{
+			[&SYS&Une caravane se dirige vers son campement au sud de Thesos. Elle arrivera bientôt.]
+
+}
+
+CARAVAN_COMING_FYROS_2 ()
+{
+			[&SYS&Une caravane se dirige vers son campement devant la porte ouest de Pyr. Elle arrivera bientôt.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_1 ()
+{
+			[&SYS&La caravane a atteint son campement au sud de Thesos. Asseyez-vous près de son feu pour recevoir la Bénédiction de la caravane.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_2 ()
+{
+			[&SYS&La caravane a atteint son campement devant la porte ouest de Pyr. Asseyez-vous près de son feu pour recevoir la Bénédiction de la caravane.]
+
+}
+
+CARAVAN_LEAVING_FYROS_1 ()
+{
+			[&SYS&La caravane quitte son campement au sud de Thesos.]
+
+}
+
+CARAVAN_LEAVING_FYROS_2 ()
+{
+			[&SYS&La caravane quitte son campement devant la porte ouest de Pyr.]
+
+}
+
+CARAVAN_SIT_START ()
+{
+			[&SYS&Vous vous asseyez près du feu de la caravane. Restez assis pour recevoir la Bénédiction de la caravane.]
+
+}
+
+CARAVAN_BLESSING_GIVEN (int minutes)
+{
+			[&SYS&La Bénédiction de la caravane vous accompagne pendant $minutes$ minutes : régénération plus rapide, plus de matières premières à la cueillette, récupération des auras plus courte et plus de renommée.]
+
+}
+
+CARAVAN_BLESSING_ENDED ()
+{
+			[&SYS&La Bénédiction de la caravane a pris fin.]
+
+}
+
+CARAVAN_LORE_FYROS_1 ()
+{
+		caravan_lore_fyros_1	[Asseyez-vous, ami, et réchauffez-vous. Une caravane vaut ce que valent son feu et ses histoires.]
+
+}
+
+CARAVAN_LORE_FYROS_2 ()
+{
+		caravan_lore_fyros_2	[Nous, les Fyros, sommes les enfants des Dunes. Nous avons appris à vivre là où le soleil lui-même monte la garde.]
+
+}
+
+CARAVAN_LORE_FYROS_3 ()
+{
+		caravan_lore_fyros_3	[Nos ancêtres ont suivi le vent du désert et bâti Pyr, afin que l'Empire ait un coeur.]
+
+}
+
+CARAVAN_LORE_FYROS_4 ()
+{
+		caravan_lore_fyros_4	[La Flamme impériale brûle à Pyr depuis des générations. Tant qu'elle brûle, l'Empire tient debout.]
+
+}
+
+CARAVAN_LORE_FYROS_5 ()
+{
+		caravan_lore_fyros_5	[Quatre flammes nous guident : le Courage, la Discipline, la Justice et la Vérité. Un Fyros les garde toutes les quatre, ou aucune.]
+
+}
+
+CARAVAN_LORE_FYROS_6 ()
+{
+		caravan_lore_fyros_6	[Quand les kitins ont déferlé sur les dunes, les légions ont tenu la ligne par le feu et par un orgueil têtu.]
+
+}
+
+CARAVAN_LORE_FYROS_7 ()
+{
+		caravan_lore_fyros_7	[Je me souviens des routes d'avant que les Dunes ne deviennent sauvages. Chaque grain de sable se souvient d'un pas.]
+
+}
+
+CARAVAN_LORE_FYROS_8 ()
+{
+		caravan_lore_fyros_8	[Reposez-vous bien. Le feu se souvient de chaque voyageur assis près de lui, et il le bénit.]
+
+}
+
+CARAVAN_LORE_FYROS_9 ()
+{
+		caravan_lore_fyros_9	[Bienvenue à notre camp ! Nous transportons des marchandises de Pyr jusqu'aux confins des Dunes.]
+
+}
+
+CARAVAN_LORE_FYROS_10 ()
+{
+		caravan_lore_fyros_10	[L'honneur est la seule pièce qu'un Fyros ne perd jamais. Une promesse brisée ne se rembourse pas en dappers.]
+
+}
+
+CARAVAN_LORE_FYROS_11 ()
+{
+		caravan_lore_fyros_11	[Les Matis paient bien nos lames forgées, et nous envions leurs soieries. C'est ainsi que la paix se maintient.]
+
+}
+
+CARAVAN_LORE_FYROS_12 ()
+{
+		caravan_lore_fyros_12	[Un Tryker m'a juré un jour que la mer était plus vaste que les Dunes. Il n'avait jamais marché de Pyr à Thesos en plein midi.]
+
+}
+
+CARAVAN_LORE_FYROS_13 ()
+{
+		caravan_lore_fyros_13	[Le désert est sans pitié pour les imprudents. L'eau d'abord, la fierté ensuite, toujours.]
+
+}
+
+CARAVAN_LORE_FYROS_14 ()
+{
+		caravan_lore_fyros_14	[Le feu est notre plus vieil ami et notre plus rude maître. Respectez-le et il vous nourrit, insultez-le et il emporte votre tente.]
+
+}
+
+CARAVAN_LORE_FYROS_15 ()
+{
+		caravan_lore_fyros_15	[Nos gardes arpentent ces dunes depuis avant que les routes soient tracées. Rien ne s'approche d'un camp fyros sans être vu.]
+
+}
+
+CARAVAN_LORE_FYROS_16 ()
+{
+		caravan_lore_fyros_16	[Nous ne restons jamais longtemps, mais une autre caravane suit toujours. Les Dunes ne restent jamais vides bien longtemps.]
+
+}
+

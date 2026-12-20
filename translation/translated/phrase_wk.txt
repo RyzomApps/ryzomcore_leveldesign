@@ -80803,3 +80803,153 @@ R_11_24_UNLOCK_P_AUTO ()
 
 }
 
+CARAVAN_COMING_FYROS_1 ()
+{
+			[&SYS&A caravan is on its way to its camp south of Thesos. It will arrive shortly.]
+
+}
+
+CARAVAN_COMING_FYROS_2 ()
+{
+			[&SYS&A caravan is on its way to its camp outside the west gate of Pyr. It will arrive shortly.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_1 ()
+{
+			[&SYS&The caravan has reached its camp south of Thesos. Sit by its fire to receive the Caravan Blessing.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_2 ()
+{
+			[&SYS&The caravan has reached its camp outside the west gate of Pyr. Sit by its fire to receive the Caravan Blessing.]
+
+}
+
+CARAVAN_LEAVING_FYROS_1 ()
+{
+			[&SYS&The caravan is leaving its camp south of Thesos.]
+
+}
+
+CARAVAN_LEAVING_FYROS_2 ()
+{
+			[&SYS&The caravan is leaving its camp outside the west gate of Pyr.]
+
+}
+
+CARAVAN_SIT_START ()
+{
+			[&SYS&You sit by the caravan fire. Stay seated to receive the Caravan Blessing.]
+
+}
+
+CARAVAN_BLESSING_GIVEN (int minutes)
+{
+			[&SYS&The Caravan Blessing is with you for $minutes$ minutes: faster regeneration, more raw materials from foraging, shorter aura recovery and more fame.]
+
+}
+
+CARAVAN_BLESSING_ENDED ()
+{
+			[&SYS&The Caravan Blessing has ended.]
+
+}
+
+CARAVAN_LORE_FYROS_1 ()
+{
+		caravan_lore_fyros_1	[Sit, friend, and warm yourself. A caravan is only as good as its fire and its stories.]
+
+}
+
+CARAVAN_LORE_FYROS_2 ()
+{
+		caravan_lore_fyros_2	[We Fyros are children of the Dunes. We learned to live where even the sun keeps watch.]
+
+}
+
+CARAVAN_LORE_FYROS_3 ()
+{
+		caravan_lore_fyros_3	[Our forebears followed the desert wind and raised Pyr, so that the Empire would have a heart.]
+
+}
+
+CARAVAN_LORE_FYROS_4 ()
+{
+		caravan_lore_fyros_4	[The Imperial Flame has burned in Pyr for generations. While it burns, the Empire stands.]
+
+}
+
+CARAVAN_LORE_FYROS_5 ()
+{
+		caravan_lore_fyros_5	[Four flames guide us: Courage, Discipline, Justice and Truth. A Fyros keeps all four, or none.]
+
+}
+
+CARAVAN_LORE_FYROS_6 ()
+{
+		caravan_lore_fyros_6	[When the kitins came over the dunes, the legions held the line with fire and stubborn pride.]
+
+}
+
+CARAVAN_LORE_FYROS_7 ()
+{
+		caravan_lore_fyros_7	[I remember the roads from before the Dunes grew wild. Every grain of sand remembers a footprint.]
+
+}
+
+CARAVAN_LORE_FYROS_8 ()
+{
+		caravan_lore_fyros_8	[Rest well. The fire remembers every traveller who sat beside it, and it blesses them.]
+
+}
+
+CARAVAN_LORE_FYROS_9 ()
+{
+		caravan_lore_fyros_9	[Welcome to our camp! We carry goods from Pyr to every corner of the Dunes.]
+
+}
+
+CARAVAN_LORE_FYROS_10 ()
+{
+		caravan_lore_fyros_10	[Honour is the one coin a Fyros never loses. A broken promise cannot be repaid in dappers.]
+
+}
+
+CARAVAN_LORE_FYROS_11 ()
+{
+		caravan_lore_fyros_11	[The Matis pay well for our forged blades, and we envy their silks. That is how peace is kept.]
+
+}
+
+CARAVAN_LORE_FYROS_12 ()
+{
+		caravan_lore_fyros_12	[A Tryker once swore to me that the sea is greater than the Dunes. He had never walked from Pyr to Thesos at noon.]
+
+}
+
+CARAVAN_LORE_FYROS_13 ()
+{
+		caravan_lore_fyros_13	[The desert is merciless to the careless. Water first, pride second, always.]
+
+}
+
+CARAVAN_LORE_FYROS_14 ()
+{
+		caravan_lore_fyros_14	[Fire is our oldest friend and our hardest teacher. Respect it and it feeds you, insult it and it takes your tent.]
+
+}
+
+CARAVAN_LORE_FYROS_15 ()
+{
+		caravan_lore_fyros_15	[Our guards have walked these dunes since before the roads were laid. Nothing creeps up on a Fyros camp.]
+
+}
+
+CARAVAN_LORE_FYROS_16 ()
+{
+		caravan_lore_fyros_16	[We never stay long, but another caravan always follows. The Dunes are never empty for long.]
+
+}
+

@@ -80984,3 +80984,153 @@ R_11_24_UNLOCK_P_AUTO ()
 
 }
 
+CARAVAN_COMING_FYROS_1 ()
+{
+			[&SYS&Una caravana va de camino a su campamento al sur de Thesos. Llegará pronto.]
+
+}
+
+CARAVAN_COMING_FYROS_2 ()
+{
+			[&SYS&Una caravana va de camino a su campamento frente a la puerta oeste de Pyr. Llegará pronto.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_1 ()
+{
+			[&SYS&La caravana ha llegado a su campamento al sur de Thesos. Siéntate junto a su fuego para recibir la Bendición de la caravana.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_2 ()
+{
+			[&SYS&La caravana ha llegado a su campamento frente a la puerta oeste de Pyr. Siéntate junto a su fuego para recibir la Bendición de la caravana.]
+
+}
+
+CARAVAN_LEAVING_FYROS_1 ()
+{
+			[&SYS&La caravana abandona su campamento al sur de Thesos.]
+
+}
+
+CARAVAN_LEAVING_FYROS_2 ()
+{
+			[&SYS&La caravana abandona su campamento frente a la puerta oeste de Pyr.]
+
+}
+
+CARAVAN_SIT_START ()
+{
+			[&SYS&Te sientas junto al fuego de la caravana. Permanece sentado para recibir la Bendición de la caravana.]
+
+}
+
+CARAVAN_BLESSING_GIVEN (int minutes)
+{
+			[&SYS&La Bendición de la caravana te acompaña durante $minutes$ minutos: regeneración más rápida, más materias primas al recolectar, recuperación de auras más corta y más fama.]
+
+}
+
+CARAVAN_BLESSING_ENDED ()
+{
+			[&SYS&La Bendición de la caravana ha terminado.]
+
+}
+
+CARAVAN_LORE_FYROS_1 ()
+{
+		caravan_lore_fyros_1	[Siéntate, amigo, y caliéntate. Una caravana vale lo que valen su fuego y sus historias.]
+
+}
+
+CARAVAN_LORE_FYROS_2 ()
+{
+		caravan_lore_fyros_2	[Los fyros somos hijos de las Dunas. Aprendimos a vivir donde hasta el sol hace guardia.]
+
+}
+
+CARAVAN_LORE_FYROS_3 ()
+{
+		caravan_lore_fyros_3	[Nuestros antepasados siguieron el viento del desierto y levantaron Pyr para que el Imperio tuviera un corazón.]
+
+}
+
+CARAVAN_LORE_FYROS_4 ()
+{
+		caravan_lore_fyros_4	[La Llama Imperial arde en Pyr desde hace generaciones. Mientras arda, el Imperio seguirá en pie.]
+
+}
+
+CARAVAN_LORE_FYROS_5 ()
+{
+		caravan_lore_fyros_5	[Cuatro llamas nos guían: Valor, Disciplina, Justicia y Verdad. Un fyros las guarda las cuatro, o ninguna.]
+
+}
+
+CARAVAN_LORE_FYROS_6 ()
+{
+		caravan_lore_fyros_6	[Cuando los kitins cayeron sobre las dunas, las legiones mantuvieron la línea con fuego y un orgullo terco.]
+
+}
+
+CARAVAN_LORE_FYROS_7 ()
+{
+		caravan_lore_fyros_7	[Recuerdo los caminos de antes de que las Dunas se volvieran salvajes. Cada grano de arena recuerda una pisada.]
+
+}
+
+CARAVAN_LORE_FYROS_8 ()
+{
+		caravan_lore_fyros_8	[Descansa bien. El fuego recuerda a cada viajero que se sentó a su lado, y lo bendice.]
+
+}
+
+CARAVAN_LORE_FYROS_9 ()
+{
+		caravan_lore_fyros_9	[¡Bienvenido a nuestro campamento! Llevamos mercancías de Pyr a todos los rincones de las Dunas.]
+
+}
+
+CARAVAN_LORE_FYROS_10 ()
+{
+		caravan_lore_fyros_10	[El honor es la única moneda que un fyros nunca pierde. Una promesa rota no se salda con dappers.]
+
+}
+
+CARAVAN_LORE_FYROS_11 ()
+{
+		caravan_lore_fyros_11	[Los matis pagan bien nuestras hojas forjadas, y nosotros envidiamos sus sedas. Así se mantiene la paz.]
+
+}
+
+CARAVAN_LORE_FYROS_12 ()
+{
+		caravan_lore_fyros_12	[Un tryker me juró una vez que el mar era mayor que las Dunas. Nunca había caminado de Pyr a Thesos al mediodía.]
+
+}
+
+CARAVAN_LORE_FYROS_13 ()
+{
+		caravan_lore_fyros_13	[El desierto no perdona a los descuidados. Primero el agua, después el orgullo, siempre.]
+
+}
+
+CARAVAN_LORE_FYROS_14 ()
+{
+		caravan_lore_fyros_14	[El fuego es nuestro amigo más antiguo y nuestro maestro más duro. Respétalo y te alimenta; oféndelo y te quita la tienda.]
+
+}
+
+CARAVAN_LORE_FYROS_15 ()
+{
+		caravan_lore_fyros_15	[Nuestros guardias recorren estas dunas desde antes de que existieran los caminos. Nada se acerca a un campamento fyros sin ser visto.]
+
+}
+
+CARAVAN_LORE_FYROS_16 ()
+{
+		caravan_lore_fyros_16	[Nunca nos quedamos mucho, pero siempre llega otra caravana. Las Dunas nunca están vacías por mucho tiempo.]
+
+}
+

@@ -81520,3 +81520,153 @@ R_11_24_UNLOCK_P_AUTO ()
 
 }
 
+CARAVAN_COMING_FYROS_1 ()
+{
+			[&SYS&Eine Karawane ist zu ihrem Lager südlich von Thesos unterwegs. Sie trifft bald ein.]
+
+}
+
+CARAVAN_COMING_FYROS_2 ()
+{
+			[&SYS&Eine Karawane ist zu ihrem Lager vor dem Westtor von Pyr unterwegs. Sie trifft bald ein.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_1 ()
+{
+			[&SYS&Die Karawane hat ihr Lager südlich von Thesos erreicht. Setzt Euch an ihr Feuer, um den Karawanensegen zu erhalten.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_2 ()
+{
+			[&SYS&Die Karawane hat ihr Lager vor dem Westtor von Pyr erreicht. Setzt Euch an ihr Feuer, um den Karawanensegen zu erhalten.]
+
+}
+
+CARAVAN_LEAVING_FYROS_1 ()
+{
+			[&SYS&Die Karawane verlässt ihr Lager südlich von Thesos.]
+
+}
+
+CARAVAN_LEAVING_FYROS_2 ()
+{
+			[&SYS&Die Karawane verlässt ihr Lager vor dem Westtor von Pyr.]
+
+}
+
+CARAVAN_SIT_START ()
+{
+			[&SYS&Ihr sitzt am Feuer der Karawane. Bleibt sitzen, um den Karawanensegen zu erhalten.]
+
+}
+
+CARAVAN_BLESSING_GIVEN (int minutes)
+{
+			[&SYS&Der Karawanensegen begleitet Euch $minutes$ Minuten lang: schnellere Regeneration, mehr Rohmaterial beim Sammeln, kürzere Aura-Erholung und mehr Ansehen.]
+
+}
+
+CARAVAN_BLESSING_ENDED ()
+{
+			[&SYS&Der Karawanensegen ist verflogen.]
+
+}
+
+CARAVAN_LORE_FYROS_1 ()
+{
+		caravan_lore_fyros_1	[Setzt Euch, Freund, und wärmt Euch. Eine Karawane ist nur so gut wie ihr Feuer und ihre Geschichten.]
+
+}
+
+CARAVAN_LORE_FYROS_2 ()
+{
+		caravan_lore_fyros_2	[Wir Fyros sind Kinder der Dünen. Wir haben gelernt, dort zu leben, wo selbst die Sonne Wache hält.]
+
+}
+
+CARAVAN_LORE_FYROS_3 ()
+{
+		caravan_lore_fyros_3	[Unsere Vorfahren folgten dem Wüstenwind und errichteten Pyr, damit das Reich ein Herz hat.]
+
+}
+
+CARAVAN_LORE_FYROS_4 ()
+{
+		caravan_lore_fyros_4	[Die Kaiserliche Flamme brennt seit Generationen in Pyr. Solange sie brennt, steht das Reich.]
+
+}
+
+CARAVAN_LORE_FYROS_5 ()
+{
+		caravan_lore_fyros_5	[Vier Flammen leiten uns: Mut, Disziplin, Gerechtigkeit und Wahrheit. Ein Fyros hält alle vier, oder keine.]
+
+}
+
+CARAVAN_LORE_FYROS_6 ()
+{
+		caravan_lore_fyros_6	[Als die Kitins über die Dünen kamen, hielten die Legionen die Linie mit Feuer und sturem Stolz.]
+
+}
+
+CARAVAN_LORE_FYROS_7 ()
+{
+		caravan_lore_fyros_7	[Ich erinnere mich an die Wege, bevor die Dünen verwilderten. Jedes Sandkorn erinnert sich an einen Fußabdruck.]
+
+}
+
+CARAVAN_LORE_FYROS_8 ()
+{
+		caravan_lore_fyros_8	[Ruht Euch gut aus. Das Feuer erinnert sich an jeden Reisenden, der an ihm saß, und es segnet ihn.]
+
+}
+
+CARAVAN_LORE_FYROS_9 ()
+{
+		caravan_lore_fyros_9	[Willkommen in unserem Lager! Wir bringen Waren von Pyr in jeden Winkel der Dünen.]
+
+}
+
+CARAVAN_LORE_FYROS_10 ()
+{
+		caravan_lore_fyros_10	[Ehre ist die eine Münze, die ein Fyros nie verliert. Ein gebrochenes Versprechen lässt sich nicht in Dappern begleichen.]
+
+}
+
+CARAVAN_LORE_FYROS_11 ()
+{
+		caravan_lore_fyros_11	[Die Matis zahlen gut für unsere geschmiedeten Klingen, und wir beneiden sie um ihre Seide. So bleibt der Frieden erhalten.]
+
+}
+
+CARAVAN_LORE_FYROS_12 ()
+{
+		caravan_lore_fyros_12	[Ein Tryker schwor mir einmal, das Meer sei größer als die Dünen. Er war nie mittags von Pyr nach Thesos gelaufen.]
+
+}
+
+CARAVAN_LORE_FYROS_13 ()
+{
+		caravan_lore_fyros_13	[Die Wüste kennt kein Erbarmen mit den Unvorsichtigen. Erst das Wasser, dann der Stolz, immer.]
+
+}
+
+CARAVAN_LORE_FYROS_14 ()
+{
+		caravan_lore_fyros_14	[Feuer ist unser ältester Freund und unser strengster Lehrer. Achtet es, und es nährt Euch; beleidigt es, und es nimmt Euch das Zelt.]
+
+}
+
+CARAVAN_LORE_FYROS_15 ()
+{
+		caravan_lore_fyros_15	[Unsere Wachen durchstreifen diese Dünen, seit es noch keine Straßen gab. Nichts schleicht sich an ein Fyros-Lager heran.]
+
+}
+
+CARAVAN_LORE_FYROS_16 ()
+{
+		caravan_lore_fyros_16	[Wir bleiben nie lange, doch immer folgt eine weitere Karawane. Die Dünen bleiben nie lange leer.]
+
+}
+
