@@ -8437,3 +8437,43 @@ _0B036D1C064562FE	it_fishing_vornek	Vornek	un	le	Vorneks	des	les	Un rare prédat
 _AEB8757E5409C8AA	it_fishing_zurex	Zurex	un	le	Zurexes	des	les	Un rare poisson orné d'une bande orange brûlante sur le flanc.
 _6386AD1F63C6E1F4	it_fishing_kaldr	Kaldr	un	le	Kaldrs	des	les	Un trophée solitaire des piscines les plus anciennes de l'oasis.
 _872809A89D3BD9DB	it_fishing_skorvax	Skorvax	un	le	Skorvaxes	des	les	Un grand prédateur des oasis du désert.
+_303F17FB58818DAF	it_fishing_lirra	Lirra	un	le	Lirras	des	les	Un poisson commun des lacs d'Aeden Aqueous, apprécié comme nourriture.
+_683E1BFCDB8085AD	it_fishing_mibbo	Mibbo	un	le	Mibbos	des	les	Un poisson commun des lacs d'Aeden Aqueous, apprécié comme nourriture.
+_2CBF27F35A409DBF	it_fishing_dunni	Dunni	un	le	Dunnis	des	les	Un poisson commun des lacs d'Aeden Aqueous, apprécié comme nourriture.
+_320F2F05589191AC	it_fishing_vessa	Vessa	un	le	Vessas	des	les	Un poisson commun des lacs d'Aeden Aqueous, apprécié comme nourriture.
+_AE49DD51E3714B1C	it_fishing_vippa	Vippa	un	le	Vippas	des	les	Un petit poisson-appât des eaux claires des lacs d'Aeden Aqueous.
+_EB08D14EE5305B20	it_fishing_silli	Silli	un	le	Sillis	des	les	Un petit poisson-appât des eaux claires des lacs d'Aeden Aqueous.
+_123C5DD4597556FB	it_fishing_ollun	Ollun	un	l'	Olluns	des	les	Un rare poisson trophée des lacs profonds d'Aeden Aqueous.
+_BDF0EAB2DCC44F43	it_fishing_mirra	Mirra	un	le	Mirras	des	les	Un rare poisson trophée des lacs profonds d'Aeden Aqueous.
+_AD1807118CDA6346	it_fishing_rellin	Rellin	un	le	Rellins	des	les	Un rare poisson trophée des lacs profonds d'Aeden Aqueous.
+_10D20ADAC5C8F5FD	it_fishing_marro	Marro	un	le	Marros	des	les	Le grand prédateur suprême des lacs d'Aeden Aqueous.
+_8E3FE7288BDC5EDB	it_fishing_faelin	Faelin	un	le	Faelins	des	les	Un poisson commun des ruisseaux de Verdant Heights, apprécié comme nourriture.
+_C11C78604333D74E	it_fishing_norel	Norel	un	le	Norels	des	les	Un poisson commun des ruisseaux de Verdant Heights, apprécié comme nourriture.
+_80BC5C5F81F3BB3D	it_fishing_mirae	Mirae	un	le	Miraes	des	les	Un poisson commun des ruisseaux de Verdant Heights, apprécié comme nourriture.
+_3E3C185681F3BB35	it_fishing_darae	Darae	un	le	Daraes	des	les	Un poisson commun des ruisseaux de Verdant Heights, apprécié comme nourriture.
+_89721B97234E11D2	it_fishing_sylvi	Sylvi	un	le	Sylvis	des	les	Un petit poisson-appât des ruisseaux forestiers de Verdant Heights.
+_C3CD2326B9F24AA7	it_fishing_ylma	Ylma	un	le	Ylmas	des	les	Un petit poisson-appât des ruisseaux forestiers de Verdant Heights.
+_0E76BE4619040B8C	it_fishing_aelith	Aelith	un	l'	Aeliths	des	les	Un rare poisson trophée des cascades claires de Verdant Heights.
+_E7FF10A46EF2179F	it_fishing_vaelor	Vaelor	un	le	Vaelors	des	les	Un rare poisson trophée des cascades claires de Verdant Heights.
+_1903C3A238D395D8	it_fishing_rynel	Rynel	un	le	Rynels	des	les	Un rare poisson trophée des cascades claires de Verdant Heights.
+_DDBC10BE8561370C	it_fishing_thalor	Thalor	un	le	Thalors	des	les	Le grand prédateur suprême des ruisseaux de Verdant Heights.
+_58CE126E6AB026F9	it_fishing_zuva	Zuva	un	le	Zuvas	des	les	Un poisson commun des marais des Sicklands, apprécié comme nourriture.
+_9450E24EE2F10EE9	it_fishing_kepu	Kepu	un	le	Kepus	des	les	Un poisson commun des marais des Sicklands, apprécié comme nourriture.
+_8E7ED77CB6136668	it_fishing_julan	Julan	un	le	Julans	des	les	Un poisson commun des marais des Sicklands, apprécié comme nourriture.
+_D0DD9F7A75A35A60	it_fishing_hinji	Hinji	un	le	Hinjis	des	les	Un poisson commun des marais des Sicklands, apprécié comme nourriture.
+_A63AFE381481AB53	it_fishing_nimao	Nimao	un	le	Nimaos	des	les	Un petit poisson-appât des mares troubles des Sicklands.
+_E57A123793818B53	it_fishing_mokai	Mokai	un	le	Mokais	des	les	Un petit poisson-appât des mares troubles des Sicklands.
+_C308BC9F87E6E344	it_fishing_kuona	Kuona	un	le	Kuonas	des	les	Un rare poisson trophée des marais touchés par le Goo des Sicklands.
+_C637A8A78C27334F	it_fishing_shoru	Shoru	un	le	Shorus	des	les	Un rare poisson trophée des marais touchés par le Goo des Sicklands.
+_0287B8AA8C860346	it_fishing_vichu	Vichu	un	le	Vichus	des	les	Un rare poisson trophée des marais touchés par le Goo des Sicklands.
+_2EE81D73021191EE	it_fishing_tzaru	Tzaru	un	le	Tzarus	des	les	Le grand prédateur suprême des marais des Sicklands.
+_FC19A1DD232502E1	it_fishing_ulma	Ulma	un	l'	Ulmas	des	les	Un poisson commun de la sève des Prime Roots, apprécié comme nourriture.
+_03C988F7596A701E	it_fishing_nymir	Nymir	un	le	Nymirs	des	les	Un poisson commun de la sève des Prime Roots, apprécié comme nourriture.
+_C83958FFD86A8404	it_fishing_vexil	Vexil	un	le	Vexils	des	les	Un poisson commun de la sève des Prime Roots, apprécié comme nourriture.
+_BC198CB8F53C7422	it_fishing_ossra	Ossra	un	l'	Ossras	des	les	Un poisson commun de la sève des Prime Roots, apprécié comme nourriture.
+_5E846B1FA2D6A76F	it_fishing_xippa	Xippa	un	le	Xippas	des	les	Un petit poisson-appât des mares de sève lumineuses des Prime Roots.
+_9E046F1DA2F6BB74	it_fishing_vlura	Vlura	un	le	Vluras	des	les	Un petit poisson-appât des mares de sève lumineuses des Prime Roots.
+_E2E795C588C4E158	it_fishing_ithra	Ithra	un	l'	Ithras	des	les	Un rare poisson trophée des profondes rivières de sève des Prime Roots.
+_D75400399CCF673F	it_fishing_nyxil	Nyxil	un	le	Nyxils	des	les	Un rare poisson trophée des profondes rivières de sève des Prime Roots.
+_E09791CBCC44D16D	it_fishing_osmir	Osmir	un	l'	Osmirs	des	les	Un rare poisson trophée des profondes rivières de sève des Prime Roots.
+_EAE6B3DEF0D19B47	it_fishing_xulmar	Xulmar	un	le	Xulmars	des	les	Le grand prédateur suprême des rivières de sève des Prime Roots.

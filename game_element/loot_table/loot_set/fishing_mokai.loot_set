@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<FORM Revision="" State="modified">
+  <STRUCT>
+    <ARRAY Name="Items">
+      <STRUCT Name="mokai">
+        <ATOM Name="Item" Value="it_fishing_mokai.sitem"/>
+        <ATOM Name="Quantity" Value="1"/>
+        <ATOM Name="Quality" Value="0"/>
+      </STRUCT>
+    </ARRAY>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG></LOG>
+</FORM>

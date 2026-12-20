@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<FORM Revision="" State="modified">
+  <STRUCT>
+    <ARRAY Name="Items">
+      <STRUCT Name="faelin">
+        <ATOM Name="LootSet" Value="fishing_faelin.loot_set"/>
+        <ATOM Name="Probability" Value="22"/>
+      </STRUCT>
+      <STRUCT Name="norel">
+        <ATOM Name="LootSet" Value="fishing_norel.loot_set"/>
+        <ATOM Name="Probability" Value="18"/>
+      </STRUCT>
+      <STRUCT Name="mirae">
+        <ATOM Name="LootSet" Value="fishing_mirae.loot_set"/>
+        <ATOM Name="Probability" Value="15"/>
+      </STRUCT>
+      <STRUCT Name="darae">
+        <ATOM Name="LootSet" Value="fishing_darae.loot_set"/>
+        <ATOM Name="Probability" Value="10"/>
+      </STRUCT>
+      <STRUCT Name="sylvi">
+        <ATOM Name="LootSet" Value="fishing_sylvi.loot_set"/>
+        <ATOM Name="Probability" Value="15"/>
+      </STRUCT>
+      <STRUCT Name="ylma">
+        <ATOM Name="LootSet" Value="fishing_ylma.loot_set"/>
+        <ATOM Name="Probability" Value="10"/>
+      </STRUCT>
+      <STRUCT Name="aelith">
+        <ATOM Name="LootSet" Value="fishing_aelith.loot_set"/>
+        <ATOM Name="Probability" Value="4"/>
+      </STRUCT>
+      <STRUCT Name="vaelor">
+        <ATOM Name="LootSet" Value="fishing_vaelor.loot_set"/>
+        <ATOM Name="Probability" Value="3"/>
+      </STRUCT>
+      <STRUCT Name="rynel">
+        <ATOM Name="LootSet" Value="fishing_rynel.loot_set"/>
+        <ATOM Name="Probability" Value="2"/>
+      </STRUCT>
+      <STRUCT Name="thalor">
+        <ATOM Name="LootSet" Value="fishing_thalor.loot_set"/>
+        <ATOM Name="Probability" Value="1"/>
+      </STRUCT>
+    </ARRAY>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG></LOG>
+</FORM>
