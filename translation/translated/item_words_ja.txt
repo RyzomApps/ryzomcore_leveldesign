@@ -8429,3 +8429,11 @@ _A201B711B40C352E	it_fishing_rod	釣竿			釣竿			釣りのためのシンプ�
 _803EA12C9662CA51	it_fishing_bait	釣り餌			釣り餌			釣り餌として使う幼虫。
 _38CBABC60CC96779	it_fishing_arrowfish	アローフィッシュ			アローフィッシュ			矢のように素早い、細身の魚。
 _585BDF32E0F202E9	it_fishing_stingfish	スティングフィッシュ			スティングフィッシュ			銳いヒレを持つ魚。扱うときは注意が必要。
+_F88A45817688DDE9	it_fishing_kavor	カヴォル			カヴォル			砂漠で最も深い水たまりに棲む、逞しいカヴォル。
+_EA434A1CB05833D9	it_fishing_drux	ドラックス			ドラックス			日陰の岸の底で餌をあさる、吻の丸いドラックス。
+_D18FB298AD919625	it_fishing_skirr	スキール			スキール			砂漠の浅瀬にいる、微小な銀色のベイトフィッシュ。
+_673B13327EC7D1B9	it_fishing_trik	トリク			トリク			指先ほどの大きさの、砂漠の捕食者を誘い寄せるベイトフィッシュ。
+_0B036D1C064562FE	it_fishing_vornek	ヴォルネク			ヴォルネク			希少な、重厚な鱗を持つオアシスの捕食者。
+_AEB8757E5409C8AA	it_fishing_zurex	ズレックス			ズレックス			燃えるような橙色の側帯を持つ、稀な魚。
+_6386AD1F63C6E1F4	it_fishing_kaldr	カルド			カルド			最も古い水たまりの、孤独なトロフィーフィッシュ。
+_872809A89D3BD9DB	it_fishing_skorvax	スコルヴァクス			スコルヴァクス			砂漠のオアシスの大捕食者。
