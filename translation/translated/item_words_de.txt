@@ -8452,3 +8452,43 @@ _0B036D1C064562FE	it_fishing_vornek	Vornek	Vornek	Vornek	Vorneks	Vorneks	eine	di
 _AEB8757E5409C8AA	it_fishing_zurex	Zurex	Zurex	Zurex	Zurexes	Zurexes	eine	die	ein	der	Ein seltener Fisch mit einem brennend orangen Flankenstreifen.
 _6386AD1F63C6E1F4	it_fishing_kaldr	Kaldr	Kaldr	Kaldr	Kaldrs	Kaldrs	eine	die	ein	der	Ein einzelgängerischer Trophäenfisch der ältesten Oasentümpel.
 _872809A89D3BD9DB	it_fishing_skorvax	Skorvax	Skorvax	Skorvax	Skorvaxes	Skorvaxes	eine	die	ein	der	Ein großer Jäger der Wüstenoasen.
+_303F17FB58818DAF	it_fishing_lirra	Lirra	Lirra	Lirra	Lirras	Lirras	eine	die	ein	der	Ein häufiger Fisch der Seen von Aeden Aqueous, geschätzt als Nahrung.
+_683E1BFCDB8085AD	it_fishing_mibbo	Mibbo	Mibbo	Mibbo	Mibbos	Mibbos	eine	die	ein	der	Ein häufiger Fisch der Seen von Aeden Aqueous, geschätzt als Nahrung.
+_2CBF27F35A409DBF	it_fishing_dunni	Dunni	Dunni	Dunni	Dunnis	Dunnis	eine	die	ein	der	Ein häufiger Fisch der Seen von Aeden Aqueous, geschätzt als Nahrung.
+_320F2F05589191AC	it_fishing_vessa	Vessa	Vessa	Vessa	Vessas	Vessas	eine	die	ein	der	Ein häufiger Fisch der Seen von Aeden Aqueous, geschätzt als Nahrung.
+_AE49DD51E3714B1C	it_fishing_vippa	Vippa	Vippa	Vippa	Vippas	Vippas	eine	die	ein	der	Ein kleiner Köderfisch aus den klaren Seen von Aeden Aqueous.
+_EB08D14EE5305B20	it_fishing_silli	Silli	Silli	Silli	Sillis	Sillis	eine	die	ein	der	Ein kleiner Köderfisch aus den klaren Seen von Aeden Aqueous.
+_123C5DD4597556FB	it_fishing_ollun	Ollun	Ollun	Ollun	Ollune	Ollunen	eine	die	ein	der	Ein seltener Trophäenfisch aus den tiefen Seen von Aeden Aqueous.
+_BDF0EAB2DCC44F43	it_fishing_mirra	Mirra	Mirra	Mirra	Mirras	Mirras	eine	die	ein	der	Ein seltener Trophäenfisch aus den tiefen Seen von Aeden Aqueous.
+_AD1807118CDA6346	it_fishing_rellin	Rellin	Rellin	Rellin	Relline	Rellinen	eine	die	ein	der	Ein seltener Trophäenfisch aus den tiefen Seen von Aeden Aqueous.
+_10D20ADAC5C8F5FD	it_fishing_marro	Marro	Marro	Marro	Marros	Marros	eine	die	ein	der	Der große Spitzenjäger der Seen von Aeden Aqueous.
+_8E3FE7288BDC5EDB	it_fishing_faelin	Faelin	Faelin	Faelin	Faeline	Faelinen	eine	die	ein	der	Ein häufiger Bachfisch aus Verdant Heights, geschätzt als Nahrung.
+_C11C78604333D74E	it_fishing_norel	Norel	Norel	Norel	Norele	Norelen	eine	die	ein	der	Ein häufiger Bachfisch aus Verdant Heights, geschätzt als Nahrung.
+_80BC5C5F81F3BB3D	it_fishing_mirae	Mirae	Mirae	Mirae	Miraes	Miraes	eine	die	ein	der	Ein häufiger Bachfisch aus Verdant Heights, geschätzt als Nahrung.
+_3E3C185681F3BB35	it_fishing_darae	Darae	Darae	Darae	Daraes	Daraes	eine	die	ein	der	Ein häufiger Bachfisch aus Verdant Heights, geschätzt als Nahrung.
+_89721B97234E11D2	it_fishing_sylvi	Sylvi	Sylvi	Sylvi	Sylvis	Sylvis	eine	die	ein	der	Ein kleiner Köderfisch aus den Waldbächen von Verdant Heights.
+_C3CD2326B9F24AA7	it_fishing_ylma	Ylma	Ylma	Ylma	Ylmas	Ylmas	eine	die	ein	der	Ein kleiner Köderfisch aus den Waldbächen von Verdant Heights.
+_0E76BE4619040B8C	it_fishing_aelith	Aelith	Aelith	Aelith	Aelithe	Aelithen	eine	die	ein	der	Ein seltener Trophäenfisch aus den klaren Kaskaden von Verdant Heights.
+_E7FF10A46EF2179F	it_fishing_vaelor	Vaelor	Vaelor	Vaelor	Vaelore	Vaeloren	eine	die	ein	der	Ein seltener Trophäenfisch aus den klaren Kaskaden von Verdant Heights.
+_1903C3A238D395D8	it_fishing_rynel	Rynel	Rynel	Rynel	Rynele	Rynelen	eine	die	ein	der	Ein seltener Trophäenfisch aus den klaren Kaskaden von Verdant Heights.
+_DDBC10BE8561370C	it_fishing_thalor	Thalor	Thalor	Thalor	Thalore	Thaloren	eine	die	ein	der	Der große Spitzenjäger der Bäche von Verdant Heights.
+_58CE126E6AB026F9	it_fishing_zuva	Zuva	Zuva	Zuva	Zuvas	Zuvas	eine	die	ein	der	Ein häufiger Sumpffisch aus den Sicklands, geschätzt als Nahrung.
+_9450E24EE2F10EE9	it_fishing_kepu	Kepu	Kepu	Kepu	Kepus	Kepus	eine	die	ein	der	Ein häufiger Sumpffisch aus den Sicklands, geschätzt als Nahrung.
+_8E7ED77CB6136668	it_fishing_julan	Julan	Julan	Julan	Julane	Julanen	eine	die	ein	der	Ein häufiger Sumpffisch aus den Sicklands, geschätzt als Nahrung.
+_D0DD9F7A75A35A60	it_fishing_hinji	Hinji	Hinji	Hinji	Hinjis	Hinjis	eine	die	ein	der	Ein häufiger Sumpffisch aus den Sicklands, geschätzt als Nahrung.
+_A63AFE381481AB53	it_fishing_nimao	Nimao	Nimao	Nimao	Nimaos	Nimaos	eine	die	ein	der	Ein kleiner Köderfisch aus den trüben Tümpeln der Sicklands.
+_E57A123793818B53	it_fishing_mokai	Mokai	Mokai	Mokai	Mokais	Mokais	eine	die	ein	der	Ein kleiner Köderfisch aus den trüben Tümpeln der Sicklands.
+_C308BC9F87E6E344	it_fishing_kuona	Kuona	Kuona	Kuona	Kuonas	Kuonas	eine	die	ein	der	Ein seltener Trophäenfisch aus den Goo-berührten Sümpfen der Sicklands.
+_C637A8A78C27334F	it_fishing_shoru	Shoru	Shoru	Shoru	Shorus	Shorus	eine	die	ein	der	Ein seltener Trophäenfisch aus den Goo-berührten Sümpfen der Sicklands.
+_0287B8AA8C860346	it_fishing_vichu	Vichu	Vichu	Vichu	Vichus	Vichus	eine	die	ein	der	Ein seltener Trophäenfisch aus den Goo-berührten Sümpfen der Sicklands.
+_2EE81D73021191EE	it_fishing_tzaru	Tzaru	Tzaru	Tzaru	Tzarus	Tzarus	eine	die	ein	der	Der große Spitzenjäger der Sümpfe der Sicklands.
+_FC19A1DD232502E1	it_fishing_ulma	Ulma	Ulma	Ulma	Ulmas	Ulmas	eine	die	ein	der	Ein häufiger Saftfisch aus den Prime Roots, geschätzt als Nahrung.
+_03C988F7596A701E	it_fishing_nymir	Nymir	Nymir	Nymir	Nymire	Nymiren	eine	die	ein	der	Ein häufiger Saftfisch aus den Prime Roots, geschätzt als Nahrung.
+_C83958FFD86A8404	it_fishing_vexil	Vexil	Vexil	Vexil	Vexile	Vexilen	eine	die	ein	der	Ein häufiger Saftfisch aus den Prime Roots, geschätzt als Nahrung.
+_BC198CB8F53C7422	it_fishing_ossra	Ossra	Ossra	Ossra	Ossras	Ossras	eine	die	ein	der	Ein häufiger Saftfisch aus den Prime Roots, geschätzt als Nahrung.
+_5E846B1FA2D6A76F	it_fishing_xippa	Xippa	Xippa	Xippa	Xippas	Xippas	eine	die	ein	der	Ein kleiner Köderfisch aus den leuchtenden Saftteichen der Prime Roots.
+_9E046F1DA2F6BB74	it_fishing_vlura	Vlura	Vlura	Vlura	Vluras	Vluras	eine	die	ein	der	Ein kleiner Köderfisch aus den leuchtenden Saftteichen der Prime Roots.
+_E2E795C588C4E158	it_fishing_ithra	Ithra	Ithra	Ithra	Ithras	Ithras	eine	die	ein	der	Ein seltener Trophäenfisch aus den tiefen Saftströmungen der Prime Roots.
+_D75400399CCF673F	it_fishing_nyxil	Nyxil	Nyxil	Nyxil	Nyxile	Nyxilen	eine	die	ein	der	Ein seltener Trophäenfisch aus den tiefen Saftströmungen der Prime Roots.
+_E09791CBCC44D16D	it_fishing_osmir	Osmir	Osmir	Osmir	Osmire	Osmiren	eine	die	ein	der	Ein seltener Trophäenfisch aus den tiefen Saftströmungen der Prime Roots.
+_EAE6B3DEF0D19B47	it_fishing_xulmar	Xulmar	Xulmar	Xulmar	Xulmare	Xulmaren	eine	die	ein	der	Der große Spitzenjäger der Saftflüsse der Prime Roots.

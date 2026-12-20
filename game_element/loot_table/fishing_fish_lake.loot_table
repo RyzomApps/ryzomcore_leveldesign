@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<FORM Revision="" State="modified">
+  <STRUCT>
+    <ARRAY Name="Items">
+      <STRUCT Name="lirra">
+        <ATOM Name="LootSet" Value="fishing_lirra.loot_set"/>
+        <ATOM Name="Probability" Value="22"/>
+      </STRUCT>
+      <STRUCT Name="mibbo">
+        <ATOM Name="LootSet" Value="fishing_mibbo.loot_set"/>
+        <ATOM Name="Probability" Value="18"/>
+      </STRUCT>
+      <STRUCT Name="dunni">
+        <ATOM Name="LootSet" Value="fishing_dunni.loot_set"/>
+        <ATOM Name="Probability" Value="15"/>
+      </STRUCT>
+      <STRUCT Name="vessa">
+        <ATOM Name="LootSet" Value="fishing_vessa.loot_set"/>
+        <ATOM Name="Probability" Value="10"/>
+      </STRUCT>
+      <STRUCT Name="vippa">
+        <ATOM Name="LootSet" Value="fishing_vippa.loot_set"/>
+        <ATOM Name="Probability" Value="15"/>
+      </STRUCT>
+      <STRUCT Name="silli">
+        <ATOM Name="LootSet" Value="fishing_silli.loot_set"/>
+        <ATOM Name="Probability" Value="10"/>
+      </STRUCT>
+      <STRUCT Name="ollun">
+        <ATOM Name="LootSet" Value="fishing_ollun.loot_set"/>
+        <ATOM Name="Probability" Value="4"/>
+      </STRUCT>
+      <STRUCT Name="mirra">
+        <ATOM Name="LootSet" Value="fishing_mirra.loot_set"/>
+        <ATOM Name="Probability" Value="3"/>
+      </STRUCT>
+      <STRUCT Name="rellin">
+        <ATOM Name="LootSet" Value="fishing_rellin.loot_set"/>
+        <ATOM Name="Probability" Value="2"/>
+      </STRUCT>
+      <STRUCT Name="marro">
+        <ATOM Name="LootSet" Value="fishing_marro.loot_set"/>
+        <ATOM Name="Probability" Value="1"/>
+      </STRUCT>
+    </ARRAY>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG></LOG>
+</FORM>
