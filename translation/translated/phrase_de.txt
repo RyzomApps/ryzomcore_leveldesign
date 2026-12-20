@@ -81520,60 +81520,6 @@ R_11_24_UNLOCK_P_AUTO ()
 
 }
 
-CARAVAN_COMING_FYROS_1 ()
-{
-			[&SYS&Die Karawane der Atys-Gabe ist zu ihrem Lager nahe Thesos unterwegs. Sie trifft bald ein.]
-
-}
-
-CARAVAN_COMING_FYROS_2 ()
-{
-			[&SYS&Die Karawane der Atys-Gabe ist zu ihrem Lager vor dem Westtor von Pyr unterwegs. Sie trifft bald ein.]
-
-}
-
-CARAVAN_ARRIVED_FYROS_1 ()
-{
-			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager nahe Thesos erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
-
-}
-
-CARAVAN_ARRIVED_FYROS_2 ()
-{
-			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager vor dem Westtor von Pyr erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
-
-}
-
-CARAVAN_LEAVING_FYROS_1 ()
-{
-			[&SYS&Die Karawane der Atys-Gabe verlässt ihr Lager nahe Thesos.]
-
-}
-
-CARAVAN_LEAVING_FYROS_2 ()
-{
-			[&SYS&Die Karawane der Atys-Gabe verlässt ihr Lager vor dem Westtor von Pyr.]
-
-}
-
-CARAVAN_COMING_FYROS_MIDPEAKS ()
-{
-			[&SYS&Die Karawane der Atys-Gabe ist zu ihrem Lager an den Mittleren Gipfeln unterwegs. Sie trifft bald ein.]
-
-}
-
-CARAVAN_ARRIVED_FYROS_MIDPEAKS ()
-{
-			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager an den Mittleren Gipfeln erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
-
-}
-
-CARAVAN_LEAVING_FYROS_MIDPEAKS ()
-{
-			[&SYS&Die Karawane der Atys-Gabe verlässt ihr Lager an den Mittleren Gipfeln.]
-
-}
-
 CARAVAN_COMING_TRYKER_FAIRHAVEN ()
 {
 			[&SYS&Die Karawane der Atys-Gabe ist zu ihrem Lager nahe Fairhaven unterwegs. Sie trifft bald ein.]
@@ -81697,6 +81643,204 @@ CARAVAN_ARRIVED_TRYKER_MUSE ()
 CARAVAN_LEAVING_TRYKER_MUSE ()
 {
 			[&SYS&Die Karawane der Atys-Gabe verlässt ihr Lager in den Winden der Musen.]
+
+}
+
+CARAVAN_COMING_FYROS_IMPERIALDUNES ()
+{
+			[&SYS&Die Karawane der Atys-Gabe ist zu ihrem Lager in den Imperialen Dünen unterwegs. Sie trifft bald ein.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_IMPERIALDUNES ()
+{
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager in den Imperialen Dünen erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
+
+}
+
+CARAVAN_LEAVING_FYROS_IMPERIALDUNES ()
+{
+			[&SYS&Die Karawane der Atys-Gabe verlässt ihr Lager in den Imperialen Dünen.]
+
+}
+
+CARAVAN_COMING_FYROS_DUNESOFEXIL ()
+{
+			[&SYS&Die Karawane der Atys-Gabe ist zu ihrem Lager in den Dünen der Verbannung unterwegs. Sie trifft bald ein.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_DUNESOFEXIL ()
+{
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager in den Dünen der Verbannung erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
+
+}
+
+CARAVAN_LEAVING_FYROS_DUNESOFEXIL ()
+{
+			[&SYS&Die Karawane der Atys-Gabe verlässt ihr Lager in den Dünen der Verbannung.]
+
+}
+
+CARAVAN_COMING_FYROS_THESAVAGEDUNES ()
+{
+			[&SYS&Die Karawane der Atys-Gabe ist zu ihrem Lager in den Wilden Dünen unterwegs. Sie trifft bald ein.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_THESAVAGEDUNES ()
+{
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager in den Wilden Dünen erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
+
+}
+
+CARAVAN_LEAVING_FYROS_THESAVAGEDUNES ()
+{
+			[&SYS&Die Karawane der Atys-Gabe verlässt ihr Lager in den Wilden Dünen.]
+
+}
+
+CARAVAN_COMING_FYROS_SAWDUSTMINES ()
+{
+			[&SYS&Die Karawane der Atys-Gabe ist zu ihrem Lager in den Sägemehlminen unterwegs. Sie trifft bald ein.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_SAWDUSTMINES ()
+{
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager in den Sägemehlminen erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
+
+}
+
+CARAVAN_LEAVING_FYROS_SAWDUSTMINES ()
+{
+			[&SYS&Die Karawane der Atys-Gabe verlässt ihr Lager in den Sägemehlminen.]
+
+}
+
+CARAVAN_COMING_MATIS_HIDDENSOURCE ()
+{
+			[&SYS&Die Karawane der Atys-Gabe ist zu ihrem Lager in der Versteckten Quelle unterwegs. Sie trifft bald ein.]
+
+}
+
+CARAVAN_ARRIVED_MATIS_HIDDENSOURCE ()
+{
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager in der Versteckten Quelle erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
+
+}
+
+CARAVAN_LEAVING_MATIS_HIDDENSOURCE ()
+{
+			[&SYS&Die Karawane der Atys-Gabe verlässt ihr Lager in der Versteckten Quelle.]
+
+}
+
+CARAVAN_COMING_MATIS_FLEETINGGARDEN ()
+{
+			[&SYS&Die Karawane der Atys-Gabe ist zu ihrem Lager im Vergänglichen Garten unterwegs. Sie trifft bald ein.]
+
+}
+
+CARAVAN_ARRIVED_MATIS_FLEETINGGARDEN ()
+{
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager im Vergänglichen Garten erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
+
+}
+
+CARAVAN_LEAVING_MATIS_FLEETINGGARDEN ()
+{
+			[&SYS&Die Karawane der Atys-Gabe verlässt ihr Lager im Vergänglichen Garten.]
+
+}
+
+CARAVAN_COMING_ZORAI_CITIESOFINTUITION ()
+{
+			[&SYS&Die Karawane der Atys-Gabe ist zu ihrem Lager in den Städten der Einsicht unterwegs. Sie trifft bald ein.]
+
+}
+
+CARAVAN_ARRIVED_ZORAI_CITIESOFINTUITION ()
+{
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager in den Städten der Einsicht erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
+
+}
+
+CARAVAN_LEAVING_ZORAI_CITIESOFINTUITION ()
+{
+			[&SYS&Die Karawane der Atys-Gabe verlässt ihr Lager in den Städten der Einsicht.]
+
+}
+
+CARAVAN_COMING_ZORAI_THEVOID ()
+{
+			[&SYS&Die Karawane der Atys-Gabe ist zu ihrem Lager im Nichts unterwegs. Sie trifft bald ein.]
+
+}
+
+CARAVAN_ARRIVED_ZORAI_THEVOID ()
+{
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager im Nichts erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
+
+}
+
+CARAVAN_LEAVING_ZORAI_THEVOID ()
+{
+			[&SYS&Die Karawane der Atys-Gabe verlässt ihr Lager im Nichts.]
+
+}
+
+CARAVAN_COMING_ZORAI_MAIDENGROVE ()
+{
+			[&SYS&Die Karawane der Atys-Gabe ist zu ihrem Lager im Jungfräulichen Wäldchen unterwegs. Sie trifft bald ein.]
+
+}
+
+CARAVAN_ARRIVED_ZORAI_MAIDENGROVE ()
+{
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager im Jungfräulichen Wäldchen erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
+
+}
+
+CARAVAN_LEAVING_ZORAI_MAIDENGROVE ()
+{
+			[&SYS&Die Karawane der Atys-Gabe verlässt ihr Lager im Jungfräulichen Wäldchen.]
+
+}
+
+CARAVAN_COMING_ZORAI_GROVEOFUMBRA ()
+{
+			[&SYS&Die Karawane der Atys-Gabe ist zu ihrem Lager im Hain von Umbra unterwegs. Sie trifft bald ein.]
+
+}
+
+CARAVAN_ARRIVED_ZORAI_GROVEOFUMBRA ()
+{
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager im Hain von Umbra erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
+
+}
+
+CARAVAN_LEAVING_ZORAI_GROVEOFUMBRA ()
+{
+			[&SYS&Die Karawane der Atys-Gabe verlässt ihr Lager im Hain von Umbra.]
+
+}
+
+CARAVAN_COMING_FYROS_DUNESOFEXIL_2 ()
+{
+			[&SYS&Die Karawane der Atys-Gabe ist zu ihrem Lager in den Dünen der Verbannung unterwegs. Sie trifft bald ein.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_DUNESOFEXIL_2 ()
+{
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager in den Dünen der Verbannung erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
+
+}
+
+CARAVAN_LEAVING_FYROS_DUNESOFEXIL_2 ()
+{
+			[&SYS&Die Karawane der Atys-Gabe verlässt ihr Lager in den Dünen der Verbannung.]
 
 }
 

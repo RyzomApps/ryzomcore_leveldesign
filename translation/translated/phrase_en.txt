@@ -81009,60 +81009,6 @@ R_11_24_UNLOCK_P_AUTO ()
 
 }
 
-CARAVAN_COMING_FYROS_1 ()
-{
-			[&SYS&The Atys Gift Caravan is on its way to its camp near Thesos. It will arrive shortly.]
-
-}
-
-CARAVAN_COMING_FYROS_2 ()
-{
-			[&SYS&The Atys Gift Caravan is on its way to its camp outside the west gate of Pyr. It will arrive shortly.]
-
-}
-
-CARAVAN_ARRIVED_FYROS_1 ()
-{
-			[&SYS&The Atys Gift Caravan has reached its camp near Thesos. Sit by its fire to receive the Atys Blessing.]
-
-}
-
-CARAVAN_ARRIVED_FYROS_2 ()
-{
-			[&SYS&The Atys Gift Caravan has reached its camp outside the west gate of Pyr. Sit by its fire to receive the Atys Blessing.]
-
-}
-
-CARAVAN_LEAVING_FYROS_1 ()
-{
-			[&SYS&The Atys Gift Caravan is leaving its camp near Thesos.]
-
-}
-
-CARAVAN_LEAVING_FYROS_2 ()
-{
-			[&SYS&The Atys Gift Caravan is leaving its camp outside the west gate of Pyr.]
-
-}
-
-CARAVAN_COMING_FYROS_MIDPEAKS ()
-{
-			[&SYS&The Atys Gift Caravan is on its way to its camp at Midpeaks. It will arrive shortly.]
-
-}
-
-CARAVAN_ARRIVED_FYROS_MIDPEAKS ()
-{
-			[&SYS&The Atys Gift Caravan has reached its camp at Midpeaks. Sit by its fire to receive the Atys Blessing.]
-
-}
-
-CARAVAN_LEAVING_FYROS_MIDPEAKS ()
-{
-			[&SYS&The Atys Gift Caravan is leaving its camp at Midpeaks.]
-
-}
-
 CARAVAN_COMING_TRYKER_FAIRHAVEN ()
 {
 			[&SYS&The Atys Gift Caravan is on its way to its camp near Fairhaven. It will arrive shortly.]
@@ -81186,6 +81132,204 @@ CARAVAN_ARRIVED_TRYKER_MUSE ()
 CARAVAN_LEAVING_TRYKER_MUSE ()
 {
 			[&SYS&The Atys Gift Caravan is leaving its camp in the Winds of Muse.]
+
+}
+
+CARAVAN_COMING_FYROS_IMPERIALDUNES ()
+{
+			[&SYS&The Atys Gift Caravan is on its way to its camp in the Imperial Dunes. It will arrive shortly.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_IMPERIALDUNES ()
+{
+			[&SYS&The Atys Gift Caravan has reached its camp in the Imperial Dunes. Sit by its fire to receive the Atys Blessing.]
+
+}
+
+CARAVAN_LEAVING_FYROS_IMPERIALDUNES ()
+{
+			[&SYS&The Atys Gift Caravan is leaving its camp in the Imperial Dunes.]
+
+}
+
+CARAVAN_COMING_FYROS_DUNESOFEXIL ()
+{
+			[&SYS&The Atys Gift Caravan is on its way to its camp in the Dunes of Exile. It will arrive shortly.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_DUNESOFEXIL ()
+{
+			[&SYS&The Atys Gift Caravan has reached its camp in the Dunes of Exile. Sit by its fire to receive the Atys Blessing.]
+
+}
+
+CARAVAN_LEAVING_FYROS_DUNESOFEXIL ()
+{
+			[&SYS&The Atys Gift Caravan is leaving its camp in the Dunes of Exile.]
+
+}
+
+CARAVAN_COMING_FYROS_THESAVAGEDUNES ()
+{
+			[&SYS&The Atys Gift Caravan is on its way to its camp in the Savage Dunes. It will arrive shortly.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_THESAVAGEDUNES ()
+{
+			[&SYS&The Atys Gift Caravan has reached its camp in the Savage Dunes. Sit by its fire to receive the Atys Blessing.]
+
+}
+
+CARAVAN_LEAVING_FYROS_THESAVAGEDUNES ()
+{
+			[&SYS&The Atys Gift Caravan is leaving its camp in the Savage Dunes.]
+
+}
+
+CARAVAN_COMING_FYROS_SAWDUSTMINES ()
+{
+			[&SYS&The Atys Gift Caravan is on its way to its camp in the Sawdust Mines. It will arrive shortly.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_SAWDUSTMINES ()
+{
+			[&SYS&The Atys Gift Caravan has reached its camp in the Sawdust Mines. Sit by its fire to receive the Atys Blessing.]
+
+}
+
+CARAVAN_LEAVING_FYROS_SAWDUSTMINES ()
+{
+			[&SYS&The Atys Gift Caravan is leaving its camp in the Sawdust Mines.]
+
+}
+
+CARAVAN_COMING_MATIS_HIDDENSOURCE ()
+{
+			[&SYS&The Atys Gift Caravan is on its way to its camp in the Hidden Source. It will arrive shortly.]
+
+}
+
+CARAVAN_ARRIVED_MATIS_HIDDENSOURCE ()
+{
+			[&SYS&The Atys Gift Caravan has reached its camp in the Hidden Source. Sit by its fire to receive the Atys Blessing.]
+
+}
+
+CARAVAN_LEAVING_MATIS_HIDDENSOURCE ()
+{
+			[&SYS&The Atys Gift Caravan is leaving its camp in the Hidden Source.]
+
+}
+
+CARAVAN_COMING_MATIS_FLEETINGGARDEN ()
+{
+			[&SYS&The Atys Gift Caravan is on its way to its camp in the Fleeting Garden. It will arrive shortly.]
+
+}
+
+CARAVAN_ARRIVED_MATIS_FLEETINGGARDEN ()
+{
+			[&SYS&The Atys Gift Caravan has reached its camp in the Fleeting Garden. Sit by its fire to receive the Atys Blessing.]
+
+}
+
+CARAVAN_LEAVING_MATIS_FLEETINGGARDEN ()
+{
+			[&SYS&The Atys Gift Caravan is leaving its camp in the Fleeting Garden.]
+
+}
+
+CARAVAN_COMING_ZORAI_CITIESOFINTUITION ()
+{
+			[&SYS&The Atys Gift Caravan is on its way to its camp in the Cities of Intuition. It will arrive shortly.]
+
+}
+
+CARAVAN_ARRIVED_ZORAI_CITIESOFINTUITION ()
+{
+			[&SYS&The Atys Gift Caravan has reached its camp in the Cities of Intuition. Sit by its fire to receive the Atys Blessing.]
+
+}
+
+CARAVAN_LEAVING_ZORAI_CITIESOFINTUITION ()
+{
+			[&SYS&The Atys Gift Caravan is leaving its camp in the Cities of Intuition.]
+
+}
+
+CARAVAN_COMING_ZORAI_THEVOID ()
+{
+			[&SYS&The Atys Gift Caravan is on its way to its camp in the Void. It will arrive shortly.]
+
+}
+
+CARAVAN_ARRIVED_ZORAI_THEVOID ()
+{
+			[&SYS&The Atys Gift Caravan has reached its camp in the Void. Sit by its fire to receive the Atys Blessing.]
+
+}
+
+CARAVAN_LEAVING_ZORAI_THEVOID ()
+{
+			[&SYS&The Atys Gift Caravan is leaving its camp in the Void.]
+
+}
+
+CARAVAN_COMING_ZORAI_MAIDENGROVE ()
+{
+			[&SYS&The Atys Gift Caravan is on its way to its camp in the Maiden Grove. It will arrive shortly.]
+
+}
+
+CARAVAN_ARRIVED_ZORAI_MAIDENGROVE ()
+{
+			[&SYS&The Atys Gift Caravan has reached its camp in the Maiden Grove. Sit by its fire to receive the Atys Blessing.]
+
+}
+
+CARAVAN_LEAVING_ZORAI_MAIDENGROVE ()
+{
+			[&SYS&The Atys Gift Caravan is leaving its camp in the Maiden Grove.]
+
+}
+
+CARAVAN_COMING_ZORAI_GROVEOFUMBRA ()
+{
+			[&SYS&The Atys Gift Caravan is on its way to its camp in the Grove of Umbra. It will arrive shortly.]
+
+}
+
+CARAVAN_ARRIVED_ZORAI_GROVEOFUMBRA ()
+{
+			[&SYS&The Atys Gift Caravan has reached its camp in the Grove of Umbra. Sit by its fire to receive the Atys Blessing.]
+
+}
+
+CARAVAN_LEAVING_ZORAI_GROVEOFUMBRA ()
+{
+			[&SYS&The Atys Gift Caravan is leaving its camp in the Grove of Umbra.]
+
+}
+
+CARAVAN_COMING_FYROS_DUNESOFEXIL_2 ()
+{
+			[&SYS&The Atys Gift Caravan is on its way to its camp in the Dunes of Exile. It will arrive shortly.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_DUNESOFEXIL_2 ()
+{
+			[&SYS&The Atys Gift Caravan has reached its camp in the Dunes of Exile. Sit by its fire to receive the Atys Blessing.]
+
+}
+
+CARAVAN_LEAVING_FYROS_DUNESOFEXIL_2 ()
+{
+			[&SYS&The Atys Gift Caravan is leaving its camp in the Dunes of Exile.]
 
 }
 

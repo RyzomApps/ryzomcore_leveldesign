@@ -80984,60 +80984,6 @@ R_11_24_UNLOCK_P_AUTO ()
 
 }
 
-CARAVAN_COMING_FYROS_1 ()
-{
-			[&SYS&La Caravana del Don de Atys va de camino a su campamento cerca de Thesos. Llegará pronto.]
-
-}
-
-CARAVAN_COMING_FYROS_2 ()
-{
-			[&SYS&La Caravana del Don de Atys va de camino a su campamento frente a la puerta oeste de Pyr. Llegará pronto.]
-
-}
-
-CARAVAN_ARRIVED_FYROS_1 ()
-{
-			[&SYS&La Caravana del Don de Atys ha llegado a su campamento cerca de Thesos. Siéntate junto a su fuego para recibir la Bendición de Atys.]
-
-}
-
-CARAVAN_ARRIVED_FYROS_2 ()
-{
-			[&SYS&La Caravana del Don de Atys ha llegado a su campamento frente a la puerta oeste de Pyr. Siéntate junto a su fuego para recibir la Bendición de Atys.]
-
-}
-
-CARAVAN_LEAVING_FYROS_1 ()
-{
-			[&SYS&La Caravana del Don de Atys abandona su campamento cerca de Thesos.]
-
-}
-
-CARAVAN_LEAVING_FYROS_2 ()
-{
-			[&SYS&La Caravana del Don de Atys abandona su campamento frente a la puerta oeste de Pyr.]
-
-}
-
-CARAVAN_COMING_FYROS_MIDPEAKS ()
-{
-			[&SYS&La Caravana del Don de Atys va de camino a su campamento de Midpeaks. Llegará pronto.]
-
-}
-
-CARAVAN_ARRIVED_FYROS_MIDPEAKS ()
-{
-			[&SYS&La Caravana del Don de Atys ha llegado a su campamento de Midpeaks. Siéntate junto a su fuego para recibir la Bendición de Atys.]
-
-}
-
-CARAVAN_LEAVING_FYROS_MIDPEAKS ()
-{
-			[&SYS&La Caravana del Don de Atys abandona su campamento de Midpeaks.]
-
-}
-
 CARAVAN_COMING_TRYKER_FAIRHAVEN ()
 {
 			[&SYS&La Caravana del Don de Atys va de camino a su campamento cerca de Fairhaven. Llegará pronto.]
@@ -81161,6 +81107,204 @@ CARAVAN_ARRIVED_TRYKER_MUSE ()
 CARAVAN_LEAVING_TRYKER_MUSE ()
 {
 			[&SYS&La Caravana del Don de Atys abandona su campamento en los Vientos de la Musa.]
+
+}
+
+CARAVAN_COMING_FYROS_IMPERIALDUNES ()
+{
+			[&SYS&La Caravana del Don de Atys va de camino a su campamento en las Dunas Imperiales. Llegará pronto.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_IMPERIALDUNES ()
+{
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en las Dunas Imperiales. Siéntate junto a su fuego para recibir la Bendición de Atys.]
+
+}
+
+CARAVAN_LEAVING_FYROS_IMPERIALDUNES ()
+{
+			[&SYS&La Caravana del Don de Atys abandona su campamento en las Dunas Imperiales.]
+
+}
+
+CARAVAN_COMING_FYROS_DUNESOFEXIL ()
+{
+			[&SYS&La Caravana del Don de Atys va de camino a su campamento en las Dunas del Exilio. Llegará pronto.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_DUNESOFEXIL ()
+{
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en las Dunas del Exilio. Siéntate junto a su fuego para recibir la Bendición de Atys.]
+
+}
+
+CARAVAN_LEAVING_FYROS_DUNESOFEXIL ()
+{
+			[&SYS&La Caravana del Don de Atys abandona su campamento en las Dunas del Exilio.]
+
+}
+
+CARAVAN_COMING_FYROS_THESAVAGEDUNES ()
+{
+			[&SYS&La Caravana del Don de Atys va de camino a su campamento en las Dunas Salvajes. Llegará pronto.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_THESAVAGEDUNES ()
+{
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en las Dunas Salvajes. Siéntate junto a su fuego para recibir la Bendición de Atys.]
+
+}
+
+CARAVAN_LEAVING_FYROS_THESAVAGEDUNES ()
+{
+			[&SYS&La Caravana del Don de Atys abandona su campamento en las Dunas Salvajes.]
+
+}
+
+CARAVAN_COMING_FYROS_SAWDUSTMINES ()
+{
+			[&SYS&La Caravana del Don de Atys va de camino a su campamento en las Minas de Aserrín. Llegará pronto.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_SAWDUSTMINES ()
+{
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en las Minas de Aserrín. Siéntate junto a su fuego para recibir la Bendición de Atys.]
+
+}
+
+CARAVAN_LEAVING_FYROS_SAWDUSTMINES ()
+{
+			[&SYS&La Caravana del Don de Atys abandona su campamento en las Minas de Aserrín.]
+
+}
+
+CARAVAN_COMING_MATIS_HIDDENSOURCE ()
+{
+			[&SYS&La Caravana del Don de Atys va de camino a su campamento en la Fuente Oculta. Llegará pronto.]
+
+}
+
+CARAVAN_ARRIVED_MATIS_HIDDENSOURCE ()
+{
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en la Fuente Oculta. Siéntate junto a su fuego para recibir la Bendición de Atys.]
+
+}
+
+CARAVAN_LEAVING_MATIS_HIDDENSOURCE ()
+{
+			[&SYS&La Caravana del Don de Atys abandona su campamento en la Fuente Oculta.]
+
+}
+
+CARAVAN_COMING_MATIS_FLEETINGGARDEN ()
+{
+			[&SYS&La Caravana del Don de Atys va de camino a su campamento en el Jardín Pasajero. Llegará pronto.]
+
+}
+
+CARAVAN_ARRIVED_MATIS_FLEETINGGARDEN ()
+{
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en el Jardín Pasajero. Siéntate junto a su fuego para recibir la Bendición de Atys.]
+
+}
+
+CARAVAN_LEAVING_MATIS_FLEETINGGARDEN ()
+{
+			[&SYS&La Caravana del Don de Atys abandona su campamento en el Jardín Pasajero.]
+
+}
+
+CARAVAN_COMING_ZORAI_CITIESOFINTUITION ()
+{
+			[&SYS&La Caravana del Don de Atys va de camino a su campamento en las Ciudades de la Intuición. Llegará pronto.]
+
+}
+
+CARAVAN_ARRIVED_ZORAI_CITIESOFINTUITION ()
+{
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en las Ciudades de la Intuición. Siéntate junto a su fuego para recibir la Bendición de Atys.]
+
+}
+
+CARAVAN_LEAVING_ZORAI_CITIESOFINTUITION ()
+{
+			[&SYS&La Caravana del Don de Atys abandona su campamento en las Ciudades de la Intuición.]
+
+}
+
+CARAVAN_COMING_ZORAI_THEVOID ()
+{
+			[&SYS&La Caravana del Don de Atys va de camino a su campamento en el Vacío. Llegará pronto.]
+
+}
+
+CARAVAN_ARRIVED_ZORAI_THEVOID ()
+{
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en el Vacío. Siéntate junto a su fuego para recibir la Bendición de Atys.]
+
+}
+
+CARAVAN_LEAVING_ZORAI_THEVOID ()
+{
+			[&SYS&La Caravana del Don de Atys abandona su campamento en el Vacío.]
+
+}
+
+CARAVAN_COMING_ZORAI_MAIDENGROVE ()
+{
+			[&SYS&La Caravana del Don de Atys va de camino a su campamento en el Bosque de las Doncellas. Llegará pronto.]
+
+}
+
+CARAVAN_ARRIVED_ZORAI_MAIDENGROVE ()
+{
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en el Bosque de las Doncellas. Siéntate junto a su fuego para recibir la Bendición de Atys.]
+
+}
+
+CARAVAN_LEAVING_ZORAI_MAIDENGROVE ()
+{
+			[&SYS&La Caravana del Don de Atys abandona su campamento en el Bosque de las Doncellas.]
+
+}
+
+CARAVAN_COMING_ZORAI_GROVEOFUMBRA ()
+{
+			[&SYS&La Caravana del Don de Atys va de camino a su campamento en el Bosque de las Sombras. Llegará pronto.]
+
+}
+
+CARAVAN_ARRIVED_ZORAI_GROVEOFUMBRA ()
+{
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en el Bosque de las Sombras. Siéntate junto a su fuego para recibir la Bendición de Atys.]
+
+}
+
+CARAVAN_LEAVING_ZORAI_GROVEOFUMBRA ()
+{
+			[&SYS&La Caravana del Don de Atys abandona su campamento en el Bosque de las Sombras.]
+
+}
+
+CARAVAN_COMING_FYROS_DUNESOFEXIL_2 ()
+{
+			[&SYS&La Caravana del Don de Atys va de camino a su campamento en las Dunas del Exilio. Llegará pronto.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_DUNESOFEXIL_2 ()
+{
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en las Dunas del Exilio. Siéntate junto a su fuego para recibir la Bendición de Atys.]
+
+}
+
+CARAVAN_LEAVING_FYROS_DUNESOFEXIL_2 ()
+{
+			[&SYS&La Caravana del Don de Atys abandona su campamento en las Dunas del Exilio.]
 
 }
 
