@@ -3986,3 +3986,4 @@ _0000000000000000	abckarsea01	Grade 1 Karavaneer Shield Pattern			a	the					Plan
 _0000000000000000	abckarsea02	Grade 2 Karavaneer Shield Pattern			a	the					Plan For Grade 2 Karavaneer Shield
 _0000000000000000	abckarsea03	Grade 3 Karavaneer Shield Pattern			a	the					Plan For Grade 3 Karavaneer Shield
 _9B857CA69ED4877C	abfia01	Angeln	Angeln		das	dem	Angeln	dem	die	den	Angeln an einer Angelstelle
+_407EEDA97AB17430	abcctea01	Handwerksplan für Angel	Handwerksplan für Angel		ein	der	Handwerkspläne für Angeln	Handwerkspläne für Angeln		die	Handwerksplan für Angel

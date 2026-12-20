@@ -3986,3 +3986,4 @@ _0000000000000000	abckarsea01	Grade 1 Karavaneer Shield Pattern		a	the				Plan F
 _0000000000000000	abckarsea02	Grade 2 Karavaneer Shield Pattern		a	the				Plan For Grade 2 Karavaneer Shield
 _0000000000000000	abckarsea03	Grade 3 Karavaneer Shield Pattern		a	the				Plan For Grade 3 Karavaneer Shield
 _9B857CA69ED4877C	abfia01	Pêche							Pêche.
+_407EEDA97AB17430	abcctea01	Plan de Canne à Pêche		un	le	Plans de Canne à Pêche	des	les	Plan de création pour Canne à Pêche

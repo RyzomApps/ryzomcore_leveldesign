@@ -4446,3 +4446,4 @@ bctaea23	Tryker Light Bra Craft Pattern		a	the				Brick Craftman's plan for tryk
 bczaea22	Zorai Light Panties Craft Pattern		a	the				Brick Craftman's plan for zorai light panties		
 bczaea23	Zorai Light Bra Craft Pattern		a	the				Brick Craftman's plan for zorai light bra		
 bfia01	Begin Fishing		a	the				Begin Fishing brick		
+bcctea01	Plan de Canne à Pêche		un	le	Plan de Canne à Pêche	des	les	Stanza de plan de création pour Canne à Pêche		
