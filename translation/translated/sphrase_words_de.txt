@@ -4060,3 +4060,4 @@ _CDC5F2EA815D9F27	abczmea40_zts	Zoraï-Handwerksplan Zähmstab - Basisqualität	
 _A14AC9BD889A5245	abczmea41_zts_2	Zoraï-Handwerksplan Zähmstab - Mittlere Qualität	Zoraï-Handwerksplan Zähmstab - Mittlere Qualität		ein	der	Zoraï-Handwerksplan Zähmstab - Mittlere Qualität	Zoraï-Handwerksplan Zähmstab - Mittlere Qualität		die	Handwerksplan für Zoraï-Zähmstäbe in mittlere Qualität.
 _4064DEBC27D956EF	abczmea42_zts_3	Zoraï-Handwerksplan Zähmstab - Hohe Qualität	Zoraï-Handwerksplan Zähmstab - Hohe Qualität		ein	der	Zoraï-Handwerksplan Zähmstab - Hohe Qualität	Zoraï-Handwerksplan Zähmstab - Hohe Qualität		die	Handwerksplan für Zoraï-Zähmstäbe in hohe Qualität.
 _9B857CA69ED4877C	abfia01	Angeln	Angeln		das	dem	Angeln	dem	die	den	Angeln an einer Angelstelle
+_407EEDA97AB17430	abcctea01	Handwerksplan für Angel	Handwerksplan für Angel		ein	der	Handwerkspläne für Angeln	Handwerkspläne für Angeln		die	Handwerksplan für Angel

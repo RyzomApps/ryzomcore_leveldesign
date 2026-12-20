@@ -4524,3 +4524,4 @@ _3BF318A0786146B8	bczmea40_zts	Plan de Création/Bâton d'apprivoisement zoraï	
 _2678367DAD04F093	bczmea41_zts_2	Plan de Création/Bâton d'apprivoisement zoraï/Qlt Moyenne	un	le				Plan de fabrication de bâtons d'apprivoisement zoraï de qualité moyenne.	
 _867BC036795537AC	bczmea42_zts_3	Plan de Création/Bâton d'apprivoisement zoraï/Qlt Haute	un	le				Plan de fabrication de bâtons d'apprivoisement zoraï de haute qualité.	
 _2C6EE662396EAC2A	bfia01	Pêche	un	le	Pêche	des	les	Brique de pêche	
+_B0C8C65A844CCFB2	bcctea01	Plan de Canne à Pêche	un	le	Plan de Canne à Pêche	des	les	Brique de plan de création pour Canne à Pêche	

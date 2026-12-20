@@ -4060,3 +4060,4 @@ _CDC5F2EA815D9F27	abczmea40_zts	Zoraï Taming Stick Plan - Basic Quality		a	the	
 _A14AC9BD889A5245	abczmea41_zts_2	Zoraï Taming Stick Plan - Medium Quality		a	the				Crafting plan for medium quality Zoraï taming sticks.
 _4064DEBC27D956EF	abczmea42_zts_3	Zoraï Taming Stick Plan - High Quality		a	the				Crafting plan for high quality Zoraï taming sticks.
 _9B857CA69ED4877C	abfia01	Fishing							Fishing.
+_407EEDA97AB17430	abcctea01	Fishing Rod Plan		a	the				Crafting Plan for Fishing Rods.

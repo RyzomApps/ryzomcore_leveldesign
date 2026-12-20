@@ -4,9 +4,10 @@
     <STRUCT Name="basics">
       <ATOM Name="name" Value="Fishing Rod"/>
       <ATOM Name="family" Value="harvest tool"/>
+      <ATOM Name="CraftPlan" Value="bcctea01.sbrick"/>
       <ATOM Name="ItemType" Value="Shears"/>
-      <ATOM Name="Drop or Sell" Value="false"/>
-      <ATOM Name="Saleable" Value="false"/>
+      <ATOM Name="Drop or Sell" Value="true"/>
+      <ATOM Name="Saleable" Value="true"/>
       <ATOM Name="Price" Value="1000"/>
       <ATOM Name="Bulk" Value="10"/>
       <ATOM Name="Time to Equip In Ticks" Value="20"/>

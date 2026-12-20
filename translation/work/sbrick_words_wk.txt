@@ -4506,3 +4506,4 @@ BTTOE03	Ecosystem Lore: Lakes		a	the				Adds 15% to the chance of taming beasts 
 BTTOE04	Ecosystem Lore: Jungle		a	the				Adds 15% to the chance of taming beasts of the Jungle.		
 BTTOE05	Ecosystem Lore: Prime Roots		a	the				Adds 15% to the chance of taming beasts of the Prime Roots.		
 bfia01	Begin Fishing		a	the				Begin Fishing brick		
+bcctea01	Plan de Canne à Pêche		un	le	Plan de Canne à Pêche	des	les	Stanza de plan de création pour Canne à Pêche		

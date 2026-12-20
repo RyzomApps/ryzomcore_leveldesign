@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<FORM Version="4.0" State="modified">
+  <PARENT Filename="_bcctea.sbrick"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="IndexInFamily" Value="1"/>
+      <ATOM Name="SPCost" Value="6"/>
+      <ATOM Name="LearnRequiresOneOfSkills" Value="SC 10"/>
+      <ATOM Name="Skill" Value="SC"/>
+      <ATOM Name="Level" Value="20"/>
+    </STRUCT>
+    <STRUCT Name="Client">
+      <ATOM Name="Icon" Value="to_fishing_rod.png"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <STRUCT Name="Create">
+        <ATOM Name="Crafted Item" Value="it_fishing_rod.sitem"/>
+        <ATOM Name="Nb built items" Value="1"/>
+        <ATOM Name="MP 1" Value="Raw Material for Shaft"/>
+        <ATOM Name="Quantity 1" Value="5"/>
+        <ATOM Name="MP 2" Value="Raw Material for Grip"/>
+        <ATOM Name="Quantity 2" Value="3"/>
+        <ATOM Name="MP 3" Value="Raw Material for Point"/>
+        <ATOM Name="Quantity 3" Value="1"/>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+</FORM>

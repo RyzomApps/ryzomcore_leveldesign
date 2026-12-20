@@ -4060,3 +4060,4 @@ _CDC5F2EA815D9F27	abczmea40_zts	Plan de bâton d'apprivoisement zoraï		un	le			
 _A14AC9BD889A5245	abczmea41_zts_2	Plan de bâton d'apprivoisement zoraï/Qlt Moyenne		un	le				Plan pour bâton d'apprivoisement zoraï de qualité moyenne.
 _4064DEBC27D956EF	abczmea42_zts_3	Plan de bâton d'apprivoisement zoraï/Qlt Haute		un	le				Plan pour bâton d'apprivoisement zoraï de qualité haute.
 _9B857CA69ED4877C	abfia01	Pêche							Pêche.
+_407EEDA97AB17430	abcctea01	Plan de Canne à Pêche		un	le	Plans de Canne à Pêche	des	les	Plan de création pour Canne à Pêche
