@@ -93,6 +93,16 @@
         <STRUCT/>
       </ARRAY>
     </STRUCT>
+    <STRUCT Name="idle_to_walk">
+      <ARRAY Name="animations">
+        <STRUCT>
+          <ATOM Name="filename" Value="FY_HOF_A_to_walk.anim"/>
+        </STRUCT>
+      </ARRAY>
+    </STRUCT>
+    <STRUCT Name="use_init">
+      <ARRAY Name="animations"/>
+    </STRUCT>
     <STRUCT Name="use_begin">
       <ARRAY Name="animations">
         <STRUCT>
@@ -116,6 +126,9 @@
           <ATOM Name="filename" Value="FY_HOM_Peche_End.anim"/>
         </STRUCT>
       </ARRAY>
+    </STRUCT>
+    <STRUCT Name="use_post_end">
+      <ARRAY Name="animations"/>
     </STRUCT>
   </STRUCT>
   <STRUCT/>
