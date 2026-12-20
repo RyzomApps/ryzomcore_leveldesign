@@ -24,7 +24,7 @@
       <ATOM Name="shape_female" Value="GE_Acc_MountingStick_A.shape"/>
       <ATOM Name="icon" Value="TO_fishing_rod.png"/>
       <ATOM Name="icon background" Value="BK_generic.tga"/>
-      <ATOM Name="anim_set" Value="Fish"/>
+      <ATOM Name="anim_set" Value="fi"/>
     </STRUCT>
   </STRUCT>
   <STRUCT/>
