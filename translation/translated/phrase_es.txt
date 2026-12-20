@@ -80998,13 +80998,13 @@ CARAVAN_COMING_FYROS_2 ()
 
 CARAVAN_ARRIVED_FYROS_1 ()
 {
-			[&SYS&La Caravana del Don de Atys ha llegado a su campamento cerca de Thesos. Siéntate junto a su fuego para recibir la Bendición del Don de Atys.]
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento cerca de Thesos. Siéntate junto a su fuego para recibir la Bendición de Atys.]
 
 }
 
 CARAVAN_ARRIVED_FYROS_2 ()
 {
-			[&SYS&La Caravana del Don de Atys ha llegado a su campamento frente a la puerta oeste de Pyr. Siéntate junto a su fuego para recibir la Bendición del Don de Atys.]
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento frente a la puerta oeste de Pyr. Siéntate junto a su fuego para recibir la Bendición de Atys.]
 
 }
 
@@ -81028,7 +81028,7 @@ CARAVAN_COMING_FYROS_MIDPEAKS ()
 
 CARAVAN_ARRIVED_FYROS_MIDPEAKS ()
 {
-			[&SYS&La Caravana del Don de Atys ha llegado a su campamento de Midpeaks. Siéntate junto a su fuego para recibir la Bendición del Don de Atys.]
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento de Midpeaks. Siéntate junto a su fuego para recibir la Bendición de Atys.]
 
 }
 
@@ -81046,7 +81046,7 @@ CARAVAN_COMING_TRYKER_FAIRHAVEN ()
 
 CARAVAN_ARRIVED_TRYKER_FAIRHAVEN ()
 {
-			[&SYS&La Caravana del Don de Atys ha llegado a su campamento cerca de Fairhaven. Siéntate junto a su fuego para recibir la Bendición del Don de Atys.]
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento cerca de Fairhaven. Siéntate junto a su fuego para recibir la Bendición de Atys.]
 
 }
 
@@ -81064,7 +81064,7 @@ CARAVAN_COMING_ZORAI_KNOT ()
 
 CARAVAN_ARRIVED_ZORAI_KNOT ()
 {
-			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en el Nudo de la Demencia. Siéntate junto a su fuego para recibir la Bendición del Don de Atys.]
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en el Nudo de la Demencia. Siéntate junto a su fuego para recibir la Bendición de Atys.]
 
 }
 
@@ -81082,7 +81082,7 @@ CARAVAN_COMING_MATIS_MAJESTICGARDEN ()
 
 CARAVAN_ARRIVED_MATIS_MAJESTICGARDEN ()
 {
-			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en el Jardín Majestuoso. Siéntate junto a su fuego para recibir la Bendición del Don de Atys.]
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en el Jardín Majestuoso. Siéntate junto a su fuego para recibir la Bendición de Atys.]
 
 }
 
@@ -81100,7 +81100,7 @@ CARAVAN_COMING_TRYKER_ENCHANTEDISLE ()
 
 CARAVAN_ARRIVED_TRYKER_ENCHANTEDISLE ()
 {
-			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en la Isla Encantada. Siéntate junto a su fuego para recibir la Bendición del Don de Atys.]
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en la Isla Encantada. Siéntate junto a su fuego para recibir la Bendición de Atys.]
 
 }
 
@@ -81118,7 +81118,7 @@ CARAVAN_COMING_TRYKER_FOUNT ()
 
 CARAVAN_ARRIVED_TRYKER_FOUNT ()
 {
-			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en la Fuente. Siéntate junto a su fuego para recibir la Bendición del Don de Atys.]
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en la Fuente. Siéntate junto a su fuego para recibir la Bendición de Atys.]
 
 }
 
@@ -81136,7 +81136,7 @@ CARAVAN_COMING_TRYKER_LORIA ()
 
 CARAVAN_ARRIVED_TRYKER_LORIA ()
 {
-			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en las Lagunas de Loria. Siéntate junto a su fuego para recibir la Bendición del Don de Atys.]
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en las Lagunas de Loria. Siéntate junto a su fuego para recibir la Bendición de Atys.]
 
 }
 
@@ -81154,7 +81154,7 @@ CARAVAN_COMING_TRYKER_MUSE ()
 
 CARAVAN_ARRIVED_TRYKER_MUSE ()
 {
-			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en los Vientos de la Musa. Siéntate junto a su fuego para recibir la Bendición del Don de Atys.]
+			[&SYS&La Caravana del Don de Atys ha llegado a su campamento en los Vientos de la Musa. Siéntate junto a su fuego para recibir la Bendición de Atys.]
 
 }
 
@@ -81166,19 +81166,19 @@ CARAVAN_LEAVING_TRYKER_MUSE ()
 
 CARAVAN_SIT_START ()
 {
-			[&SYS&Te sientas junto al fuego de la Caravana del Don de Atys. Permanece sentado para recibir la Bendición del Don de Atys.]
+			[&SYS&Te sientas junto al fuego de la Caravana del Don de Atys. Permanece sentado para recibir la Bendición de Atys.]
 
 }
 
 CARAVAN_BLESSING_GIVEN (int minutes)
 {
-			[&SYS&La Bendición del Don de Atys te acompaña durante $minutes$ minutos: regeneración más rápida, más materias primas al recolectar, recuperación de auras más corta, más fama, mejores precios con los mercaderes y ninguna pérdida de experiencia por un compañero sanador.]
+			[&SYS&La Bendición de Atys te acompaña durante $minutes$ minutos: regeneración más rápida, más materias primas al recolectar, recuperación de auras más corta, más fama, mejores precios con los mercaderes y ninguna pérdida de experiencia por un compañero sanador.]
 
 }
 
 CARAVAN_BLESSING_ENDED ()
 {
-			[&SYS&La Bendición del Don de Atys ha terminado.]
+			[&SYS&La Bendición de Atys ha terminado.]
 
 }
 

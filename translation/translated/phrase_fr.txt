@@ -82412,13 +82412,13 @@ CARAVAN_COMING_FYROS_2 ()
 
 CARAVAN_ARRIVED_FYROS_1 ()
 {
-			[&SYS&La Caravane du Don d'Atys a atteint son campement près de Thesos. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+			[&SYS&La Caravane du Don d'Atys a atteint son campement près de Thesos. Asseyez-vous près de son feu pour recevoir la Bénédiction d'Atys.]
 
 }
 
 CARAVAN_ARRIVED_FYROS_2 ()
 {
-			[&SYS&La Caravane du Don d'Atys a atteint son campement devant la porte ouest de Pyr. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+			[&SYS&La Caravane du Don d'Atys a atteint son campement devant la porte ouest de Pyr. Asseyez-vous près de son feu pour recevoir la Bénédiction d'Atys.]
 
 }
 
@@ -82442,7 +82442,7 @@ CARAVAN_COMING_FYROS_MIDPEAKS ()
 
 CARAVAN_ARRIVED_FYROS_MIDPEAKS ()
 {
-			[&SYS&La Caravane du Don d'Atys a atteint son campement des Pics du Milieu. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+			[&SYS&La Caravane du Don d'Atys a atteint son campement des Pics du Milieu. Asseyez-vous près de son feu pour recevoir la Bénédiction d'Atys.]
 
 }
 
@@ -82460,7 +82460,7 @@ CARAVAN_COMING_TRYKER_FAIRHAVEN ()
 
 CARAVAN_ARRIVED_TRYKER_FAIRHAVEN ()
 {
-			[&SYS&La Caravane du Don d'Atys a atteint son campement près de Fairhaven. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+			[&SYS&La Caravane du Don d'Atys a atteint son campement près de Fairhaven. Asseyez-vous près de son feu pour recevoir la Bénédiction d'Atys.]
 
 }
 
@@ -82478,7 +82478,7 @@ CARAVAN_COMING_ZORAI_KNOT ()
 
 CARAVAN_ARRIVED_ZORAI_KNOT ()
 {
-			[&SYS&La Caravane du Don d'Atys a atteint son campement dans le Noeud de la Démence. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+			[&SYS&La Caravane du Don d'Atys a atteint son campement dans le Noeud de la Démence. Asseyez-vous près de son feu pour recevoir la Bénédiction d'Atys.]
 
 }
 
@@ -82496,7 +82496,7 @@ CARAVAN_COMING_MATIS_MAJESTICGARDEN ()
 
 CARAVAN_ARRIVED_MATIS_MAJESTICGARDEN ()
 {
-			[&SYS&La Caravane du Don d'Atys a atteint son campement dans le Jardin Majestueux. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+			[&SYS&La Caravane du Don d'Atys a atteint son campement dans le Jardin Majestueux. Asseyez-vous près de son feu pour recevoir la Bénédiction d'Atys.]
 
 }
 
@@ -82514,7 +82514,7 @@ CARAVAN_COMING_TRYKER_ENCHANTEDISLE ()
 
 CARAVAN_ARRIVED_TRYKER_ENCHANTEDISLE ()
 {
-			[&SYS&La Caravane du Don d'Atys a atteint son campement sur l'Ile Enchantée. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+			[&SYS&La Caravane du Don d'Atys a atteint son campement sur l'Ile Enchantée. Asseyez-vous près de son feu pour recevoir la Bénédiction d'Atys.]
 
 }
 
@@ -82532,7 +82532,7 @@ CARAVAN_COMING_TRYKER_FOUNT ()
 
 CARAVAN_ARRIVED_TRYKER_FOUNT ()
 {
-			[&SYS&La Caravane du Don d'Atys a atteint son campement à la Source. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+			[&SYS&La Caravane du Don d'Atys a atteint son campement à la Source. Asseyez-vous près de son feu pour recevoir la Bénédiction d'Atys.]
 
 }
 
@@ -82550,7 +82550,7 @@ CARAVAN_COMING_TRYKER_LORIA ()
 
 CARAVAN_ARRIVED_TRYKER_LORIA ()
 {
-			[&SYS&La Caravane du Don d'Atys a atteint son campement dans les Lagons de Loria. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+			[&SYS&La Caravane du Don d'Atys a atteint son campement dans les Lagons de Loria. Asseyez-vous près de son feu pour recevoir la Bénédiction d'Atys.]
 
 }
 
@@ -82568,7 +82568,7 @@ CARAVAN_COMING_TRYKER_MUSE ()
 
 CARAVAN_ARRIVED_TRYKER_MUSE ()
 {
-			[&SYS&La Caravane du Don d'Atys a atteint son campement dans les Vents du Songe. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+			[&SYS&La Caravane du Don d'Atys a atteint son campement dans les Vents du Songe. Asseyez-vous près de son feu pour recevoir la Bénédiction d'Atys.]
 
 }
 
@@ -82580,19 +82580,19 @@ CARAVAN_LEAVING_TRYKER_MUSE ()
 
 CARAVAN_SIT_START ()
 {
-			[&SYS&Vous vous asseyez près du feu de la Caravane du Don d'Atys. Restez assis pour recevoir la Bénédiction du Don d'Atys.]
+			[&SYS&Vous vous asseyez près du feu de la Caravane du Don d'Atys. Restez assis pour recevoir la Bénédiction d'Atys.]
 
 }
 
 CARAVAN_BLESSING_GIVEN (int minutes)
 {
-			[&SYS&La Bénédiction du Don d'Atys vous accompagne pendant $minutes$ minutes : régénération plus rapide, plus de matières premières à la cueillette, récupération des auras plus courte, plus de renommée, de meilleurs prix chez les marchands et aucune perte d'expérience due à un compagnon soigneur.]
+			[&SYS&La Bénédiction d'Atys vous accompagne pendant $minutes$ minutes : régénération plus rapide, plus de matières premières à la cueillette, récupération des auras plus courte, plus de renommée, de meilleurs prix chez les marchands et aucune perte d'expérience due à un compagnon soigneur.]
 
 }
 
 CARAVAN_BLESSING_ENDED ()
 {
-			[&SYS&La Bénédiction du Don d'Atys a pris fin.]
+			[&SYS&La Bénédiction d'Atys a pris fin.]
 
 }
 

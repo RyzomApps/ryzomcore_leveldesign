@@ -80817,13 +80817,13 @@ CARAVAN_COMING_FYROS_2 ()
 
 CARAVAN_ARRIVED_FYROS_1 ()
 {
-			[&SYS&The Atys Gift Caravan has reached its camp near Thesos. Sit by its fire to receive the Atys Gift Blessing.]
+			[&SYS&The Atys Gift Caravan has reached its camp near Thesos. Sit by its fire to receive the Atys Blessing.]
 
 }
 
 CARAVAN_ARRIVED_FYROS_2 ()
 {
-			[&SYS&The Atys Gift Caravan has reached its camp outside the west gate of Pyr. Sit by its fire to receive the Atys Gift Blessing.]
+			[&SYS&The Atys Gift Caravan has reached its camp outside the west gate of Pyr. Sit by its fire to receive the Atys Blessing.]
 
 }
 
@@ -80847,7 +80847,7 @@ CARAVAN_COMING_FYROS_MIDPEAKS ()
 
 CARAVAN_ARRIVED_FYROS_MIDPEAKS ()
 {
-			[&SYS&The Atys Gift Caravan has reached its camp at Midpeaks. Sit by its fire to receive the Atys Gift Blessing.]
+			[&SYS&The Atys Gift Caravan has reached its camp at Midpeaks. Sit by its fire to receive the Atys Blessing.]
 
 }
 
@@ -80865,7 +80865,7 @@ CARAVAN_COMING_TRYKER_FAIRHAVEN ()
 
 CARAVAN_ARRIVED_TRYKER_FAIRHAVEN ()
 {
-			[&SYS&The Atys Gift Caravan has reached its camp near Fairhaven. Sit by its fire to receive the Atys Gift Blessing.]
+			[&SYS&The Atys Gift Caravan has reached its camp near Fairhaven. Sit by its fire to receive the Atys Blessing.]
 
 }
 
@@ -80883,7 +80883,7 @@ CARAVAN_COMING_ZORAI_KNOT ()
 
 CARAVAN_ARRIVED_ZORAI_KNOT ()
 {
-			[&SYS&The Atys Gift Caravan has reached its camp in the Knot of Dementia. Sit by its fire to receive the Atys Gift Blessing.]
+			[&SYS&The Atys Gift Caravan has reached its camp in the Knot of Dementia. Sit by its fire to receive the Atys Blessing.]
 
 }
 
@@ -80901,7 +80901,7 @@ CARAVAN_COMING_MATIS_MAJESTICGARDEN ()
 
 CARAVAN_ARRIVED_MATIS_MAJESTICGARDEN ()
 {
-			[&SYS&The Atys Gift Caravan has reached its camp in the Majestic Garden. Sit by its fire to receive the Atys Gift Blessing.]
+			[&SYS&The Atys Gift Caravan has reached its camp in the Majestic Garden. Sit by its fire to receive the Atys Blessing.]
 
 }
 
@@ -80919,7 +80919,7 @@ CARAVAN_COMING_TRYKER_ENCHANTEDISLE ()
 
 CARAVAN_ARRIVED_TRYKER_ENCHANTEDISLE ()
 {
-			[&SYS&The Atys Gift Caravan has reached its camp on the Enchanted Isle. Sit by its fire to receive the Atys Gift Blessing.]
+			[&SYS&The Atys Gift Caravan has reached its camp on the Enchanted Isle. Sit by its fire to receive the Atys Blessing.]
 
 }
 
@@ -80937,7 +80937,7 @@ CARAVAN_COMING_TRYKER_FOUNT ()
 
 CARAVAN_ARRIVED_TRYKER_FOUNT ()
 {
-			[&SYS&The Atys Gift Caravan has reached its camp at the Fount. Sit by its fire to receive the Atys Gift Blessing.]
+			[&SYS&The Atys Gift Caravan has reached its camp at the Fount. Sit by its fire to receive the Atys Blessing.]
 
 }
 
@@ -80955,7 +80955,7 @@ CARAVAN_COMING_TRYKER_LORIA ()
 
 CARAVAN_ARRIVED_TRYKER_LORIA ()
 {
-			[&SYS&The Atys Gift Caravan has reached its camp in the Lagoons of Loria. Sit by its fire to receive the Atys Gift Blessing.]
+			[&SYS&The Atys Gift Caravan has reached its camp in the Lagoons of Loria. Sit by its fire to receive the Atys Blessing.]
 
 }
 
@@ -80973,7 +80973,7 @@ CARAVAN_COMING_TRYKER_MUSE ()
 
 CARAVAN_ARRIVED_TRYKER_MUSE ()
 {
-			[&SYS&The Atys Gift Caravan has reached its camp in the Winds of Muse. Sit by its fire to receive the Atys Gift Blessing.]
+			[&SYS&The Atys Gift Caravan has reached its camp in the Winds of Muse. Sit by its fire to receive the Atys Blessing.]
 
 }
 
@@ -80985,19 +80985,19 @@ CARAVAN_LEAVING_TRYKER_MUSE ()
 
 CARAVAN_SIT_START ()
 {
-			[&SYS&You sit by the fire of the Atys Gift Caravan. Stay seated to receive the Atys Gift Blessing.]
+			[&SYS&You sit by the fire of the Atys Gift Caravan. Stay seated to receive the Atys Blessing.]
 
 }
 
 CARAVAN_BLESSING_GIVEN (int minutes)
 {
-			[&SYS&The Atys Gift Blessing is with you for $minutes$ minutes: faster regeneration, more raw materials from foraging, shorter aura recovery, more fame, better merchant prices and no experience lost to a healing companion.]
+			[&SYS&The Atys Blessing is with you for $minutes$ minutes: faster regeneration, more raw materials from foraging, shorter aura recovery, more fame, better merchant prices and no experience lost to a healing companion.]
 
 }
 
 CARAVAN_BLESSING_ENDED ()
 {
-			[&SYS&The Atys Gift Blessing has ended.]
+			[&SYS&The Atys Blessing has ended.]
 
 }
 

@@ -81534,13 +81534,13 @@ CARAVAN_COMING_FYROS_2 ()
 
 CARAVAN_ARRIVED_FYROS_1 ()
 {
-			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager nahe Thesos erreicht. Setzt Euch an ihr Feuer, um den Segen der Atys-Gabe zu erhalten.]
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager nahe Thesos erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
 
 }
 
 CARAVAN_ARRIVED_FYROS_2 ()
 {
-			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager vor dem Westtor von Pyr erreicht. Setzt Euch an ihr Feuer, um den Segen der Atys-Gabe zu erhalten.]
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager vor dem Westtor von Pyr erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
 
 }
 
@@ -81564,7 +81564,7 @@ CARAVAN_COMING_FYROS_MIDPEAKS ()
 
 CARAVAN_ARRIVED_FYROS_MIDPEAKS ()
 {
-			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager an den Mittleren Gipfeln erreicht. Setzt Euch an ihr Feuer, um den Segen der Atys-Gabe zu erhalten.]
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager an den Mittleren Gipfeln erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
 
 }
 
@@ -81582,7 +81582,7 @@ CARAVAN_COMING_TRYKER_FAIRHAVEN ()
 
 CARAVAN_ARRIVED_TRYKER_FAIRHAVEN ()
 {
-			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager nahe Fairhaven erreicht. Setzt Euch an ihr Feuer, um den Segen der Atys-Gabe zu erhalten.]
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager nahe Fairhaven erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
 
 }
 
@@ -81600,7 +81600,7 @@ CARAVAN_COMING_ZORAI_KNOT ()
 
 CARAVAN_ARRIVED_ZORAI_KNOT ()
 {
-			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager im Knoten der Demenz erreicht. Setzt Euch an ihr Feuer, um den Segen der Atys-Gabe zu erhalten.]
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager im Knoten der Demenz erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
 
 }
 
@@ -81618,7 +81618,7 @@ CARAVAN_COMING_MATIS_MAJESTICGARDEN ()
 
 CARAVAN_ARRIVED_MATIS_MAJESTICGARDEN ()
 {
-			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager im Majestätischen Garten erreicht. Setzt Euch an ihr Feuer, um den Segen der Atys-Gabe zu erhalten.]
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager im Majestätischen Garten erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
 
 }
 
@@ -81636,7 +81636,7 @@ CARAVAN_COMING_TRYKER_ENCHANTEDISLE ()
 
 CARAVAN_ARRIVED_TRYKER_ENCHANTEDISLE ()
 {
-			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager auf der Verzauberten Insel erreicht. Setzt Euch an ihr Feuer, um den Segen der Atys-Gabe zu erhalten.]
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager auf der Verzauberten Insel erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
 
 }
 
@@ -81654,7 +81654,7 @@ CARAVAN_COMING_TRYKER_FOUNT ()
 
 CARAVAN_ARRIVED_TRYKER_FOUNT ()
 {
-			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager am Ursprung erreicht. Setzt Euch an ihr Feuer, um den Segen der Atys-Gabe zu erhalten.]
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager am Ursprung erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
 
 }
 
@@ -81672,7 +81672,7 @@ CARAVAN_COMING_TRYKER_LORIA ()
 
 CARAVAN_ARRIVED_TRYKER_LORIA ()
 {
-			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager in den Lagunen von Loria erreicht. Setzt Euch an ihr Feuer, um den Segen der Atys-Gabe zu erhalten.]
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager in den Lagunen von Loria erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
 
 }
 
@@ -81690,7 +81690,7 @@ CARAVAN_COMING_TRYKER_MUSE ()
 
 CARAVAN_ARRIVED_TRYKER_MUSE ()
 {
-			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager in den Winden der Musen erreicht. Setzt Euch an ihr Feuer, um den Segen der Atys-Gabe zu erhalten.]
+			[&SYS&Die Karawane der Atys-Gabe hat ihr Lager in den Winden der Musen erreicht. Setzt Euch an ihr Feuer, um den Atys-Segen zu erhalten.]
 
 }
 
@@ -81702,19 +81702,19 @@ CARAVAN_LEAVING_TRYKER_MUSE ()
 
 CARAVAN_SIT_START ()
 {
-			[&SYS&Ihr sitzt am Feuer der Karawane der Atys-Gabe. Bleibt sitzen, um den Segen der Atys-Gabe zu erhalten.]
+			[&SYS&Ihr sitzt am Feuer der Karawane der Atys-Gabe. Bleibt sitzen, um den Atys-Segen zu erhalten.]
 
 }
 
 CARAVAN_BLESSING_GIVEN (int minutes)
 {
-			[&SYS&Der Segen der Atys-Gabe begleitet Euch $minutes$ Minuten lang: schnellere Regeneration, mehr Rohmaterial beim Sammeln, kürzere Aura-Erholung, mehr Ansehen, bessere Händlerpreise und kein Erfahrungsverlust durch einen heilenden Begleiter.]
+			[&SYS&Der Atys-Segen begleitet Euch $minutes$ Minuten lang: schnellere Regeneration, mehr Rohmaterial beim Sammeln, kürzere Aura-Erholung, mehr Ansehen, bessere Händlerpreise und kein Erfahrungsverlust durch einen heilenden Begleiter.]
 
 }
 
 CARAVAN_BLESSING_ENDED ()
 {
-			[&SYS&Der Segen der Atys-Gabe ist verflogen.]
+			[&SYS&Der Atys-Segen ist verflogen.]
 
 }
 
