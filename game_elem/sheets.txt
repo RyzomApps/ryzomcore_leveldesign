@@ -10130,6 +10130,7 @@
  id: 102285 file: zerx_default__.animation_set
  id: 102291 file: almati_wood_726.mp
  id: 102296 file: melee_slow_magic_damage_mdm_f.aiaction
+ id: 102398 file: fishing_kavor.loot_set
  id: 102401 file: mfacgc21r5q4c3.item
  id: 102418 file: mercenaries_antimelee_16_20_fyros.outpost_squad
  id: 102430 file: tryker_shopkeeper_career_lvl_17.carrier_phrases
@@ -10148,6 +10149,7 @@
  id: 102541 file: zerx_eat__.animation_set
  id: 102547 file: almati_wood_node_725.mp
  id: 102552 file: melee_slow_melee_damage_b.aiaction
+ id: 102654 file: fishing_drux.loot_set
  id: 102657 file: mfakac01c1g1h1.item
  id: 102674 file: mercenaries_antimelee_16_20_matis.outpost_squad
  id: 102686 file: tryker_shopkeeper_career_lvl_19.carrier_phrases
@@ -10166,6 +10168,7 @@
  id: 102797 file: zerx_hungry__.animation_set
  id: 102803 file: crystallized_sap_727.mp
  id: 102808 file: melee_slow_melee_damage_c.aiaction
+ id: 102910 file: fishing_skirr.loot_set
  id: 102913 file: mfakac16l4h4c3.item
  id: 102930 file: mercenaries_antimelee_16_20_tryker.outpost_squad
  id: 102942 file: tryker_shopkeeper_career_lvl_21.carrier_phrases
@@ -10184,6 +10187,7 @@
  id: 103053 file: zerx_rest__.animation_set
  id: 103059 file: olkern_bark_722.mp
  id: 103064 file: melee_slow_melee_damage_d.aiaction
+ id: 103166 file: fishing_trik.loot_set
  id: 103169 file: mfakac18c5q3g2.item
  id: 103186 file: mercenaries_antimelee_16_20_zorai.outpost_squad
  id: 103198 file: tryker_shopkeeper_career_lvl_23.carrier_phrases
@@ -10202,6 +10206,7 @@
  id: 103309 file: ryzerb_alert__.animation_set
  id: 103315 file: olkern_fiber_720.mp
  id: 103320 file: melee_slow_melee_damage_e.aiaction
+ id: 103422 file: fishing_vornek.loot_set
  id: 103425 file: mfakac19c5l5r5.item
  id: 103442 file: mercenaries_antimelee_21_25_fyros.outpost_squad
  id: 103454 file: tryker_shopkeeper_career_lvl_25.carrier_phrases
@@ -10220,6 +10225,7 @@
  id: 103565 file: Ryzerb_combat__.animation_set
  id: 103571 file: olkern_resin_721.mp
  id: 103576 file: melee_slow_melee_damage_f.aiaction
+ id: 103678 file: fishing_zurex.loot_set
  id: 103681 file: mfakac19h5r4c4.item
  id: 103698 file: mercenaries_antimelee_21_25_matis.outpost_squad
  id: 103710 file: zorai_shopkeeper_career_lvl_01.carrier_phrases
@@ -10238,6 +10244,7 @@
  id: 103821 file: ryzerb_death__.animation_set
  id: 103827 file: refined_aelius_resin_730.mp
  id: 103832 file: melee_slow_melee_damage_hard_b.aiaction
+ id: 103934 file: fishing_kaldr.loot_set
  id: 103937 file: mfakac20c5l4q3.item
  id: 103954 file: mercenaries_antimelee_21_25_tryker.outpost_squad
  id: 103966 file: zorai_shopkeeper_career_lvl_03.carrier_phrases
@@ -10256,6 +10263,7 @@
  id: 104077 file: Ryzerb_default__.animation_set
  id: 104083 file: refined_aelius_shell_729.mp
  id: 104088 file: melee_slow_melee_damage_hard_c.aiaction
+ id: 104190 file: fishing_skorvax.loot_set
  id: 104193 file: mfakac20g5h4c3.item
  id: 104210 file: mercenaries_antimelee_21_25_zorai.outpost_squad
  id: 104222 file: zorai_shopkeeper_career_lvl_05.carrier_phrases
@@ -128999,13 +129007,21 @@
  id: 9014313 file: tcm_karavan_squadleader_f.creature
  id: 9014318 file: it_fishing_stingfish.sitem
  id: 9014569 file: tcm_karavan_squadleader_m.creature
+ id: 9014574 file: it_fishing_kavor.sitem
  id: 9014825 file: tcm_keepers_civilian_f.creature
+ id: 9014830 file: it_fishing_drux.sitem
  id: 9015081 file: tcm_keepers_civilian_m.creature
+ id: 9015086 file: it_fishing_skirr.sitem
  id: 9015337 file: tcm_keepers_guard_caster_f.creature
+ id: 9015342 file: it_fishing_trik.sitem
  id: 9015593 file: tcm_keepers_guard_fighter_f.creature
+ id: 9015598 file: it_fishing_vornek.sitem
  id: 9015849 file: tcm_keepers_guard_fighter_m.creature
+ id: 9015854 file: it_fishing_zurex.sitem
  id: 9016105 file: tcm_keepers_guard_healer_f.creature
+ id: 9016110 file: it_fishing_kaldr.sitem
  id: 9016361 file: tcm_keepers_guard_healer_m.creature
+ id: 9016366 file: it_fishing_skorvax.sitem
  id: 9016617 file: tcm_keepers_guard_ranger_f.creature
  id: 9016873 file: tcm_keepers_guard_ranger_m.creature
  id: 9017129 file: tcm_keepers_notable_f.creature

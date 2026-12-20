@@ -4,11 +4,43 @@
     <ARRAY Name="Items">
       <STRUCT Name="arrowfish">
         <ATOM Name="LootSet" Value="fishing_arrowfish.loot_set"/>
-        <ATOM Name="Probability" Value="70"/>
+        <ATOM Name="Probability" Value="22"/>
       </STRUCT>
       <STRUCT Name="stingfish">
         <ATOM Name="LootSet" Value="fishing_stingfish.loot_set"/>
-        <ATOM Name="Probability" Value="30"/>
+        <ATOM Name="Probability" Value="18"/>
+      </STRUCT>
+      <STRUCT Name="kavor">
+        <ATOM Name="LootSet" Value="fishing_kavor.loot_set"/>
+        <ATOM Name="Probability" Value="15"/>
+      </STRUCT>
+      <STRUCT Name="drux">
+        <ATOM Name="LootSet" Value="fishing_drux.loot_set"/>
+        <ATOM Name="Probability" Value="10"/>
+      </STRUCT>
+      <STRUCT Name="skirr">
+        <ATOM Name="LootSet" Value="fishing_skirr.loot_set"/>
+        <ATOM Name="Probability" Value="15"/>
+      </STRUCT>
+      <STRUCT Name="trik">
+        <ATOM Name="LootSet" Value="fishing_trik.loot_set"/>
+        <ATOM Name="Probability" Value="10"/>
+      </STRUCT>
+      <STRUCT Name="vornek">
+        <ATOM Name="LootSet" Value="fishing_vornek.loot_set"/>
+        <ATOM Name="Probability" Value="4"/>
+      </STRUCT>
+      <STRUCT Name="zurex">
+        <ATOM Name="LootSet" Value="fishing_zurex.loot_set"/>
+        <ATOM Name="Probability" Value="3"/>
+      </STRUCT>
+      <STRUCT Name="kaldr">
+        <ATOM Name="LootSet" Value="fishing_kaldr.loot_set"/>
+        <ATOM Name="Probability" Value="2"/>
+      </STRUCT>
+      <STRUCT Name="skorvax">
+        <ATOM Name="LootSet" Value="fishing_skorvax.loot_set"/>
+        <ATOM Name="Probability" Value="1"/>
       </STRUCT>
     </ARRAY>
   </STRUCT>
