@@ -8444,3 +8444,11 @@ _A201B711B40C352E	it_fishing_rod	Fishing Rod	a	the	Fishing Rods		the	A simple ro
 _803EA12C9662CA51	it_fishing_bait	Fishing Bait	a	the	Fishing Baits		the	A juicy larva used as fishing bait.
 _38CBABC60CC96779	it_fishing_arrowfish	Arrowfish	an	the	Arrowfish		the	A slender arrowfish, quick as the arrow it is named for.
 _585BDF32E0F202E9	it_fishing_stingfish	Stingfish	a	the	Stingfish		the	A stingfish with sharp fins; handle it carefully.
+_F88A45817688DDE9	it_fishing_kavor	Kavor	a	the	Kavors		the	A hardy kavor of the deepest of the desert pools.
+_EA434A1CB05833D9	it_fishing_drux	Drux	a	the	Druxes		the	A blunt-snouted drux that feeds on the bottom under shaded banks.
+_D18FB298AD919625	it_fishing_skirr	Skirr	a	the	Skirrs		the	A tiny silver bait fish of the shallow desert water.
+_673B13327EC7D1B9	it_fishing_trik	Trik	a	the	Triks		the	A fingertip-sized bait fish that draws the desert predators.
+_0B036D1C064562FE	it_fishing_vornek	Vornek	a	the	Vorneks		the	A rare heavy-scaled predator of the oasis pools.
+_AEB8757E5409C8AA	it_fishing_zurex	Zurex	a	the	Zurexes		the	A rare fish with a burning orange flank stripe.
+_6386AD1F63C6E1F4	it_fishing_kaldr	Kaldr	a	the	Kaldrs		the	A solitary trophy of the oldest oasis pools.
+_872809A89D3BD9DB	it_fishing_skorvax	Skorvax	a	the	Skorvaxes		the	A great predator of the desert oases.

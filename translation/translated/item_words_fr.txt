@@ -8444,3 +8444,11 @@ _A201B711B40C352E	it_fishing_rod	Canne à pêche	un	l'	Cannes à pêche	des	les	
 _803EA12C9662CA51	it_fishing_bait	Appât de pêche	un	l'	Appâts de pêche	des	les	Une larve juteuse utilisée comme appât de pêche.
 _38CBABC60CC96779	it_fishing_arrowfish	Poisson-flèche	un	le	Poissons-flèche	des	les	Un poisson-flèche élancé, aussi vif que la flèche dont il porte le nom.
 _585BDF32E0F202E9	it_fishing_stingfish	Poisson-vive	un	le	Poissons-vive	des	les	Un poisson-vive aux nageoires coupantes ; il faut le manipuler avec précaution.
+_F88A45817688DDE9	it_fishing_kavor	Kavor	un	le	Kavors	des	les	Un kavor robuste des fosses les plus profondes du désert.
+_EA434A1CB05833D9	it_fishing_drux	Drux	un	le	Druxes	des	les	Un drux au museau arrondi qui se nourrit au fond sous les rives ombragées.
+_D18FB298AD919625	it_fishing_skirr	Skirr	un	le	Skirrs	des	les	Un petit poisson-appât argenté des eaux peu profondes du désert.
+_673B13327EC7D1B9	it_fishing_trik	Trik	un	le	Triks	des	les	Un poisson-appât de la taille d'un doigt qui attire les prédateurs du désert.
+_0B036D1C064562FE	it_fishing_vornek	Vornek	un	le	Vorneks	des	les	Un rare prédateur à écailles lourdes des piscines d'oasis.
+_AEB8757E5409C8AA	it_fishing_zurex	Zurex	un	le	Zurexes	des	les	Un rare poisson orné d'une bande orange brûlante sur le flanc.
+_6386AD1F63C6E1F4	it_fishing_kaldr	Kaldr	un	le	Kaldrs	des	les	Un trophée solitaire des piscines les plus anciennes de l'oasis.
+_872809A89D3BD9DB	it_fishing_skorvax	Skorvax	un	le	Skorvaxes	des	les	Un grand prédateur des oasis du désert.

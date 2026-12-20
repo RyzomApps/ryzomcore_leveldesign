@@ -8444,3 +8444,11 @@ _A201B711B40C352E	it_fishing_rod	Angelrute	Angelrute	Angelrute	Angelruten	Angelr
 _803EA12C9662CA51	it_fishing_bait	Angelköder	Angelköder	Angelköder	Angelköder	Angelködern	eine	dem	ein	der	Eine saftige Made als Angelköder.
 _38CBABC60CC96779	it_fishing_arrowfish	Pfeilfisch	Pfeilfisch	Pfeilfisch	Pfeilfische	Pfeilfischen	eine	die	ein	der	Ein schlanker Pfeilfisch, so schnell wie der Pfeil, der ihm den Namen gab.
 _585BDF32E0F202E9	it_fishing_stingfish	Stichfisch	Stichfisch	Stichfisch	Stichfische	Stichfischen	eine	die	ein	der	Ein Stichfisch mit scharfen Flossen; geh behutsam mit ihm um.
+_F88A45817688DDE9	it_fishing_kavor	Kavor	Kavor	Kavor	Kavore	Kavoren	eine	die	ein	der	Ein zäher Kavor aus den tiefsten Wassertümpeln der Wüste.
+_EA434A1CB05833D9	it_fishing_drux	Drux	Drux	Drux	Druxe	Druxen	eine	die	ein	der	Ein plumpnasiger Drux, der unter schattigen Ufern am Boden frisst.
+_D18FB298AD919625	it_fishing_skirr	Skirr	Skirr	Skirr	Skirre	Skirren	eine	die	ein	der	Ein winziger silbriger Köderfisch aus flachem Wüstenwasser.
+_673B13327EC7D1B9	it_fishing_trik	Trik	Trik	Trik	Triks	Triks	eine	die	ein	der	Ein fisselfingroßer Köderfisch, der die Wüstenjäger anlockt.
+_0B036D1C064562FE	it_fishing_vornek	Vornek	Vornek	Vornek	Vorneks	Vorneks	eine	die	ein	der	Ein seltener schwerbeschuppter Jäger der Oasentümpel.
+_AEB8757E5409C8AA	it_fishing_zurex	Zurex	Zurex	Zurex	Zurexes	Zurexes	eine	die	ein	der	Ein seltener Fisch mit einem brennend orangen Flankenstreifen.
+_6386AD1F63C6E1F4	it_fishing_kaldr	Kaldr	Kaldr	Kaldr	Kaldrs	Kaldrs	eine	die	ein	der	Ein einzelgängerischer Trophäenfisch der ältesten Oasentümpel.
+_872809A89D3BD9DB	it_fishing_skorvax	Skorvax	Skorvax	Skorvax	Skorvaxes	Skorvaxes	eine	die	ein	der	Ein großer Jäger der Wüstenoasen.
