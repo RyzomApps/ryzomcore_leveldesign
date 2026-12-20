@@ -3986,3 +3986,4 @@ _7D00B44A79A0A9D3	absp_speeding_up_03	<GEN>absp_speeding_up_03
 _7D20B44A79A0A9D3	absp_speeding_up_04	<GEN>absp_speeding_up_04							
 _7D40B44A79A0A9D3	absp_speeding_up_05	<GEN>absp_speeding_up_05							
 _9B857CA69ED4877C	abfia01	釣り							釣りのアクションです。
+_407EEDA97AB17430	abcctea01	釣竿の設計図				釣竿の設計図			釣竿の設計図です。

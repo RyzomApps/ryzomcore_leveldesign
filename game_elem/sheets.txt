@@ -77170,6 +77170,7 @@
  id: 2813486 file: mdobccexk01.sitem
  id: 2813697 file: jewelryhammer_lvl_16_20.item
  id: 2813730 file: slaughter_week_title_03.sbrick
+ id: 2813731 file: abcctea01.sphrase
  id: 2813737 file: ccdjc4.creature
  id: 2813742 file: mdobccexm01.sitem
  id: 2813953 file: jewelryhammer_lvl_21_25.item
@@ -83008,6 +83009,7 @@
  id: 3187241 file: cuthroat_f_range_a_f_f.creature
  id: 3187246 file: mduecfsaf01.sitem
  id: 3187457 file: msi.item
+ id: 3187490 file: bcctea01.sbrick
  id: 3187497 file: cuthroat_f_range_a_m_f.creature
  id: 3187502 file: mduecfsao01.sitem
  id: 3187713 file: msp.item

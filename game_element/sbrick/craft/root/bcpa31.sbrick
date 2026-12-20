@@ -4,7 +4,7 @@
   <STRUCT>
     <STRUCT Name="Basics">
       <ATOM Name="IndexInFamily" Value="31"/>
-      <ATOM Name="Property 0" Value="FPLAN: BCOKAMT01 BCOKAMT02 BCOKART01 BCOKART02"/>
+      <ATOM Name="Property 0" Value="FPLAN: BCOKAMT01 BCOKAMT02 BCOKART01 BCOKART02 BCCTEA"/>
       <ATOM Name="CivRestriction" Value="matis"/>
     </STRUCT>
     <STRUCT Name="Client">

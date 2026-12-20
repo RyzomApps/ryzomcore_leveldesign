@@ -3986,3 +3986,4 @@ absp_speeding_up_03	<GEN>absp_speeding_up_03
 absp_speeding_up_04	<GEN>absp_speeding_up_04							
 absp_speeding_up_05	<GEN>absp_speeding_up_05							
 abfia01	Fishing							Fishing
+abcctea01	Plan de Canne à Pêche		un	le	Plans de Canne à Pêche	des	les	Plan de création pour Canne à Pêche
