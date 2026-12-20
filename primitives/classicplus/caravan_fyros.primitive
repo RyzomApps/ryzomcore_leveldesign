@@ -81,8 +81,8 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19891.000000" Y="-25964.000000" Z="0.000000"/>
-            <ANGLE VALUE="-1.570796"/>
+            <PT X="19895.643765" Y="-25975.012707" Z="0.000000"/>
+            <ANGLE VALUE="-3.070285"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -108,8 +108,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19893.500000" Y="-25964.000000" Z="0.000000"/>
-            <ANGLE VALUE="-1.570796"/>
+            <PT X="19895.821882" Y="-25977.506353" Z="0.000000"/>
+            <ANGLE VALUE="-3.070285"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -135,8 +135,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19896.000000" Y="-25964.000000" Z="0.000000"/>
-            <ANGLE VALUE="-1.570796"/>
+            <PT X="19896.000000" Y="-25980.000000" Z="0.000000"/>
+            <ANGLE VALUE="-3.070285"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -162,8 +162,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19898.500000" Y="-25964.000000" Z="0.000000"/>
-            <ANGLE VALUE="-1.570796"/>
+            <PT X="19896.178118" Y="-25982.493647" Z="0.000000"/>
+            <ANGLE VALUE="-3.070285"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -189,8 +189,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19901.000000" Y="-25964.000000" Z="0.000000"/>
-            <ANGLE VALUE="-1.570796"/>
+            <PT X="19896.356235" Y="-25984.987293" Z="0.000000"/>
+            <ANGLE VALUE="-3.070285"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -216,8 +216,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19891.000000" Y="-25961.000000" Z="0.000000"/>
-            <ANGLE VALUE="-1.570796"/>
+            <PT X="19898.636141" Y="-25974.798965" Z="0.000000"/>
+            <ANGLE VALUE="-3.070285"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -243,8 +243,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19893.500000" Y="-25961.000000" Z="0.000000"/>
-            <ANGLE VALUE="-1.570796"/>
+            <PT X="19898.814258" Y="-25977.292612" Z="0.000000"/>
+            <ANGLE VALUE="-3.070285"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -270,8 +270,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19896.000000" Y="-25961.000000" Z="0.000000"/>
-            <ANGLE VALUE="-1.570796"/>
+            <PT X="19898.992376" Y="-25979.786259" Z="0.000000"/>
+            <ANGLE VALUE="-3.070285"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -297,8 +297,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19898.500000" Y="-25961.000000" Z="0.000000"/>
-            <ANGLE VALUE="-1.570796"/>
+            <PT X="19899.170494" Y="-25982.279906" Z="0.000000"/>
+            <ANGLE VALUE="-3.070285"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -324,8 +324,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19901.000000" Y="-25961.000000" Z="0.000000"/>
-            <ANGLE VALUE="-1.570796"/>
+            <PT X="19899.348611" Y="-25984.773552" Z="0.000000"/>
+            <ANGLE VALUE="-3.070285"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -351,8 +351,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19891.000000" Y="-25958.000000" Z="0.000000"/>
-            <ANGLE VALUE="-1.570796"/>
+            <PT X="19901.628517" Y="-25974.585224" Z="0.000000"/>
+            <ANGLE VALUE="-3.070285"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -378,8 +378,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19893.500000" Y="-25958.000000" Z="0.000000"/>
-            <ANGLE VALUE="-1.570796"/>
+            <PT X="19901.806635" Y="-25977.078871" Z="0.000000"/>
+            <ANGLE VALUE="-3.070285"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -405,8 +405,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19896.000000" Y="-25958.000000" Z="0.000000"/>
-            <ANGLE VALUE="-1.570796"/>
+            <PT X="19901.984752" Y="-25979.572518" Z="0.000000"/>
+            <ANGLE VALUE="-3.070285"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -432,8 +432,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19898.500000" Y="-25958.000000" Z="0.000000"/>
-            <ANGLE VALUE="-1.570796"/>
+            <PT X="19902.162870" Y="-25982.066164" Z="0.000000"/>
+            <ANGLE VALUE="-3.070285"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -590,14 +590,11 @@
         </CHILD>
       </CHILD>
       <CHILD TYPE="CPrimPath">
-        <PT X="19896.000000" Y="-25964.000000" Z="0.000000"/>
-        <PT X="19896.000000" Y="-25976.000000" Z="0.000000"/>
-        <PT X="19764.000000" Y="-26108.000000" Z="0.000000"/>
-        <PT X="19764.000000" Y="-26156.000000" Z="0.000000"/>
-        <PT X="19764.000000" Y="-26216.000000" Z="0.000000"/>
-        <PT X="19728.000000" Y="-26252.000000" Z="0.000000"/>
-        <PT X="19680.000000" Y="-26276.000000" Z="0.000000"/>
-        <PT X="19644.000000" Y="-26324.000000" Z="0.000000"/>
+        <PT X="19896.000000" Y="-25980.000000" Z="0.000000"/>
+        <PT X="19840.000000" Y="-25984.000000" Z="0.000000"/>
+        <PT X="19790.000000" Y="-25996.000000" Z="0.000000"/>
+        <PT X="19772.000000" Y="-26040.000000" Z="0.000000"/>
+        <PT X="19757.000000" Y="-26093.000000" Z="0.000000"/>
         <PROPERTY TYPE="string">
           <NAME>ai_activity</NAME>
           <STRING>guard</STRING>
@@ -693,8 +690,8 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19648.000000" Y="-26327.000000" Z="0.000000"/>
-            <ANGLE VALUE="0.927295"/>
+            <PT X="19761.811030" Y="-26094.361612" Z="0.000000"/>
+            <ANGLE VALUE="1.294990"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -720,8 +717,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19646.000000" Y="-26325.500000" Z="0.000000"/>
-            <ANGLE VALUE="0.927295"/>
+            <PT X="19759.405515" Y="-26093.680806" Z="0.000000"/>
+            <ANGLE VALUE="1.294990"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -747,8 +744,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19644.000000" Y="-26324.000000" Z="0.000000"/>
-            <ANGLE VALUE="0.927295"/>
+            <PT X="19757.000000" Y="-26093.000000" Z="0.000000"/>
+            <ANGLE VALUE="1.294990"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -774,8 +771,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19642.000000" Y="-26322.500000" Z="0.000000"/>
-            <ANGLE VALUE="0.927295"/>
+            <PT X="19754.594485" Y="-26092.319194" Z="0.000000"/>
+            <ANGLE VALUE="1.294990"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -801,8 +798,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19640.000000" Y="-26321.000000" Z="0.000000"/>
-            <ANGLE VALUE="0.927295"/>
+            <PT X="19752.188970" Y="-26091.638388" Z="0.000000"/>
+            <ANGLE VALUE="1.294990"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -828,8 +825,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19646.200000" Y="-26329.400000" Z="0.000000"/>
-            <ANGLE VALUE="0.927295"/>
+            <PT X="19760.994063" Y="-26097.248230" Z="0.000000"/>
+            <ANGLE VALUE="1.294990"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -855,8 +852,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19644.200000" Y="-26327.900000" Z="0.000000"/>
-            <ANGLE VALUE="0.927295"/>
+            <PT X="19758.588548" Y="-26096.567424" Z="0.000000"/>
+            <ANGLE VALUE="1.294990"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -882,8 +879,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19642.200000" Y="-26326.400000" Z="0.000000"/>
-            <ANGLE VALUE="0.927295"/>
+            <PT X="19756.183033" Y="-26095.886618" Z="0.000000"/>
+            <ANGLE VALUE="1.294990"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -909,8 +906,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19640.200000" Y="-26324.900000" Z="0.000000"/>
-            <ANGLE VALUE="0.927295"/>
+            <PT X="19753.777517" Y="-26095.205812" Z="0.000000"/>
+            <ANGLE VALUE="1.294990"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -936,8 +933,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19638.200000" Y="-26323.400000" Z="0.000000"/>
-            <ANGLE VALUE="0.927295"/>
+            <PT X="19751.372002" Y="-26094.525006" Z="0.000000"/>
+            <ANGLE VALUE="1.294990"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -963,8 +960,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19644.400000" Y="-26331.800000" Z="0.000000"/>
-            <ANGLE VALUE="0.927295"/>
+            <PT X="19760.177095" Y="-26100.134849" Z="0.000000"/>
+            <ANGLE VALUE="1.294990"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -990,8 +987,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19642.400000" Y="-26330.300000" Z="0.000000"/>
-            <ANGLE VALUE="0.927295"/>
+            <PT X="19757.771580" Y="-26099.454042" Z="0.000000"/>
+            <ANGLE VALUE="1.294990"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1017,8 +1014,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19640.400000" Y="-26328.800000" Z="0.000000"/>
-            <ANGLE VALUE="0.927295"/>
+            <PT X="19755.366065" Y="-26098.773236" Z="0.000000"/>
+            <ANGLE VALUE="1.294990"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1044,8 +1041,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19638.400000" Y="-26327.300000" Z="0.000000"/>
-            <ANGLE VALUE="0.927295"/>
+            <PT X="19752.960550" Y="-26098.092430" Z="0.000000"/>
+            <ANGLE VALUE="1.294990"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1202,14 +1199,11 @@
         </CHILD>
       </CHILD>
       <CHILD TYPE="CPrimPath">
-        <PT X="19644.000000" Y="-26324.000000" Z="0.000000"/>
-        <PT X="19680.000000" Y="-26276.000000" Z="0.000000"/>
-        <PT X="19728.000000" Y="-26252.000000" Z="0.000000"/>
-        <PT X="19764.000000" Y="-26216.000000" Z="0.000000"/>
-        <PT X="19764.000000" Y="-26156.000000" Z="0.000000"/>
-        <PT X="19764.000000" Y="-26108.000000" Z="0.000000"/>
-        <PT X="19896.000000" Y="-25976.000000" Z="0.000000"/>
-        <PT X="19896.000000" Y="-25964.000000" Z="0.000000"/>
+        <PT X="19757.000000" Y="-26093.000000" Z="0.000000"/>
+        <PT X="19772.000000" Y="-26040.000000" Z="0.000000"/>
+        <PT X="19790.000000" Y="-25996.000000" Z="0.000000"/>
+        <PT X="19840.000000" Y="-25984.000000" Z="0.000000"/>
+        <PT X="19896.000000" Y="-25980.000000" Z="0.000000"/>
         <PROPERTY TYPE="string">
           <NAME>ai_activity</NAME>
           <STRING>guard</STRING>
@@ -1301,7 +1295,7 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19620.000000" Y="-26310.000000" Z="0.000000"/>
+            <PT X="19750.000000" Y="-26120.000000" Z="0.000000"/>
             <ANGLE VALUE="0.000000"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
@@ -1313,7 +1307,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_1</STRING>
+              <STRING>campfire_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1332,8 +1326,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19636.741732" Y="-26307.047981" Z="0.000000"/>
-            <ANGLE VALUE="-2.967060"/>
+            <PT X="19742.815490" Y="-26104.592768" Z="0.000000"/>
+            <ANGLE VALUE="-1.134464"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1344,7 +1338,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_2</STRING>
+              <STRING>tent_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1363,8 +1357,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19630.927389" Y="-26296.977244" Z="0.000000"/>
-            <ANGLE VALUE="-2.268928"/>
+            <PT X="19734.592768" Y="-26112.815490" Z="0.000000"/>
+            <ANGLE VALUE="-0.436332"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1375,7 +1369,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_3</STRING>
+              <STRING>tent_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1394,8 +1388,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19620.000000" Y="-26293.000000" Z="0.000000"/>
-            <ANGLE VALUE="-1.570796"/>
+            <PT X="19733.579261" Y="-26124.399924" Z="0.000000"/>
+            <ANGLE VALUE="0.261799"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1406,7 +1400,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_4</STRING>
+              <STRING>tent_3</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1425,8 +1419,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19609.072611" Y="-26296.977244" Z="0.000000"/>
-            <ANGLE VALUE="-0.872665"/>
+            <PT X="19740.249201" Y="-26133.925585" Z="0.000000"/>
+            <ANGLE VALUE="0.959931"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1437,7 +1431,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_5</STRING>
+              <STRING>tent_4</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1456,8 +1450,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19603.258268" Y="-26307.047981" Z="0.000000"/>
-            <ANGLE VALUE="-0.174533"/>
+            <PT X="19751.481648" Y="-26136.935310" Z="0.000000"/>
+            <ANGLE VALUE="1.658063"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1468,7 +1462,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_6</STRING>
+              <STRING>tent_5</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1487,8 +1481,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19605.277568" Y="-26318.500000" Z="0.000000"/>
-            <ANGLE VALUE="0.523599"/>
+            <PT X="19762.020815" Y="-26132.020815" Z="0.000000"/>
+            <ANGLE VALUE="2.356194"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1499,7 +1493,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_7</STRING>
+              <STRING>tent_6</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1518,8 +1512,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19614.185658" Y="-26325.974775" Z="0.000000"/>
-            <ANGLE VALUE="1.221730"/>
+            <PT X="19766.935310" Y="-26121.481648" Z="0.000000"/>
+            <ANGLE VALUE="3.054326"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1530,7 +1524,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_8</STRING>
+              <STRING>tent_7</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1549,8 +1543,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19625.814342" Y="-26325.974775" Z="0.000000"/>
-            <ANGLE VALUE="1.919862"/>
+            <PT X="19763.925585" Y="-26110.249201" Z="0.000000"/>
+            <ANGLE VALUE="-2.530727"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1561,7 +1555,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_9</STRING>
+              <STRING>tent_8</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1580,8 +1574,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19634.772116" Y="-26312.604723" Z="0.000000"/>
-            <ANGLE VALUE="2.967060"/>
+            <PT X="19748.692664" Y="-26105.057080" Z="0.000000"/>
+            <ANGLE VALUE="-1.483530"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1592,7 +1586,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_lamp_1</STRING>
+              <STRING>street_lamp_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1611,8 +1605,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19629.641814" Y="-26321.490667" Z="0.000000"/>
-            <ANGLE VALUE="2.268928"/>
+            <PT X="19758.603647" Y="-26107.712719" Z="0.000000"/>
+            <ANGLE VALUE="-2.181662"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1623,7 +1617,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_lamp_2</STRING>
+              <STRING>street_lamp_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1642,8 +1636,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19631.691343" Y="-26303.250000" Z="0.000000"/>
-            <ANGLE VALUE="-2.617994"/>
+            <PT X="19740.454058" Y="-26110.454058" Z="0.000000"/>
+            <ANGLE VALUE="-0.785398"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1654,7 +1648,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_lamp_3</STRING>
+              <STRING>street_lamp_3</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1673,8 +1667,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19615.382728" Y="-26297.314150" Z="0.000000"/>
-            <ANGLE VALUE="-1.221730"/>
+            <PT X="19738.941447" Y="-26127.743282" Z="0.000000"/>
+            <ANGLE VALUE="0.610865"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1685,7 +1679,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_lamp_4</STRING>
+              <STRING>street_lamp_4</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1704,8 +1698,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19606.705095" Y="-26312.344250" Z="0.000000"/>
-            <ANGLE VALUE="0.174533"/>
+            <PT X="19755.705347" Y="-26132.235155" Z="0.000000"/>
+            <ANGLE VALUE="2.007129"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1716,7 +1710,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_lamp_5</STRING>
+              <STRING>street_lamp_5</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1735,8 +1729,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19620.000000" Y="-26323.500000" Z="0.000000"/>
-            <ANGLE VALUE="1.570796"/>
+            <PT X="19763.039999" Y="-26116.505943" Z="0.000000"/>
+            <ANGLE VALUE="-2.879793"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1747,7 +1741,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_lamp_6</STRING>
+              <STRING>street_lamp_6</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1871,8 +1865,8 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19633.786865" Y="-26309.398052" Z="0.000000"/>
-            <ANGLE VALUE="-3.097959"/>
+            <PT X="19745.850260" Y="-26106.838706" Z="0.000000"/>
+            <ANGLE VALUE="-1.265364"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1883,7 +1877,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_1</STRING>
+              <STRING>1_crate_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1902,8 +1896,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19633.161294" Y="-26305.850260" Z="0.000000"/>
-            <ANGLE VALUE="-2.836160"/>
+            <PT X="19742.585265" Y="-26108.361198" Z="0.000000"/>
+            <ANGLE VALUE="-1.003564"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1914,7 +1908,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_2</STRING>
+              <STRING>3_barrels_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1933,8 +1927,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19640.680963" Y="-26306.353388" Z="0.000000"/>
-            <ANGLE VALUE="-2.967060"/>
+            <PT X="19741.125017" Y="-26100.967536" Z="0.000000"/>
+            <ANGLE VALUE="-1.134464"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1945,7 +1939,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_3</STRING>
+              <STRING>bag_a_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1964,8 +1958,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19630.174427" Y="-26300.676855" Z="0.000000"/>
-            <ANGLE VALUE="-2.399828"/>
+            <PT X="19738.361198" Y="-26112.585265" Z="0.000000"/>
+            <ANGLE VALUE="-0.567232"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -1976,7 +1970,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_4</STRING>
+              <STRING>pack_1_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -1995,8 +1989,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19627.414735" Y="-26298.361198" Z="0.000000"/>
-            <ANGLE VALUE="-2.138028"/>
+            <PT X="19736.838706" Y="-26115.850260" Z="0.000000"/>
+            <ANGLE VALUE="-0.305433"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2007,7 +2001,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_5</STRING>
+              <STRING>jar_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2026,8 +2020,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19633.498540" Y="-26293.913067" Z="0.000000"/>
-            <ANGLE VALUE="-2.268928"/>
+            <PT X="19730.967536" Y="-26111.125017" Z="0.000000"/>
+            <ANGLE VALUE="-0.436332"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2038,7 +2032,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_6</STRING>
+              <STRING>3_crate_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2057,8 +2051,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19621.801261" Y="-26296.318061" Z="0.000000"/>
-            <ANGLE VALUE="-1.701696"/>
+            <PT X="19736.318061" Y="-26121.801261" Z="0.000000"/>
+            <ANGLE VALUE="0.130900"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2069,7 +2063,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_7</STRING>
+              <STRING>1_barrel_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2088,8 +2082,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19618.198739" Y="-26296.318061" Z="0.000000"/>
-            <ANGLE VALUE="-1.439897"/>
+            <PT X="19737.250462" Y="-26125.281031" Z="0.000000"/>
+            <ANGLE VALUE="0.392699"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2100,7 +2094,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_8</STRING>
+              <STRING>bag_b_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2119,8 +2113,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19620.000000" Y="-26289.000000" Z="0.000000"/>
-            <ANGLE VALUE="-1.570796"/>
+            <PT X="19729.715558" Y="-26125.435200" Z="0.000000"/>
+            <ANGLE VALUE="0.261799"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2131,7 +2125,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_9</STRING>
+              <STRING>pack_3_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2150,8 +2144,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19612.585265" Y="-26298.361198" Z="0.000000"/>
-            <ANGLE VALUE="-1.003564"/>
+            <PT X="19740.676855" Y="-26130.174427" Z="0.000000"/>
+            <ANGLE VALUE="0.829031"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2162,7 +2156,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_10</STRING>
+              <STRING>jar_3_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2181,8 +2175,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19609.825573" Y="-26300.676855" Z="0.000000"/>
-            <ANGLE VALUE="-0.741765"/>
+            <PT X="19743.627869" Y="-26132.240749" Z="0.000000"/>
+            <ANGLE VALUE="1.090831"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2193,7 +2187,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_11</STRING>
+              <STRING>pack_2_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2212,8 +2206,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19606.501460" Y="-26293.913067" Z="0.000000"/>
-            <ANGLE VALUE="-0.872665"/>
+            <PT X="19737.954895" Y="-26137.202193" Z="0.000000"/>
+            <ANGLE VALUE="0.959931"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2224,7 +2218,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_12</STRING>
+              <STRING>1_crate_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2243,8 +2237,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19606.838706" Y="-26305.850260" Z="0.000000"/>
-            <ANGLE VALUE="-0.305433"/>
+            <PT X="19749.398052" Y="-26133.786865" Z="0.000000"/>
+            <ANGLE VALUE="1.527163"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2255,7 +2249,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_13</STRING>
+              <STRING>3_barrels_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2274,8 +2268,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19606.213135" Y="-26309.398052" Z="0.000000"/>
-            <ANGLE VALUE="-0.043633"/>
+            <PT X="19752.986867" Y="-26133.472885" Z="0.000000"/>
+            <ANGLE VALUE="1.788962"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2286,7 +2280,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_14</STRING>
+              <STRING>pack_4_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2305,8 +2299,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19599.319037" Y="-26306.353388" Z="0.000000"/>
-            <ANGLE VALUE="-0.174533"/>
+            <PT X="19751.830271" Y="-26140.920089" Z="0.000000"/>
+            <ANGLE VALUE="1.658063"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2317,7 +2311,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_15</STRING>
+              <STRING>bag_a_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2336,8 +2330,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19607.250462" Y="-26315.281031" Z="0.000000"/>
-            <ANGLE VALUE="0.392699"/>
+            <PT X="19758.400908" Y="-26130.948276" Z="0.000000"/>
+            <ANGLE VALUE="2.225295"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2348,7 +2342,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_16</STRING>
+              <STRING>3_crate_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2367,8 +2361,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19609.051724" Y="-26318.400908" Z="0.000000"/>
-            <ANGLE VALUE="0.654498"/>
+            <PT X="19760.948276" Y="-26128.400908" Z="0.000000"/>
+            <ANGLE VALUE="2.487094"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2379,7 +2373,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_17</STRING>
+              <STRING>jar_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2398,8 +2392,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19601.813467" Y="-26320.500000" Z="0.000000"/>
-            <ANGLE VALUE="0.523599"/>
+            <PT X="19764.849242" Y="-26134.849242" Z="0.000000"/>
+            <ANGLE VALUE="2.356194"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2410,7 +2404,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_18</STRING>
+              <STRING>1_barrel_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2429,8 +2423,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19613.627869" Y="-26322.240749" Z="0.000000"/>
-            <ANGLE VALUE="1.090831"/>
+            <PT X="19763.472885" Y="-26122.986867" Z="0.000000"/>
+            <ANGLE VALUE="2.923426"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2441,7 +2435,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_19</STRING>
+              <STRING>bag_b_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2460,8 +2454,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19617.013133" Y="-26323.472885" Z="0.000000"/>
-            <ANGLE VALUE="1.352630"/>
+            <PT X="19763.786865" Y="-26119.398052" Z="0.000000"/>
+            <ANGLE VALUE="-3.097959"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2472,7 +2466,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_20</STRING>
+              <STRING>jar_3_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2491,8 +2485,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19612.817577" Y="-26329.733545" Z="0.000000"/>
-            <ANGLE VALUE="1.221730"/>
+            <PT X="19770.920089" Y="-26121.830271" Z="0.000000"/>
+            <ANGLE VALUE="3.054326"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2503,7 +2497,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_21</STRING>
+              <STRING>pack_1_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2522,8 +2516,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19622.986867" Y="-26323.472885" Z="0.000000"/>
-            <ANGLE VALUE="1.788962"/>
+            <PT X="19762.240749" Y="-26113.627869" Z="0.000000"/>
+            <ANGLE VALUE="-2.661627"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2534,7 +2528,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_22</STRING>
+              <STRING>3_barrels_3</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2553,8 +2547,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19626.372131" Y="-26322.240749" Z="0.000000"/>
-            <ANGLE VALUE="2.050762"/>
+            <PT X="19760.174427" Y="-26110.676855" Z="0.000000"/>
+            <ANGLE VALUE="-2.399828"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2565,7 +2559,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_23</STRING>
+              <STRING>pack_3_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2584,8 +2578,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19627.182423" Y="-26329.733545" Z="0.000000"/>
-            <ANGLE VALUE="1.919862"/>
+            <PT X="19767.202193" Y="-26107.954895" Z="0.000000"/>
+            <ANGLE VALUE="-2.530727"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2596,7 +2590,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_24</STRING>
+              <STRING>1_crate_3</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -2745,8 +2739,8 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19630.911920" Y="-26303.700000" Z="0.000000"/>
-            <ANGLE VALUE="-2.617994"/>
+            <PT X="19741.090455" Y="-26111.090455" Z="0.000000"/>
+            <ANGLE VALUE="-0.785398"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2776,8 +2770,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19624.309454" Y="-26298.159873" Z="0.000000"/>
-            <ANGLE VALUE="-1.919862"/>
+            <PT X="19737.447947" Y="-26118.901838" Z="0.000000"/>
+            <ANGLE VALUE="-0.087266"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2807,8 +2801,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19615.690546" Y="-26298.159873" Z="0.000000"/>
-            <ANGLE VALUE="-1.221730"/>
+            <PT X="19739.678684" Y="-26127.227063" Z="0.000000"/>
+            <ANGLE VALUE="0.610865"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2838,8 +2832,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19607.591422" Y="-26312.187967" Z="0.000000"/>
-            <ANGLE VALUE="0.174533"/>
+            <PT X="19755.324990" Y="-26131.419478" Z="0.000000"/>
+            <ANGLE VALUE="2.007129"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2869,8 +2863,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19611.900876" Y="-26319.652160" Z="0.000000"/>
-            <ANGLE VALUE="0.872665"/>
+            <PT X="19761.419478" Y="-26125.324990" Z="0.000000"/>
+            <ANGLE VALUE="2.705260"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2900,8 +2894,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19620.000000" Y="-26322.600000" Z="0.000000"/>
-            <ANGLE VALUE="1.570796"/>
+            <PT X="19762.170665" Y="-26116.738880" Z="0.000000"/>
+            <ANGLE VALUE="-2.879793"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2931,8 +2925,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19616.651654" Y="-26309.409596" Z="0.000000"/>
-            <ANGLE VALUE="-0.174533"/>
+            <PT X="19750.296330" Y="-26123.387062" Z="0.000000"/>
+            <ANGLE VALUE="1.658063"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -2962,8 +2956,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19622.500000" Y="-26314.330127" Z="0.000000"/>
-            <ANGLE VALUE="2.094395"/>
+            <PT X="19753.535534" Y="-26116.464466" Z="0.000000"/>
+            <ANGLE VALUE="-2.356194"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -3098,8 +3092,8 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19618.289899" Y="-26305.301537" Z="0.000000"/>
-            <ANGLE VALUE="-1.221730"/>
+            <PT X="19745.904240" Y="-26122.867882" Z="0.000000"/>
+            <ANGLE VALUE="0.610865"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -3129,8 +3123,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19617.043177" Y="-26306.476196" Z="0.000000"/>
-            <ANGLE VALUE="-0.872665"/>
+            <PT X="19747.361548" Y="-26123.768099" Z="0.000000"/>
+            <ANGLE VALUE="0.959931"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -3160,8 +3154,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19615.469884" Y="-26309.201218" Z="0.000000"/>
-            <ANGLE VALUE="-0.174533"/>
+            <PT X="19750.400916" Y="-26124.582496" Z="0.000000"/>
+            <ANGLE VALUE="1.658063"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -3191,8 +3185,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19615.075961" Y="-26310.868241" Z="0.000000"/>
-            <ANGLE VALUE="0.174533"/>
+            <PT X="19752.113091" Y="-26124.531539" Z="0.000000"/>
+            <ANGLE VALUE="2.007129"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -3222,8 +3216,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19616.016569" Y="-26313.342496" Z="0.000000"/>
-            <ANGLE VALUE="0.698132"/>
+            <PT X="19754.259591" Y="-26122.982597" Z="0.000000"/>
+            <ANGLE VALUE="2.530727"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -3253,8 +3247,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19620.902971" Y="-26304.879000" Z="0.000000"/>
-            <ANGLE VALUE="-1.745329"/>
+            <PT X="19744.819788" Y="-26120.453210" Z="0.000000"/>
+            <ANGLE VALUE="0.087266"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -3426,8 +3420,8 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19615.496668" Y="-26307.400000" Z="0.000000"/>
-            <ANGLE VALUE="-0.523599"/>
+            <PT X="19748.654141" Y="-26125.022814" Z="0.000000"/>
+            <ANGLE VALUE="1.308997"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -3645,8 +3639,8 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19628.994517" Y="-26310.314095" Z="0.000000"/>
-            <ANGLE VALUE="3.106686"/>
+            <PT X="19747.975441" Y="-26111.230669" Z="0.000000"/>
+            <ANGLE VALUE="-1.343904"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -3864,8 +3858,8 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19611.449496" Y="-26286.507684" Z="0.000000"/>
-            <ANGLE VALUE="1.919862"/>
+            <PT X="19729.521199" Y="-26134.339411" Z="0.000000"/>
+            <ANGLE VALUE="3.752458"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -3895,8 +3889,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19605.305369" Y="-26289.774575" Z="0.000000"/>
-            <ANGLE VALUE="2.199115"/>
+            <PT X="19734.266990" Y="-26139.428649" Z="0.000000"/>
+            <ANGLE VALUE="4.031711"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -3926,8 +3920,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19600.299731" Y="-26294.608463" Z="0.000000"/>
-            <ANGLE VALUE="2.478368"/>
+            <PT X="19740.231722" Y="-26143.012621" Z="0.000000"/>
+            <ANGLE VALUE="4.310963"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -3957,8 +3951,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19596.820404" Y="-26300.634835" Z="0.000000"/>
-            <ANGLE VALUE="2.757620"/>
+            <PT X="19746.953266" Y="-26144.813654" Z="0.000000"/>
+            <ANGLE VALUE="4.590216"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -3988,8 +3982,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19595.136953" Y="-26307.386788" Z="0.000000"/>
-            <ANGLE VALUE="3.036873"/>
+            <PT X="19753.910862" Y="-26144.692209" Z="0.000000"/>
+            <ANGLE VALUE="4.869469"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4019,8 +4013,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19595.379806" Y="-26314.341204" Z="0.000000"/>
-            <ANGLE VALUE="3.316126"/>
+            <PT X="19760.565457" Y="-26142.657695" Z="0.000000"/>
+            <ANGLE VALUE="5.148721"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4189,8 +4183,8 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19638.352591" Y="-26314.917562" Z="0.000000"/>
-            <ANGLE VALUE="6.021386"/>
+            <PT X="19750.000000" Y="-26101.000000" Z="0.000000"/>
+            <ANGLE VALUE="1.570796"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4216,8 +4210,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19633.435029" Y="-26323.435029" Z="0.000000"/>
-            <ANGLE VALUE="5.497787"/>
+            <PT X="19759.500000" Y="-26103.545517" Z="0.000000"/>
+            <ANGLE VALUE="1.047198"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4243,8 +4237,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19627.182423" Y="-26290.266455" Z="0.000000"/>
-            <ANGLE VALUE="1.221730"/>
+            <PT X="19729.079911" Y="-26118.169729" Z="0.000000"/>
+            <ANGLE VALUE="3.054326"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4270,8 +4264,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19606.501460" Y="-26326.086933" Z="0.000000"/>
-            <ANGLE VALUE="4.014257"/>
+            <PT X="19769.032464" Y="-26128.874983" Z="0.000000"/>
+            <ANGLE VALUE="5.846853"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4448,8 +4442,8 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18554.535534" Y="-24911.535534" Z="0.000000"/>
-            <ANGLE VALUE="0.785398"/>
+            <PT X="18848.527864" Y="-24486.763932" Z="0.000000"/>
+            <ANGLE VALUE="-2.034444"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4475,8 +4469,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18552.767767" Y="-24909.767767" Z="0.000000"/>
-            <ANGLE VALUE="0.785398"/>
+            <PT X="18850.763932" Y="-24487.881966" Z="0.000000"/>
+            <ANGLE VALUE="-2.034444"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4502,8 +4496,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18551.000000" Y="-24908.000000" Z="0.000000"/>
-            <ANGLE VALUE="0.785398"/>
+            <PT X="18853.000000" Y="-24489.000000" Z="0.000000"/>
+            <ANGLE VALUE="-2.034444"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4529,8 +4523,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18549.232233" Y="-24906.232233" Z="0.000000"/>
-            <ANGLE VALUE="0.785398"/>
+            <PT X="18855.236068" Y="-24490.118034" Z="0.000000"/>
+            <ANGLE VALUE="-2.034444"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4556,8 +4550,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18547.464466" Y="-24904.464466" Z="0.000000"/>
-            <ANGLE VALUE="0.785398"/>
+            <PT X="18857.472136" Y="-24491.236068" Z="0.000000"/>
+            <ANGLE VALUE="-2.034444"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4583,8 +4577,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18552.414214" Y="-24913.656854" Z="0.000000"/>
-            <ANGLE VALUE="0.785398"/>
+            <PT X="18849.869505" Y="-24484.080650" Z="0.000000"/>
+            <ANGLE VALUE="-2.034444"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4610,8 +4604,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18550.646447" Y="-24911.889087" Z="0.000000"/>
-            <ANGLE VALUE="0.785398"/>
+            <PT X="18852.105573" Y="-24485.198684" Z="0.000000"/>
+            <ANGLE VALUE="-2.034444"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4637,8 +4631,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18548.878680" Y="-24910.121320" Z="0.000000"/>
-            <ANGLE VALUE="0.785398"/>
+            <PT X="18854.341641" Y="-24486.316718" Z="0.000000"/>
+            <ANGLE VALUE="-2.034444"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4664,8 +4658,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18547.110913" Y="-24908.353553" Z="0.000000"/>
-            <ANGLE VALUE="0.785398"/>
+            <PT X="18856.577709" Y="-24487.434752" Z="0.000000"/>
+            <ANGLE VALUE="-2.034444"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4691,8 +4685,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18545.343146" Y="-24906.585786" Z="0.000000"/>
-            <ANGLE VALUE="0.785398"/>
+            <PT X="18858.813777" Y="-24488.552786" Z="0.000000"/>
+            <ANGLE VALUE="-2.034444"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4718,8 +4712,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18550.292893" Y="-24915.778175" Z="0.000000"/>
-            <ANGLE VALUE="0.785398"/>
+            <PT X="18851.211146" Y="-24481.397369" Z="0.000000"/>
+            <ANGLE VALUE="-2.034444"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4745,8 +4739,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18548.525126" Y="-24914.010408" Z="0.000000"/>
-            <ANGLE VALUE="0.785398"/>
+            <PT X="18853.447214" Y="-24482.515403" Z="0.000000"/>
+            <ANGLE VALUE="-2.034444"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4772,8 +4766,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18546.757359" Y="-24912.242641" Z="0.000000"/>
-            <ANGLE VALUE="0.785398"/>
+            <PT X="18855.683282" Y="-24483.633437" Z="0.000000"/>
+            <ANGLE VALUE="-2.034444"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4799,8 +4793,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18544.989592" Y="-24910.474874" Z="0.000000"/>
-            <ANGLE VALUE="0.785398"/>
+            <PT X="18857.919350" Y="-24484.751471" Z="0.000000"/>
+            <ANGLE VALUE="-2.034444"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -4957,12 +4951,26 @@
         </CHILD>
       </CHILD>
       <CHILD TYPE="CPrimPath">
-        <PT X="18551.000000" Y="-24908.000000" Z="0.000000"/>
-        <PT X="18587.000000" Y="-24872.000000" Z="0.000000"/>
-        <PT X="18587.000000" Y="-24704.000000" Z="0.000000"/>
-        <PT X="18551.000000" Y="-24656.000000" Z="0.000000"/>
-        <PT X="18503.000000" Y="-24644.000000" Z="0.000000"/>
-        <PT X="18467.000000" Y="-24596.000000" Z="0.000000"/>
+        <PT X="18853.000000" Y="-24489.000000" Z="0.000000"/>
+        <PT X="18841.000000" Y="-24513.000000" Z="0.000000"/>
+        <PT X="18826.000000" Y="-24523.000000" Z="0.000000"/>
+        <PT X="18798.000000" Y="-24530.000000" Z="0.000000"/>
+        <PT X="18748.000000" Y="-24520.000000" Z="0.000000"/>
+        <PT X="18746.000000" Y="-24495.000000" Z="0.000000"/>
+        <PT X="18730.000000" Y="-24487.000000" Z="0.000000"/>
+        <PT X="18713.000000" Y="-24490.000000" Z="0.000000"/>
+        <PT X="18699.000000" Y="-24505.000000" Z="0.000000"/>
+        <PT X="18683.000000" Y="-24496.000000" Z="0.000000"/>
+        <PT X="18668.000000" Y="-24486.000000" Z="0.000000"/>
+        <PT X="18650.000000" Y="-24482.000000" Z="0.000000"/>
+        <PT X="18635.000000" Y="-24492.000000" Z="0.000000"/>
+        <PT X="18621.000000" Y="-24493.000000" Z="0.000000"/>
+        <PT X="18609.000000" Y="-24505.000000" Z="0.000000"/>
+        <PT X="18591.000000" Y="-24507.000000" Z="0.000000"/>
+        <PT X="18578.000000" Y="-24513.000000" Z="0.000000"/>
+        <PT X="18562.000000" Y="-24520.000000" Z="0.000000"/>
+        <PT X="18553.000000" Y="-24540.000000" Z="0.000000"/>
+        <PT X="18507.000000" Y="-24544.000000" Z="0.000000"/>
         <PT X="18455.000000" Y="-24548.000000" Z="0.000000"/>
         <PROPERTY TYPE="string">
           <NAME>ai_activity</NAME>
@@ -5059,8 +5067,8 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18450.149287" Y="-24549.212678" Z="0.000000"/>
-            <ANGLE VALUE="-1.325818"/>
+            <PT X="18455.383482" Y="-24552.985272" Z="0.000000"/>
+            <ANGLE VALUE="0.076772"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -5086,8 +5094,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18452.574644" Y="-24548.606339" Z="0.000000"/>
-            <ANGLE VALUE="-1.325818"/>
+            <PT X="18455.191741" Y="-24550.492636" Z="0.000000"/>
+            <ANGLE VALUE="0.076772"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -5114,7 +5122,7 @@
           </CHILD>
           <CHILD TYPE="CPrimPoint">
             <PT X="18455.000000" Y="-24548.000000" Z="0.000000"/>
-            <ANGLE VALUE="-1.325818"/>
+            <ANGLE VALUE="0.076772"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -5140,8 +5148,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18457.425356" Y="-24547.393661" Z="0.000000"/>
-            <ANGLE VALUE="-1.325818"/>
+            <PT X="18454.808259" Y="-24545.507364" Z="0.000000"/>
+            <ANGLE VALUE="0.076772"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -5167,8 +5175,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18459.850713" Y="-24546.787322" Z="0.000000"/>
-            <ANGLE VALUE="-1.325818"/>
+            <PT X="18454.616518" Y="-24543.014728" Z="0.000000"/>
+            <ANGLE VALUE="0.076772"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -5194,8 +5202,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18449.421681" Y="-24546.302251" Z="0.000000"/>
-            <ANGLE VALUE="-1.325818"/>
+            <PT X="18452.392319" Y="-24553.215362" Z="0.000000"/>
+            <ANGLE VALUE="0.076772"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -5221,8 +5229,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18451.847037" Y="-24545.695912" Z="0.000000"/>
-            <ANGLE VALUE="-1.325818"/>
+            <PT X="18452.200578" Y="-24550.722726" Z="0.000000"/>
+            <ANGLE VALUE="0.076772"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -5248,8 +5256,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18454.272393" Y="-24545.089572" Z="0.000000"/>
-            <ANGLE VALUE="-1.325818"/>
+            <PT X="18452.008837" Y="-24548.230089" Z="0.000000"/>
+            <ANGLE VALUE="0.076772"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -5275,8 +5283,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18456.697749" Y="-24544.483233" Z="0.000000"/>
-            <ANGLE VALUE="-1.325818"/>
+            <PT X="18451.817095" Y="-24545.737453" Z="0.000000"/>
+            <ANGLE VALUE="0.076772"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -5302,8 +5310,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18459.123106" Y="-24543.876894" Z="0.000000"/>
-            <ANGLE VALUE="-1.325818"/>
+            <PT X="18451.625354" Y="-24543.244817" Z="0.000000"/>
+            <ANGLE VALUE="0.076772"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -5329,8 +5337,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18448.694074" Y="-24543.391823" Z="0.000000"/>
-            <ANGLE VALUE="-1.325818"/>
+            <PT X="18449.401156" Y="-24553.445451" Z="0.000000"/>
+            <ANGLE VALUE="0.076772"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -5356,8 +5364,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18451.119430" Y="-24542.785484" Z="0.000000"/>
-            <ANGLE VALUE="-1.325818"/>
+            <PT X="18449.209414" Y="-24550.952815" Z="0.000000"/>
+            <ANGLE VALUE="0.076772"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -5383,8 +5391,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18453.544786" Y="-24542.179145" Z="0.000000"/>
-            <ANGLE VALUE="-1.325818"/>
+            <PT X="18449.017673" Y="-24548.460179" Z="0.000000"/>
+            <ANGLE VALUE="0.076772"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -5410,8 +5418,8 @@
             </CHILD>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="18455.970143" Y="-24541.572806" Z="0.000000"/>
-            <ANGLE VALUE="-1.325818"/>
+            <PT X="18448.825932" Y="-24545.967543" Z="0.000000"/>
+            <ANGLE VALUE="0.076772"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
               <STRING>npc_bot</STRING>
@@ -5569,12 +5577,26 @@
       </CHILD>
       <CHILD TYPE="CPrimPath">
         <PT X="18455.000000" Y="-24548.000000" Z="0.000000"/>
-        <PT X="18467.000000" Y="-24596.000000" Z="0.000000"/>
-        <PT X="18503.000000" Y="-24644.000000" Z="0.000000"/>
-        <PT X="18551.000000" Y="-24656.000000" Z="0.000000"/>
-        <PT X="18587.000000" Y="-24704.000000" Z="0.000000"/>
-        <PT X="18587.000000" Y="-24872.000000" Z="0.000000"/>
-        <PT X="18551.000000" Y="-24908.000000" Z="0.000000"/>
+        <PT X="18507.000000" Y="-24544.000000" Z="0.000000"/>
+        <PT X="18553.000000" Y="-24540.000000" Z="0.000000"/>
+        <PT X="18562.000000" Y="-24520.000000" Z="0.000000"/>
+        <PT X="18578.000000" Y="-24513.000000" Z="0.000000"/>
+        <PT X="18591.000000" Y="-24507.000000" Z="0.000000"/>
+        <PT X="18609.000000" Y="-24505.000000" Z="0.000000"/>
+        <PT X="18621.000000" Y="-24493.000000" Z="0.000000"/>
+        <PT X="18635.000000" Y="-24492.000000" Z="0.000000"/>
+        <PT X="18650.000000" Y="-24482.000000" Z="0.000000"/>
+        <PT X="18668.000000" Y="-24486.000000" Z="0.000000"/>
+        <PT X="18683.000000" Y="-24496.000000" Z="0.000000"/>
+        <PT X="18699.000000" Y="-24505.000000" Z="0.000000"/>
+        <PT X="18713.000000" Y="-24490.000000" Z="0.000000"/>
+        <PT X="18730.000000" Y="-24487.000000" Z="0.000000"/>
+        <PT X="18746.000000" Y="-24495.000000" Z="0.000000"/>
+        <PT X="18748.000000" Y="-24520.000000" Z="0.000000"/>
+        <PT X="18798.000000" Y="-24530.000000" Z="0.000000"/>
+        <PT X="18826.000000" Y="-24523.000000" Z="0.000000"/>
+        <PT X="18841.000000" Y="-24513.000000" Z="0.000000"/>
+        <PT X="18853.000000" Y="-24489.000000" Z="0.000000"/>
         <PROPERTY TYPE="string">
           <NAME>ai_activity</NAME>
           <STRING>guard</STRING>
@@ -5678,7 +5700,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_1</STRING>
+              <STRING>campfire_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -5709,7 +5731,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_2</STRING>
+              <STRING>tent_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -5740,7 +5762,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_3</STRING>
+              <STRING>tent_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -5771,7 +5793,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_4</STRING>
+              <STRING>tent_3</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -5802,7 +5824,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_5</STRING>
+              <STRING>tent_4</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -5833,7 +5855,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_6</STRING>
+              <STRING>tent_5</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -5864,7 +5886,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_7</STRING>
+              <STRING>tent_6</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -5895,7 +5917,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_8</STRING>
+              <STRING>tent_7</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -5926,7 +5948,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_camp_9</STRING>
+              <STRING>tent_8</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -5957,7 +5979,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_lamp_1</STRING>
+              <STRING>street_lamp_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -5988,7 +6010,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_lamp_2</STRING>
+              <STRING>street_lamp_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6019,7 +6041,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_lamp_3</STRING>
+              <STRING>street_lamp_3</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6050,7 +6072,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_lamp_4</STRING>
+              <STRING>street_lamp_4</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6081,7 +6103,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_lamp_5</STRING>
+              <STRING>street_lamp_5</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6112,7 +6134,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_lamp_6</STRING>
+              <STRING>street_lamp_6</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6248,7 +6270,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_1</STRING>
+              <STRING>1_crate_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6279,7 +6301,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_2</STRING>
+              <STRING>3_barrels_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6310,7 +6332,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_3</STRING>
+              <STRING>bag_a_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6341,7 +6363,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_4</STRING>
+              <STRING>pack_1_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6372,7 +6394,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_5</STRING>
+              <STRING>jar_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6403,7 +6425,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_6</STRING>
+              <STRING>3_crate_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6434,7 +6456,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_7</STRING>
+              <STRING>1_barrel_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6465,7 +6487,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_8</STRING>
+              <STRING>bag_b_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6496,7 +6518,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_9</STRING>
+              <STRING>pack_3_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6527,7 +6549,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_10</STRING>
+              <STRING>jar_3_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6558,7 +6580,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_11</STRING>
+              <STRING>pack_2_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6589,7 +6611,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_12</STRING>
+              <STRING>1_crate_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6620,7 +6642,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_13</STRING>
+              <STRING>3_barrels_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6651,7 +6673,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_14</STRING>
+              <STRING>pack_4_1</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6682,7 +6704,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_15</STRING>
+              <STRING>bag_a_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6713,7 +6735,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_16</STRING>
+              <STRING>3_crate_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6744,7 +6766,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_17</STRING>
+              <STRING>jar_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6775,7 +6797,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_18</STRING>
+              <STRING>1_barrel_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6806,7 +6828,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_19</STRING>
+              <STRING>bag_b_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6837,7 +6859,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_20</STRING>
+              <STRING>jar_3_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6868,7 +6890,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_21</STRING>
+              <STRING>pack_1_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6899,7 +6921,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_22</STRING>
+              <STRING>3_barrels_3</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6930,7 +6952,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_23</STRING>
+              <STRING>pack_3_2</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -6961,7 +6983,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>caravan_goods_24</STRING>
+              <STRING>1_crate_3</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>

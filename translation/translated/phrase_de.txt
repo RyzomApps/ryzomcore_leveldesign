@@ -81522,7 +81522,7 @@ R_11_24_UNLOCK_P_AUTO ()
 
 CARAVAN_COMING_FYROS_1 ()
 {
-			[&SYS&Eine Karawane ist zu ihrem Lager südlich von Thesos unterwegs. Sie trifft bald ein.]
+			[&SYS&Eine Karawane ist zu ihrem Lager nahe Thesos unterwegs. Sie trifft bald ein.]
 
 }
 
@@ -81534,7 +81534,7 @@ CARAVAN_COMING_FYROS_2 ()
 
 CARAVAN_ARRIVED_FYROS_1 ()
 {
-			[&SYS&Die Karawane hat ihr Lager südlich von Thesos erreicht. Setzt Euch an ihr Feuer, um den Karawanensegen zu erhalten.]
+			[&SYS&Die Karawane hat ihr Lager nahe Thesos erreicht. Setzt Euch an ihr Feuer, um den Karawanensegen zu erhalten.]
 
 }
 
@@ -81546,7 +81546,7 @@ CARAVAN_ARRIVED_FYROS_2 ()
 
 CARAVAN_LEAVING_FYROS_1 ()
 {
-			[&SYS&Die Karawane verlässt ihr Lager südlich von Thesos.]
+			[&SYS&Die Karawane verlässt ihr Lager nahe Thesos.]
 
 }
 

@@ -80986,7 +80986,7 @@ R_11_24_UNLOCK_P_AUTO ()
 
 CARAVAN_COMING_FYROS_1 ()
 {
-			[&SYS&Una caravana va de camino a su campamento al sur de Thesos. Llegará pronto.]
+			[&SYS&Una caravana va de camino a su campamento cerca de Thesos. Llegará pronto.]
 
 }
 
@@ -80998,7 +80998,7 @@ CARAVAN_COMING_FYROS_2 ()
 
 CARAVAN_ARRIVED_FYROS_1 ()
 {
-			[&SYS&La caravana ha llegado a su campamento al sur de Thesos. Siéntate junto a su fuego para recibir la Bendición de la caravana.]
+			[&SYS&La caravana ha llegado a su campamento cerca de Thesos. Siéntate junto a su fuego para recibir la Bendición de la caravana.]
 
 }
 
@@ -81010,7 +81010,7 @@ CARAVAN_ARRIVED_FYROS_2 ()
 
 CARAVAN_LEAVING_FYROS_1 ()
 {
-			[&SYS&La caravana abandona su campamento al sur de Thesos.]
+			[&SYS&La caravana abandona su campamento cerca de Thesos.]
 
 }
 

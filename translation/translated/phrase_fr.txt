@@ -82400,7 +82400,7 @@ R_11_24_UNLOCK_P_AUTO ()
 
 CARAVAN_COMING_FYROS_1 ()
 {
-			[&SYS&Une caravane se dirige vers son campement au sud de Thesos. Elle arrivera bientôt.]
+			[&SYS&Une caravane se dirige vers son campement près de Thesos. Elle arrivera bientôt.]
 
 }
 
@@ -82412,7 +82412,7 @@ CARAVAN_COMING_FYROS_2 ()
 
 CARAVAN_ARRIVED_FYROS_1 ()
 {
-			[&SYS&La caravane a atteint son campement au sud de Thesos. Asseyez-vous près de son feu pour recevoir la Bénédiction de la caravane.]
+			[&SYS&La caravane a atteint son campement près de Thesos. Asseyez-vous près de son feu pour recevoir la Bénédiction de la caravane.]
 
 }
 
@@ -82424,7 +82424,7 @@ CARAVAN_ARRIVED_FYROS_2 ()
 
 CARAVAN_LEAVING_FYROS_1 ()
 {
-			[&SYS&La caravane quitte son campement au sud de Thesos.]
+			[&SYS&La caravane quitte son campement près de Thesos.]
 
 }
 
