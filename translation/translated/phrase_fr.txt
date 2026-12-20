@@ -82400,55 +82400,199 @@ R_11_24_UNLOCK_P_AUTO ()
 
 CARAVAN_COMING_FYROS_1 ()
 {
-			[&SYS&Une caravane se dirige vers son campement près de Thesos. Elle arrivera bientôt.]
+			[&SYS&La Caravane du Don d'Atys se dirige vers son campement près de Thesos. Elle arrivera bientôt.]
 
 }
 
 CARAVAN_COMING_FYROS_2 ()
 {
-			[&SYS&Une caravane se dirige vers son campement devant la porte ouest de Pyr. Elle arrivera bientôt.]
+			[&SYS&La Caravane du Don d'Atys se dirige vers son campement devant la porte ouest de Pyr. Elle arrivera bientôt.]
 
 }
 
 CARAVAN_ARRIVED_FYROS_1 ()
 {
-			[&SYS&La caravane a atteint son campement près de Thesos. Asseyez-vous près de son feu pour recevoir la Bénédiction de la caravane.]
+			[&SYS&La Caravane du Don d'Atys a atteint son campement près de Thesos. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
 
 }
 
 CARAVAN_ARRIVED_FYROS_2 ()
 {
-			[&SYS&La caravane a atteint son campement devant la porte ouest de Pyr. Asseyez-vous près de son feu pour recevoir la Bénédiction de la caravane.]
+			[&SYS&La Caravane du Don d'Atys a atteint son campement devant la porte ouest de Pyr. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
 
 }
 
 CARAVAN_LEAVING_FYROS_1 ()
 {
-			[&SYS&La caravane quitte son campement près de Thesos.]
+			[&SYS&La Caravane du Don d'Atys quitte son campement près de Thesos.]
 
 }
 
 CARAVAN_LEAVING_FYROS_2 ()
 {
-			[&SYS&La caravane quitte son campement devant la porte ouest de Pyr.]
+			[&SYS&La Caravane du Don d'Atys quitte son campement devant la porte ouest de Pyr.]
+
+}
+
+CARAVAN_COMING_FYROS_MIDPEAKS ()
+{
+			[&SYS&La Caravane du Don d'Atys se dirige vers son campement des Pics du Milieu. Elle arrivera bientôt.]
+
+}
+
+CARAVAN_ARRIVED_FYROS_MIDPEAKS ()
+{
+			[&SYS&La Caravane du Don d'Atys a atteint son campement des Pics du Milieu. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+
+}
+
+CARAVAN_LEAVING_FYROS_MIDPEAKS ()
+{
+			[&SYS&La Caravane du Don d'Atys quitte son campement des Pics du Milieu.]
+
+}
+
+CARAVAN_COMING_TRYKER_FAIRHAVEN ()
+{
+			[&SYS&La Caravane du Don d'Atys se dirige vers son campement près de Fairhaven. Elle arrivera bientôt.]
+
+}
+
+CARAVAN_ARRIVED_TRYKER_FAIRHAVEN ()
+{
+			[&SYS&La Caravane du Don d'Atys a atteint son campement près de Fairhaven. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+
+}
+
+CARAVAN_LEAVING_TRYKER_FAIRHAVEN ()
+{
+			[&SYS&La Caravane du Don d'Atys quitte son campement près de Fairhaven.]
+
+}
+
+CARAVAN_COMING_ZORAI_KNOT ()
+{
+			[&SYS&La Caravane du Don d'Atys se dirige vers son campement dans le Noeud de la Démence. Elle arrivera bientôt.]
+
+}
+
+CARAVAN_ARRIVED_ZORAI_KNOT ()
+{
+			[&SYS&La Caravane du Don d'Atys a atteint son campement dans le Noeud de la Démence. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+
+}
+
+CARAVAN_LEAVING_ZORAI_KNOT ()
+{
+			[&SYS&La Caravane du Don d'Atys quitte son campement dans le Noeud de la Démence.]
+
+}
+
+CARAVAN_COMING_MATIS_MAJESTICGARDEN ()
+{
+			[&SYS&La Caravane du Don d'Atys se dirige vers son campement dans le Jardin Majestueux. Elle arrivera bientôt.]
+
+}
+
+CARAVAN_ARRIVED_MATIS_MAJESTICGARDEN ()
+{
+			[&SYS&La Caravane du Don d'Atys a atteint son campement dans le Jardin Majestueux. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+
+}
+
+CARAVAN_LEAVING_MATIS_MAJESTICGARDEN ()
+{
+			[&SYS&La Caravane du Don d'Atys quitte son campement dans le Jardin Majestueux.]
+
+}
+
+CARAVAN_COMING_TRYKER_ENCHANTEDISLE ()
+{
+			[&SYS&La Caravane du Don d'Atys se dirige vers son campement sur l'Ile Enchantée. Elle arrivera bientôt.]
+
+}
+
+CARAVAN_ARRIVED_TRYKER_ENCHANTEDISLE ()
+{
+			[&SYS&La Caravane du Don d'Atys a atteint son campement sur l'Ile Enchantée. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+
+}
+
+CARAVAN_LEAVING_TRYKER_ENCHANTEDISLE ()
+{
+			[&SYS&La Caravane du Don d'Atys quitte son campement sur l'Ile Enchantée.]
+
+}
+
+CARAVAN_COMING_TRYKER_FOUNT ()
+{
+			[&SYS&La Caravane du Don d'Atys se dirige vers son campement à la Source. Elle arrivera bientôt.]
+
+}
+
+CARAVAN_ARRIVED_TRYKER_FOUNT ()
+{
+			[&SYS&La Caravane du Don d'Atys a atteint son campement à la Source. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+
+}
+
+CARAVAN_LEAVING_TRYKER_FOUNT ()
+{
+			[&SYS&La Caravane du Don d'Atys quitte son campement à la Source.]
+
+}
+
+CARAVAN_COMING_TRYKER_LORIA ()
+{
+			[&SYS&La Caravane du Don d'Atys se dirige vers son campement dans les Lagons de Loria. Elle arrivera bientôt.]
+
+}
+
+CARAVAN_ARRIVED_TRYKER_LORIA ()
+{
+			[&SYS&La Caravane du Don d'Atys a atteint son campement dans les Lagons de Loria. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+
+}
+
+CARAVAN_LEAVING_TRYKER_LORIA ()
+{
+			[&SYS&La Caravane du Don d'Atys quitte son campement dans les Lagons de Loria.]
+
+}
+
+CARAVAN_COMING_TRYKER_MUSE ()
+{
+			[&SYS&La Caravane du Don d'Atys se dirige vers son campement dans les Vents du Songe. Elle arrivera bientôt.]
+
+}
+
+CARAVAN_ARRIVED_TRYKER_MUSE ()
+{
+			[&SYS&La Caravane du Don d'Atys a atteint son campement dans les Vents du Songe. Asseyez-vous près de son feu pour recevoir la Bénédiction du Don d'Atys.]
+
+}
+
+CARAVAN_LEAVING_TRYKER_MUSE ()
+{
+			[&SYS&La Caravane du Don d'Atys quitte son campement dans les Vents du Songe.]
 
 }
 
 CARAVAN_SIT_START ()
 {
-			[&SYS&Vous vous asseyez près du feu de la caravane. Restez assis pour recevoir la Bénédiction de la caravane.]
+			[&SYS&Vous vous asseyez près du feu de la Caravane du Don d'Atys. Restez assis pour recevoir la Bénédiction du Don d'Atys.]
 
 }
 
 CARAVAN_BLESSING_GIVEN (int minutes)
 {
-			[&SYS&La Bénédiction de la caravane vous accompagne pendant $minutes$ minutes : régénération plus rapide, plus de matières premières à la cueillette, récupération des auras plus courte et plus de renommée.]
+			[&SYS&La Bénédiction du Don d'Atys vous accompagne pendant $minutes$ minutes : régénération plus rapide, plus de matières premières à la cueillette, récupération des auras plus courte, plus de renommée, de meilleurs prix chez les marchands et aucune perte d'expérience due à un compagnon soigneur.]
 
 }
 
 CARAVAN_BLESSING_ENDED ()
 {
-			[&SYS&La Bénédiction de la caravane a pris fin.]
+			[&SYS&La Bénédiction du Don d'Atys a pris fin.]
 
 }
 
@@ -82545,6 +82689,678 @@ CARAVAN_LORE_FYROS_15 ()
 CARAVAN_LORE_FYROS_16 ()
 {
 		caravan_lore_fyros_16	[Nous ne restons jamais longtemps, mais une autre caravane suit toujours. Les Dunes ne restent jamais vides bien longtemps.]
+
+}
+
+CARAVAN_LORE_FYROS_17 ()
+{
+		caravan_lore_fyros_17	[Par l'épée et par le feu, nos ancêtres ont forgé l'empire le plus puissant de l'histoire. Honorez leur mémoire aussi longtemps que vous vivrez.]
+
+}
+
+CARAVAN_LORE_FYROS_18 ()
+{
+		caravan_lore_fyros_18	[En 2483, nous sommes remontés des Primes Racines et nous nous sommes installés dans ce désert. C'est la terre la plus rude d'Atys, un défi à la hauteur de notre courage.]
+
+}
+
+CARAVAN_LORE_FYROS_19 ()
+{
+		caravan_lore_fyros_19	[Depuis 2487, des réfugiés ne cessent d'arriver par la longue route des terres d'antan. Chacun d'eux a rendu l'Empire plus fort.]
+
+}
+
+CARAVAN_LORE_FYROS_20 ()
+{
+		caravan_lore_fyros_20	[Les kitins ont détruit ce que nos ancêtres avaient bâti. Il a fallu des années de sang et de sueur pour poser les fondations du nouvel Empire.]
+
+}
+
+CARAVAN_LORE_FYROS_21 ()
+{
+		caravan_lore_fyros_21	[Même l'Empereur obéit aux lois décrétées par nos ancêtres. Ce n'est pas l'Empereur, mais la Loi Impériale qui dicte notre conduite.]
+
+}
+
+CARAVAN_LORE_FYROS_22 ()
+{
+		caravan_lore_fyros_22	[Depuis des siècles, nous cherchons la vérité derrière le Dragon du mythe. Nous creuserons jusqu'à la trouver.]
+
+}
+
+CARAVAN_LORE_FYROS_23 ()
+{
+		caravan_lore_fyros_23	[Ne dites à vos compagnons que la vérité. Gardez votre ruse pour l'ennemi : un stratagème avisé frappe comme une lance aiguisée.]
+
+}
+
+CARAVAN_LORE_FYROS_24 ()
+{
+		caravan_lore_fyros_24	[Ne vous abaissez jamais à de mesquins sentiments, quel que soit le gain. Une mort honorable vaut mieux qu'une existence de lâche.]
+
+}
+
+CARAVAN_LORE_FYROS_25 ()
+{
+		caravan_lore_fyros_25	[Les Zoraïs ont prouvé maintes fois leur amitié. Nous gardons tous deux les Kamis dans notre coeur.]
+
+}
+
+CARAVAN_LORE_FYROS_26 ()
+{
+		caravan_lore_fyros_26	[Nous nous sommes rapprochés des Kamis pour échapper aux sanctions de la Karavan sur nos fouilles. Nous leur devons notre loyauté, à défaut de notre foi.]
+
+}
+
+CARAVAN_LORE_FYROS_27 ()
+{
+		caravan_lore_fyros_27	[Dans les entrailles d'Atys, nous avons trouvé autant de reliques mystérieuses que de maléfices. Prenez garde à ce que vous déterrez, ami.]
+
+}
+
+CARAVAN_LORE_FYROS_28 ()
+{
+		caravan_lore_fyros_28	[Les Saigneurs de Racines et les Pyromanciennes sont des amis des Fyros. Saluez-les bien quand vous les croiserez.]
+
+}
+
+CARAVAN_LORE_FYROS_29 ()
+{
+		caravan_lore_fyros_29	[Nous avons rebâti nos villes là où le Dragon risque de refaire surface, pour que les terres fertiles dorment en paix.]
+
+}
+
+CARAVAN_LORE_FYROS_30 ()
+{
+		caravan_lore_fyros_30	[Méfiez-vous des hors-la-loi, des voleurs et des coupe-jarrets sur la route. Les terres en sont pleines.]
+
+}
+
+CARAVAN_LORE_FYROS_31 ()
+{
+		caravan_lore_fyros_31	[L'Empire a besoin d'artisans, de récolteurs, de magiciens et de guerriers. Plus vous agissez pour notre peuple, plus vos exploits sont récompensés.]
+
+}
+
+CARAVAN_LORE_FYROS_32 ()
+{
+		caravan_lore_fyros_32	[Même en temps de paix, nous gardons un oeil sur les Matis. Les vieilles cicatrices sont profondes, et une caravane a le sommeil léger.]
+
+}
+
+CARAVAN_LORE_TRYKER_1 ()
+{
+		caravan_lore_tryker_1	[Asseyez-vous, voyageur, et réchauffez-vous les mains. Un feu tryker n'est jamais trop plein pour un invité de plus.]
+
+}
+
+CARAVAN_LORE_TRYKER_2 ()
+{
+		caravan_lore_tryker_2	[Nous, les Trykers, n'avons de comptes à rendre à aucun maître. Liberté, égalité et partage : c'est toute la loi qu'il nous faut.]
+
+}
+
+CARAVAN_LORE_TRYKER_3 ()
+{
+		caravan_lore_tryker_3	[Mes grands-parents vivaient dans des cités îles, libres comme le vent, jusqu'à l'arrivée des kitins. Nous avons trouvé les lacs, et nous avons rebâti.]
+
+}
+
+CARAVAN_LORE_TRYKER_4 ()
+{
+		caravan_lore_tryker_4	[Le Grand Essaim a pris nos îles, mais pas notre courage. Un Tryker peut perdre un foyer, jamais sa liberté.]
+
+}
+
+CARAVAN_LORE_TRYKER_5 ()
+{
+		caravan_lore_tryker_5	[Chaque jour d'Action de grâce, au solstice d'hiver, nous honorons la lumière revenue après les années sombres. Ne l'oubliez jamais.]
+
+}
+
+CARAVAN_LORE_TRYKER_6 ()
+{
+		caravan_lore_tryker_6	[Souviens-toi du Traité de Paix signé à Fairhaven, petit. La paix est aussi précieuse que les lacs.]
+
+}
+
+CARAVAN_LORE_TRYKER_7 ()
+{
+		caravan_lore_tryker_7	[Les ruisseaux s'unissent pour faire une rivière, et les Trykers s'unissent pour faire une Fédération. Partagez ce que vous avez et vous ne serez jamais seul.]
+
+}
+
+CARAVAN_LORE_TRYKER_8 ()
+{
+		caravan_lore_tryker_8	[Reposez-vous bien. Celui qui s'assoit près de ce feu est béni par lui, et par tous les voyageurs qui s'y sont assis avant lui.]
+
+}
+
+CARAVAN_LORE_TRYKER_9 ()
+{
+		caravan_lore_tryker_9	[Bienvenue à notre camp ! Nous transportons des marchandises entre les villes des lacs, partout où il y a une route et un client assoiffé.]
+
+}
+
+CARAVAN_LORE_TRYKER_10 ()
+{
+		caravan_lore_tryker_10	[Notre route serpente de Fairhaven à Crystabell, puis jusqu'à Windermeer, sans jamais perdre l'eau de vue.]
+
+}
+
+CARAVAN_LORE_TRYKER_11 ()
+{
+		caravan_lore_tryker_11	[Un bon marché laisse les deux parties souriantes. Un Tryker marchande pour le plaisir, jamais par rancune.]
+
+}
+
+CARAVAN_LORE_TRYKER_12 ()
+{
+		caravan_lore_tryker_12	[Un Fyros m'a juré un jour que les Dunes étaient plus grandes que n'importe quel lac. Il n'avait jamais vu le soleil se lever sur l'eau.]
+
+}
+
+CARAVAN_LORE_TRYKER_13 ()
+{
+		caravan_lore_tryker_13	[Nous, les Trykers, aimons les bons airs et les coupes pleines, et un feu de caravane n'a jamais manqué ni des uns ni des autres.]
+
+}
+
+CARAVAN_LORE_TRYKER_14 ()
+{
+		caravan_lore_tryker_14	[Le vent et le courant sont nos plus vieux amis. Suivez-les et la route n'est jamais longue.]
+
+}
+
+CARAVAN_LORE_TRYKER_15 ()
+{
+		caravan_lore_tryker_15	[Chaque dapper gagné sur la route se partage près du feu. C'est ainsi qu'un camp tryker reste riche.]
+
+}
+
+CARAVAN_LORE_TRYKER_16 ()
+{
+		caravan_lore_tryker_16	[Nous ne restons jamais longtemps, mais une autre caravane suit toujours. Les lacs ne sont jamais longtemps silencieux.]
+
+}
+
+CARAVAN_LORE_TRYKER_17 ()
+{
+		caravan_lore_tryker_17	[Je rêve encore de Trykoth, où nos cités flottaient sur l'eau. Les kitins les ont détruites, et des milliers des nôtres avec elles.]
+
+}
+
+CARAVAN_LORE_TRYKER_18 ()
+{
+		caravan_lore_tryker_18	[Nous sommes remontés des Primes Racines en 2483 et nous avons fait de ces lacs notre foyer. C'est le lieu le plus magique d'Atys.]
+
+}
+
+CARAVAN_LORE_TRYKER_19 ()
+{
+		caravan_lore_tryker_19	[Quand Jinovitch a pris le trône des Matis, notre Conseil a offert l'asile à Yrkanis à Fairhaven. Notre gouverneur Still Wyler l'a ramené chez lui pour le reprendre.]
+
+}
+
+CARAVAN_LORE_TRYKER_20 ()
+{
+		caravan_lore_tryker_20	[Still Wyler a été assassiné en route pour signer le Traité des Quatre Peuples. Les Corsaires gardent encore sa perle en son honneur.]
+
+}
+
+CARAVAN_LORE_TRYKER_21 ()
+{
+		caravan_lore_tryker_21	[Ailan Mac'Kean dirige notre Conseil. Tenez-vous à ses côtés, jeune ami : notre indépendance repose sur notre solidarité.]
+
+}
+
+CARAVAN_LORE_TRYKER_22 ()
+{
+		caravan_lore_tryker_22	[Les Droits de l'Homin ont d'abord été établis par notre Conseil. Qui prive un autre homin de sa liberté les viole.]
+
+}
+
+CARAVAN_LORE_TRYKER_23 ()
+{
+		caravan_lore_tryker_23	[Jena est notre Déesse, la Mère de la Création. Sa Loi nous est transmise par la Karavan, qui veille sur nous.]
+
+}
+
+CARAVAN_LORE_TRYKER_24 ()
+{
+		caravan_lore_tryker_24	[Pendant le Grand Essaim, les Zoraïs ont refusé de nous ouvrir leur grand mur. Des milliers de Trykers sont tombés sous les griffes des kitins. Nous n'oublions pas.]
+
+}
+
+CARAVAN_LORE_TRYKER_25 ()
+{
+		caravan_lore_tryker_25	[Fairhaven est notre capitale. Crystabell, Windermeer et Avendale sont les villages du Lac de la Liberté.]
+
+}
+
+CARAVAN_LORE_TRYKER_26 ()
+{
+		caravan_lore_tryker_26	[Chaque village du lac garde une vertu : Crystabell, la Liberté ; Windermeer, l'Égalité ; Avendale, le Partage. Visitez-les tous les trois, voyageur.]
+
+}
+
+CARAVAN_LORE_TRYKER_27 ()
+{
+		caravan_lore_tryker_27	[Avez-vous goûté la bière d'Avendale ? La boire, c'est honorer nos traditions.]
+
+}
+
+CARAVAN_LORE_TRYKER_28 ()
+{
+		caravan_lore_tryker_28	[Les Corsaires tiennent les avant-postes du Lac de la Liberté. C'est la seule tribu de la région, et une amie des Trykers.]
+
+}
+
+CARAVAN_LORE_TRYKER_29 ()
+{
+		caravan_lore_tryker_29	[La mousse de stinga des rives donne un jus délicieux. Mais méfiez-vous de la plante, elle peut infliger une décharge douloureuse.]
+
+}
+
+CARAVAN_LORE_TRYKER_30 ()
+{
+		caravan_lore_tryker_30	[Nous, les Trykers, sommes de grands voyageurs et des experts en technologie du vent. Les vents du lac sont les meilleurs guides qu'une caravane puisse souhaiter.]
+
+}
+
+CARAVAN_LORE_TRYKER_31 ()
+{
+		caravan_lore_tryker_31	[Les Fyros nous ont protégés autrefois, et nous ont fait fournir leurs villes à bas prix en échange. Depuis que nous savons nous battre seuls, nous commerçons à notre guise.]
+
+}
+
+CARAVAN_LORE_TRYKER_32 ()
+{
+		caravan_lore_tryker_32	[Depuis 2487, des réfugiés ne cessent de nous rejoindre au bord des lacs. Chaque nouveau visage au coin du feu est le bienvenu.]
+
+}
+
+CARAVAN_LORE_ZORAI_1 ()
+{
+		caravan_lore_zorai_1	[Asseyez-vous, ami, et reposez votre esprit. Nous, les Zoraïs, avons toujours cherché le savoir là où d'autres cherchaient le profit.]
+
+}
+
+CARAVAN_LORE_ZORAI_2 ()
+{
+		caravan_lore_zorai_2	[Ma-Duk est l'énergie de vie qui a créé Atys. Il est présent dans le monde par les Kamis, qui veillent sur sa création.]
+
+}
+
+CARAVAN_LORE_ZORAI_3 ()
+{
+		caravan_lore_zorai_3	[Nous portons fièrement le masque des Kamis. Il témoigne de notre parenté avec eux.]
+
+}
+
+CARAVAN_LORE_ZORAI_4 ()
+{
+		caravan_lore_zorai_4	[Nous avons été les premiers à écrire la parole, afin que la sagesse de nos ancêtres ne se perde jamais.]
+
+}
+
+CARAVAN_LORE_ZORAI_5 ()
+{
+		caravan_lore_zorai_5	[Nos ancêtres ont bâti de splendides cités temples et y ont mené de grandes cérémonies contre la Goo, qui dévore la flore.]
+
+}
+
+CARAVAN_LORE_ZORAI_6 ()
+{
+		caravan_lore_zorai_6	[Avant le Grand Essaim de 2481, nous croyions notre grand mur capable de tenir tout envahisseur à distance. Les kitins l'ont enfoncé.]
+
+}
+
+CARAVAN_LORE_ZORAI_7 ()
+{
+		caravan_lore_zorai_7	[Plus aucune muraille ne protège nos villes. Nous bâtissons sans murs et nous avons appris de nouvelles façons de combattre les kitins.]
+
+}
+
+CARAVAN_LORE_ZORAI_8 ()
+{
+		caravan_lore_zorai_8	[Mabreka, le Grand Sage, est notre chef spirituel. Son aura brille comme un phare dans la nuit et guide nos esprits.]
+
+}
+
+CARAVAN_LORE_ZORAI_9 ()
+{
+		caravan_lore_zorai_9	[Bienvenue à notre camp ! Nous allons là où les Kamis ont le plus besoin de nous, au coeur de la Jungle.]
+
+}
+
+CARAVAN_LORE_ZORAI_10 ()
+{
+		caravan_lore_zorai_10	[La Jungle est le lieu le plus enchanteur d'Atys, mais elle demande des soins. C'est ici que la Goo sévit le plus.]
+
+}
+
+CARAVAN_LORE_ZORAI_11 ()
+{
+		caravan_lore_zorai_11	[Méfiez-vous des bêtes de la Jungle, ami. Beaucoup attaquent les homins à vue.]
+
+}
+
+CARAVAN_LORE_ZORAI_12 ()
+{
+		caravan_lore_zorai_12	[Les hors-la-loi, les voleurs et les coupe-jarrets ne vous épargneront pas s'il y a un profit à tirer. Restez près de notre feu.]
+
+}
+
+CARAVAN_LORE_ZORAI_13 ()
+{
+		caravan_lore_zorai_13	[Les Fyros sont des guerriers fougueux mais vaillants. Ces derniers temps, ils se sont montrés dignes de notre confiance.]
+
+}
+
+CARAVAN_LORE_ZORAI_14 ()
+{
+		caravan_lore_zorai_14	[Les Percécorces et les Déferlants sont des amis des Zoraïs. Saluez-les bien sur la route.]
+
+}
+
+CARAVAN_LORE_ZORAI_15 ()
+{
+		caravan_lore_zorai_15	[Dans les Cités de l'Intuition, Hoï-Cho incarne la Sagesse, Jen-Lai l'Accomplissement spirituel et Min-Cho le Respect de la Nature.]
+
+}
+
+CARAVAN_LORE_ZORAI_16 ()
+{
+		caravan_lore_zorai_16	[Si vous croyez que la vie est plus que ce que l'on voit, vous êtes le bienvenu à notre feu.]
+
+}
+
+CARAVAN_LORE_ZORAI_17 ()
+{
+		caravan_lore_zorai_17	[Faites des offrandes aux Kamis et rendez-leur service quand vous le pouvez. Ils vous transmettront leur magie.]
+
+}
+
+CARAVAN_LORE_ZORAI_18 ()
+{
+		caravan_lore_zorai_18	[Les Kamis doivent être protégés. C'est par eux que vous gagnerez le mérite qui mène à l'illumination.]
+
+}
+
+CARAVAN_LORE_ZORAI_19 ()
+{
+		caravan_lore_zorai_19	[Ne raillez jamais les Kamis et ne vous opposez jamais à eux. Les Kamis agissent pour le bien d'Atys.]
+
+}
+
+CARAVAN_LORE_ZORAI_20 ()
+{
+		caravan_lore_zorai_20	[Ne répandez jamais le feu sur les terres. Il les dépouille de leurs richesses et les rend stériles.]
+
+}
+
+CARAVAN_LORE_ZORAI_21 ()
+{
+		caravan_lore_zorai_21	[La Goo est un cancer pour notre planète. Elle offense les Kamis et doit être éradiquée.]
+
+}
+
+CARAVAN_LORE_ZORAI_22 ()
+{
+		caravan_lore_zorai_22	[Ma-Duk a créé toutes les créatures, grandes et petites. Nous acceptons donc même les kitins comme une part d'Atys. Nous ne les attaquons que si notre communauté est menacée.]
+
+}
+
+CARAVAN_LORE_ZORAI_23 ()
+{
+		caravan_lore_zorai_23	[Yrkanis a trouvé refuge à Zora, et nous l'avons aidé à lever une armée pour destituer le monarque matis ultra-karavan.]
+
+}
+
+CARAVAN_LORE_ZORAI_24 ()
+{
+		caravan_lore_zorai_24	[La Karavan est hostile aux Kamis. Nos ancêtres se sont libérés de son emprise, puis les Fyros après nous.]
+
+}
+
+CARAVAN_LORE_ZORAI_25 ()
+{
+		caravan_lore_zorai_25	[Il nous faut des artisans, des récolteurs, des magiciens et des guerriers pour relever nos cités temples.]
+
+}
+
+CARAVAN_LORE_ZORAI_26 ()
+{
+		caravan_lore_zorai_26	[Ne faites pas commerce de matières premières pour la Karavan : les récolter blesse la planète que nous devons chérir.]
+
+}
+
+CARAVAN_LORE_ZORAI_27 ()
+{
+		caravan_lore_zorai_27	[Nous essayons de libérer les Matis de l'influence de la Karavan pour les amener vers les Kamis. C'est un travail lent, comme tout bon commerce.]
+
+}
+
+CARAVAN_LORE_ZORAI_28 ()
+{
+		caravan_lore_zorai_28	[Depuis le Traité de Paix signé à Fairhaven en 2515, notre route est paisible. Dix ans de paix n'effacent pas pour autant la barbarie d'autrefois.]
+
+}
+
+CARAVAN_LORE_ZORAI_29 ()
+{
+		caravan_lore_zorai_29	[Notre peuple est défendu par des guildes, et plus vous agissez pour lui, plus vos nobles actes sont récompensés.]
+
+}
+
+CARAVAN_LORE_ZORAI_30 ()
+{
+		caravan_lore_zorai_30	[Ne prenez à Atys que ce qu'il vous faut. Si vous manquez de respect à la terre, les Kamis s'abattront sur vous comme le tonnerre !]
+
+}
+
+CARAVAN_LORE_ZORAI_31 ()
+{
+		caravan_lore_zorai_31	[Apprenez à lire la terre, jeune ami. C'est un rite de passage pour qui veut revendiquer de nouveaux territoires.]
+
+}
+
+CARAVAN_LORE_ZORAI_32 ()
+{
+		caravan_lore_zorai_32	[Nous voulons partager notre conscience spirituelle avec le monde entier, afin que tous les homins connaissent la plénitude éternelle. Même une caravane peut la porter.]
+
+}
+
+CARAVAN_LORE_MATIS_1 ()
+{
+		caravan_lore_matis_1	[Asseyez-vous, ami, et reposez-vous un moment. Un Matis ne laisse jamais un invité debout quand il y a un banc à partager.]
+
+}
+
+CARAVAN_LORE_MATIS_2 ()
+{
+		caravan_lore_matis_2	[Nous, les Matis, sommes les enfants des forêts. Nous faisons pousser nos maisons comme nos jardins, avec patience.]
+
+}
+
+CARAVAN_LORE_MATIS_3 ()
+{
+		caravan_lore_matis_3	[Nos ancêtres sont remontés des Primes Racines en 2483 et ont trouvé une terre verte qui les attendait. Nous en prenons soin depuis.]
+
+}
+
+CARAVAN_LORE_MATIS_4 ()
+{
+		caravan_lore_matis_4	[Une maison matis ne se construit pas, elle se cultive. Le bois vivant et les feuilles façonnent les salles d'Yrkanis.]
+
+}
+
+CARAVAN_LORE_MATIS_5 ()
+{
+		caravan_lore_matis_5	[Honneur, loyauté et bonnes manières : un noble matis garde les trois, et un roturier a tout intérêt à les apprendre.]
+
+}
+
+CARAVAN_LORE_MATIS_6 ()
+{
+		caravan_lore_matis_6	[La botanique est notre science la plus fière. Chaque herbe et chaque racine a son usage, si l'on sait la questionner.]
+
+}
+
+CARAVAN_LORE_MATIS_7 ()
+{
+		caravan_lore_matis_7	[Reposez-vous bien. Un feu de la Karavan réchauffe le corps et l'esprit, et la Karavan rend toute gentillesse.]
+
+}
+
+CARAVAN_LORE_MATIS_8 ()
+{
+		caravan_lore_matis_8	[Ces jardins ont été plantés par des mains patientes. Traitez-les avec douceur et ils vous le rendront.]
+
+}
+
+CARAVAN_LORE_MATIS_9 ()
+{
+		caravan_lore_matis_9	[Bienvenue à notre campement ! Nous portons soieries, herbes et belle ébénisterie d'Yrkanis à tous les recoins de la forêt.]
+
+}
+
+CARAVAN_LORE_MATIS_10 ()
+{
+		caravan_lore_matis_10	[La route d'Yrkanis à Natae et Davae serpente à travers les plus beaux bois d'Atys. Admirez-les tant que vous le pouvez.]
+
+}
+
+CARAVAN_LORE_MATIS_11 ()
+{
+		caravan_lore_matis_11	[Un marchand matis sourit, s'incline et compte deux fois la monnaie. Faites de même et nous nous entendrons.]
+
+}
+
+CARAVAN_LORE_MATIS_12 ()
+{
+		caravan_lore_matis_12	[Les Fyros forgent du bon acier et en parlent peu. Nous apprécions leurs lames, mais nous les gardons à l'oeil.]
+
+}
+
+CARAVAN_LORE_MATIS_13 ()
+{
+		caravan_lore_matis_13	[Yrkanis a trouvé des amis chez les Trykers et les Zoraï quand il n'avait plus rien. Un Matis n'oublie pas une telle dette.]
+
+}
+
+CARAVAN_LORE_MATIS_14 ()
+{
+		caravan_lore_matis_14	[Méfiez-vous des bêtes de la forêt, ami. Certaines font un bon gibier, d'autres vous chasseront.]
+
+}
+
+CARAVAN_LORE_MATIS_15 ()
+{
+		caravan_lore_matis_15	[Hors-la-loi et bandits rôdent dans la nature : restez près de nos gardes et de notre feu.]
+
+}
+
+CARAVAN_LORE_MATIS_16 ()
+{
+		caravan_lore_matis_16	[Nous ne restons jamais longtemps, mais une autre caravane suit toujours. La forêt n'est jamais silencieuse longtemps.]
+
+}
+
+CARAVAN_LORE_MATIS_17 ()
+{
+		caravan_lore_matis_17	[Quand l'usurpateur Jinovitch a pris le trône, beaucoup d'entre nous ont vécu dans la peur. Yrkanis est rentré et a remis le royaume en ordre.]
+
+}
+
+CARAVAN_LORE_MATIS_18 ()
+{
+		caravan_lore_matis_18	[Le Grand Essaim a marqué nos forêts et nos cités, mais les Matis ont reconstruit. Nous repoussons toujours, comme nos jardins.]
+
+}
+
+CARAVAN_LORE_MATIS_19 ()
+{
+		caravan_lore_matis_19	[Nos Maisons servent le Roi, et le Roi sert les Matis. C'est ainsi qu'un royaume garde son équilibre.]
+
+}
+
+CARAVAN_LORE_MATIS_20 ()
+{
+		caravan_lore_matis_20	[Jena est la Mère de la Création, et la Karavan veille sur ses enfants. Leur Loi guide notre peuple.]
+
+}
+
+CARAVAN_LORE_MATIS_21 ()
+{
+		caravan_lore_matis_21	[Les Kamis ne sont pas amis de la Karavan, ni donc des nôtres. Prenez garde à qui vous faites confiance dans la nature, voyageur.]
+
+}
+
+CARAVAN_LORE_MATIS_22 ()
+{
+		caravan_lore_matis_22	[La Goo qui dévore les plantes est l'ennemie de tout jardinier matis. Nous la verrons brûlée hors de nos forêts.]
+
+}
+
+CARAVAN_LORE_MATIS_23 ()
+{
+		caravan_lore_matis_23	[Beaucoup d'entre nous sont d'habiles botanistes et guérisseurs. Un remède matis a sauvé plus de voyageurs que n'importe quelle épée.]
+
+}
+
+CARAVAN_LORE_MATIS_24 ()
+{
+		caravan_lore_matis_24	[Nous chérissons la beauté en toute chose : la soie, le chant et les haies sculptées. Même une caravane peut être rendue élégante.]
+
+}
+
+CARAVAN_LORE_MATIS_25 ()
+{
+		caravan_lore_matis_25	[Le royaume a besoin d'artisans, de récolteurs, de magiciens et de guerriers pour retrouver sa gloire. Chaque action est remarquée et récompensée.]
+
+}
+
+CARAVAN_LORE_MATIS_26 ()
+{
+		caravan_lore_matis_26	[Yrkanis est notre capitale, et Natae, Davae et Avalae sont ses villes soeurs. Visitez les quatre, voyageur.]
+
+}
+
+CARAVAN_LORE_MATIS_27 ()
+{
+		caravan_lore_matis_27	[Les fruits de nos vergers sont les plus doux d'Atys. Un hôte matis ne laisse jamais partir un invité l'estomac vide.]
+
+}
+
+CARAVAN_LORE_MATIS_28 ()
+{
+		caravan_lore_matis_28	[Depuis le Traité de Fairhaven, les routes sont calmes. Nous espérons que cela durera, mais nous gardons nos gardes près de nous.]
+
+}
+
+CARAVAN_LORE_MATIS_29 ()
+{
+		caravan_lore_matis_29	[Ne prenez dans la forêt que ce dont vous avez besoin, et plantez une graine pour ce que vous prenez. Un Matis ne laisse aucune friche derrière lui.]
+
+}
+
+CARAVAN_LORE_MATIS_30 ()
+{
+		caravan_lore_matis_30	[Apprenez le nom des bois, jeune ami : le Jardin Fugace, le Bosquet de la Confusion, le Jardin Majestueux. Chacun a ses humeurs.]
+
+}
+
+CARAVAN_LORE_MATIS_31 ()
+{
+		caravan_lore_matis_31	[Le devoir d'un chevalier est de protéger les faibles. Pensez-y la prochaine fois que vous croiserez un voleur sur la route.]
+
+}
+
+CARAVAN_LORE_MATIS_32 ()
+{
+		caravan_lore_matis_32	[Honneur, loyauté et beauté : partagez-les avec le monde, et même une caravane portera la gloire des Matis.]
 
 }
 

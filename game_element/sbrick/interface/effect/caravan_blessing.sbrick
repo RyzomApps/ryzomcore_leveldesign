@@ -7,6 +7,7 @@
     </STRUCT>
     <STRUCT Name="Client">
       <ATOM Name="Icon" Value="ico_caravan_blessing.tga"/>
+      <ATOM Name="IconBack" Value="CP_Back.tga"/>
     </STRUCT>
   </STRUCT>
   <STRUCT/>

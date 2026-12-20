@@ -4537,4 +4537,4 @@ _E83BFE56A08A57E3	bctmea42_tts_3	Plan de Création/Bâton d'apprivoisement tryke
 _3BF318A0786146B8	bczmea40_zts	Plan de Création/Bâton d'apprivoisement zoraï	un	le				Plan de fabrication de bâtons d'apprivoisement zoraï.	
 _2678367DAD04F093	bczmea41_zts_2	Plan de Création/Bâton d'apprivoisement zoraï/Qlt Moyenne	un	le				Plan de fabrication de bâtons d'apprivoisement zoraï de qualité moyenne.	
 _867BC036795537AC	bczmea42_zts_3	Plan de Création/Bâton d'apprivoisement zoraï/Qlt Haute	un	le				Plan de fabrication de bâtons d'apprivoisement zoraï de haute qualité.	
-_6301624E8214157B	caravan_blessing	Bénédiction de la caravane	une	la	Bénédiction de la caravane	une	la	Régénération plus rapide, plus de matières premières à la cueillette, récupération des auras plus courte et plus de renommée. Elle ne s'écoule que lorsque vous êtes en ligne.	
+_6301624E8214157B	caravan_blessing	Bénédiction du Don d'Atys	une	la	Bénédiction du Don d'Atys	une	la	Régénération plus rapide, plus de matières premières à la cueillette, récupération des auras plus courte, plus de renommée, de meilleurs prix chez les marchands et aucune perte d'expérience due à un compagnon soigneur.	
