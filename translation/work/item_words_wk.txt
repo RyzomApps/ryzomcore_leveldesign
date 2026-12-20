@@ -8437,3 +8437,43 @@ it_fishing_vornek	Vornek	a	the	Vorneks		the	A rare heavy-scaled predator of the 
 it_fishing_zurex	Zurex	a	the	Zurexes		the	A rare fish with a burning orange flank stripe.
 it_fishing_kaldr	Kaldr	a	the	Kaldrs		the	A solitary trophy of the oldest oasis pools.
 it_fishing_skorvax	Skorvax	a	the	Skorvaxes		the	A great predator of the desert oases.
+it_fishing_lirra	Lirra	a	the	Lirras		the	A common lake fish of Aeden Aqueous, prized for food and trade.
+it_fishing_mibbo	Mibbo	a	the	Mibbos		the	A common lake fish of Aeden Aqueous, prized for food and trade.
+it_fishing_dunni	Dunni	a	the	Dunnis		the	A common lake fish of Aeden Aqueous, prized for food and trade.
+it_fishing_vessa	Vessa	a	the	Vessas		the	A common lake fish of Aeden Aqueous, prized for food and trade.
+it_fishing_vippa	Vippa	a	the	Vippas		the	A small bait fish from the clear lakes of Aeden Aqueous.
+it_fishing_silli	Silli	a	the	Sillis		the	A small bait fish from the clear lakes of Aeden Aqueous.
+it_fishing_ollun	Ollun	an	the	Olluns		the	A rare trophy fish of the deep lakes of Aeden Aqueous.
+it_fishing_mirra	Mirra	a	the	Mirras		the	A rare trophy fish of the deep lakes of Aeden Aqueous.
+it_fishing_rellin	Rellin	a	the	Rellins		the	A rare trophy fish of the deep lakes of Aeden Aqueous.
+it_fishing_marro	Marro	a	the	Marros		the	The great apex predator of the Aeden Aqueous lakes.
+it_fishing_faelin	Faelin	a	the	Faelins		the	A common stream fish of Verdant Heights, prized for food and trade.
+it_fishing_norel	Norel	a	the	Norels		the	A common stream fish of Verdant Heights, prized for food and trade.
+it_fishing_mirae	Mirae	a	the	Miraes		the	A common stream fish of Verdant Heights, prized for food and trade.
+it_fishing_darae	Darae	a	the	Daraes		the	A common stream fish of Verdant Heights, prized for food and trade.
+it_fishing_sylvi	Sylvi	a	the	Sylvis		the	A small bait fish from the forest brooks of Verdant Heights.
+it_fishing_ylma	Ylma	a	the	Ylmas		the	A small bait fish from the forest brooks of Verdant Heights.
+it_fishing_aelith	Aelith	an	the	Aeliths		the	A rare trophy fish of the clear cascades of Verdant Heights.
+it_fishing_vaelor	Vaelor	a	the	Vaelors		the	A rare trophy fish of the clear cascades of Verdant Heights.
+it_fishing_rynel	Rynel	a	the	Rynels		the	A rare trophy fish of the clear cascades of Verdant Heights.
+it_fishing_thalor	Thalor	a	the	Thalors		the	The great apex predator of the Verdant Heights streams.
+it_fishing_zuva	Zuva	a	the	Zuvas		the	A common bog fish of the Sicklands, prized for food and trade.
+it_fishing_kepu	Kepu	a	the	Kepus		the	A common bog fish of the Sicklands, prized for food and trade.
+it_fishing_julan	Julan	a	the	Julans		the	A common bog fish of the Sicklands, prized for food and trade.
+it_fishing_hinji	Hinji	a	the	Hinjis		the	A common bog fish of the Sicklands, prized for food and trade.
+it_fishing_nimao	Nimao	a	the	Nimaos		the	A small bait fish from the murky pools of the Sicklands.
+it_fishing_mokai	Mokai	a	the	Mokais		the	A small bait fish from the murky pools of the Sicklands.
+it_fishing_kuona	Kuona	a	the	Kuonas		the	A rare trophy fish of the Goo-touched bogs of the Sicklands.
+it_fishing_shoru	Shoru	a	the	Shorus		the	A rare trophy fish of the Goo-touched bogs of the Sicklands.
+it_fishing_vichu	Vichu	a	the	Vichus		the	A rare trophy fish of the Goo-touched bogs of the Sicklands.
+it_fishing_tzaru	Tzaru	a	the	Tzarus		the	The great apex predator of the Sicklands bogs.
+it_fishing_ulma	Ulma	an	the	Ulmas		the	A common sap fish of the Prime Roots, prized for food and trade.
+it_fishing_nymir	Nymir	a	the	Nymirs		the	A common sap fish of the Prime Roots, prized for food and trade.
+it_fishing_vexil	Vexil	a	the	Vexils		the	A common sap fish of the Prime Roots, prized for food and trade.
+it_fishing_ossra	Ossra	an	the	Ossras		the	A common sap fish of the Prime Roots, prized for food and trade.
+it_fishing_xippa	Xippa	a	the	Xippas		the	A small bait fish from the luminous sap pools of the Prime Roots.
+it_fishing_vlura	Vlura	a	the	Vluras		the	A small bait fish from the luminous sap pools of the Prime Roots.
+it_fishing_ithra	Ithra	an	the	Ithras		the	A rare trophy fish of the deep sap currents of the Prime Roots.
+it_fishing_nyxil	Nyxil	a	the	Nyxils		the	A rare trophy fish of the deep sap currents of the Prime Roots.
+it_fishing_osmir	Osmir	an	the	Osmirs		the	A rare trophy fish of the deep sap currents of the Prime Roots.
+it_fishing_xulmar	Xulmar	a	the	Xulmars		the	The great apex predator of the Prime Roots sap rivers.

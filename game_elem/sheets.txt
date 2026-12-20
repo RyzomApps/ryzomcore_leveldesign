@@ -4826,6 +4826,7 @@
  id: 36755 file: dried_loose_soil_232.mp
  id: 36760 file: dot_damage_fire_area_e.aiaction
  id: 36815 file: magic_projectile_stun_bomb.animation_fx_set
+ id: 36861 file: fishing_fish_lake.loot_table
  id: 36862 file: easter_egg_hp1.loot_set
  id: 36865 file: mblkac16j4a0b0.item
  id: 36874 file: newbieland_matis_redux.primitive
@@ -4848,6 +4849,7 @@
  id: 37011 file: dried_modified_sap_234.mp
  id: 37016 file: dot_damage_fire_area_f.aiaction
  id: 37071 file: magic_projectile_slashing_spray.animation_fx_set
+ id: 37117 file: fishing_fish_forest.loot_table
  id: 37118 file: easter_egg_hp2.loot_set
  id: 37121 file: mblkac18j5a0b0.item
  id: 37130 file: flora_fyros_nb.primitive
@@ -4870,6 +4872,7 @@
  id: 37267 file: dried_wild_berry_260.mp
  id: 37272 file: dot_damage_fire_b.aiaction
  id: 37327 file: magic_projectile_stun_chain.animation_fx_set
+ id: 37373 file: fishing_fish_jungle.loot_table
  id: 37374 file: easter_egg_hp3.loot_set
  id: 37377 file: mblkac21j5a0b0.item
  id: 37386 file: tryker_nb.primitive
@@ -4892,6 +4895,7 @@
  id: 37523 file: dry_bark_191.mp
  id: 37528 file: dot_damage_fire_c.aiaction
  id: 37583 file: magic_projectile_slashing_chain.animation_fx_set
+ id: 37629 file: fishing_fish_roots.loot_table
  id: 37630 file: easter_egg_hp4.loot_set
  id: 37633 file: mblzzc01j1a0b0.item
  id: 37642 file: newbieland_fyros.primitive
@@ -10282,6 +10286,7 @@
  id: 104333 file: Ryzerb_eat__.animation_set
  id: 104339 file: refined_aelius_wood_731.mp
  id: 104344 file: melee_slow_melee_damage_hard_d.aiaction
+ id: 104446 file: fishing_lirra.loot_set
  id: 104449 file: mfakac20l5c5g4.item
  id: 104466 file: mercenaries_magical_bombers_01_05_fyros.outpost_squad
  id: 104478 file: zorai_shopkeeper_career_lvl_07.carrier_phrases
@@ -10300,6 +10305,7 @@
  id: 104589 file: Ryzerb_hungry__.animation_set
  id: 104595 file: refined_almati_resin_736.mp
  id: 104600 file: melee_slow_melee_damage_hard_e.aiaction
+ id: 104702 file: fishing_mibbo.loot_set
  id: 104705 file: mfakac20l5h5g2.item
  id: 104722 file: mercenaries_magical_bombers_01_05_matis.outpost_squad
  id: 104734 file: zorai_shopkeeper_career_lvl_09.carrier_phrases
@@ -10318,6 +10324,7 @@
  id: 104845 file: Ryzerb_rest__.animation_set
  id: 104851 file: refined_almati_shell_735.mp
  id: 104856 file: melee_slow_melee_damage_hard_f.aiaction
+ id: 104958 file: fishing_dunni.loot_set
  id: 104961 file: mfakac20q5c4h3.item
  id: 104978 file: mercenaries_magical_bombers_01_05_tryker.outpost_squad
  id: 104990 file: zorai_shopkeeper_career_lvl_11.carrier_phrases
@@ -10336,6 +10343,7 @@
  id: 105101 file: ryzoholok_alert__.animation_set
  id: 105107 file: refined_almati_wood_738.mp
  id: 105112 file: melee_slow_melee_damage_mdm_b.aiaction
+ id: 105214 file: fishing_vessa.loot_set
  id: 105217 file: mfakac20r5h4q4.item
  id: 105234 file: mercenaries_magical_bombers_01_05_zorai.outpost_squad
  id: 105246 file: zorai_shopkeeper_career_lvl_13.carrier_phrases
@@ -10354,6 +10362,7 @@
  id: 105357 file: Ryzoholok_combat__.animation_set
  id: 105363 file: refined_almati_wood_node_737.mp
  id: 105368 file: melee_slow_melee_damage_mdm_c.aiaction
+ id: 105470 file: fishing_vippa.loot_set
  id: 105473 file: mfakac21c5h5l5.item
  id: 105490 file: mercenaries_magical_bombers_06_10_fyros.outpost_squad
  id: 105502 file: zorai_shopkeeper_career_lvl_15.carrier_phrases
@@ -10372,6 +10381,7 @@
  id: 105613 file: ryzoholok_death__.animation_set
  id: 105619 file: refined_crystallized_sap_739.mp
  id: 105624 file: melee_slow_melee_damage_mdm_d.aiaction
+ id: 105726 file: fishing_silli.loot_set
  id: 105729 file: mfakac21c5h5r5.item
  id: 105746 file: mercenaries_magical_bombers_06_10_matis.outpost_squad
  id: 105758 file: zorai_shopkeeper_career_lvl_17.carrier_phrases
@@ -10390,6 +10400,7 @@
  id: 105869 file: Ryzoholok_default__.animation_set
  id: 105875 file: refined_olkern_bark_734.mp
  id: 105880 file: melee_slow_melee_damage_mdm_e.aiaction
+ id: 105982 file: fishing_ollun.loot_set
  id: 105985 file: mfakac21c5q5l5.item
  id: 106002 file: mercenaries_magical_bombers_06_10_tryker.outpost_squad
  id: 106014 file: zorai_shopkeeper_career_lvl_19.carrier_phrases
@@ -10408,6 +10419,7 @@
  id: 106125 file: Ryzoholok_eat__.animation_set
  id: 106131 file: refined_olkern_fiber_732.mp
  id: 106136 file: melee_slow_melee_damage_mdm_f.aiaction
+ id: 106238 file: fishing_mirra.loot_set
  id: 106241 file: mfakac21h5r5l5.item
  id: 106258 file: mercenaries_magical_bombers_06_10_zorai.outpost_squad
  id: 106270 file: zorai_shopkeeper_career_lvl_21.carrier_phrases
@@ -10426,6 +10438,7 @@
  id: 106381 file: Ryzoholok_hungry__.animation_set
  id: 106387 file: refined_olkern_resin_733.mp
  id: 106392 file: melee_slow_melee_damage_sft_b.aiaction
+ id: 106494 file: fishing_rellin.loot_set
  id: 106497 file: mfakac21l5q5h4.item
  id: 106514 file: mercenaries_magical_bombers_11_15_fyros.outpost_squad
  id: 106526 file: zorai_shopkeeper_career_lvl_23.carrier_phrases
@@ -10444,6 +10457,7 @@
  id: 106637 file: Ryzoholok_rest__.animation_set
  id: 106643 file: refined_stellar_amber_740.mp
  id: 106648 file: melee_slow_melee_damage_sft_c.aiaction
+ id: 106750 file: fishing_marro.loot_set
  id: 106753 file: mfakac21r5l5c4.item
  id: 106770 file: mercenaries_magical_bombers_11_15_matis.outpost_squad
  id: 106782 file: zorai_shopkeeper_career_lvl_25.carrier_phrases
@@ -10462,6 +10476,7 @@
  id: 106893 file: cococlaw_alert__.animation_set
  id: 106899 file: stellar_amber_728.mp
  id: 106904 file: melee_slow_melee_damage_sft_d.aiaction
+ id: 107006 file: fishing_faelin.loot_set
  id: 107009 file: mfazzc01c1g1h1.item
  id: 107026 file: mercenaries_magical_bombers_11_15_tryker.outpost_squad
  id: 107038 file: caster_attack_career_tmp_lvl_01.carrier_phrases
@@ -10480,6 +10495,7 @@
  id: 107149 file: cococlaw_combat__.animation_set
  id: 107155 file: filament_de_greslin_modifié_744.mp
  id: 107160 file: melee_slow_melee_damage_sft_e.aiaction
+ id: 107262 file: fishing_norel.loot_set
  id: 107265 file: mfazzc15g4c4l3.item
  id: 107282 file: mercenaries_magical_bombers_11_15_zorai.outpost_squad
  id: 107294 file: range_fighter_career_tmp_lvl_01.carrier_phrases
@@ -10498,6 +10514,7 @@
  id: 107405 file: cococlaw_death__.animation_set
  id: 107411 file: filament_de_greslin_purifié_748.mp
  id: 107416 file: melee_slow_melee_damage_sft_f.aiaction
+ id: 107518 file: fishing_mirae.loot_set
  id: 107521 file: mfazzc16c4h4g3.item
  id: 107538 file: mercenaries_magical_bombers_16_20_fyros.outpost_squad
  id: 107550 file: caster_healer_career_tmp_lvl_01.carrier_phrases
@@ -10516,6 +10533,7 @@
  id: 107661 file: cococlaw_default__.animation_set
  id: 107667 file: gomme_de_rubbarn_modifiée_751.mp
  id: 107672 file: melee_slow_move_damage_b.aiaction
+ id: 107774 file: fishing_darae.loot_set
  id: 107777 file: mfazzc16g4h2l2.item
  id: 107794 file: mercenaries_magical_bombers_16_20_matis.outpost_squad
  id: 107806 file: melee_fighter_career_tmp_lvl_01.carrier_phrases
@@ -10534,6 +10552,7 @@
  id: 107917 file: cococlaw_eat__.animation_set
  id: 107923 file: gomme_de_rubbarn_purifiée_755.mp
  id: 107928 file: melee_slow_move_damage_c.aiaction
+ id: 108030 file: fishing_sylvi.loot_set
  id: 108033 file: mfazzc17c4l3q2.item
  id: 108050 file: mercenaries_magical_bombers_16_20_tryker.outpost_squad
  id: 108066 file: bfr2oc01.sbrick
@@ -10551,6 +10570,7 @@
  id: 108173 file: cococlaw_hungry__.animation_set
  id: 108179 file: liane_de_maga-sen_modifiée_742.mp
  id: 108184 file: melee_slow_move_damage_d.aiaction
+ id: 108286 file: fishing_ylma.loot_set
  id: 108289 file: mfazzc17c4r3g2.item
  id: 108306 file: mercenaries_magical_bombers_16_20_zorai.outpost_squad
  id: 108322 file: bfr2oc02.sbrick
@@ -10568,6 +10588,7 @@
  id: 108429 file: cococlaw_rest__.animation_set
  id: 108435 file: liane_de_maga-sen_purifiée_746.mp
  id: 108440 file: melee_slow_move_damage_e.aiaction
+ id: 108542 file: fishing_aelith.loot_set
  id: 108545 file: mfazzc18c5g4q2.item
  id: 108562 file: mercenaries_magical_bombers_21_25_fyros.outpost_squad
  id: 108578 file: bfr2oc03.sbrick
@@ -10585,6 +10606,7 @@
  id: 108685 file: diranak_alert__.animation_set
  id: 108691 file: lichen_d’armilo_modifié_743.mp
  id: 108696 file: melee_slow_move_damage_f.aiaction
+ id: 108798 file: fishing_vaelor.loot_set
  id: 108801 file: mfazzc18q5c4h1.item
  id: 108818 file: mercenaries_magical_bombers_21_25_matis.outpost_squad
  id: 108834 file: bfr2oc04.sbrick
@@ -10602,6 +10624,7 @@
  id: 108941 file: diranak_combat__.animation_set
  id: 108947 file: lichen_d’armilo_purifié_747.mp
  id: 108952 file: melee_slow_move_damage_hard_b.aiaction
+ id: 109054 file: fishing_rynel.loot_set
  id: 109057 file: mfazzc18r5c4l3.item
  id: 109074 file: mercenaries_magical_bombers_21_25_tryker.outpost_squad
  id: 109090 file: bfr2oc05.sbrick
@@ -10619,6 +10642,7 @@
  id: 109197 file: diranak_death__.animation_set
  id: 109203 file: pollen_d’egiros_modifié_752.mp
  id: 109208 file: melee_slow_move_damage_hard_c.aiaction
+ id: 109310 file: fishing_thalor.loot_set
  id: 109313 file: mfazzc20c5q3g2.item
  id: 109330 file: mercenaries_magical_bombers_21_25_zorai.outpost_squad
  id: 109346 file: bfr2rmot01.sbrick
@@ -10636,6 +10660,7 @@
  id: 109453 file: diranak_default__.animation_set
  id: 109459 file: pollen_d’egiros_purifié_756.mp
  id: 109464 file: melee_slow_move_damage_hard_d.aiaction
+ id: 109566 file: fishing_zuva.loot_set
  id: 109569 file: mfazzc20h5l5r4.item
  id: 109586 file: free_squad_light_melee_fighter_b.outpost_squad
  id: 109602 file: bfr2rmot02.sbrick
@@ -10653,6 +10678,7 @@
  id: 109709 file: diranak_eat__.animation_set
  id: 109715 file: racine_de_cheng_modifiée_750.mp
  id: 109720 file: melee_slow_move_damage_hard_e.aiaction
+ id: 109822 file: fishing_kepu.loot_set
  id: 109825 file: mfazzc20q5g5l4.item
  id: 109842 file: free_squad_light_melee_fighter_c.outpost_squad
  id: 109858 file: bfr2rmot03.sbrick
@@ -10670,6 +10696,7 @@
  id: 109965 file: diranak_hungry__.animation_set
  id: 109971 file: racine_de_cheng_purifiée_754.mp
  id: 109976 file: melee_slow_move_damage_hard_f.aiaction
+ id: 110078 file: fishing_julan.loot_set
  id: 110081 file: mfazzc20r5l5h3.item
  id: 110098 file: free_squad_light_melee_fighter_d.outpost_squad
  id: 110114 file: bfr2rmot04.sbrick
@@ -10687,6 +10714,7 @@
  id: 110221 file: diranak_rest__.animation_set
  id: 110227 file: ronce_de_tekorn_modifiée_741.mp
  id: 110232 file: melee_slow_move_damage_mdm_b.aiaction
+ id: 110334 file: fishing_hinji.loot_set
  id: 110337 file: mfazzc21g5q4c4.item
  id: 110354 file: free_squad_light_melee_fighter_e.outpost_squad
  id: 110370 file: bfr2rmot05.sbrick
@@ -10704,6 +10732,7 @@
  id: 110477 file: estrasson_alert__.animation_set
  id: 110483 file: ronce_de_tekorn_purifiée_745.mp
  id: 110488 file: melee_slow_move_damage_mdm_c.aiaction
+ id: 110590 file: fishing_nimao.loot_set
  id: 110593 file: mfazzc21h5q4r4.item
  id: 110610 file: free_squad_light_melee_fighter_f.outpost_squad
  id: 110626 file: bfm1bmtpa01.sbrick
@@ -10721,6 +10750,7 @@
  id: 110733 file: estrasson_combat__.animation_set
  id: 110739 file: suc_de_vedice_modifié_749.mp
  id: 110744 file: melee_slow_move_damage_mdm_d.aiaction
+ id: 110846 file: fishing_mokai.loot_set
  id: 110849 file: mfazzc21q5g5l5.item
  id: 110866 file: marauder_light_melee_fighter_b.outpost_squad
  id: 110882 file: bfm1bpa01.sbrick
@@ -10738,6 +10768,7 @@
  id: 110989 file: estrasson_death__.animation_set
  id: 110995 file: suc_de_vedice_purifié_753.mp
  id: 111000 file: melee_slow_move_damage_mdm_e.aiaction
+ id: 111102 file: fishing_kuona.loot_set
  id: 111105 file: mfazzc21q5h5r5.item
  id: 111122 file: marauder_light_melee_fighter_c.outpost_squad
  id: 111138 file: bfm1bszpa01.sbrick
@@ -10755,6 +10786,7 @@
  id: 111245 file: estrasson_default__.animation_set
  id: 111251 file: modified_armilo_lichen_743.mp
  id: 111256 file: melee_slow_move_damage_mdm_f.aiaction
+ id: 111358 file: fishing_shoru.loot_set
  id: 111361 file: mfecfc00a0b0c0.item
  id: 111378 file: marauder_light_melee_fighter_d.outpost_squad
  id: 111394 file: bfm1hpa01.sbrick
@@ -10771,6 +10803,7 @@
  id: 111501 file: estrasson_eat__.animation_set
  id: 111507 file: modified_cheng_root_750.mp
  id: 111512 file: melee_slow_move_damage_sft_b.aiaction
+ id: 111614 file: fishing_vichu.loot_set
  id: 111617 file: mfezzc00a0b0c0.item
  id: 111634 file: marauder_light_melee_fighter_e.outpost_squad
  id: 111650 file: bfm1pa01.sbrick
@@ -10787,6 +10820,7 @@
  id: 111757 file: estrasson_hungry__.animation_set
  id: 111763 file: modified_egiros_pollen_752.mp
  id: 111768 file: melee_slow_move_damage_sft_c.aiaction
+ id: 111870 file: fishing_tzaru.loot_set
  id: 111873 file: mfipac01e1p1a0.item
  id: 111890 file: marauder_light_melee_fighter_f.outpost_squad
  id: 111906 file: bfm1pdmpa01.sbrick
@@ -10803,6 +10837,7 @@
  id: 112013 file: estrasson_rest__.animation_set
  id: 112019 file: modified_greslin_strand_744.mp
  id: 112024 file: melee_slow_move_damage_sft_d.aiaction
+ id: 112126 file: fishing_ulma.loot_set
  id: 112129 file: mfipac10e3p2a0.item
  id: 112146 file: marauder_light_mixed_fighter_b.outpost_squad
  id: 112162 file: bfm1ppa01.sbrick
@@ -10819,6 +10854,7 @@
  id: 112269 file: hachtaha_alert__.animation_set
  id: 112275 file: modified_maga_liana_742.mp
  id: 112280 file: melee_slow_move_damage_sft_e.aiaction
+ id: 112382 file: fishing_nymir.loot_set
  id: 112385 file: mfipac11e3p1a0.item
  id: 112402 file: marauder_light_mixed_fighter_c.outpost_squad
  id: 112418 file: bfm1pszpa01.sbrick
@@ -10835,6 +10871,7 @@
  id: 112525 file: hachtaha_combat__.animation_set
  id: 112531 file: modified_rubbarn_gum_751.mp
  id: 112536 file: melee_slow_move_damage_sft_f.aiaction
+ id: 112638 file: fishing_vexil.loot_set
  id: 112641 file: mfipac12e3p3a0.item
  id: 112658 file: marauder_light_mixed_fighter_d.outpost_squad
  id: 112674 file: bfm1safpa01.sbrick
@@ -10851,6 +10888,7 @@
  id: 112781 file: hachtaha_death__.animation_set
  id: 112787 file: modified_tekorn_bramble_741.mp
  id: 112792 file: melee_slow_range_damage_b.aiaction
+ id: 112894 file: fishing_ossra.loot_set
  id: 112897 file: mfipac12p3e2a0.item
  id: 112914 file: marauder_light_mixed_fighter_e.outpost_squad
  id: 112930 file: bfm1spa01.sbrick
@@ -10867,6 +10905,7 @@
  id: 113037 file: hachtaha_default__.animation_set
  id: 113043 file: modified_vedic_juice_749.mp
  id: 113048 file: melee_slow_range_damage_c.aiaction
+ id: 113150 file: fishing_xippa.loot_set
  id: 113153 file: mfipac13p3e3a0.item
  id: 113170 file: marauder_light_mixed_fighter_f.outpost_squad
  id: 113186 file: bfm1ssmpa01.sbrick
@@ -10883,6 +10922,7 @@
  id: 113293 file: hachtaha_eat__.animation_set
  id: 113299 file: purificated_armilo_lichen_747.mp
  id: 113304 file: melee_slow_range_damage_d.aiaction
+ id: 113406 file: fishing_vlura.loot_set
  id: 113409 file: mfipac14e4p3a0.item
  id: 113426 file: marauder_light_range_fighter_b.outpost_squad
  id: 113442 file: bfm2bmtpa01.sbrick
@@ -10899,6 +10939,7 @@
  id: 113549 file: hachtaha_hungry__.animation_set
  id: 113555 file: purificated_cheng_root_754.mp
  id: 113560 file: melee_slow_range_damage_e.aiaction
+ id: 113662 file: fishing_ithra.loot_set
  id: 113665 file: mfipac15p4e1a0.item
  id: 113682 file: marauder_light_range_fighter_c.outpost_squad
  id: 113698 file: bfm2bpa01.sbrick
@@ -10915,6 +10956,7 @@
  id: 113805 file: hachtaha_rest__.animation_set
  id: 113811 file: purificated_egiros_pollen_756.mp
  id: 113816 file: melee_slow_range_damage_f.aiaction
+ id: 113918 file: fishing_nyxil.loot_set
  id: 113921 file: mfipac16e4p4a0.item
  id: 113938 file: marauder_light_range_fighter_d.outpost_squad
  id: 113954 file: bfm2pa01.sbrick
@@ -10931,6 +10973,7 @@
  id: 114061 file: ca_hof_combat_g_.animation_set
  id: 114067 file: purificated_greslin_strand_748.mp
  id: 114072 file: melee_slow_range_damage_hard_b.aiaction
+ id: 114174 file: fishing_osmir.loot_set
  id: 114177 file: mfipac17p4e3a0.item
  id: 114194 file: marauder_light_range_fighter_e.outpost_squad
  id: 114210 file: bfm2ppa01.sbrick
@@ -10947,6 +10990,7 @@
  id: 114317 file: ca_hof_combat__.animation_set
  id: 114323 file: purificated_maga_liana_746.mp
  id: 114328 file: melee_slow_range_damage_hard_c.aiaction
+ id: 114430 file: fishing_xulmar.loot_set
  id: 114433 file: mfipac17p4e4a0.item
  id: 114450 file: marauder_light_range_fighter_f.outpost_squad
  id: 114466 file: bfm2ppzpa01.sbrick
@@ -129025,45 +129069,85 @@
  id: 9016361 file: tcm_keepers_guard_healer_m.creature
  id: 9016366 file: it_fishing_skorvax.sitem
  id: 9016617 file: tcm_keepers_guard_ranger_f.creature
+ id: 9016622 file: it_fishing_lirra.sitem
  id: 9016873 file: tcm_keepers_guard_ranger_m.creature
+ id: 9016878 file: it_fishing_mibbo.sitem
  id: 9017129 file: tcm_keepers_notable_f.creature
+ id: 9017134 file: it_fishing_dunni.sitem
  id: 9017385 file: tcm_keepers_notable_m.creature
+ id: 9017390 file: it_fishing_vessa.sitem
  id: 9017641 file: tcm_keepers_officer_f.creature
+ id: 9017646 file: it_fishing_vippa.sitem
  id: 9017897 file: tcm_keepers_officer_m.creature
+ id: 9017902 file: it_fishing_silli.sitem
  id: 9018153 file: tcm_keeperst_guard_caster_m.creature
+ id: 9018158 file: it_fishing_ollun.sitem
  id: 9018409 file: tcm_tutors_civilian_f.creature
+ id: 9018414 file: it_fishing_mirra.sitem
  id: 9018665 file: tcm_tutors_civilian_m.creature
+ id: 9018670 file: it_fishing_rellin.sitem
  id: 9018921 file: tcm_tutors_guard_caster_f.creature
+ id: 9018926 file: it_fishing_marro.sitem
  id: 9019177 file: tcm_tutors_guard_caster_m.creature
+ id: 9019182 file: it_fishing_faelin.sitem
  id: 9019433 file: tcm_tutors_guard_fighter_f.creature
+ id: 9019438 file: it_fishing_norel.sitem
  id: 9019689 file: tcm_tutors_guard_fighter_m.creature
+ id: 9019694 file: it_fishing_mirae.sitem
  id: 9019945 file: tcm_tutors_guard_healer_f.creature
+ id: 9019950 file: it_fishing_darae.sitem
  id: 9020201 file: tcm_tutors_guard_healer_m.creature
+ id: 9020206 file: it_fishing_sylvi.sitem
  id: 9020457 file: tcm_tutors_guard_ranger_f.creature
+ id: 9020462 file: it_fishing_ylma.sitem
  id: 9020713 file: tcm_tutors_guard_ranger_m.creature
+ id: 9020718 file: it_fishing_aelith.sitem
  id: 9020969 file: tcm_tutors_notable_f.creature
+ id: 9020974 file: it_fishing_vaelor.sitem
  id: 9021225 file: tcm_tutors_notable_m.creature
+ id: 9021230 file: it_fishing_rynel.sitem
  id: 9021481 file: tcm_tutors_officer_f.creature
+ id: 9021486 file: it_fishing_thalor.sitem
  id: 9021737 file: tcm_tutors_officer_m.creature
+ id: 9021742 file: it_fishing_zuva.sitem
  id: 9021993 file: object_kitin_egg_huge.creature
+ id: 9021998 file: it_fishing_kepu.sitem
  id: 9022249 file: object_landslide_desert_sel.creature
+ id: 9022254 file: it_fishing_julan.sitem
  id: 9022505 file: ckqpf7.creature
+ id: 9022510 file: it_fishing_hinji.sitem
  id: 9022761 file: ckcpf7.creature
+ id: 9022766 file: it_fishing_nimao.sitem
  id: 9023017 file: object_stele_sel.creature
+ id: 9023022 file: it_fishing_mokai.sitem
  id: 9023273 file: tcm_spellbot_goo_dot_heavy.creature
+ id: 9023278 file: it_fishing_kuona.sitem
  id: 9023529 file: tcm_spellbot_goo_dot_light.creature
+ id: 9023534 file: it_fishing_shoru.sitem
  id: 9023785 file: tcm_swarmpet_01.creature
+ id: 9023790 file: it_fishing_vichu.sitem
  id: 9024041 file: object_carrion_insect_goo.creature
+ id: 9024046 file: it_fishing_tzaru.sitem
  id: 9024297 file: object_carrion_mammal_goo.creature
+ id: 9024302 file: it_fishing_ulma.sitem
  id: 9024553 file: object_kitin_egg_ps.creature
+ id: 9024558 file: it_fishing_nymir.sitem
  id: 9024809 file: tcm_botobject_fire.creature
+ id: 9024814 file: it_fishing_vexil.sitem
  id: 9025065 file: tcm_botobject_fireworkA.creature
+ id: 9025070 file: it_fishing_ossra.sitem
  id: 9025321 file: tcm_botobject_fireworkB.creature
+ id: 9025326 file: it_fishing_xippa.sitem
  id: 9025577 file: tcm_botobject_fireworkC.creature
+ id: 9025582 file: it_fishing_vlura.sitem
  id: 9025833 file: tcm_botobject_fireworkD.creature
+ id: 9025838 file: it_fishing_ithra.sitem
  id: 9026089 file: tcm_botobject_fireworkE.creature
+ id: 9026094 file: it_fishing_nyxil.sitem
  id: 9026345 file: tcm_botobject_fireworkF.creature
+ id: 9026350 file: it_fishing_osmir.sitem
  id: 9026601 file: tcm_botobject_fireworkG.creature
+ id: 9026606 file: it_fishing_xulmar.sitem
  id: 9026857 file: tcm_botobject_fireworkH.creature
  id: 9027113 file: tcm_botobject_fireworkI.creature
  id: 9027369 file: tcm_botobject_fireworkJ.creature

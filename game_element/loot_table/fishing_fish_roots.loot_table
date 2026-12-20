@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<FORM Revision="" State="modified">
+  <STRUCT>
+    <ARRAY Name="Items">
+      <STRUCT Name="ulma">
+        <ATOM Name="LootSet" Value="fishing_ulma.loot_set"/>
+        <ATOM Name="Probability" Value="22"/>
+      </STRUCT>
+      <STRUCT Name="nymir">
+        <ATOM Name="LootSet" Value="fishing_nymir.loot_set"/>
+        <ATOM Name="Probability" Value="18"/>
+      </STRUCT>
+      <STRUCT Name="vexil">
+        <ATOM Name="LootSet" Value="fishing_vexil.loot_set"/>
+        <ATOM Name="Probability" Value="15"/>
+      </STRUCT>
+      <STRUCT Name="ossra">
+        <ATOM Name="LootSet" Value="fishing_ossra.loot_set"/>
+        <ATOM Name="Probability" Value="10"/>
+      </STRUCT>
+      <STRUCT Name="xippa">
+        <ATOM Name="LootSet" Value="fishing_xippa.loot_set"/>
+        <ATOM Name="Probability" Value="15"/>
+      </STRUCT>
+      <STRUCT Name="vlura">
+        <ATOM Name="LootSet" Value="fishing_vlura.loot_set"/>
+        <ATOM Name="Probability" Value="10"/>
+      </STRUCT>
+      <STRUCT Name="ithra">
+        <ATOM Name="LootSet" Value="fishing_ithra.loot_set"/>
+        <ATOM Name="Probability" Value="4"/>
+      </STRUCT>
+      <STRUCT Name="nyxil">
+        <ATOM Name="LootSet" Value="fishing_nyxil.loot_set"/>
+        <ATOM Name="Probability" Value="3"/>
+      </STRUCT>
+      <STRUCT Name="osmir">
+        <ATOM Name="LootSet" Value="fishing_osmir.loot_set"/>
+        <ATOM Name="Probability" Value="2"/>
+      </STRUCT>
+      <STRUCT Name="xulmar">
+        <ATOM Name="LootSet" Value="fishing_xulmar.loot_set"/>
+        <ATOM Name="Probability" Value="1"/>
+      </STRUCT>
+    </ARRAY>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG></LOG>
+</FORM>
