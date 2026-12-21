@@ -11,7 +11,6 @@
       <ATOM Name="CraftPlan" Value="bcctfa03.sbrick"/>
     </STRUCT>
     <STRUCT Name="mp">
-      <ATOM Name="Group" Value="Food"/>
       <ATOM Name="MpColor" Value="Beige"/>
       <ATOM Name="MaxQuality" Value="250"/>
       <ATOM Name="StatEnergy" Value="75"/>
