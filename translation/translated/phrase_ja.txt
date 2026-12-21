@@ -71722,3 +71722,10 @@ FISHING_ROD_QUALITY_LOW ()
 
 }
 
+// HASH_VALUE 3131471BBB686902
+FISHING_NEED_CHUM ()
+{
+			[&CHK&撒き餌をまくには左手に撒き餌が必要です。]
+
+}
+

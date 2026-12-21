@@ -82331,3 +82331,10 @@ FISHING_ROD_QUALITY_LOW ()
 
 }
 
+// HASH_VALUE 3131471BBB686902
+FISHING_NEED_CHUM ()
+{
+			[&CHK&Vous avez besoin d'amorce dans la main gauche pour amorcer l'eau.]
+
+}
+

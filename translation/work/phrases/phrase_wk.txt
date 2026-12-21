@@ -1217,3 +1217,8 @@ FISHING_ROD_QUALITY_LOW ()
 	[&CHK&Your rod is too weak for this fish!]
 }
 
+FISHING_NEED_CHUM ()
+{
+	[&CHK&You need chum in your left hand to chum the water.]
+}
+
