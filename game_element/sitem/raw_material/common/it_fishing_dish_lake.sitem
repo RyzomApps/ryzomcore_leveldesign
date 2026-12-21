@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<FORM Version="0.0" State="modified">
+  <PARENT Filename="_mc.sitem"/>
+  <PARENT Filename="_m0204.sitem"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="Lake Fish Dish"/>
+      <ATOM Name="Time to Equip In Ticks" Value="10"/>
+      <ATOM Name="Drop or Sell" Value="true"/>
+      <ATOM Name="Saleable" Value="true"/>
+      <ATOM Name="CraftPlan" Value="bcctfa01.sbrick"/>
+    </STRUCT>
+    <STRUCT Name="mp">
+      <ATOM Name="Group" Value="Food"/>
+      <ATOM Name="MpColor" Value="Green"/>
+      <ATOM Name="MaxQuality" Value="250"/>
+      <ATOM Name="StatEnergy" Value="60"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="text overlay" Value="COOKED"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+</FORM>

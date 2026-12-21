@@ -4029,3 +4029,7 @@ _4041A0A7DED40B38	abfic02	Futterwolke II	Futterwolke II		die	der	Futterwolke II	
 _42A8CC93128FD625	abfic03	Futterwolke III	Futterwolke III		die	der	Futterwolke III	Futterwolke III	die	den	Futterwolke III.
 _C141A0A7DEF43F45	abfic04	Futterwolke IV	Futterwolke IV		die	der	Futterwolke IV	Futterwolke IV	die	den	Futterwolke IV.
 _D4D5B2669A711B90	abfic05	Futterwolke V	Futterwolke V		die	der	Futterwolke V	Futterwolke V	die	den	Futterwolke V.
+_8B36043170541AD1	abcctfa01	Handwerksplan für Seefischgericht	Handwerksplan für Seefischgericht		ein	der	Handwerkspläne für Seefischgerichte	Handwerkspläne für Seefischgerichte		die	Handwerksplan für Seefischgericht
+_54A9FA972DDD7663	abcctfa02	Handwerksplan für Feines Seefischgericht	Handwerksplan für Feines Seefischgericht		ein	der	Handwerkspläne für Feine Seefischgerichte	Handwerkspläne für Feine Seefischgerichte		die	Handwerksplan für Feines Seefischgericht
+_2D98D4B008EC63D4	abcctfa03	Handwerksplan für Wüstenfischgericht	Handwerksplan für Wüstenfischgericht		ein	der	Handwerkspläne für Wüstenfischgerichte	Handwerkspläne für Wüstenfischgerichte		die	Handwerksplan für Wüstenfischgericht
+_80724639B2F22F20	abcctfa04	Handwerksplan für Feines Wüstenfischgericht	Handwerksplan für Feines Wüstenfischgericht		ein	der	Handwerkspläne für Feine Wüstenfischgerichte	Handwerkspläne für Feine Wüstenfischgerichte		die	Handwerksplan für Feines Wüstenfischgericht

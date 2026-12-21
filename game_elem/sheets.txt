@@ -77429,18 +77429,22 @@
  id: 2824494 file: mdobcdreo01.sitem
  id: 2824705 file: searake_lvl_06_10.item
  id: 2824738 file: bfmreh01.sbrick
+ id: 2824739 file: abcctfa01.sphrase
  id: 2824745 file: chuje1.creature
  id: 2824750 file: mdobcdruf01.sitem
  id: 2824961 file: searake_lvl_11_15.item
  id: 2824994 file: bfmrehp01.sbrick
+ id: 2824995 file: abcctfa02.sphrase
  id: 2825001 file: chuje2.creature
  id: 2825006 file: mdobcdruo01.sitem
  id: 2825217 file: searake_lvl_16_20.item
  id: 2825250 file: bfmres01.sbrick
+ id: 2825251 file: abcctfa03.sphrase
  id: 2825257 file: chuje3.creature
  id: 2825262 file: mdobcdsef01.sitem
  id: 2825473 file: searake_lvl_21_25.item
  id: 2825506 file: bfmresp01.sbrick
+ id: 2825507 file: abcctfa04.sphrase
  id: 2825513 file: chuje4.creature
  id: 2825518 file: mdobcdseo01.sitem
  id: 2825729 file: shears_lvl_01_05.item
@@ -83453,15 +83457,19 @@
  id: 3211561 file: fzccrf.creature
  id: 3211566 file: mdufcereo01.sitem
  id: 3211777 file: boss_kitikil_medium_slashing_piercing_chest.item
+ id: 3211810 file: bcctfa01.sbrick
  id: 3211817 file: fzccrg.creature
  id: 3211822 file: mdufcesaf01.sitem
  id: 3212033 file: boss_kitimandib_heavy_slashing_piercing_chest.item
+ id: 3212066 file: bcctfa02.sbrick
  id: 3212073 file: fzccrh.creature
  id: 3212078 file: mdufcesao01.sitem
  id: 3212289 file: boss_kitinagan_heavy_slashing_piercing_chest.item
+ id: 3212322 file: bcctfa03.sbrick
  id: 3212329 file: fzdcrf.creature
  id: 3212334 file: mdufceshf01.sitem
  id: 3212545 file: boss_kitinega_heavy_slashing_piercing_chest.item
+ id: 3212578 file: bcctfa04.sbrick
  id: 3212585 file: fzdcrg.creature
  id: 3212590 file: mdufcesho01.sitem
  id: 3212801 file: boss_kitinocto_heavy_slashing_piercing_chest.item
@@ -129263,9 +129271,13 @@
  id: 9026601 file: tcm_botobject_fireworkG.creature
  id: 9026606 file: it_fishing_xulmar.sitem
  id: 9026857 file: tcm_botobject_fireworkH.creature
+ id: 9026862 file: it_fishing_dish_lake.sitem
  id: 9027113 file: tcm_botobject_fireworkI.creature
+ id: 9027118 file: it_fishing_dish_lake_fine.sitem
  id: 9027369 file: tcm_botobject_fireworkJ.creature
+ id: 9027374 file: it_fishing_dish_desert.sitem
  id: 9027625 file: tcm_botobject_fireworkK.creature
+ id: 9027630 file: it_fishing_dish_desert_fine.sitem
  id: 9027881 file: tcm_botobject_fireworkL.creature
  id: 9028137 file: tcm_botobject_fireworkM.creature
  id: 9028393 file: tcm_botobject_fireworkN.creature

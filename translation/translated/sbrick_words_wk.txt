@@ -4519,3 +4519,7 @@ _96C68388D7115B98	bficq04	Chum IV	a	the				Chum IV brick
 _220FE95EFA1BE780	bficc04	Chum Focus IV	a	the				Chum Focus IV brick	
 _158844914C654E9F	bficq05	Chum V	a	the				Chum V brick	
 _480C438332ABA4C5	bficc05	Chum Focus V	a	the				Chum Focus V brick	
+_C126EEFCFF648D23	bcctfa01	Plan de Plat de Poisson du Lac	un	le	Plan de Plat de Poisson du Lac	des	les	Stanza de plan de création pour Plat de Poisson du Lac	
+_EE19AE77CF0B589A	bcctfa02	Plan de Plat Fin de Poisson du Lac	un	le	Plan de Plat Fin de Poisson du Lac	des	les	Stanza de plan de création pour Plat Fin de Poisson du Lac	
+_9FF32EE5630D233D	bcctfa03	Plan de Plat de Poisson du Désert	un	le	Plan de Plat de Poisson du Désert	des	les	Stanza de plan de création pour Plat de Poisson du Désert	
+_76E974165DA78FBA	bcctfa04	Plan de Plat Fin de Poisson du Désert	un	le	Plan de Plat Fin de Poisson du Désert	des	les	Stanza de plan de création pour Plat Fin de Poisson du Désert	
