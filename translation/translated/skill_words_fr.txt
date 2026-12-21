@@ -731,3 +731,24 @@ _80C9965548175036	SCMCA	Initié en création d'amplificateur magique	un	l'\d	Ini
 _7CF7AC665E6FB8A3	SCMCAE	Expert en création d'amplificateur magique	un	l'\d	Experts en création d'amplificateur magique	des	les	Expert en création d'amplificateur magique
 _5FDB6AB40ED68708	SCMCAEM	Maître en création d'amplificateur magique	un	le	Maîtres en création d'amplificateur magique	des	les	Maître en création d'amplificateur magique
 _6377FC7AE1E6ECA1	SFI	Pêche			Pêche			Pêche
+_1CB6748F5EF99C8F	SFIF	Pêche à la ligne	une	la	Pêches à la ligne	des	les	Pêche à la ligne
+_1B2A73AB8C5E32B7	SFIFF	Pêche à la ligne dans la Forêt	une	la	Pêches à la ligne dans la Forêt	des	les	Pêche à la ligne dans la Forêt
+_D9944640FCC7C1DD	SFIFFA	Pêche à la ligne avancée dans la Forêt	une	la	Pêches à la ligne avancée dans la Forêt	des	les	Pêche à la ligne avancée dans la Forêt
+_C3EDCADF0FD6CED5	SFIFFAE	Pêche à la ligne experte dans la Forêt	une	la	Pêches à la ligne experte dans la Forêt	des	les	Pêche à la ligne experte dans la Forêt
+_43BD36A8634AD930	SFIFFAEM	Maîtrise de la pêche à la ligne dans la Forêt	une	la	Maîtrises de la pêche à la ligne dans la Forêt	des	les	Maîtrise de la pêche à la ligne dans la Forêt
+_DB3A4B9F4CBE2AB4	SFIFD	Pêche à la ligne dans le Désert	une	la	Pêches à la ligne dans le Désert	des	les	Pêche à la ligne dans le Désert
+_17744A357CC799DA	SFIFDA	Pêche à la ligne avancée dans le Désert	une	la	Pêches à la ligne avancée dans le Désert	des	les	Pêche à la ligne avancée dans le Désert
+_43DDD2CC8DB6CED3	SFIFDAE	Pêche à la ligne experte dans le Désert	une	la	Pêches à la ligne experte dans le Désert	des	les	Pêche à la ligne experte dans le Désert
+_03DDEA9AE34AD92C	SFIFDAEM	Maîtrise de la pêche à la ligne dans le Désert	une	la	Maîtrises de la pêche à la ligne dans le Désert	des	les	Maîtrise de la pêche à la ligne dans le Désert
+_DA185FB78CBF06A5	SFIFJ	Pêche à la ligne dans la Jungle	une	la	Pêches à la ligne dans la Jungle	des	les	Pêche à la ligne dans la Jungle
+_9AF4FA3FB915E1D2	SFIFJA	Pêche à la ligne avancée dans la Jungle	une	la	Pêches à la ligne avancée dans la Jungle	des	les	Pêche à la ligne avancée dans la Jungle
+_7DBCB2E79316CEBB	SFIFJAE	Pêche à la ligne experte dans la Jungle	une	la	Pêches à la ligne experte dans la Jungle	des	les	Pêche à la ligne experte dans la Jungle
+_825B56B6644A6117	SFIFJAEM	Maîtrise de la pêche à la ligne dans la Jungle	une	la	Maîtrises de la pêche à la ligne dans la Jungle	des	les	Maîtrise de la pêche à la ligne dans la Jungle
+_136F740B1CF4EE37	SFIFL	Pêche à la ligne dans les Lacs	une	la	Pêches à la ligne dans les Lacs	des	les	Pêche à la ligne dans les Lacs
+_63AA0ACBA990C5E0	SFIFLA	Pêche à la ligne avancée dans les Lacs	une	la	Pêches à la ligne avancée dans les Lacs	des	les	Pêche à la ligne avancée dans les Lacs
+_D93B7C93F7B1E02C	SFIFLAE	Pêche à la ligne experte dans les Lacs	une	la	Pêches à la ligne experte dans les Lacs	des	les	Pêche à la ligne experte dans les Lacs
+_B2349D38945EA463	SFIFLAEM	Maîtrise de la pêche à la ligne dans les Lacs	une	la	Maîtrises de la pêche à la ligne dans les Lacs	des	les	Maîtrise de la pêche à la ligne dans les Lacs
+_758639293C3FCA48	SFIFP	Pêche à la ligne dans les Primes Racines	une	la	Pêches à la ligne dans les Primes Racines	des	les	Pêche à la ligne dans les Primes Racines
+_3EA40EAA18778754	SFIFPA	Pêche à la ligne avancée dans les Primes Racines	une	la	Pêches à la ligne avancée dans les Primes Racines	des	les	Pêche à la ligne avancée dans les Primes Racines
+_3E2B3640133A890D	SFIFPAE	Pêche à la ligne experte dans les Primes Racines	une	la	Pêches à la ligne experte dans les Primes Racines	des	les	Pêche à la ligne experte dans les Primes Racines
+_80BC66C6BBE9E615	SFIFPAEM	Maîtrise de la pêche à la ligne dans les Primes Racines	une	la	Maîtrises de la pêche à la ligne dans les Primes Racines	des	les	Maîtrise de la pêche à la ligne dans les Primes Racines

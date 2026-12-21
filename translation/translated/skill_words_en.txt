@@ -731,3 +731,24 @@ _80C9965548175036	SCMCA	Advanced Magic Amplifier Crafting	an	the	Advanced Magic 
 _7CF7AC665E6FB8A3	SCMCAE	Expert Magic Amplifier Crafting	an	the	Expert Magic Amplifier Crafting	\d	the	Expert Magic Amplifier Crafting
 _5FDB6AB40ED68708	SCMCAEM	Master Magic Amplifier Crafting	a	the	Master Magic Amplifier Crafting	\d	the	Master Magic Amplifier Crafting
 _6377FC7AE1E6ECA1	SFI	Fishing	a	the	Fishing		the	Fishing
+_1CB6748F5EF99C8F	SFIF	Angling	a	the	Angling		the	Angling
+_1B2A73AB8C5E32B7	SFIFF	Forest Angling	a	the	Forest Angling		the	Forest Angling
+_D9944640FCC7C1DD	SFIFFA	Advanced Forest Angling	a	the	Advanced Forest Angling		the	Advanced Forest Angling
+_C3EDCADF0FD6CED5	SFIFFAE	Expert Forest Angling	a	the	Expert Forest Angling		the	Expert Forest Angling
+_43BD36A8634AD930	SFIFFAEM	Master Forest Angling	a	the	Master Forest Angling		the	Master Forest Angling
+_DB3A4B9F4CBE2AB4	SFIFD	Desert Angling	a	the	Desert Angling		the	Desert Angling
+_17744A357CC799DA	SFIFDA	Advanced Desert Angling	a	the	Advanced Desert Angling		the	Advanced Desert Angling
+_43DDD2CC8DB6CED3	SFIFDAE	Expert Desert Angling	a	the	Expert Desert Angling		the	Expert Desert Angling
+_03DDEA9AE34AD92C	SFIFDAEM	Master Desert Angling	a	the	Master Desert Angling		the	Master Desert Angling
+_DA185FB78CBF06A5	SFIFJ	Jungle Angling	a	the	Jungle Angling		the	Jungle Angling
+_9AF4FA3FB915E1D2	SFIFJA	Advanced Jungle Angling	a	the	Advanced Jungle Angling		the	Advanced Jungle Angling
+_7DBCB2E79316CEBB	SFIFJAE	Expert Jungle Angling	a	the	Expert Jungle Angling		the	Expert Jungle Angling
+_825B56B6644A6117	SFIFJAEM	Master Jungle Angling	a	the	Master Jungle Angling		the	Master Jungle Angling
+_136F740B1CF4EE37	SFIFL	Lake Angling	a	the	Lake Angling		the	Lake Angling
+_63AA0ACBA990C5E0	SFIFLA	Advanced Lake Angling	a	the	Advanced Lake Angling		the	Advanced Lake Angling
+_D93B7C93F7B1E02C	SFIFLAE	Expert Lake Angling	a	the	Expert Lake Angling		the	Expert Lake Angling
+_B2349D38945EA463	SFIFLAEM	Master Lake Angling	a	the	Master Lake Angling		the	Master Lake Angling
+_758639293C3FCA48	SFIFP	Prime Root Angling	a	the	Prime Root Angling		the	Prime Root Angling
+_3EA40EAA18778754	SFIFPA	Advanced Prime Root Angling	a	the	Advanced Prime Root Angling		the	Advanced Prime Root Angling
+_3E2B3640133A890D	SFIFPAE	Expert Prime Root Angling	a	the	Expert Prime Root Angling		the	Expert Prime Root Angling
+_80BC66C6BBE9E615	SFIFPAEM	Master Prime Root Angling	a	the	Master Prime Root Angling		the	Master Prime Root Angling

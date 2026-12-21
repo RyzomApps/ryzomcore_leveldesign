@@ -23,4 +23,25 @@
   <ELEMENT Name="SHFPAE" Type="Type" Filename="creature_stat.typ"/>
   <ELEMENT Name="SHFPAEM" Type="Type" Filename="creature_stat.typ"/>
   <ELEMENT Name="SFI" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIF" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFF" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFFA" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFFAE" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFFAEM" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFD" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFDA" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFDAE" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFDAEM" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFJ" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFJA" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFJAE" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFJAEM" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFL" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFLA" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFLAE" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFLAEM" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFP" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFPA" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFPAE" Type="Type" Filename="creature_stat.typ"/>
+  <ELEMENT Name="SFIFPAEM" Type="Type" Filename="creature_stat.typ"/>
 </DFN>
