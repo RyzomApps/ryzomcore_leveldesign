@@ -93,6 +93,13 @@
         <STRUCT/>
       </ARRAY>
     </STRUCT>
+    <STRUCT Name="idle_to_walk">
+      <ARRAY Name="animations">
+        <STRUCT>
+          <ATOM Name="filename" Value="FY_HOM_A_idle_to_walk.anim"/>
+        </STRUCT>
+      </ARRAY>
+    </STRUCT>
     <STRUCT Name="use_init">
       <ARRAY Name="animations"/>
     </STRUCT>
@@ -121,7 +128,12 @@
       </ARRAY>
     </STRUCT>
     <STRUCT Name="use_post_end">
-      <ARRAY Name="animations"/>
+      <ARRAY Name="animations">
+        <STRUCT>
+          <ATOM Name="filename" Value="FY_HOM_A_maoff_preinit.anim"/>
+          <ATOM Name="reverse" Value="true"/>
+        </STRUCT>
+      </ARRAY>
     </STRUCT>
   </STRUCT>
   <STRUCT/>
