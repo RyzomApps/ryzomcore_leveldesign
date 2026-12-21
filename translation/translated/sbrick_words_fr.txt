@@ -4597,3 +4597,7 @@ _96C68388D7115B98	bficq04	Amorçage IV	un	le	Amorçage IV	des	les	Brique de pêc
 _220FE95EFA1BE780	bficc04	Concentration de l'amorçage IV	une	la	Concentration de l'amorçage IV	des	les	Brique de pêche : Concentration de l'amorçage IV	
 _158844914C654E9F	bficq05	Amorçage V	un	le	Amorçage V	des	les	Brique de pêche : Amorçage V	
 _480C438332ABA4C5	bficc05	Concentration de l'amorçage V	une	la	Concentration de l'amorçage V	des	les	Brique de pêche : Concentration de l'amorçage V	
+_C126EEFCFF648D23	bcctfa01	Plan de Plat de Poisson du Lac	un	le	Plan de Plat de Poisson du Lac	des	les	Brique de plan de création pour Plat de Poisson du Lac	
+_EE19AE77CF0B589A	bcctfa02	Plan de Plat Fin de Poisson du Lac	un	le	Plan de Plat Fin de Poisson du Lac	des	les	Brique de plan de création pour Plat Fin de Poisson du Lac	
+_9FF32EE5630D233D	bcctfa03	Plan de Plat de Poisson du Désert	un	le	Plan de Plat de Poisson du Désert	des	les	Brique de plan de création pour Plat de Poisson du Désert	
+_76E974165DA78FBA	bcctfa04	Plan de Plat Fin de Poisson du Désert	un	le	Plan de Plat Fin de Poisson du Désert	des	les	Brique de plan de création pour Plat Fin de Poisson du Désert	

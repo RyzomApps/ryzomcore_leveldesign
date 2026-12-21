@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<FORM Version="4.0" State="modified">
+  <PARENT Filename="_bcctfa.sbrick"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="IndexInFamily" Value="4"/>
+      <ATOM Name="SPCost" Value="4"/>
+      <ATOM Name="LearnRequiresOneOfSkills" Value="SC 20"/>
+      <ATOM Name="Skill" Value="SC"/>
+      <ATOM Name="Level" Value="20"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <STRUCT Name="Create">
+        <ATOM Name="Crafted Item" Value="it_fishing_dish_desert_fine.sitem"/>
+        <ATOM Name="Nb built items" Value="1"/>
+        <ATOM Name="MP formula 1" Value="it_fishing_vornek.sitem"/>
+        <ATOM Name="Quantity formula 1" Value="2"/>
+        <ATOM Name="MP formula 2" Value="it_fishing_zurex.sitem"/>
+        <ATOM Name="Quantity formula 2" Value="2"/>
+        <ATOM Name="MP formula 3" Value="it_fishing_kaldr.sitem"/>
+        <ATOM Name="Quantity formula 3" Value="1"/>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+</FORM>

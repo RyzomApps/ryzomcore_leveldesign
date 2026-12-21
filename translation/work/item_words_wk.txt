@@ -8481,3 +8481,7 @@ it_fishing_ithra	Ithra	an	the	Ithras		the	A rare trophy fish of the deep sap cur
 it_fishing_nyxil	Nyxil	a	the	Nyxils		the	A rare trophy fish of the deep sap currents of the Prime Roots.
 it_fishing_osmir	Osmir	an	the	Osmirs		the	A rare trophy fish of the deep sap currents of the Prime Roots.
 it_fishing_xulmar	Xulmar	a	the	Xulmars		the	The great apex predator of the Prime Roots sap rivers.
+it_fishing_dish_lake	Lake Fish Dish	a	the	Lake Fish Dishes		the	A cooked dish of lake fish from Aeden Aqueous. It restores more energy than raw fish.
+it_fishing_dish_lake_fine	Fine Lake Fish Dish	a	the	Fine Lake Fish Dishes		the	A fine cooked dish of lake fish from Aeden Aqueous, prized by travellers.
+it_fishing_dish_desert	Desert Fish Dish	a	the	Desert Fish Dishes		the	A cooked dish of desert fish from the Burning Desert. It restores more energy than raw fish.
+it_fishing_dish_desert_fine	Fine Desert Fish Dish	a	the	Fine Desert Fish Dishes		the	A fine cooked dish of desert fish from the Burning Desert, prized by travellers.

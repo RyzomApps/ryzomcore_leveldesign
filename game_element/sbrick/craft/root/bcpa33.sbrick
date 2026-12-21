@@ -4,7 +4,7 @@
   <STRUCT>
     <STRUCT Name="Basics">
       <ATOM Name="IndexInFamily" Value="$filename"/>
-      <ATOM Name="Property 0" Value="FPLAN: BCOKAMT01 BCOKAMT02 BCOKART01 BCOKART02 BCCTEA"/>
+      <ATOM Name="Property 0" Value="FPLAN: BCOKAMT01 BCOKAMT02 BCOKART01 BCOKART02 BCCTEA BCCTFA"/>
       <ATOM Name="CivRestriction" Value="zorai"/>
     </STRUCT>
     <STRUCT Name="Client">

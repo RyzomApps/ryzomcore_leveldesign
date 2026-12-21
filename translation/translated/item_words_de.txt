@@ -8492,3 +8492,7 @@ _E2E795C588C4E158	it_fishing_ithra	Ithra	Ithra	Ithra	Ithras	Ithras	eine	die	ein	
 _D75400399CCF673F	it_fishing_nyxil	Nyxil	Nyxil	Nyxil	Nyxile	Nyxilen	eine	die	ein	der	Ein seltener Trophäenfisch aus den tiefen Saftströmungen der Prime Roots.
 _E09791CBCC44D16D	it_fishing_osmir	Osmir	Osmir	Osmir	Osmire	Osmiren	eine	die	ein	der	Ein seltener Trophäenfisch aus den tiefen Saftströmungen der Prime Roots.
 _EAE6B3DEF0D19B47	it_fishing_xulmar	Xulmar	Xulmar	Xulmar	Xulmare	Xulmaren	eine	die	ein	der	Der große Spitzenjäger der Saftflüsse der Prime Roots.
+_A990C81DF746B815	it_fishing_dish_lake	Seefischgericht	Seefischgericht	Seefischgericht	Seefischgerichte	Seefischgerichte	eine	die	ein	der	Ein gebratener Fisch aus den Seen von Aeden Aqueous. Er gibt mehr Energie als roher Fisch.
+_EA71642D65540EED	it_fishing_dish_lake_fine	Feines Seefischgericht	Feines Seefischgericht	Feines Seefischgericht	Feine Seefischgerichte	Feine Seefischgerichte	eine	die	ein	der	Ein feines Fischgericht aus den Seen von Aeden Aqueous, geschätzt von Reisenden.
+_15056E2DF7EDA054	it_fishing_dish_desert	Wüstenfischgericht	Wüstenfischgericht	Wüstenfischgericht	Wüstenfischgerichte	Wüstenfischgerichte	eine	die	ein	der	Ein gebratener Fisch aus der Burning Desert. Er gibt mehr Energie als roher Fisch.
+_51343C77B6B15339	it_fishing_dish_desert_fine	Feines Wüstenfischgericht	Feines Wüstenfischgericht	Feines Wüstenfischgericht	Feine Wüstenfischgerichte	Feine Wüstenfischgerichte	eine	die	ein	der	Ein feines Fischgericht aus der Burning Desert, geschätzt von Reisenden.

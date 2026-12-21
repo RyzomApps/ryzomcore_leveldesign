@@ -4597,3 +4597,7 @@ _96C68388D7115B98	bficq04	Futterwolke IV	Futterwolke IV	Futterwolke IV	Futterwol
 _220FE95EFA1BE780	bficc04	Futterwolken-Fokus IV	Futterwolken-Fokus IV	Futterwolken-Fokus IV	Futterwolken-Fokus IV	ein	der		 	Stanza zum Futterwolken-Fokus IV	
 _158844914C654E9F	bficq05	Futterwolke V	Futterwolke V	Futterwolke V	Futterwolke V	eine	die		 	Stanza zur Futterwolke V	
 _480C438332ABA4C5	bficc05	Futterwolken-Fokus V	Futterwolken-Fokus V	Futterwolken-Fokus V	Futterwolken-Fokus V	ein	der		 	Stanza zum Futterwolken-Fokus V	
+_C126EEFCFF648D23	bcctfa01	Handwerksplan: Seefischgericht	Handwerksplan: Seefischgericht	Handwerksplan: Seefischgerichte	Handwerksplan: Seefischgerichte	ein	der		die	Seefischgericht	Seefischgericht
+_EE19AE77CF0B589A	bcctfa02	Handwerksplan: Feines Seefischgericht	Handwerksplan: Feines Seefischgericht	Handwerksplan: Feine Seefischgerichte	Handwerksplan: Feine Seefischgerichte	ein	der		die	Feines Seefischgericht	Feines Seefischgericht
+_9FF32EE5630D233D	bcctfa03	Handwerksplan: Wüstenfischgericht	Handwerksplan: Wüstenfischgericht	Handwerksplan: Wüstenfischgerichte	Handwerksplan: Wüstenfischgerichte	ein	der		die	Wüstenfischgericht	Wüstenfischgericht
+_76E974165DA78FBA	bcctfa04	Handwerksplan: Feines Wüstenfischgericht	Handwerksplan: Feines Wüstenfischgericht	Handwerksplan: Feine Wüstenfischgerichte	Handwerksplan: Feine Wüstenfischgerichte	ein	der		die	Feines Wüstenfischgericht	Feines Wüstenfischgericht

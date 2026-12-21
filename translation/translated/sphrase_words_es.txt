@@ -4103,3 +4103,7 @@ _4041A0A7DED40B38	abfic02	Cebado II							Cebado II.
 _42A8CC93128FD625	abfic03	Cebado III							Cebado III.
 _C141A0A7DEF43F45	abfic04	Cebado IV							Cebado IV.
 _D4D5B2669A711B90	abfic05	Cebado V							Cebado V.
+_8B36043170541AD1	abcctfa01	Plan de Plato de Pescado del Lago		un	el	Planes de Planes de Pescado de Pescado del Lago		los	Plan de fabricación de Platos de Pescado del Lago.
+_54A9FA972DDD7663	abcctfa02	Plan de Plato Fino de Pescado del Lago		un	el	Planes de Planes Finos de Pescado de Pescado del Lago		los	Plan de fabricación de Platos Finos de Pescado del Lago.
+_2D98D4B008EC63D4	abcctfa03	Plan de Plato de Pescado del Desierto		un	el	Planes de Planes de Pescado de Pescado del Desierto		los	Plan de fabricación de Platos de Pescado del Desierto.
+_80724639B2F22F20	abcctfa04	Plan de Plato Fino de Pescado del Desierto		un	el	Planes de Planes Finos de Pescado de Pescado del Desierto		los	Plan de fabricación de Platos Finos de Pescado del Desierto.

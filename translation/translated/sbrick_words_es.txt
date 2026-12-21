@@ -4597,3 +4597,7 @@ _96C68388D7115B98	bficq04	Cebado IV	un	el				Estancia: Cebado IV.
 _220FE95EFA1BE780	bficc04	Foco de cebado IV	un	el				Estancia: Foco de cebado IV.	
 _158844914C654E9F	bficq05	Cebado V	un	el				Estancia: Cebado V.	
 _480C438332ABA4C5	bficc05	Foco de cebado V	un	el				Estancia: Foco de cebado V.	
+_C126EEFCFF648D23	bcctfa01	Plan de Plato de Pescado del Lago	un	el	Platos de Pescado del Lago		los	Plan de fabricación para Platos de Pescado del Lago.	
+_EE19AE77CF0B589A	bcctfa02	Plan de Plato Fino de Pescado del Lago	un	el	Platos Finos de Pescado del Lago		los	Plan de fabricación para Platos Finos de Pescado del Lago.	
+_9FF32EE5630D233D	bcctfa03	Plan de Plato de Pescado del Desierto	un	el	Platos de Pescado del Desierto		los	Plan de fabricación para Platos de Pescado del Desierto.	
+_76E974165DA78FBA	bcctfa04	Plan de Plato Fino de Pescado del Desierto	un	el	Platos Finos de Pescado del Desierto		los	Plan de fabricación para Platos Finos de Pescado del Desierto.	

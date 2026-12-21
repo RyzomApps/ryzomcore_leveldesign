@@ -4087,3 +4087,7 @@ abfic02	Chum II							Chum II
 abfic03	Chum III							Chum III
 abfic04	Chum IV							Chum IV
 abfic05	Chum V							Chum V
+abcctfa01	Plan de Plat de Poisson du Lac		un	le	Plans de Plat de Poisson du Lac	des	les	Plan de création pour Plat de Poisson du Lac
+abcctfa02	Plan de Plat Fin de Poisson du Lac		un	le	Plans de Plat Fin de Poisson du Lac	des	les	Plan de création pour Plat Fin de Poisson du Lac
+abcctfa03	Plan de Plat de Poisson du Désert		un	le	Plans de Plat de Poisson du Désert	des	les	Plan de création pour Plat de Poisson du Désert
+abcctfa04	Plan de Plat Fin de Poisson du Désert		un	le	Plans de Plat Fin de Poisson du Désert	des	les	Plan de création pour Plat Fin de Poisson du Désert

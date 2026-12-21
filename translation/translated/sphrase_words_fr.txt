@@ -4103,3 +4103,7 @@ _4041A0A7DED40B38	abfic02	Amorçage II							Amorçage II.
 _42A8CC93128FD625	abfic03	Amorçage III							Amorçage III.
 _C141A0A7DEF43F45	abfic04	Amorçage IV							Amorçage IV.
 _D4D5B2669A711B90	abfic05	Amorçage V							Amorçage V.
+_8B36043170541AD1	abcctfa01	Plan de Plat de Poisson du Lac		un	le	Plans de Plat de Poisson du Lac	des	les	Plan de création pour Plat de Poisson du Lac
+_54A9FA972DDD7663	abcctfa02	Plan de Plat Fin de Poisson du Lac		un	le	Plans de Plat Fin de Poisson du Lac	des	les	Plan de création pour Plat Fin de Poisson du Lac
+_2D98D4B008EC63D4	abcctfa03	Plan de Plat de Poisson du Désert		un	le	Plans de Plat de Poisson du Désert	des	les	Plan de création pour Plat de Poisson du Désert
+_80724639B2F22F20	abcctfa04	Plan de Plat Fin de Poisson du Désert		un	le	Plans de Plat Fin de Poisson du Désert	des	les	Plan de création pour Plat Fin de Poisson du Désert

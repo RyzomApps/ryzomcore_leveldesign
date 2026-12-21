@@ -4103,3 +4103,7 @@ _4041A0A7DED40B38	abfic02	Chum II							Chum II.
 _42A8CC93128FD625	abfic03	Chum III							Chum III.
 _C141A0A7DEF43F45	abfic04	Chum IV							Chum IV.
 _D4D5B2669A711B90	abfic05	Chum V							Chum V.
+_8B36043170541AD1	abcctfa01	Lake Fish Dish Plan		a	the				Crafting Plan for Lake Fish Dishes.
+_54A9FA972DDD7663	abcctfa02	Fine Lake Fish Dish Plan		a	the				Crafting Plan for Fine Lake Fish Dishes.
+_2D98D4B008EC63D4	abcctfa03	Desert Fish Dish Plan		a	the				Crafting Plan for Desert Fish Dishes.
+_80724639B2F22F20	abcctfa04	Fine Desert Fish Dish Plan		a	the				Crafting Plan for Fine Desert Fish Dishes.
