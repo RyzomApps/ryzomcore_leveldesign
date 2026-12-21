@@ -128,7 +128,12 @@
       </ARRAY>
     </STRUCT>
     <STRUCT Name="use_post_end">
-      <ARRAY Name="animations"/>
+      <ARRAY Name="animations">
+        <STRUCT>
+          <ATOM Name="filename" Value="FY_HOF_A_preinit.anim"/>
+          <ATOM Name="reverse" Value="true"/>
+        </STRUCT>
+      </ARRAY>
     </STRUCT>
   </STRUCT>
   <STRUCT/>
