@@ -4447,3 +4447,75 @@ _33762E7BBC3E6EED	bcbmea46_hbm1ps_3	Crafting Plan / High Quality Spear of the Hi
 _FD1A7A9C88ED7F4C	bcbmea47_hbm1ss_2	Crafting Plan / Medium Quality Sword of the High Tribes	a	the				Crafting Plan / Medium Quality Sword of the High Tribes.	
 _2C6EE662396EAC2A	bfia01	Begin Fishing	a	the				Begin Fishing brick	
 _B0C8C65A844CCFB2	bcctea01	Plan de Canne à Pêche	un	le	Plan de Canne à Pêche	des	les	Stanza de plan de création pour Canne à Pêche	
+_DD753E5B3944048E	bfia02	Bottom Fishing	a	the				Bottom Fishing brick	
+_2FB2FD2248CAA0DC	bfia03	Lure Fishing	a	the				Lure Fishing brick	
+_69A9B499EA53C35E	bfis01	Strike	a	the				Strike brick	
+_ED44948EE5A5C23A	bfir01	Reel	a	the				Reel brick	
+_67445CB0E892C23A	bfig01	Give	a	the				Give brick	
+_65449CAE28D2C23A	bfic01	Chum	a	the				Chum brick	
+_F20B41025086A3C2	bfiaq01	Basic Cast	a	the				Basic Cast brick	
+_C84C3375326BA4C5	bfiac01	Cast Focus I	a	the				Cast Focus I brick	
+_953EBDB5A3666A6E	bfiaq02	Fine Cast	a	the				Fine Cast brick	
+_2160C557FAFBE773	bfiac02	Cast Focus II	a	the				Cast Focus II brick	
+_429E4C201E676FC7	bfiaq03	Choice Cast	a	the				Choice Cast brick	
+_6E5491602AA8A71A	bfiac03	Cast Focus III	a	the				Cast Focus III brick	
+_9222DE35264F5C99	bfiaq04	Exquisite Cast	a	the				Exquisite Cast brick	
+_6460C557FA1BE780	bfiac04	Cast Focus IV	a	the				Cast Focus IV brick	
+_6A72B57920435421	bfiaq05	Supreme Cast	a	the				Supreme Cast brick	
+_C8EE337532ABA4C5	bfiac05	Cast Focus V	a	the				Cast Focus V brick	
+_9216831ADED3D2AE	bfiss01	Strike I	a	the				Strike I brick	
+_4AE1B8DC969E0760	bfisc01	Strike Stamina I	a	the				Strike Stamina I brick	
+_616A550B1C049174	bfiss02	Strike II	a	the				Strike II brick	
+_D0028FDA930F9639	bfisc02	Strike Stamina II	a	the				Strike Stamina II brick	
+_B05F5DEACAA2B2F1	bfiss03	Strike III	a	the				Strike III brick	
+_530BCBB442ED0395	bfisc03	Strike Stamina III	a	the				Strike Stamina III brick	
+_D548408E10544E90	bfirp01	Reel I	a	the				Reel I brick	
+_78F4AE582E391637	bfirc01	Reel Stamina I	a	the				Reel Stamina I brick	
+_99A743789BF12387	bfirp02	Reel II	a	the				Reel II brick	
+_FB9381553209793B	bfirc02	Reel Stamina II	a	the				Reel Stamina II brick	
+_4046F4EFCC234380	bfirp03	Reel III	a	the				Reel III brick	
+_A3727EAB2F4FCD2F	bfirc03	Reel Stamina III	a	the				Reel Stamina III brick	
+_99A743859B115787	bfirp04	Reel IV	a	the				Reel IV brick	
+_FB9381623229AD3B	bfirc04	Reel Stamina IV	a	the				Reel Stamina IV brick	
+_D548408E10654E9D	bfirp05	Reel V	a	the				Reel V brick	
+_78F4AE582E4A1644	bfirc05	Reel Stamina V	a	the				Reel Stamina V brick	
+_99A74378DE312394	bfirp06	Reel VI	a	the				Reel VI brick	
+_FB93815575497948	bfirc06	Reel Stamina VI	a	the				Reel Stamina VI brick	
+_4046F4FCCC63438D	bfirp07	Reel VII	a	the				Reel VII brick	
+_A3727EB82F8FCD3C	bfirc07	Reel Stamina VII	a	the				Reel Stamina VII brick	
+_4F2CE5B19D93FA61	bfirp08	Reel VIII	a	the				Reel VIII brick	
+_AF89EB3A508F7014	bfirc08	Reel Stamina VIII	a	the				Reel Stamina VIII brick	
+_99A743879B615F87	bfirp09	Reel IX	a	the				Reel IX brick	
+_FB9381643279B53B	bfirc09	Reel Stamina IX	a	the				Reel Stamina IX brick	
+_D548408E1035529F	bfirp10	Reel X	a	the				Reel X brick	
+_78F4AE582E1A1A46	bfirc10	Reel Stamina X	a	the				Reel Stamina X brick	
+_561858924D544E8D	bfigt01	Give I	a	the				Give I brick	
+_F9C4C65C6B391630	bfigc01	Give Stamina I	a	the				Give Stamina I brick	
+_D786877CD8F1079C	bfigt02	Give II	a	the				Give II brick	
+_3972C5596F095D4C	bfigc02	Give Stamina II	a	the				Give Stamina II brick	
+_BAD638F309B38788	bfigt03	Give III	a	the				Give III brick	
+_1D02C2AF6CDF1133	bfigc03	Give Stamina III	a	the				Give Stamina III brick	
+_D7868789D8113B9C	bfigt04	Give IV	a	the				Give IV brick	
+_3972C5666F29914C	bfigc04	Give Stamina IV	a	the				Give Stamina IV brick	
+_561858924D654E9A	bfigt05	Give V	a	the				Give V brick	
+_F9C4C65C6B4A163D	bfigc05	Give Stamina V	a	the				Give Stamina V brick	
+_D786877C1B3107A9	bfigt06	Give VI	a	the				Give VI brick	
+_3972C559B2495D59	bfigc06	Give Stamina VI	a	the				Give Stamina VI brick	
+_BAD6380009F38795	bfigt07	Give VII	a	the				Give VII brick	
+_1D02C2BC6C1F1140	bfigc07	Give Stamina VII	a	the				Give Stamina VII brick	
+_8CBC29B518A40A5A	bfigt08	Give VIII	a	the				Give VIII brick	
+_EC192F3ECBA08009	bfigc08	Give Stamina VIII	a	the				Give Stamina VIII brick	
+_D786878BD861439C	bfigt09	Give IX	a	the				Give IX brick	
+_3972C5686F79994C	bfigc09	Give Stamina IX	a	the				Give Stamina IX brick	
+_561858924D35529C	bfigt10	Give X	a	the				Give X brick	
+_F9C4C65C6B1A1A3F	bfigc10	Give Stamina X	a	the				Give Stamina X brick	
+_158844914C544E92	bficq01	Chum I	a	the				Chum I brick	
+_486A4383326BA4C5	bficc01	Chum Focus I	a	the				Chum Focus I brick	
+_96C6837BD7F12798	bficq02	Chum II	a	the				Chum II brick	
+_DF0FE95EFAFBE773	bficc02	Chum Focus II	a	the				Chum Focus II brick	
+_B85634F208338384	bficq03	Chum III	a	the				Chum III brick	
+_6F5399672AA8A713	bficc03	Chum Focus III	a	the				Chum Focus III brick	
+_96C68388D7115B98	bficq04	Chum IV	a	the				Chum IV brick	
+_220FE95EFA1BE780	bficc04	Chum Focus IV	a	the				Chum Focus IV brick	
+_158844914C654E9F	bficq05	Chum V	a	the				Chum V brick	
+_480C438332ABA4C5	bficc05	Chum Focus V	a	the				Chum Focus V brick	
