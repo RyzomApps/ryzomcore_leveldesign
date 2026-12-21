@@ -8477,3 +8477,7 @@ _E2E795C588C4E158	it_fishing_ithra	Ithra	un	l'	Ithras	des	les	Un rare poisson tr
 _D75400399CCF673F	it_fishing_nyxil	Nyxil	un	le	Nyxils	des	les	Un rare poisson trophée des profondes rivières de sève des Prime Roots.
 _E09791CBCC44D16D	it_fishing_osmir	Osmir	un	l'	Osmirs	des	les	Un rare poisson trophée des profondes rivières de sève des Prime Roots.
 _EAE6B3DEF0D19B47	it_fishing_xulmar	Xulmar	un	le	Xulmars	des	les	Le grand prédateur suprême des rivières de sève des Prime Roots.
+_A990C81DF746B815	it_fishing_dish_lake	Plat de Poisson du Lac	un	le	Plats de Poisson du Lac	des	les	Un plat de poisson du lac d'Aeden Aqueous. Rend plus d'énergie qu'un poisson cru.
+_EA71642D65540EED	it_fishing_dish_lake_fine	Plat Fin de Poisson du Lac	un	le	Plats Fins de Poisson du Lac	des	les	Un plat fin de poisson du lac d'Aeden Aqueous, apprécié des voyageurs.
+_15056E2DF7EDA054	it_fishing_dish_desert	Plat de Poisson du Désert	un	le	Plats de Poisson du Désert	des	les	Un plat de poisson du désert de Burning Desert. Rend plus d'énergie qu'un poisson cru.
+_51343C77B6B15339	it_fishing_dish_desert_fine	Plat Fin de Poisson du Désert	un	le	Plats Fins de Poisson du Désert	des	les	Un plat fin de poisson du désert de Burning Desert, apprécié des voyageurs.

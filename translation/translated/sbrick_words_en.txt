@@ -4519,3 +4519,7 @@ _96C68388D7115B98	bficq04	Chum IV	a	the				Chum IV stanza.
 _220FE95EFA1BE780	bficc04	Chum Focus IV	a	the				Chum Focus IV stanza.	
 _158844914C654E9F	bficq05	Chum V	a	the				Chum V stanza.	
 _480C438332ABA4C5	bficc05	Chum Focus V	a	the				Chum Focus V stanza.	
+_C126EEFCFF648D23	bcctfa01	Lake Fish Dish	a	the				Crafting plan Lake Fish Dishes.	
+_EE19AE77CF0B589A	bcctfa02	Fine Lake Fish Dish	a	the				Crafting plan Fine Lake Fish Dishes.	
+_9FF32EE5630D233D	bcctfa03	Desert Fish Dish	a	the				Crafting plan Desert Fish Dishes.	
+_76E974165DA78FBA	bcctfa04	Fine Desert Fish Dish	a	the				Crafting plan Fine Desert Fish Dishes.	
