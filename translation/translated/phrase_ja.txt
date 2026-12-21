@@ -68300,3 +68300,52 @@ FISHING_FIGHT_WEAK ()
 
 }
 
+// HASH_VALUE 13E77B7C6CD89FCE
+FISHING_FIGHT_RUN ()
+{
+			[&CHK&魚が走り出した！糸を送れ！]
+
+}
+
+// HASH_VALUE 13E7BB245409BFCE
+FISHING_FIGHT_TIRE ()
+{
+			[&CHK&魚が疲れてきた！巻き上げろ！]
+
+}
+
+// HASH_VALUE DF10C800859BE9C4
+FISHING_WRONG_ACTION ()
+{
+			[&CHK&不適切な行動！魚が嫌がる！]
+
+}
+
+// HASH_VALUE 21A7E3D5DE00681E
+FISHING_NO_STAMINA ()
+{
+			[&CHK&体力が足りず釣りができない！]
+
+}
+
+// HASH_VALUE A90D719D2D3A4CCD
+FISHING_CHUMMED ()
+{
+			[&CHK&撒き餌をまいた！魚が集まっている。]
+
+}
+
+// HASH_VALUE 4FA63023E122AB2D
+FISHING_CHUM_ACTIVE ()
+{
+			[&CHK&撒き餌が魚を寄せている！]
+
+}
+
+// HASH_VALUE FC09AB8CF3AF0F85
+FISHING_ROD_QUALITY_LOW ()
+{
+			[&CHK&この魚には竿が弱すぎる！]
+
+}
+

@@ -3987,3 +3987,45 @@ absp_speeding_up_04	<GEN>absp_speeding_up_04
 absp_speeding_up_05	<GEN>absp_speeding_up_05							
 abfia01	Fishing							Fishing
 abcctea01	Plan de Canne à Pêche		un	le	Plans de Canne à Pêche	des	les	Plan de création pour Canne à Pêche
+abfia02	Fishing II							Fishing II
+abfia03	Fishing III							Fishing III
+abfia04	Fishing IV							Fishing IV
+abfia05	Fishing V							Fishing V
+abfib01	Bottom Fishing I							Bottom Fishing I
+abfib02	Bottom Fishing II							Bottom Fishing II
+abfib03	Bottom Fishing III							Bottom Fishing III
+abfib04	Bottom Fishing IV							Bottom Fishing IV
+abfib05	Bottom Fishing V							Bottom Fishing V
+abfil01	Lure Fishing I							Lure Fishing I
+abfil02	Lure Fishing II							Lure Fishing II
+abfil03	Lure Fishing III							Lure Fishing III
+abfil04	Lure Fishing IV							Lure Fishing IV
+abfil05	Lure Fishing V							Lure Fishing V
+abfis01	Strike I							Strike I
+abfis02	Strike II							Strike II
+abfis03	Strike III							Strike III
+abfir01	Reel I							Reel I
+abfir02	Reel II							Reel II
+abfir03	Reel III							Reel III
+abfir04	Reel IV							Reel IV
+abfir05	Reel V							Reel V
+abfir06	Reel VI							Reel VI
+abfir07	Reel VII							Reel VII
+abfir08	Reel VIII							Reel VIII
+abfir09	Reel IX							Reel IX
+abfir10	Reel X							Reel X
+abfig01	Give I							Give I
+abfig02	Give II							Give II
+abfig03	Give III							Give III
+abfig04	Give IV							Give IV
+abfig05	Give V							Give V
+abfig06	Give VI							Give VI
+abfig07	Give VII							Give VII
+abfig08	Give VIII							Give VIII
+abfig09	Give IX							Give IX
+abfig10	Give X							Give X
+abfic01	Chum I							Chum I
+abfic02	Chum II							Chum II
+abfic03	Chum III							Chum III
+abfic04	Chum IV							Chum IV
+abfic05	Chum V							Chum V

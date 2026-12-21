@@ -4447,3 +4447,75 @@ _33762E7BBC3E6EED	bcbmea46_hbm1ps_3	Crafting Plan / High Quality Spear of the Hi
 _FD1A7A9C88ED7F4C	bcbmea47_hbm1ss_2	Crafting Plan / Medium Quality Sword of the High Tribes	a	the				Crafting Plan / Medium Quality Sword of the High Tribes.	
 _2C6EE662396EAC2A	bfia01	Begin Fishing	a	the				Begin Fishing stanza.	
 _B0C8C65A844CCFB2	bcctea01	Fishing Rod	a	the				Crafting plan Fishing Rods.	
+_DD753E5B3944048E	bfia02	Bottom Fishing	a	the				Bottom Fishing stanza.	
+_2FB2FD2248CAA0DC	bfia03	Lure Fishing	a	the				Lure Fishing stanza.	
+_69A9B499EA53C35E	bfis01	Strike	a	the				Strike stanza.	
+_ED44948EE5A5C23A	bfir01	Reel	a	the				Reel stanza.	
+_67445CB0E892C23A	bfig01	Give	a	the				Give stanza.	
+_65449CAE28D2C23A	bfic01	Chum	a	the				Chum stanza.	
+_F20B41025086A3C2	bfiaq01	Basic Cast	a	the				Basic Cast stanza.	
+_C84C3375326BA4C5	bfiac01	Cast Focus I	a	the				Cast Focus I stanza.	
+_953EBDB5A3666A6E	bfiaq02	Fine Cast	a	the				Fine Cast stanza.	
+_2160C557FAFBE773	bfiac02	Cast Focus II	a	the				Cast Focus II stanza.	
+_429E4C201E676FC7	bfiaq03	Choice Cast	a	the				Choice Cast stanza.	
+_6E5491602AA8A71A	bfiac03	Cast Focus III	a	the				Cast Focus III stanza.	
+_9222DE35264F5C99	bfiaq04	Exquisite Cast	a	the				Exquisite Cast stanza.	
+_6460C557FA1BE780	bfiac04	Cast Focus IV	a	the				Cast Focus IV stanza.	
+_6A72B57920435421	bfiaq05	Supreme Cast	a	the				Supreme Cast stanza.	
+_C8EE337532ABA4C5	bfiac05	Cast Focus V	a	the				Cast Focus V stanza.	
+_9216831ADED3D2AE	bfiss01	Strike I	a	the				Strike I stanza.	
+_4AE1B8DC969E0760	bfisc01	Strike Stamina I	a	the				Strike Stamina I stanza.	
+_616A550B1C049174	bfiss02	Strike II	a	the				Strike II stanza.	
+_D0028FDA930F9639	bfisc02	Strike Stamina II	a	the				Strike Stamina II stanza.	
+_B05F5DEACAA2B2F1	bfiss03	Strike III	a	the				Strike III stanza.	
+_530BCBB442ED0395	bfisc03	Strike Stamina III	a	the				Strike Stamina III stanza.	
+_D548408E10544E90	bfirp01	Reel I	a	the				Reel I stanza.	
+_78F4AE582E391637	bfirc01	Reel Stamina I	a	the				Reel Stamina I stanza.	
+_99A743789BF12387	bfirp02	Reel II	a	the				Reel II stanza.	
+_FB9381553209793B	bfirc02	Reel Stamina II	a	the				Reel Stamina II stanza.	
+_4046F4EFCC234380	bfirp03	Reel III	a	the				Reel III stanza.	
+_A3727EAB2F4FCD2F	bfirc03	Reel Stamina III	a	the				Reel Stamina III stanza.	
+_99A743859B115787	bfirp04	Reel IV	a	the				Reel IV stanza.	
+_FB9381623229AD3B	bfirc04	Reel Stamina IV	a	the				Reel Stamina IV stanza.	
+_D548408E10654E9D	bfirp05	Reel V	a	the				Reel V stanza.	
+_78F4AE582E4A1644	bfirc05	Reel Stamina V	a	the				Reel Stamina V stanza.	
+_99A74378DE312394	bfirp06	Reel VI	a	the				Reel VI stanza.	
+_FB93815575497948	bfirc06	Reel Stamina VI	a	the				Reel Stamina VI stanza.	
+_4046F4FCCC63438D	bfirp07	Reel VII	a	the				Reel VII stanza.	
+_A3727EB82F8FCD3C	bfirc07	Reel Stamina VII	a	the				Reel Stamina VII stanza.	
+_4F2CE5B19D93FA61	bfirp08	Reel VIII	a	the				Reel VIII stanza.	
+_AF89EB3A508F7014	bfirc08	Reel Stamina VIII	a	the				Reel Stamina VIII stanza.	
+_99A743879B615F87	bfirp09	Reel IX	a	the				Reel IX stanza.	
+_FB9381643279B53B	bfirc09	Reel Stamina IX	a	the				Reel Stamina IX stanza.	
+_D548408E1035529F	bfirp10	Reel X	a	the				Reel X stanza.	
+_78F4AE582E1A1A46	bfirc10	Reel Stamina X	a	the				Reel Stamina X stanza.	
+_561858924D544E8D	bfigt01	Give I	a	the				Give I stanza.	
+_F9C4C65C6B391630	bfigc01	Give Stamina I	a	the				Give Stamina I stanza.	
+_D786877CD8F1079C	bfigt02	Give II	a	the				Give II stanza.	
+_3972C5596F095D4C	bfigc02	Give Stamina II	a	the				Give Stamina II stanza.	
+_BAD638F309B38788	bfigt03	Give III	a	the				Give III stanza.	
+_1D02C2AF6CDF1133	bfigc03	Give Stamina III	a	the				Give Stamina III stanza.	
+_D7868789D8113B9C	bfigt04	Give IV	a	the				Give IV stanza.	
+_3972C5666F29914C	bfigc04	Give Stamina IV	a	the				Give Stamina IV stanza.	
+_561858924D654E9A	bfigt05	Give V	a	the				Give V stanza.	
+_F9C4C65C6B4A163D	bfigc05	Give Stamina V	a	the				Give Stamina V stanza.	
+_D786877C1B3107A9	bfigt06	Give VI	a	the				Give VI stanza.	
+_3972C559B2495D59	bfigc06	Give Stamina VI	a	the				Give Stamina VI stanza.	
+_BAD6380009F38795	bfigt07	Give VII	a	the				Give VII stanza.	
+_1D02C2BC6C1F1140	bfigc07	Give Stamina VII	a	the				Give Stamina VII stanza.	
+_8CBC29B518A40A5A	bfigt08	Give VIII	a	the				Give VIII stanza.	
+_EC192F3ECBA08009	bfigc08	Give Stamina VIII	a	the				Give Stamina VIII stanza.	
+_D786878BD861439C	bfigt09	Give IX	a	the				Give IX stanza.	
+_3972C5686F79994C	bfigc09	Give Stamina IX	a	the				Give Stamina IX stanza.	
+_561858924D35529C	bfigt10	Give X	a	the				Give X stanza.	
+_F9C4C65C6B1A1A3F	bfigc10	Give Stamina X	a	the				Give Stamina X stanza.	
+_158844914C544E92	bficq01	Chum I	a	the				Chum I stanza.	
+_486A4383326BA4C5	bficc01	Chum Focus I	a	the				Chum Focus I stanza.	
+_96C6837BD7F12798	bficq02	Chum II	a	the				Chum II stanza.	
+_DF0FE95EFAFBE773	bficc02	Chum Focus II	a	the				Chum Focus II stanza.	
+_B85634F208338384	bficq03	Chum III	a	the				Chum III stanza.	
+_6F5399672AA8A713	bficc03	Chum Focus III	a	the				Chum Focus III stanza.	
+_96C68388D7115B98	bficq04	Chum IV	a	the				Chum IV stanza.	
+_220FE95EFA1BE780	bficc04	Chum Focus IV	a	the				Chum Focus IV stanza.	
+_158844914C654E9F	bficq05	Chum V	a	the				Chum V stanza.	
+_480C438332ABA4C5	bficc05	Chum Focus V	a	the				Chum Focus V stanza.	

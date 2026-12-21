@@ -13,5 +13,11 @@
       <ATOM Name="Icon" Value="ico_over_fauna.png"/>
       <ATOM Name="IconBack" Value="bk_generic_brick.png"/>
     </STRUCT>
+    <STRUCT Name="Mandatory">
+      <ATOM Name="f0" Value="BFIAQ"/>
+    </STRUCT>
+    <STRUCT Name="Credit">
+      <ATOM Name="f0" Value="BFIAC"/>
+    </STRUCT>
   </STRUCT>
 </FORM>

@@ -74964,3 +74964,52 @@ FISHING_FIGHT_WEAK ()
 
 }
 
+// HASH_VALUE 13E77B7C6CD89FCE
+FISHING_FIGHT_RUN ()
+{
+			[&CHK&¡El pez huye! ¡Dale cuerda!]
+
+}
+
+// HASH_VALUE 13E7BB245409BFCE
+FISHING_FIGHT_TIRE ()
+{
+			[&CHK&¡El pez se agota! ¡Recoge!]
+
+}
+
+// HASH_VALUE DF10C800859BE9C4
+FISHING_WRONG_ACTION ()
+{
+			[&CHK&¡Acción incorrecta! ¡El pez reacciona mal!]
+
+}
+
+// HASH_VALUE 21A7E3D5DE00681E
+FISHING_NO_STAMINA ()
+{
+			[&CHK&¡Estás demasiado agotado para pescar!]
+
+}
+
+// HASH_VALUE A90D719D2D3A4CCD
+FISHING_CHUMMED ()
+{
+			[&CHK&¡Has cebado! Los peces se acercan.]
+
+}
+
+// HASH_VALUE 4FA63023E122AB2D
+FISHING_CHUM_ACTIVE ()
+{
+			[&CHK&¡La carnada atrae a los peces!]
+
+}
+
+// HASH_VALUE FC09AB8CF3AF0F85
+FISHING_ROD_QUALITY_LOW ()
+{
+			[&CHK&¡Tu caña es demasiado débil para este pez!]
+
+}
+
