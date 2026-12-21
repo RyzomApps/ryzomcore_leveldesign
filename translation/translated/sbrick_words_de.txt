@@ -4525,3 +4525,75 @@ _2678367DAD04F093	bczmea41_zts_2	Zähmstab - Mittlere Qualität	Zähmstab - Mitt
 _867BC036795537AC	bczmea42_zts_3	Zähmstab - Hohe Qualität	Zähmstab - Hohe Qualität	Zähmstab - Hohe Qualität	Zähmstab - Hohe Qualität	ein	der		die	Handwerksplan für Zoraï-Zähmstäbe in hohe Qualität.	
 _2C6EE662396EAC2A	bfia01	Angeln	Angeln	Angeln	Angeln	ein	das		 	Stanza zum Angeln	
 _B0C8C65A844CCFB2	bcctea01	Handwerksplan: Angel	Handwerksplan: Angel	Handwerksplan: Angeln	Handwerksplan: Angeln	ein	der		die	Angel	Angel
+_DD753E5B3944048E	bfia02	Grundangeln	Grundangeln	Grundangeln	Grundangeln	ein	das		 	Stanza zum Grundangeln	
+_2FB2FD2248CAA0DC	bfia03	Spinnangeln	Spinnangeln	Spinnangeln	Spinnangeln	ein	das		 	Stanza zum Spinnangeln	
+_69A9B499EA53C35E	bfis01	Anschlagen	Anschlagen	Anschlagen	Anschlagen	ein	das		 	Stanza zum Anschlagen	
+_ED44948EE5A5C23A	bfir01	Einholen	Einholen	Einholen	Einholen	ein	das		 	Stanza zum Einholen	
+_67445CB0E892C23A	bfig01	Schnurgeben	Schnurgeben	Schnurgeben	Schnurgeben	ein	das		 	Stanza zum Schnurgeben	
+_65449CAE28D2C23A	bfic01	Futterwolke	Futterwolke	Futterwolke	Futterwolke	eine	die		 	Stanza zur Futterwolke	
+_F20B41025086A3C2	bfiaq01	Einfacher Wurf	Einfacher Wurf	Einfacher Wurf	Einfacher Wurf	ein	der		 	Stanza zum Einfacher Wurf	
+_C84C3375326BA4C5	bfiac01	Wurf-Fokus I	Wurf-Fokus I	Wurf-Fokus I	Wurf-Fokus I	ein	der		 	Stanza zum Wurf-Fokus I	
+_953EBDB5A3666A6E	bfiaq02	Feiner Wurf	Feiner Wurf	Feiner Wurf	Feiner Wurf	ein	der		 	Stanza zum Feiner Wurf	
+_2160C557FAFBE773	bfiac02	Wurf-Fokus II	Wurf-Fokus II	Wurf-Fokus II	Wurf-Fokus II	ein	der		 	Stanza zum Wurf-Fokus II	
+_429E4C201E676FC7	bfiaq03	Erlesener Wurf	Erlesener Wurf	Erlesener Wurf	Erlesener Wurf	ein	der		 	Stanza zum Erlesener Wurf	
+_6E5491602AA8A71A	bfiac03	Wurf-Fokus III	Wurf-Fokus III	Wurf-Fokus III	Wurf-Fokus III	ein	der		 	Stanza zum Wurf-Fokus III	
+_9222DE35264F5C99	bfiaq04	Vortrefflicher Wurf	Vortrefflicher Wurf	Vortrefflicher Wurf	Vortrefflicher Wurf	ein	der		 	Stanza zum Vortrefflicher Wurf	
+_6460C557FA1BE780	bfiac04	Wurf-Fokus IV	Wurf-Fokus IV	Wurf-Fokus IV	Wurf-Fokus IV	ein	der		 	Stanza zum Wurf-Fokus IV	
+_6A72B57920435421	bfiaq05	Vollkommener Wurf	Vollkommener Wurf	Vollkommener Wurf	Vollkommener Wurf	ein	der		 	Stanza zum Vollkommener Wurf	
+_C8EE337532ABA4C5	bfiac05	Wurf-Fokus V	Wurf-Fokus V	Wurf-Fokus V	Wurf-Fokus V	ein	der		 	Stanza zum Wurf-Fokus V	
+_9216831ADED3D2AE	bfiss01	Anschlagen I	Anschlagen I	Anschlagen I	Anschlagen I	ein	das		 	Stanza zum Anschlagen I	
+_4AE1B8DC969E0760	bfisc01	Anschlag-Ausdauer I	Anschlag-Ausdauer I	Anschlag-Ausdauer I	Anschlag-Ausdauer I	eine	die		 	Stanza zur Anschlag-Ausdauer I	
+_616A550B1C049174	bfiss02	Anschlagen II	Anschlagen II	Anschlagen II	Anschlagen II	ein	das		 	Stanza zum Anschlagen II	
+_D0028FDA930F9639	bfisc02	Anschlag-Ausdauer II	Anschlag-Ausdauer II	Anschlag-Ausdauer II	Anschlag-Ausdauer II	eine	die		 	Stanza zur Anschlag-Ausdauer II	
+_B05F5DEACAA2B2F1	bfiss03	Anschlagen III	Anschlagen III	Anschlagen III	Anschlagen III	ein	das		 	Stanza zum Anschlagen III	
+_530BCBB442ED0395	bfisc03	Anschlag-Ausdauer III	Anschlag-Ausdauer III	Anschlag-Ausdauer III	Anschlag-Ausdauer III	eine	die		 	Stanza zur Anschlag-Ausdauer III	
+_D548408E10544E90	bfirp01	Einholen I	Einholen I	Einholen I	Einholen I	ein	das		 	Stanza zum Einholen I	
+_78F4AE582E391637	bfirc01	Einholen-Ausdauer I	Einholen-Ausdauer I	Einholen-Ausdauer I	Einholen-Ausdauer I	eine	die		 	Stanza zur Einholen-Ausdauer I	
+_99A743789BF12387	bfirp02	Einholen II	Einholen II	Einholen II	Einholen II	ein	das		 	Stanza zum Einholen II	
+_FB9381553209793B	bfirc02	Einholen-Ausdauer II	Einholen-Ausdauer II	Einholen-Ausdauer II	Einholen-Ausdauer II	eine	die		 	Stanza zur Einholen-Ausdauer II	
+_4046F4EFCC234380	bfirp03	Einholen III	Einholen III	Einholen III	Einholen III	ein	das		 	Stanza zum Einholen III	
+_A3727EAB2F4FCD2F	bfirc03	Einholen-Ausdauer III	Einholen-Ausdauer III	Einholen-Ausdauer III	Einholen-Ausdauer III	eine	die		 	Stanza zur Einholen-Ausdauer III	
+_99A743859B115787	bfirp04	Einholen IV	Einholen IV	Einholen IV	Einholen IV	ein	das		 	Stanza zum Einholen IV	
+_FB9381623229AD3B	bfirc04	Einholen-Ausdauer IV	Einholen-Ausdauer IV	Einholen-Ausdauer IV	Einholen-Ausdauer IV	eine	die		 	Stanza zur Einholen-Ausdauer IV	
+_D548408E10654E9D	bfirp05	Einholen V	Einholen V	Einholen V	Einholen V	ein	das		 	Stanza zum Einholen V	
+_78F4AE582E4A1644	bfirc05	Einholen-Ausdauer V	Einholen-Ausdauer V	Einholen-Ausdauer V	Einholen-Ausdauer V	eine	die		 	Stanza zur Einholen-Ausdauer V	
+_99A74378DE312394	bfirp06	Einholen VI	Einholen VI	Einholen VI	Einholen VI	ein	das		 	Stanza zum Einholen VI	
+_FB93815575497948	bfirc06	Einholen-Ausdauer VI	Einholen-Ausdauer VI	Einholen-Ausdauer VI	Einholen-Ausdauer VI	eine	die		 	Stanza zur Einholen-Ausdauer VI	
+_4046F4FCCC63438D	bfirp07	Einholen VII	Einholen VII	Einholen VII	Einholen VII	ein	das		 	Stanza zum Einholen VII	
+_A3727EB82F8FCD3C	bfirc07	Einholen-Ausdauer VII	Einholen-Ausdauer VII	Einholen-Ausdauer VII	Einholen-Ausdauer VII	eine	die		 	Stanza zur Einholen-Ausdauer VII	
+_4F2CE5B19D93FA61	bfirp08	Einholen VIII	Einholen VIII	Einholen VIII	Einholen VIII	ein	das		 	Stanza zum Einholen VIII	
+_AF89EB3A508F7014	bfirc08	Einholen-Ausdauer VIII	Einholen-Ausdauer VIII	Einholen-Ausdauer VIII	Einholen-Ausdauer VIII	eine	die		 	Stanza zur Einholen-Ausdauer VIII	
+_99A743879B615F87	bfirp09	Einholen IX	Einholen IX	Einholen IX	Einholen IX	ein	das		 	Stanza zum Einholen IX	
+_FB9381643279B53B	bfirc09	Einholen-Ausdauer IX	Einholen-Ausdauer IX	Einholen-Ausdauer IX	Einholen-Ausdauer IX	eine	die		 	Stanza zur Einholen-Ausdauer IX	
+_D548408E1035529F	bfirp10	Einholen X	Einholen X	Einholen X	Einholen X	ein	das		 	Stanza zum Einholen X	
+_78F4AE582E1A1A46	bfirc10	Einholen-Ausdauer X	Einholen-Ausdauer X	Einholen-Ausdauer X	Einholen-Ausdauer X	eine	die		 	Stanza zur Einholen-Ausdauer X	
+_561858924D544E8D	bfigt01	Schnurgeben I	Schnurgeben I	Schnurgeben I	Schnurgeben I	ein	das		 	Stanza zum Schnurgeben I	
+_F9C4C65C6B391630	bfigc01	Schnurgeben-Ausdauer I	Schnurgeben-Ausdauer I	Schnurgeben-Ausdauer I	Schnurgeben-Ausdauer I	eine	die		 	Stanza zur Schnurgeben-Ausdauer I	
+_D786877CD8F1079C	bfigt02	Schnurgeben II	Schnurgeben II	Schnurgeben II	Schnurgeben II	ein	das		 	Stanza zum Schnurgeben II	
+_3972C5596F095D4C	bfigc02	Schnurgeben-Ausdauer II	Schnurgeben-Ausdauer II	Schnurgeben-Ausdauer II	Schnurgeben-Ausdauer II	eine	die		 	Stanza zur Schnurgeben-Ausdauer II	
+_BAD638F309B38788	bfigt03	Schnurgeben III	Schnurgeben III	Schnurgeben III	Schnurgeben III	ein	das		 	Stanza zum Schnurgeben III	
+_1D02C2AF6CDF1133	bfigc03	Schnurgeben-Ausdauer III	Schnurgeben-Ausdauer III	Schnurgeben-Ausdauer III	Schnurgeben-Ausdauer III	eine	die		 	Stanza zur Schnurgeben-Ausdauer III	
+_D7868789D8113B9C	bfigt04	Schnurgeben IV	Schnurgeben IV	Schnurgeben IV	Schnurgeben IV	ein	das		 	Stanza zum Schnurgeben IV	
+_3972C5666F29914C	bfigc04	Schnurgeben-Ausdauer IV	Schnurgeben-Ausdauer IV	Schnurgeben-Ausdauer IV	Schnurgeben-Ausdauer IV	eine	die		 	Stanza zur Schnurgeben-Ausdauer IV	
+_561858924D654E9A	bfigt05	Schnurgeben V	Schnurgeben V	Schnurgeben V	Schnurgeben V	ein	das		 	Stanza zum Schnurgeben V	
+_F9C4C65C6B4A163D	bfigc05	Schnurgeben-Ausdauer V	Schnurgeben-Ausdauer V	Schnurgeben-Ausdauer V	Schnurgeben-Ausdauer V	eine	die		 	Stanza zur Schnurgeben-Ausdauer V	
+_D786877C1B3107A9	bfigt06	Schnurgeben VI	Schnurgeben VI	Schnurgeben VI	Schnurgeben VI	ein	das		 	Stanza zum Schnurgeben VI	
+_3972C559B2495D59	bfigc06	Schnurgeben-Ausdauer VI	Schnurgeben-Ausdauer VI	Schnurgeben-Ausdauer VI	Schnurgeben-Ausdauer VI	eine	die		 	Stanza zur Schnurgeben-Ausdauer VI	
+_BAD6380009F38795	bfigt07	Schnurgeben VII	Schnurgeben VII	Schnurgeben VII	Schnurgeben VII	ein	das		 	Stanza zum Schnurgeben VII	
+_1D02C2BC6C1F1140	bfigc07	Schnurgeben-Ausdauer VII	Schnurgeben-Ausdauer VII	Schnurgeben-Ausdauer VII	Schnurgeben-Ausdauer VII	eine	die		 	Stanza zur Schnurgeben-Ausdauer VII	
+_8CBC29B518A40A5A	bfigt08	Schnurgeben VIII	Schnurgeben VIII	Schnurgeben VIII	Schnurgeben VIII	ein	das		 	Stanza zum Schnurgeben VIII	
+_EC192F3ECBA08009	bfigc08	Schnurgeben-Ausdauer VIII	Schnurgeben-Ausdauer VIII	Schnurgeben-Ausdauer VIII	Schnurgeben-Ausdauer VIII	eine	die		 	Stanza zur Schnurgeben-Ausdauer VIII	
+_D786878BD861439C	bfigt09	Schnurgeben IX	Schnurgeben IX	Schnurgeben IX	Schnurgeben IX	ein	das		 	Stanza zum Schnurgeben IX	
+_3972C5686F79994C	bfigc09	Schnurgeben-Ausdauer IX	Schnurgeben-Ausdauer IX	Schnurgeben-Ausdauer IX	Schnurgeben-Ausdauer IX	eine	die		 	Stanza zur Schnurgeben-Ausdauer IX	
+_561858924D35529C	bfigt10	Schnurgeben X	Schnurgeben X	Schnurgeben X	Schnurgeben X	ein	das		 	Stanza zum Schnurgeben X	
+_F9C4C65C6B1A1A3F	bfigc10	Schnurgeben-Ausdauer X	Schnurgeben-Ausdauer X	Schnurgeben-Ausdauer X	Schnurgeben-Ausdauer X	eine	die		 	Stanza zur Schnurgeben-Ausdauer X	
+_158844914C544E92	bficq01	Futterwolke I	Futterwolke I	Futterwolke I	Futterwolke I	eine	die		 	Stanza zur Futterwolke I	
+_486A4383326BA4C5	bficc01	Futterwolken-Fokus I	Futterwolken-Fokus I	Futterwolken-Fokus I	Futterwolken-Fokus I	ein	der		 	Stanza zum Futterwolken-Fokus I	
+_96C6837BD7F12798	bficq02	Futterwolke II	Futterwolke II	Futterwolke II	Futterwolke II	eine	die		 	Stanza zur Futterwolke II	
+_DF0FE95EFAFBE773	bficc02	Futterwolken-Fokus II	Futterwolken-Fokus II	Futterwolken-Fokus II	Futterwolken-Fokus II	ein	der		 	Stanza zum Futterwolken-Fokus II	
+_B85634F208338384	bficq03	Futterwolke III	Futterwolke III	Futterwolke III	Futterwolke III	eine	die		 	Stanza zur Futterwolke III	
+_6F5399672AA8A713	bficc03	Futterwolken-Fokus III	Futterwolken-Fokus III	Futterwolken-Fokus III	Futterwolken-Fokus III	ein	der		 	Stanza zum Futterwolken-Fokus III	
+_96C68388D7115B98	bficq04	Futterwolke IV	Futterwolke IV	Futterwolke IV	Futterwolke IV	eine	die		 	Stanza zur Futterwolke IV	
+_220FE95EFA1BE780	bficc04	Futterwolken-Fokus IV	Futterwolken-Fokus IV	Futterwolken-Fokus IV	Futterwolken-Fokus IV	ein	der		 	Stanza zum Futterwolken-Fokus IV	
+_158844914C654E9F	bficq05	Futterwolke V	Futterwolke V	Futterwolke V	Futterwolke V	eine	die		 	Stanza zur Futterwolke V	
+_480C438332ABA4C5	bficc05	Futterwolken-Fokus V	Futterwolken-Fokus V	Futterwolken-Fokus V	Futterwolken-Fokus V	ein	der		 	Stanza zum Futterwolken-Fokus V	

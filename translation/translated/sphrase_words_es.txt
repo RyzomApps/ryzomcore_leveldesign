@@ -4061,3 +4061,45 @@ _A14AC9BD889A5245	abczmea41_zts_2	Plan de Vara de Doma Zoraï - Calidad Media		u
 _4064DEBC27D956EF	abczmea42_zts_3	Plan de Vara de Doma Zoraï - Calidad Alta		un	el				Plan de fabricación de varas de doma Zoraï de calidad alta.
 _9B857CA69ED4877C	abfia01	Pesca							Pesca.
 _407EEDA97AB17430	abcctea01	Plan de Caña de Pescar		un	el	Planes de Caña de Pescar		los	Plan de fabricación de Cañas de Pescar.
+_E816943314A19B99	abfia02	Pesca II							Pesca II.
+_60E4FB7A17F1838B	abfia03	Pesca III							Pesca III.
+_E8E7944014C19B99	abfia04	Pesca IV							Pesca IV.
+_674980667BCE9BA1	abfia05	Pesca V							Pesca V.
+_46206D25D403C00A	abfib01	Pesca al fondo I							Pesca al fondo I.
+_471085371F1F1213	abfib02	Pesca al fondo II							Pesca al fondo II.
+_0704CE1B4C773613	abfib03	Pesca al fondo III							Pesca al fondo III.
+_47108544623F1213	abfib04	Pesca al fondo IV							Pesca al fondo IV.
+_46206D25D4E5C00A	abfib05	Pesca al fondo V							Pesca al fondo V.
+_C42A0B0B6437376E	abfil01	Pesca con señuelo I							Pesca con señuelo I.
+_4D363D1FE4A457AD	abfil02	Pesca con señuelo II							Pesca con señuelo II.
+_7AFE8D1D5AC9548A	abfil03	Pesca con señuelo III							Pesca con señuelo III.
+_4D363D1FE4C48BBA	abfil04	Pesca con señuelo IV							Pesca con señuelo IV.
+_C4FB0B0B6477377B	abfil05	Pesca con señuelo V							Pesca con señuelo V.
+_EA28B4AB1D70846D	abfis01	Enganche I							Enganche I.
+_2749A87104BCA2AC	abfis02	Enganche II							Enganche II.
+_28D7C4670AB386A3	abfis03	Enganche III							Enganche III.
+_13E56262DB015382	abfir01	Recogida I							Recogida I.
+_40319894A1C4FF56	abfir02	Recogida II							Recogida II.
+_06884C8DD980D634	abfir03	Recogida III							Recogida III.
+_C1319894A1E43363	abfir04	Recogida IV							Recogida IV.
+_13B672621E41538F	abfir05	Recogida V							Recogida V.
+_84319894A104FF63	abfir06	Recogida VI							Recogida VI.
+_06884C8DD9C0E64E	abfir07	Recogida VII							Recogida VII.
+_16A8386146AE0751	abfir08	Recogida VIII							Recogida VIII.
+_02319894A1343B65	abfir09	Recogida IX							Recogida IX.
+_13D65E639FF15791	abfir10	Recogida X							Recogida X.
+_14C4A65F99410B88	abfig01	Dar cuerda I							Dar cuerda I.
+_40C194A91D240F40	abfig02	Dar cuerda II							Dar cuerda II.
+_43A8D49554CFD629	abfig03	Dar cuerda III							Dar cuerda III.
+_C1C194A91D44434D	abfig04	Dar cuerda IV							Dar cuerda IV.
+_1495B65FDC810B95	abfig05	Dar cuerda V							Dar cuerda V.
+_84C194A91D640F4D	abfig06	Dar cuerda VI							Dar cuerda VI.
+_43A8D495540FE643	abfig07	Dar cuerda VII							Dar cuerda VII.
+_54498C5A83AEDB46	abfig08	Dar cuerda VIII							Dar cuerda VIII.
+_02C194A91D944B4F	abfig09	Dar cuerda IX							Dar cuerda IX.
+_14B5A2605D310F97	abfig10	Dar cuerda X							Dar cuerda X.
+_D404A26657311B83	abfic01	Cebado I							Cebado I.
+_4041A0A7DED40B38	abfic02	Cebado II							Cebado II.
+_42A8CC93128FD625	abfic03	Cebado III							Cebado III.
+_C141A0A7DEF43F45	abfic04	Cebado IV							Cebado IV.
+_D4D5B2669A711B90	abfic05	Cebado V							Cebado V.

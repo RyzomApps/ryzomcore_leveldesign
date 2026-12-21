@@ -4061,3 +4061,45 @@ _A14AC9BD889A5245	abczmea41_zts_2	Zoraï Taming Stick Plan - Medium Quality		a	t
 _4064DEBC27D956EF	abczmea42_zts_3	Zoraï Taming Stick Plan - High Quality		a	the				Crafting plan for high quality Zoraï taming sticks.
 _9B857CA69ED4877C	abfia01	Fishing							Fishing
 _407EEDA97AB17430	abcctea01	Plan de Canne à Pêche		un	le	Plans de Canne à Pêche	des	les	Plan de création pour Canne à Pêche
+_E816943314A19B99	abfia02	Fishing II							Fishing II
+_60E4FB7A17F1838B	abfia03	Fishing III							Fishing III
+_E8E7944014C19B99	abfia04	Fishing IV							Fishing IV
+_674980667BCE9BA1	abfia05	Fishing V							Fishing V
+_46206D25D403C00A	abfib01	Bottom Fishing I							Bottom Fishing I
+_471085371F1F1213	abfib02	Bottom Fishing II							Bottom Fishing II
+_0704CE1B4C773613	abfib03	Bottom Fishing III							Bottom Fishing III
+_47108544623F1213	abfib04	Bottom Fishing IV							Bottom Fishing IV
+_46206D25D4E5C00A	abfib05	Bottom Fishing V							Bottom Fishing V
+_C42A0B0B6437376E	abfil01	Lure Fishing I							Lure Fishing I
+_4D363D1FE4A457AD	abfil02	Lure Fishing II							Lure Fishing II
+_7AFE8D1D5AC9548A	abfil03	Lure Fishing III							Lure Fishing III
+_4D363D1FE4C48BBA	abfil04	Lure Fishing IV							Lure Fishing IV
+_C4FB0B0B6477377B	abfil05	Lure Fishing V							Lure Fishing V
+_EA28B4AB1D70846D	abfis01	Strike I							Strike I
+_2749A87104BCA2AC	abfis02	Strike II							Strike II
+_28D7C4670AB386A3	abfis03	Strike III							Strike III
+_13E56262DB015382	abfir01	Reel I							Reel I
+_40319894A1C4FF56	abfir02	Reel II							Reel II
+_06884C8DD980D634	abfir03	Reel III							Reel III
+_C1319894A1E43363	abfir04	Reel IV							Reel IV
+_13B672621E41538F	abfir05	Reel V							Reel V
+_84319894A104FF63	abfir06	Reel VI							Reel VI
+_06884C8DD9C0E64E	abfir07	Reel VII							Reel VII
+_16A8386146AE0751	abfir08	Reel VIII							Reel VIII
+_02319894A1343B65	abfir09	Reel IX							Reel IX
+_13D65E639FF15791	abfir10	Reel X							Reel X
+_14C4A65F99410B88	abfig01	Give I							Give I
+_40C194A91D240F40	abfig02	Give II							Give II
+_43A8D49554CFD629	abfig03	Give III							Give III
+_C1C194A91D44434D	abfig04	Give IV							Give IV
+_1495B65FDC810B95	abfig05	Give V							Give V
+_84C194A91D640F4D	abfig06	Give VI							Give VI
+_43A8D495540FE643	abfig07	Give VII							Give VII
+_54498C5A83AEDB46	abfig08	Give VIII							Give VIII
+_02C194A91D944B4F	abfig09	Give IX							Give IX
+_14B5A2605D310F97	abfig10	Give X							Give X
+_D404A26657311B83	abfic01	Chum I							Chum I
+_4041A0A7DED40B38	abfic02	Chum II							Chum II
+_42A8CC93128FD625	abfic03	Chum III							Chum III
+_C141A0A7DEF43F45	abfic04	Chum IV							Chum IV
+_D4D5B2669A711B90	abfic05	Chum V							Chum V

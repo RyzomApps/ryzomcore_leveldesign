@@ -462,6 +462,20 @@
   <DEFINITION Label="BTSTA" Value="BTSTA"/>
   <DEFINITION Label="BAPA" Value="BAPA"/>
   <DEFINITION Label="BFIA" Value="BFIA"/>
+  <DEFINITION Label="BFIS" Value="BFIS"/>
+  <DEFINITION Label="BFIR" Value="BFIR"/>
+  <DEFINITION Label="BFIG" Value="BFIG"/>
+  <DEFINITION Label="BFIC" Value="BFIC"/>
+  <DEFINITION Label="BFIAQ" Value="BFIAQ"/>
+  <DEFINITION Label="BFISS" Value="BFISS"/>
+  <DEFINITION Label="BFIRP" Value="BFIRP"/>
+  <DEFINITION Label="BFIGT" Value="BFIGT"/>
+  <DEFINITION Label="BFICQ" Value="BFICQ"/>
+  <DEFINITION Label="BFIAC" Value="BFIAC"/>
+  <DEFINITION Label="BFISC" Value="BFISC"/>
+  <DEFINITION Label="BFIRC" Value="BFIRC"/>
+  <DEFINITION Label="BFIGC" Value="BFIGC"/>
+  <DEFINITION Label="BFICC" Value="BFICC"/>
   <DEFINITION Label="BTTR" Value="BTTR"/>
   <DEFINITION Label="BTTL" Value="BTTL"/>
   <DEFINITION Label="BTTOP" Value="BTTOP"/>

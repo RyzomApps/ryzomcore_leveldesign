@@ -82517,3 +82517,52 @@ FISHING_FIGHT_WEAK ()
 
 }
 
+// HASH_VALUE 13E77B7C6CD89FCE
+FISHING_FIGHT_RUN ()
+{
+			[&CHK&Рыба рвёт в сторону! Дай леску!]
+
+}
+
+// HASH_VALUE 13E7BB245409BFCE
+FISHING_FIGHT_TIRE ()
+{
+			[&CHK&Рыба устаёт! Подматывай!]
+
+}
+
+// HASH_VALUE DF10C800859BE9C4
+FISHING_WRONG_ACTION ()
+{
+			[&CHK&Не то действие! Рыба сопротивляется!]
+
+}
+
+// HASH_VALUE 21A7E3D5DE00681E
+FISHING_NO_STAMINA ()
+{
+			[&CHK&Слишком устал для рыбалки!]
+
+}
+
+// HASH_VALUE A90D719D2D3A4CCD
+FISHING_CHUMMED ()
+{
+			[&CHK&Вы прикормили воду! Рыба собирается.]
+
+}
+
+// HASH_VALUE 4FA63023E122AB2D
+FISHING_CHUM_ACTIVE ()
+{
+			[&CHK&Прикормка привлекает рыбу!]
+
+}
+
+// HASH_VALUE FC09AB8CF3AF0F85
+FISHING_ROD_QUALITY_LOW ()
+{
+			[&CHK&Удилище слишком слабое для этой рыбы!]
+
+}
+

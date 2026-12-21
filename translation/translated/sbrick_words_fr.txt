@@ -4525,3 +4525,75 @@ _2678367DAD04F093	bczmea41_zts_2	Plan de Création/Bâton d'apprivoisement zora�
 _867BC036795537AC	bczmea42_zts_3	Plan de Création/Bâton d'apprivoisement zoraï/Qlt Haute	un	le				Plan de fabrication de bâtons d'apprivoisement zoraï de haute qualité.	
 _2C6EE662396EAC2A	bfia01	Pêche	un	le	Pêche	des	les	Brique de pêche	
 _B0C8C65A844CCFB2	bcctea01	Plan de Canne à Pêche	un	le	Plan de Canne à Pêche	des	les	Brique de plan de création pour Canne à Pêche	
+_DD753E5B3944048E	bfia02	Pêche au fond	une	la	Pêche au fond	des	les	Brique de pêche : Pêche au fond	
+_2FB2FD2248CAA0DC	bfia03	Pêche au leurre	une	la	Pêche au leurre	des	les	Brique de pêche : Pêche au leurre	
+_69A9B499EA53C35E	bfis01	Ferrage	un	le	Ferrage	des	les	Brique de pêche : Ferrage	
+_ED44948EE5A5C23A	bfir01	Moulinage	un	le	Moulinage	des	les	Brique de pêche : Moulinage	
+_67445CB0E892C23A	bfig01	Don de fil	un	le	Don de fil	des	les	Brique de pêche : Don de fil	
+_65449CAE28D2C23A	bfic01	Amorçage	un	le	Amorçage	des	les	Brique de pêche : Amorçage	
+_F20B41025086A3C2	bfiaq01	Lancer simple	un	le	Lancer simple	des	les	Brique de pêche : Lancer simple	
+_C84C3375326BA4C5	bfiac01	Concentration du lancer I	une	la	Concentration du lancer I	des	les	Brique de pêche : Concentration du lancer I	
+_953EBDB5A3666A6E	bfiaq02	Lancer soigné	un	le	Lancer soigné	des	les	Brique de pêche : Lancer soigné	
+_2160C557FAFBE773	bfiac02	Concentration du lancer II	une	la	Concentration du lancer II	des	les	Brique de pêche : Concentration du lancer II	
+_429E4C201E676FC7	bfiaq03	Lancer choisi	un	le	Lancer choisi	des	les	Brique de pêche : Lancer choisi	
+_6E5491602AA8A71A	bfiac03	Concentration du lancer III	une	la	Concentration du lancer III	des	les	Brique de pêche : Concentration du lancer III	
+_9222DE35264F5C99	bfiaq04	Lancer exquis	un	le	Lancer exquis	des	les	Brique de pêche : Lancer exquis	
+_6460C557FA1BE780	bfiac04	Concentration du lancer IV	une	la	Concentration du lancer IV	des	les	Brique de pêche : Concentration du lancer IV	
+_6A72B57920435421	bfiaq05	Lancer suprême	un	le	Lancer suprême	des	les	Brique de pêche : Lancer suprême	
+_C8EE337532ABA4C5	bfiac05	Concentration du lancer V	une	la	Concentration du lancer V	des	les	Brique de pêche : Concentration du lancer V	
+_9216831ADED3D2AE	bfiss01	Ferrage I	un	le	Ferrage I	des	les	Brique de pêche : Ferrage I	
+_4AE1B8DC969E0760	bfisc01	Endurance du ferrage I	une	la	Endurance du ferrage I	des	les	Brique de pêche : Endurance du ferrage I	
+_616A550B1C049174	bfiss02	Ferrage II	un	le	Ferrage II	des	les	Brique de pêche : Ferrage II	
+_D0028FDA930F9639	bfisc02	Endurance du ferrage II	une	la	Endurance du ferrage II	des	les	Brique de pêche : Endurance du ferrage II	
+_B05F5DEACAA2B2F1	bfiss03	Ferrage III	un	le	Ferrage III	des	les	Brique de pêche : Ferrage III	
+_530BCBB442ED0395	bfisc03	Endurance du ferrage III	une	la	Endurance du ferrage III	des	les	Brique de pêche : Endurance du ferrage III	
+_D548408E10544E90	bfirp01	Moulinage I	un	le	Moulinage I	des	les	Brique de pêche : Moulinage I	
+_78F4AE582E391637	bfirc01	Endurance du moulinage I	une	la	Endurance du moulinage I	des	les	Brique de pêche : Endurance du moulinage I	
+_99A743789BF12387	bfirp02	Moulinage II	un	le	Moulinage II	des	les	Brique de pêche : Moulinage II	
+_FB9381553209793B	bfirc02	Endurance du moulinage II	une	la	Endurance du moulinage II	des	les	Brique de pêche : Endurance du moulinage II	
+_4046F4EFCC234380	bfirp03	Moulinage III	un	le	Moulinage III	des	les	Brique de pêche : Moulinage III	
+_A3727EAB2F4FCD2F	bfirc03	Endurance du moulinage III	une	la	Endurance du moulinage III	des	les	Brique de pêche : Endurance du moulinage III	
+_99A743859B115787	bfirp04	Moulinage IV	un	le	Moulinage IV	des	les	Brique de pêche : Moulinage IV	
+_FB9381623229AD3B	bfirc04	Endurance du moulinage IV	une	la	Endurance du moulinage IV	des	les	Brique de pêche : Endurance du moulinage IV	
+_D548408E10654E9D	bfirp05	Moulinage V	un	le	Moulinage V	des	les	Brique de pêche : Moulinage V	
+_78F4AE582E4A1644	bfirc05	Endurance du moulinage V	une	la	Endurance du moulinage V	des	les	Brique de pêche : Endurance du moulinage V	
+_99A74378DE312394	bfirp06	Moulinage VI	un	le	Moulinage VI	des	les	Brique de pêche : Moulinage VI	
+_FB93815575497948	bfirc06	Endurance du moulinage VI	une	la	Endurance du moulinage VI	des	les	Brique de pêche : Endurance du moulinage VI	
+_4046F4FCCC63438D	bfirp07	Moulinage VII	un	le	Moulinage VII	des	les	Brique de pêche : Moulinage VII	
+_A3727EB82F8FCD3C	bfirc07	Endurance du moulinage VII	une	la	Endurance du moulinage VII	des	les	Brique de pêche : Endurance du moulinage VII	
+_4F2CE5B19D93FA61	bfirp08	Moulinage VIII	un	le	Moulinage VIII	des	les	Brique de pêche : Moulinage VIII	
+_AF89EB3A508F7014	bfirc08	Endurance du moulinage VIII	une	la	Endurance du moulinage VIII	des	les	Brique de pêche : Endurance du moulinage VIII	
+_99A743879B615F87	bfirp09	Moulinage IX	un	le	Moulinage IX	des	les	Brique de pêche : Moulinage IX	
+_FB9381643279B53B	bfirc09	Endurance du moulinage IX	une	la	Endurance du moulinage IX	des	les	Brique de pêche : Endurance du moulinage IX	
+_D548408E1035529F	bfirp10	Moulinage X	un	le	Moulinage X	des	les	Brique de pêche : Moulinage X	
+_78F4AE582E1A1A46	bfirc10	Endurance du moulinage X	une	la	Endurance du moulinage X	des	les	Brique de pêche : Endurance du moulinage X	
+_561858924D544E8D	bfigt01	Don de fil I	un	le	Don de fil I	des	les	Brique de pêche : Don de fil I	
+_F9C4C65C6B391630	bfigc01	Endurance du don de fil I	une	la	Endurance du don de fil I	des	les	Brique de pêche : Endurance du don de fil I	
+_D786877CD8F1079C	bfigt02	Don de fil II	un	le	Don de fil II	des	les	Brique de pêche : Don de fil II	
+_3972C5596F095D4C	bfigc02	Endurance du don de fil II	une	la	Endurance du don de fil II	des	les	Brique de pêche : Endurance du don de fil II	
+_BAD638F309B38788	bfigt03	Don de fil III	un	le	Don de fil III	des	les	Brique de pêche : Don de fil III	
+_1D02C2AF6CDF1133	bfigc03	Endurance du don de fil III	une	la	Endurance du don de fil III	des	les	Brique de pêche : Endurance du don de fil III	
+_D7868789D8113B9C	bfigt04	Don de fil IV	un	le	Don de fil IV	des	les	Brique de pêche : Don de fil IV	
+_3972C5666F29914C	bfigc04	Endurance du don de fil IV	une	la	Endurance du don de fil IV	des	les	Brique de pêche : Endurance du don de fil IV	
+_561858924D654E9A	bfigt05	Don de fil V	un	le	Don de fil V	des	les	Brique de pêche : Don de fil V	
+_F9C4C65C6B4A163D	bfigc05	Endurance du don de fil V	une	la	Endurance du don de fil V	des	les	Brique de pêche : Endurance du don de fil V	
+_D786877C1B3107A9	bfigt06	Don de fil VI	un	le	Don de fil VI	des	les	Brique de pêche : Don de fil VI	
+_3972C559B2495D59	bfigc06	Endurance du don de fil VI	une	la	Endurance du don de fil VI	des	les	Brique de pêche : Endurance du don de fil VI	
+_BAD6380009F38795	bfigt07	Don de fil VII	un	le	Don de fil VII	des	les	Brique de pêche : Don de fil VII	
+_1D02C2BC6C1F1140	bfigc07	Endurance du don de fil VII	une	la	Endurance du don de fil VII	des	les	Brique de pêche : Endurance du don de fil VII	
+_8CBC29B518A40A5A	bfigt08	Don de fil VIII	un	le	Don de fil VIII	des	les	Brique de pêche : Don de fil VIII	
+_EC192F3ECBA08009	bfigc08	Endurance du don de fil VIII	une	la	Endurance du don de fil VIII	des	les	Brique de pêche : Endurance du don de fil VIII	
+_D786878BD861439C	bfigt09	Don de fil IX	un	le	Don de fil IX	des	les	Brique de pêche : Don de fil IX	
+_3972C5686F79994C	bfigc09	Endurance du don de fil IX	une	la	Endurance du don de fil IX	des	les	Brique de pêche : Endurance du don de fil IX	
+_561858924D35529C	bfigt10	Don de fil X	un	le	Don de fil X	des	les	Brique de pêche : Don de fil X	
+_F9C4C65C6B1A1A3F	bfigc10	Endurance du don de fil X	une	la	Endurance du don de fil X	des	les	Brique de pêche : Endurance du don de fil X	
+_158844914C544E92	bficq01	Amorçage I	un	le	Amorçage I	des	les	Brique de pêche : Amorçage I	
+_486A4383326BA4C5	bficc01	Concentration de l'amorçage I	une	la	Concentration de l'amorçage I	des	les	Brique de pêche : Concentration de l'amorçage I	
+_96C6837BD7F12798	bficq02	Amorçage II	un	le	Amorçage II	des	les	Brique de pêche : Amorçage II	
+_DF0FE95EFAFBE773	bficc02	Concentration de l'amorçage II	une	la	Concentration de l'amorçage II	des	les	Brique de pêche : Concentration de l'amorçage II	
+_B85634F208338384	bficq03	Amorçage III	un	le	Amorçage III	des	les	Brique de pêche : Amorçage III	
+_6F5399672AA8A713	bficc03	Concentration de l'amorçage III	une	la	Concentration de l'amorçage III	des	les	Brique de pêche : Concentration de l'amorçage III	
+_96C68388D7115B98	bficq04	Amorçage IV	un	le	Amorçage IV	des	les	Brique de pêche : Amorçage IV	
+_220FE95EFA1BE780	bficc04	Concentration de l'amorçage IV	une	la	Concentration de l'amorçage IV	des	les	Brique de pêche : Concentration de l'amorçage IV	
+_158844914C654E9F	bficq05	Amorçage V	un	le	Amorçage V	des	les	Brique de pêche : Amorçage V	
+_480C438332ABA4C5	bficc05	Concentration de l'amorçage V	une	la	Concentration de l'amorçage V	des	les	Brique de pêche : Concentration de l'amorçage V	

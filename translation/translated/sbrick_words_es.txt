@@ -4525,3 +4525,75 @@ _2678367DAD04F093	bczmea41_zts_2	Vara de Doma - Calidad Media	una	la			las	Plan 
 _867BC036795537AC	bczmea42_zts_3	Vara de Doma - Calidad Alta	una	la			las	Plan de fabricación de varas de doma Zoraï de calidad alta.	
 _2C6EE662396EAC2A	bfia01	Pesca	un	el				Estancia de pesca.	
 _B0C8C65A844CCFB2	bcctea01	Plan de Caña de Pescar	un	el	Planes de Caña de Pescar		los	Plan de fabricación para Cañas de Pescar.	
+_DD753E5B3944048E	bfia02	Pesca al fondo	una	la				Estancia: Pesca al fondo.	
+_2FB2FD2248CAA0DC	bfia03	Pesca con señuelo	una	la				Estancia: Pesca con señuelo.	
+_69A9B499EA53C35E	bfis01	Enganche	un	el				Estancia: Enganche.	
+_ED44948EE5A5C23A	bfir01	Recogida	una	la				Estancia: Recogida.	
+_67445CB0E892C23A	bfig01	Dar cuerda	un	el				Estancia: Dar cuerda.	
+_65449CAE28D2C23A	bfic01	Cebado	un	el				Estancia: Cebado.	
+_F20B41025086A3C2	bfiaq01	Lance básico	un	el				Estancia: Lance básico.	
+_C84C3375326BA4C5	bfiac01	Foco de lance I	un	el				Estancia: Foco de lance I.	
+_953EBDB5A3666A6E	bfiaq02	Lance fino	un	el				Estancia: Lance fino.	
+_2160C557FAFBE773	bfiac02	Foco de lance II	un	el				Estancia: Foco de lance II.	
+_429E4C201E676FC7	bfiaq03	Lance selecto	un	el				Estancia: Lance selecto.	
+_6E5491602AA8A71A	bfiac03	Foco de lance III	un	el				Estancia: Foco de lance III.	
+_9222DE35264F5C99	bfiaq04	Lance exquisito	un	el				Estancia: Lance exquisito.	
+_6460C557FA1BE780	bfiac04	Foco de lance IV	un	el				Estancia: Foco de lance IV.	
+_6A72B57920435421	bfiaq05	Lance supremo	un	el				Estancia: Lance supremo.	
+_C8EE337532ABA4C5	bfiac05	Foco de lance V	un	el				Estancia: Foco de lance V.	
+_9216831ADED3D2AE	bfiss01	Enganche I	un	el				Estancia: Enganche I.	
+_4AE1B8DC969E0760	bfisc01	Resistencia de enganche I	una	la				Estancia: Resistencia de enganche I.	
+_616A550B1C049174	bfiss02	Enganche II	un	el				Estancia: Enganche II.	
+_D0028FDA930F9639	bfisc02	Resistencia de enganche II	una	la				Estancia: Resistencia de enganche II.	
+_B05F5DEACAA2B2F1	bfiss03	Enganche III	un	el				Estancia: Enganche III.	
+_530BCBB442ED0395	bfisc03	Resistencia de enganche III	una	la				Estancia: Resistencia de enganche III.	
+_D548408E10544E90	bfirp01	Recogida I	una	la				Estancia: Recogida I.	
+_78F4AE582E391637	bfirc01	Resistencia de recogida I	una	la				Estancia: Resistencia de recogida I.	
+_99A743789BF12387	bfirp02	Recogida II	una	la				Estancia: Recogida II.	
+_FB9381553209793B	bfirc02	Resistencia de recogida II	una	la				Estancia: Resistencia de recogida II.	
+_4046F4EFCC234380	bfirp03	Recogida III	una	la				Estancia: Recogida III.	
+_A3727EAB2F4FCD2F	bfirc03	Resistencia de recogida III	una	la				Estancia: Resistencia de recogida III.	
+_99A743859B115787	bfirp04	Recogida IV	una	la				Estancia: Recogida IV.	
+_FB9381623229AD3B	bfirc04	Resistencia de recogida IV	una	la				Estancia: Resistencia de recogida IV.	
+_D548408E10654E9D	bfirp05	Recogida V	una	la				Estancia: Recogida V.	
+_78F4AE582E4A1644	bfirc05	Resistencia de recogida V	una	la				Estancia: Resistencia de recogida V.	
+_99A74378DE312394	bfirp06	Recogida VI	una	la				Estancia: Recogida VI.	
+_FB93815575497948	bfirc06	Resistencia de recogida VI	una	la				Estancia: Resistencia de recogida VI.	
+_4046F4FCCC63438D	bfirp07	Recogida VII	una	la				Estancia: Recogida VII.	
+_A3727EB82F8FCD3C	bfirc07	Resistencia de recogida VII	una	la				Estancia: Resistencia de recogida VII.	
+_4F2CE5B19D93FA61	bfirp08	Recogida VIII	una	la				Estancia: Recogida VIII.	
+_AF89EB3A508F7014	bfirc08	Resistencia de recogida VIII	una	la				Estancia: Resistencia de recogida VIII.	
+_99A743879B615F87	bfirp09	Recogida IX	una	la				Estancia: Recogida IX.	
+_FB9381643279B53B	bfirc09	Resistencia de recogida IX	una	la				Estancia: Resistencia de recogida IX.	
+_D548408E1035529F	bfirp10	Recogida X	una	la				Estancia: Recogida X.	
+_78F4AE582E1A1A46	bfirc10	Resistencia de recogida X	una	la				Estancia: Resistencia de recogida X.	
+_561858924D544E8D	bfigt01	Dar cuerda I	un	el				Estancia: Dar cuerda I.	
+_F9C4C65C6B391630	bfigc01	Resistencia de dar cuerda I	una	la				Estancia: Resistencia de dar cuerda I.	
+_D786877CD8F1079C	bfigt02	Dar cuerda II	un	el				Estancia: Dar cuerda II.	
+_3972C5596F095D4C	bfigc02	Resistencia de dar cuerda II	una	la				Estancia: Resistencia de dar cuerda II.	
+_BAD638F309B38788	bfigt03	Dar cuerda III	un	el				Estancia: Dar cuerda III.	
+_1D02C2AF6CDF1133	bfigc03	Resistencia de dar cuerda III	una	la				Estancia: Resistencia de dar cuerda III.	
+_D7868789D8113B9C	bfigt04	Dar cuerda IV	un	el				Estancia: Dar cuerda IV.	
+_3972C5666F29914C	bfigc04	Resistencia de dar cuerda IV	una	la				Estancia: Resistencia de dar cuerda IV.	
+_561858924D654E9A	bfigt05	Dar cuerda V	un	el				Estancia: Dar cuerda V.	
+_F9C4C65C6B4A163D	bfigc05	Resistencia de dar cuerda V	una	la				Estancia: Resistencia de dar cuerda V.	
+_D786877C1B3107A9	bfigt06	Dar cuerda VI	un	el				Estancia: Dar cuerda VI.	
+_3972C559B2495D59	bfigc06	Resistencia de dar cuerda VI	una	la				Estancia: Resistencia de dar cuerda VI.	
+_BAD6380009F38795	bfigt07	Dar cuerda VII	un	el				Estancia: Dar cuerda VII.	
+_1D02C2BC6C1F1140	bfigc07	Resistencia de dar cuerda VII	una	la				Estancia: Resistencia de dar cuerda VII.	
+_8CBC29B518A40A5A	bfigt08	Dar cuerda VIII	un	el				Estancia: Dar cuerda VIII.	
+_EC192F3ECBA08009	bfigc08	Resistencia de dar cuerda VIII	una	la				Estancia: Resistencia de dar cuerda VIII.	
+_D786878BD861439C	bfigt09	Dar cuerda IX	un	el				Estancia: Dar cuerda IX.	
+_3972C5686F79994C	bfigc09	Resistencia de dar cuerda IX	una	la				Estancia: Resistencia de dar cuerda IX.	
+_561858924D35529C	bfigt10	Dar cuerda X	un	el				Estancia: Dar cuerda X.	
+_F9C4C65C6B1A1A3F	bfigc10	Resistencia de dar cuerda X	una	la				Estancia: Resistencia de dar cuerda X.	
+_158844914C544E92	bficq01	Cebado I	un	el				Estancia: Cebado I.	
+_486A4383326BA4C5	bficc01	Foco de cebado I	un	el				Estancia: Foco de cebado I.	
+_96C6837BD7F12798	bficq02	Cebado II	un	el				Estancia: Cebado II.	
+_DF0FE95EFAFBE773	bficc02	Foco de cebado II	un	el				Estancia: Foco de cebado II.	
+_B85634F208338384	bficq03	Cebado III	un	el				Estancia: Cebado III.	
+_6F5399672AA8A713	bficc03	Foco de cebado III	un	el				Estancia: Foco de cebado III.	
+_96C68388D7115B98	bficq04	Cebado IV	un	el				Estancia: Cebado IV.	
+_220FE95EFA1BE780	bficc04	Foco de cebado IV	un	el				Estancia: Foco de cebado IV.	
+_158844914C654E9F	bficq05	Cebado V	un	el				Estancia: Cebado V.	
+_480C438332ABA4C5	bficc05	Foco de cebado V	un	el				Estancia: Foco de cebado V.	

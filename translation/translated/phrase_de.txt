@@ -81404,3 +81404,52 @@ FISHING_FIGHT_WEAK ()
 
 }
 
+// HASH_VALUE 13E77B7C6CD89FCE
+FISHING_FIGHT_RUN ()
+{
+			[&CHK&Der Fisch zieht los! Gib Schnur!]
+
+}
+
+// HASH_VALUE 13E7BB245409BFCE
+FISHING_FIGHT_TIRE ()
+{
+			[&CHK&Der Fisch wird müde! Hole ihn ein!]
+
+}
+
+// HASH_VALUE DF10C800859BE9C4
+FISHING_WRONG_ACTION ()
+{
+			[&CHK&Falsche Aktion! Der Fisch reagiert schlecht!]
+
+}
+
+// HASH_VALUE 21A7E3D5DE00681E
+FISHING_NO_STAMINA ()
+{
+			[&CHK&Du bist zu erschöpft zum Fischen!]
+
+}
+
+// HASH_VALUE A90D719D2D3A4CCD
+FISHING_CHUMMED ()
+{
+			[&CHK&Du bringst Futter aus! Fische versammeln sich.]
+
+}
+
+// HASH_VALUE 4FA63023E122AB2D
+FISHING_CHUM_ACTIVE ()
+{
+			[&CHK&Das Futter lockt Fische an!]
+
+}
+
+// HASH_VALUE FC09AB8CF3AF0F85
+FISHING_ROD_QUALITY_LOW ()
+{
+			[&CHK&Deine Rute ist zu schwach für diesen Fisch!]
+
+}
+

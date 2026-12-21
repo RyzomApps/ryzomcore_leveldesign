@@ -4525,3 +4525,75 @@ _2678367DAD04F093	bczmea41_zts_2	Taming Stick - Medium Quality		a	the				Craftin
 _867BC036795537AC	bczmea42_zts_3	Taming Stick - High Quality		a	the				Crafting plan for High Quality Zoraï taming sticks.		
 _2C6EE662396EAC2A	bfia01	釣り							釣りのスタンザです。		
 _B0C8C65A844CCFB2	bcctea01	釣竿の設計図				釣竿の設計図			釣竿の設計図です。		
+_DD753E5B3944048E	bfia02	底釣り							底釣りのスタンザです。		
+_2FB2FD2248CAA0DC	bfia03	ルアー釣り							ルアー釣りのスタンザです。		
+_69A9B499EA53C35E	bfis01	合わせ							合わせのスタンザです。		
+_ED44948EE5A5C23A	bfir01	巻き上げ							巻き上げのスタンザです。		
+_67445CB0E892C23A	bfig01	糸送り							糸送りのスタンザです。		
+_65449CAE28D2C23A	bfic01	撒き餌							撒き餌のスタンザです。		
+_F20B41025086A3C2	bfiaq01	基本キャスト							基本キャストのスタンザです。		
+_C84C3375326BA4C5	bfiac01	キャスト集中 I							キャスト集中 Iのスタンザです。		
+_953EBDB5A3666A6E	bfiaq02	精密キャスト							精密キャストのスタンザです。		
+_2160C557FAFBE773	bfiac02	キャスト集中 II							キャスト集中 IIのスタンザです。		
+_429E4C201E676FC7	bfiaq03	選択キャスト							選択キャストのスタンザです。		
+_6E5491602AA8A71A	bfiac03	キャスト集中 III							キャスト集中 IIIのスタンザです。		
+_9222DE35264F5C99	bfiaq04	絶品キャスト							絶品キャストのスタンザです。		
+_6460C557FA1BE780	bfiac04	キャスト集中 IV							キャスト集中 IVのスタンザです。		
+_6A72B57920435421	bfiaq05	最上キャスト							最上キャストのスタンザです。		
+_C8EE337532ABA4C5	bfiac05	キャスト集中 V							キャスト集中 Vのスタンザです。		
+_9216831ADED3D2AE	bfiss01	合わせ I							合わせ Iのスタンザです。		
+_4AE1B8DC969E0760	bfisc01	合わせ持久力 I							合わせ持久力 Iのスタンザです。		
+_616A550B1C049174	bfiss02	合わせ II							合わせ IIのスタンザです。		
+_D0028FDA930F9639	bfisc02	合わせ持久力 II							合わせ持久力 IIのスタンザです。		
+_B05F5DEACAA2B2F1	bfiss03	合わせ III							合わせ IIIのスタンザです。		
+_530BCBB442ED0395	bfisc03	合わせ持久力 III							合わせ持久力 IIIのスタンザです。		
+_D548408E10544E90	bfirp01	巻き上げ I							巻き上げ Iのスタンザです。		
+_78F4AE582E391637	bfirc01	巻き上げ持久力 I							巻き上げ持久力 Iのスタンザです。		
+_99A743789BF12387	bfirp02	巻き上げ II							巻き上げ IIのスタンザです。		
+_FB9381553209793B	bfirc02	巻き上げ持久力 II							巻き上げ持久力 IIのスタンザです。		
+_4046F4EFCC234380	bfirp03	巻き上げ III							巻き上げ IIIのスタンザです。		
+_A3727EAB2F4FCD2F	bfirc03	巻き上げ持久力 III							巻き上げ持久力 IIIのスタンザです。		
+_99A743859B115787	bfirp04	巻き上げ IV							巻き上げ IVのスタンザです。		
+_FB9381623229AD3B	bfirc04	巻き上げ持久力 IV							巻き上げ持久力 IVのスタンザです。		
+_D548408E10654E9D	bfirp05	巻き上げ V							巻き上げ Vのスタンザです。		
+_78F4AE582E4A1644	bfirc05	巻き上げ持久力 V							巻き上げ持久力 Vのスタンザです。		
+_99A74378DE312394	bfirp06	巻き上げ VI							巻き上げ VIのスタンザです。		
+_FB93815575497948	bfirc06	巻き上げ持久力 VI							巻き上げ持久力 VIのスタンザです。		
+_4046F4FCCC63438D	bfirp07	巻き上げ VII							巻き上げ VIIのスタンザです。		
+_A3727EB82F8FCD3C	bfirc07	巻き上げ持久力 VII							巻き上げ持久力 VIIのスタンザです。		
+_4F2CE5B19D93FA61	bfirp08	巻き上げ VIII							巻き上げ VIIIのスタンザです。		
+_AF89EB3A508F7014	bfirc08	巻き上げ持久力 VIII							巻き上げ持久力 VIIIのスタンザです。		
+_99A743879B615F87	bfirp09	巻き上げ IX							巻き上げ IXのスタンザです。		
+_FB9381643279B53B	bfirc09	巻き上げ持久力 IX							巻き上げ持久力 IXのスタンザです。		
+_D548408E1035529F	bfirp10	巻き上げ X							巻き上げ Xのスタンザです。		
+_78F4AE582E1A1A46	bfirc10	巻き上げ持久力 X							巻き上げ持久力 Xのスタンザです。		
+_561858924D544E8D	bfigt01	糸送り I							糸送り Iのスタンザです。		
+_F9C4C65C6B391630	bfigc01	糸送り持久力 I							糸送り持久力 Iのスタンザです。		
+_D786877CD8F1079C	bfigt02	糸送り II							糸送り IIのスタンザです。		
+_3972C5596F095D4C	bfigc02	糸送り持久力 II							糸送り持久力 IIのスタンザです。		
+_BAD638F309B38788	bfigt03	糸送り III							糸送り IIIのスタンザです。		
+_1D02C2AF6CDF1133	bfigc03	糸送り持久力 III							糸送り持久力 IIIのスタンザです。		
+_D7868789D8113B9C	bfigt04	糸送り IV							糸送り IVのスタンザです。		
+_3972C5666F29914C	bfigc04	糸送り持久力 IV							糸送り持久力 IVのスタンザです。		
+_561858924D654E9A	bfigt05	糸送り V							糸送り Vのスタンザです。		
+_F9C4C65C6B4A163D	bfigc05	糸送り持久力 V							糸送り持久力 Vのスタンザです。		
+_D786877C1B3107A9	bfigt06	糸送り VI							糸送り VIのスタンザです。		
+_3972C559B2495D59	bfigc06	糸送り持久力 VI							糸送り持久力 VIのスタンザです。		
+_BAD6380009F38795	bfigt07	糸送り VII							糸送り VIIのスタンザです。		
+_1D02C2BC6C1F1140	bfigc07	糸送り持久力 VII							糸送り持久力 VIIのスタンザです。		
+_8CBC29B518A40A5A	bfigt08	糸送り VIII							糸送り VIIIのスタンザです。		
+_EC192F3ECBA08009	bfigc08	糸送り持久力 VIII							糸送り持久力 VIIIのスタンザです。		
+_D786878BD861439C	bfigt09	糸送り IX							糸送り IXのスタンザです。		
+_3972C5686F79994C	bfigc09	糸送り持久力 IX							糸送り持久力 IXのスタンザです。		
+_561858924D35529C	bfigt10	糸送り X							糸送り Xのスタンザです。		
+_F9C4C65C6B1A1A3F	bfigc10	糸送り持久力 X							糸送り持久力 Xのスタンザです。		
+_158844914C544E92	bficq01	撒き餌 I							撒き餌 Iのスタンザです。		
+_486A4383326BA4C5	bficc01	撒き餌集中 I							撒き餌集中 Iのスタンザです。		
+_96C6837BD7F12798	bficq02	撒き餌 II							撒き餌 IIのスタンザです。		
+_DF0FE95EFAFBE773	bficc02	撒き餌集中 II							撒き餌集中 IIのスタンザです。		
+_B85634F208338384	bficq03	撒き餌 III							撒き餌 IIIのスタンザです。		
+_6F5399672AA8A713	bficc03	撒き餌集中 III							撒き餌集中 IIIのスタンザです。		
+_96C68388D7115B98	bficq04	撒き餌 IV							撒き餌 IVのスタンザです。		
+_220FE95EFA1BE780	bficc04	撒き餌集中 IV							撒き餌集中 IVのスタンザです。		
+_158844914C654E9F	bficq05	撒き餌 V							撒き餌 Vのスタンザです。		
+_480C438332ABA4C5	bficc05	撒き餌集中 V							撒き餌集中 Vのスタンザです。		

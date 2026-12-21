@@ -4061,3 +4061,45 @@ _A14AC9BD889A5245	abczmea41_zts_2	Plan de bâton d'apprivoisement zoraï/Qlt Moy
 _4064DEBC27D956EF	abczmea42_zts_3	Plan de bâton d'apprivoisement zoraï/Qlt Haute		un	le				Plan pour bâton d'apprivoisement zoraï de qualité haute.
 _9B857CA69ED4877C	abfia01	Pêche							Pêche.
 _407EEDA97AB17430	abcctea01	Plan de Canne à Pêche		un	le	Plans de Canne à Pêche	des	les	Plan de création pour Canne à Pêche
+_E816943314A19B99	abfia02	Pêche II							Pêche II.
+_60E4FB7A17F1838B	abfia03	Pêche III							Pêche III.
+_E8E7944014C19B99	abfia04	Pêche IV							Pêche IV.
+_674980667BCE9BA1	abfia05	Pêche V							Pêche V.
+_46206D25D403C00A	abfib01	Pêche au fond I							Pêche au fond I.
+_471085371F1F1213	abfib02	Pêche au fond II							Pêche au fond II.
+_0704CE1B4C773613	abfib03	Pêche au fond III							Pêche au fond III.
+_47108544623F1213	abfib04	Pêche au fond IV							Pêche au fond IV.
+_46206D25D4E5C00A	abfib05	Pêche au fond V							Pêche au fond V.
+_C42A0B0B6437376E	abfil01	Pêche au leurre I							Pêche au leurre I.
+_4D363D1FE4A457AD	abfil02	Pêche au leurre II							Pêche au leurre II.
+_7AFE8D1D5AC9548A	abfil03	Pêche au leurre III							Pêche au leurre III.
+_4D363D1FE4C48BBA	abfil04	Pêche au leurre IV							Pêche au leurre IV.
+_C4FB0B0B6477377B	abfil05	Pêche au leurre V							Pêche au leurre V.
+_EA28B4AB1D70846D	abfis01	Ferrage I							Ferrage I.
+_2749A87104BCA2AC	abfis02	Ferrage II							Ferrage II.
+_28D7C4670AB386A3	abfis03	Ferrage III							Ferrage III.
+_13E56262DB015382	abfir01	Moulinage I							Moulinage I.
+_40319894A1C4FF56	abfir02	Moulinage II							Moulinage II.
+_06884C8DD980D634	abfir03	Moulinage III							Moulinage III.
+_C1319894A1E43363	abfir04	Moulinage IV							Moulinage IV.
+_13B672621E41538F	abfir05	Moulinage V							Moulinage V.
+_84319894A104FF63	abfir06	Moulinage VI							Moulinage VI.
+_06884C8DD9C0E64E	abfir07	Moulinage VII							Moulinage VII.
+_16A8386146AE0751	abfir08	Moulinage VIII							Moulinage VIII.
+_02319894A1343B65	abfir09	Moulinage IX							Moulinage IX.
+_13D65E639FF15791	abfir10	Moulinage X							Moulinage X.
+_14C4A65F99410B88	abfig01	Don de fil I							Don de fil I.
+_40C194A91D240F40	abfig02	Don de fil II							Don de fil II.
+_43A8D49554CFD629	abfig03	Don de fil III							Don de fil III.
+_C1C194A91D44434D	abfig04	Don de fil IV							Don de fil IV.
+_1495B65FDC810B95	abfig05	Don de fil V							Don de fil V.
+_84C194A91D640F4D	abfig06	Don de fil VI							Don de fil VI.
+_43A8D495540FE643	abfig07	Don de fil VII							Don de fil VII.
+_54498C5A83AEDB46	abfig08	Don de fil VIII							Don de fil VIII.
+_02C194A91D944B4F	abfig09	Don de fil IX							Don de fil IX.
+_14B5A2605D310F97	abfig10	Don de fil X							Don de fil X.
+_D404A26657311B83	abfic01	Amorçage I							Amorçage I.
+_4041A0A7DED40B38	abfic02	Amorçage II							Amorçage II.
+_42A8CC93128FD625	abfic03	Amorçage III							Amorçage III.
+_C141A0A7DEF43F45	abfic04	Amorçage IV							Amorçage IV.
+_D4D5B2669A711B90	abfic05	Amorçage V							Amorçage V.

@@ -1182,3 +1182,38 @@ FISHING_FIGHT_WEAK ()
 	[&CHK&The fish is tiring. Strike now!]
 }
 
+FISHING_FIGHT_RUN ()
+{
+	[&CHK&The fish bolts! Give it line!]
+}
+
+FISHING_FIGHT_TIRE ()
+{
+	[&CHK&The fish tires! Reel it in!]
+}
+
+FISHING_WRONG_ACTION ()
+{
+	[&CHK&Wrong action! The fish reacts badly!]
+}
+
+FISHING_NO_STAMINA ()
+{
+	[&CHK&You are too tired to fish!]
+}
+
+FISHING_CHUMMED ()
+{
+	[&CHK&You scatter chum! Fish are gathering.]
+}
+
+FISHING_CHUM_ACTIVE ()
+{
+	[&CHK&The chum attracts fish!]
+}
+
+FISHING_ROD_QUALITY_LOW ()
+{
+	[&CHK&Your rod is too weak for this fish!]
+}
+

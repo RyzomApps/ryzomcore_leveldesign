@@ -4061,3 +4061,45 @@ _A14AC9BD889A5245	abczmea41_zts_2	Zoraï Taming Stick Plan - Medium Quality		a	t
 _4064DEBC27D956EF	abczmea42_zts_3	Zoraï Taming Stick Plan - High Quality		a	the				Crafting plan for high quality Zoraï taming sticks.
 _9B857CA69ED4877C	abfia01	釣り							釣りのアクションです。
 _407EEDA97AB17430	abcctea01	釣竿の設計図				釣竿の設計図			釣竿の設計図です。
+_E816943314A19B99	abfia02	釣り II							釣り IIのアクションです。
+_60E4FB7A17F1838B	abfia03	釣り III							釣り IIIのアクションです。
+_E8E7944014C19B99	abfia04	釣り IV							釣り IVのアクションです。
+_674980667BCE9BA1	abfia05	釣り V							釣り Vのアクションです。
+_46206D25D403C00A	abfib01	底釣り I							底釣り Iのアクションです。
+_471085371F1F1213	abfib02	底釣り II							底釣り IIのアクションです。
+_0704CE1B4C773613	abfib03	底釣り III							底釣り IIIのアクションです。
+_47108544623F1213	abfib04	底釣り IV							底釣り IVのアクションです。
+_46206D25D4E5C00A	abfib05	底釣り V							底釣り Vのアクションです。
+_C42A0B0B6437376E	abfil01	ルアー釣り I							ルアー釣り Iのアクションです。
+_4D363D1FE4A457AD	abfil02	ルアー釣り II							ルアー釣り IIのアクションです。
+_7AFE8D1D5AC9548A	abfil03	ルアー釣り III							ルアー釣り IIIのアクションです。
+_4D363D1FE4C48BBA	abfil04	ルアー釣り IV							ルアー釣り IVのアクションです。
+_C4FB0B0B6477377B	abfil05	ルアー釣り V							ルアー釣り Vのアクションです。
+_EA28B4AB1D70846D	abfis01	合わせ I							合わせ Iのアクションです。
+_2749A87104BCA2AC	abfis02	合わせ II							合わせ IIのアクションです。
+_28D7C4670AB386A3	abfis03	合わせ III							合わせ IIIのアクションです。
+_13E56262DB015382	abfir01	巻き上げ I							巻き上げ Iのアクションです。
+_40319894A1C4FF56	abfir02	巻き上げ II							巻き上げ IIのアクションです。
+_06884C8DD980D634	abfir03	巻き上げ III							巻き上げ IIIのアクションです。
+_C1319894A1E43363	abfir04	巻き上げ IV							巻き上げ IVのアクションです。
+_13B672621E41538F	abfir05	巻き上げ V							巻き上げ Vのアクションです。
+_84319894A104FF63	abfir06	巻き上げ VI							巻き上げ VIのアクションです。
+_06884C8DD9C0E64E	abfir07	巻き上げ VII							巻き上げ VIIのアクションです。
+_16A8386146AE0751	abfir08	巻き上げ VIII							巻き上げ VIIIのアクションです。
+_02319894A1343B65	abfir09	巻き上げ IX							巻き上げ IXのアクションです。
+_13D65E639FF15791	abfir10	巻き上げ X							巻き上げ Xのアクションです。
+_14C4A65F99410B88	abfig01	糸送り I							糸送り Iのアクションです。
+_40C194A91D240F40	abfig02	糸送り II							糸送り IIのアクションです。
+_43A8D49554CFD629	abfig03	糸送り III							糸送り IIIのアクションです。
+_C1C194A91D44434D	abfig04	糸送り IV							糸送り IVのアクションです。
+_1495B65FDC810B95	abfig05	糸送り V							糸送り Vのアクションです。
+_84C194A91D640F4D	abfig06	糸送り VI							糸送り VIのアクションです。
+_43A8D495540FE643	abfig07	糸送り VII							糸送り VIIのアクションです。
+_54498C5A83AEDB46	abfig08	糸送り VIII							糸送り VIIIのアクションです。
+_02C194A91D944B4F	abfig09	糸送り IX							糸送り IXのアクションです。
+_14B5A2605D310F97	abfig10	糸送り X							糸送り Xのアクションです。
+_D404A26657311B83	abfic01	撒き餌 I							撒き餌 Iのアクションです。
+_4041A0A7DED40B38	abfic02	撒き餌 II							撒き餌 IIのアクションです。
+_42A8CC93128FD625	abfic03	撒き餌 III							撒き餌 IIIのアクションです。
+_C141A0A7DEF43F45	abfic04	撒き餌 IV							撒き餌 IVのアクションです。
+_D4D5B2669A711B90	abfic05	撒き餌 V							撒き餌 Vのアクションです。

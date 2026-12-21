@@ -4061,3 +4061,45 @@ _A14AC9BD889A5245	abczmea41_zts_2	Zoraï-Handwerksplan Zähmstab - Mittlere Qual
 _4064DEBC27D956EF	abczmea42_zts_3	Zoraï-Handwerksplan Zähmstab - Hohe Qualität	Zoraï-Handwerksplan Zähmstab - Hohe Qualität		ein	der	Zoraï-Handwerksplan Zähmstab - Hohe Qualität	Zoraï-Handwerksplan Zähmstab - Hohe Qualität		die	Handwerksplan für Zoraï-Zähmstäbe in hohe Qualität.
 _9B857CA69ED4877C	abfia01	Angeln	Angeln		das	dem	Angeln	dem	die	den	Angeln an einer Angelstelle
 _407EEDA97AB17430	abcctea01	Handwerksplan für Angel	Handwerksplan für Angel		ein	der	Handwerkspläne für Angeln	Handwerkspläne für Angeln		die	Handwerksplan für Angel
+_E816943314A19B99	abfia02	Angeln II	Angeln II		das	dem	Angeln II	Angeln II	die	den	Angeln II.
+_60E4FB7A17F1838B	abfia03	Angeln III	Angeln III		das	dem	Angeln III	Angeln III	die	den	Angeln III.
+_E8E7944014C19B99	abfia04	Angeln IV	Angeln IV		das	dem	Angeln IV	Angeln IV	die	den	Angeln IV.
+_674980667BCE9BA1	abfia05	Angeln V	Angeln V		das	dem	Angeln V	Angeln V	die	den	Angeln V.
+_46206D25D403C00A	abfib01	Grundangeln I	Grundangeln I		das	dem	Grundangeln I	Grundangeln I	die	den	Grundangeln I.
+_471085371F1F1213	abfib02	Grundangeln II	Grundangeln II		das	dem	Grundangeln II	Grundangeln II	die	den	Grundangeln II.
+_0704CE1B4C773613	abfib03	Grundangeln III	Grundangeln III		das	dem	Grundangeln III	Grundangeln III	die	den	Grundangeln III.
+_47108544623F1213	abfib04	Grundangeln IV	Grundangeln IV		das	dem	Grundangeln IV	Grundangeln IV	die	den	Grundangeln IV.
+_46206D25D4E5C00A	abfib05	Grundangeln V	Grundangeln V		das	dem	Grundangeln V	Grundangeln V	die	den	Grundangeln V.
+_C42A0B0B6437376E	abfil01	Spinnangeln I	Spinnangeln I		das	dem	Spinnangeln I	Spinnangeln I	die	den	Spinnangeln I.
+_4D363D1FE4A457AD	abfil02	Spinnangeln II	Spinnangeln II		das	dem	Spinnangeln II	Spinnangeln II	die	den	Spinnangeln II.
+_7AFE8D1D5AC9548A	abfil03	Spinnangeln III	Spinnangeln III		das	dem	Spinnangeln III	Spinnangeln III	die	den	Spinnangeln III.
+_4D363D1FE4C48BBA	abfil04	Spinnangeln IV	Spinnangeln IV		das	dem	Spinnangeln IV	Spinnangeln IV	die	den	Spinnangeln IV.
+_C4FB0B0B6477377B	abfil05	Spinnangeln V	Spinnangeln V		das	dem	Spinnangeln V	Spinnangeln V	die	den	Spinnangeln V.
+_EA28B4AB1D70846D	abfis01	Anschlagen I	Anschlagen I		das	dem	Anschlagen I	Anschlagen I	die	den	Anschlagen I.
+_2749A87104BCA2AC	abfis02	Anschlagen II	Anschlagen II		das	dem	Anschlagen II	Anschlagen II	die	den	Anschlagen II.
+_28D7C4670AB386A3	abfis03	Anschlagen III	Anschlagen III		das	dem	Anschlagen III	Anschlagen III	die	den	Anschlagen III.
+_13E56262DB015382	abfir01	Einholen I	Einholen I		das	dem	Einholen I	Einholen I	die	den	Einholen I.
+_40319894A1C4FF56	abfir02	Einholen II	Einholen II		das	dem	Einholen II	Einholen II	die	den	Einholen II.
+_06884C8DD980D634	abfir03	Einholen III	Einholen III		das	dem	Einholen III	Einholen III	die	den	Einholen III.
+_C1319894A1E43363	abfir04	Einholen IV	Einholen IV		das	dem	Einholen IV	Einholen IV	die	den	Einholen IV.
+_13B672621E41538F	abfir05	Einholen V	Einholen V		das	dem	Einholen V	Einholen V	die	den	Einholen V.
+_84319894A104FF63	abfir06	Einholen VI	Einholen VI		das	dem	Einholen VI	Einholen VI	die	den	Einholen VI.
+_06884C8DD9C0E64E	abfir07	Einholen VII	Einholen VII		das	dem	Einholen VII	Einholen VII	die	den	Einholen VII.
+_16A8386146AE0751	abfir08	Einholen VIII	Einholen VIII		das	dem	Einholen VIII	Einholen VIII	die	den	Einholen VIII.
+_02319894A1343B65	abfir09	Einholen IX	Einholen IX		das	dem	Einholen IX	Einholen IX	die	den	Einholen IX.
+_13D65E639FF15791	abfir10	Einholen X	Einholen X		das	dem	Einholen X	Einholen X	die	den	Einholen X.
+_14C4A65F99410B88	abfig01	Schnurgeben I	Schnurgeben I		das	dem	Schnurgeben I	Schnurgeben I	die	den	Schnurgeben I.
+_40C194A91D240F40	abfig02	Schnurgeben II	Schnurgeben II		das	dem	Schnurgeben II	Schnurgeben II	die	den	Schnurgeben II.
+_43A8D49554CFD629	abfig03	Schnurgeben III	Schnurgeben III		das	dem	Schnurgeben III	Schnurgeben III	die	den	Schnurgeben III.
+_C1C194A91D44434D	abfig04	Schnurgeben IV	Schnurgeben IV		das	dem	Schnurgeben IV	Schnurgeben IV	die	den	Schnurgeben IV.
+_1495B65FDC810B95	abfig05	Schnurgeben V	Schnurgeben V		das	dem	Schnurgeben V	Schnurgeben V	die	den	Schnurgeben V.
+_84C194A91D640F4D	abfig06	Schnurgeben VI	Schnurgeben VI		das	dem	Schnurgeben VI	Schnurgeben VI	die	den	Schnurgeben VI.
+_43A8D495540FE643	abfig07	Schnurgeben VII	Schnurgeben VII		das	dem	Schnurgeben VII	Schnurgeben VII	die	den	Schnurgeben VII.
+_54498C5A83AEDB46	abfig08	Schnurgeben VIII	Schnurgeben VIII		das	dem	Schnurgeben VIII	Schnurgeben VIII	die	den	Schnurgeben VIII.
+_02C194A91D944B4F	abfig09	Schnurgeben IX	Schnurgeben IX		das	dem	Schnurgeben IX	Schnurgeben IX	die	den	Schnurgeben IX.
+_14B5A2605D310F97	abfig10	Schnurgeben X	Schnurgeben X		das	dem	Schnurgeben X	Schnurgeben X	die	den	Schnurgeben X.
+_D404A26657311B83	abfic01	Futterwolke I	Futterwolke I		die	der	Futterwolke I	Futterwolke I	die	den	Futterwolke I.
+_4041A0A7DED40B38	abfic02	Futterwolke II	Futterwolke II		die	der	Futterwolke II	Futterwolke II	die	den	Futterwolke II.
+_42A8CC93128FD625	abfic03	Futterwolke III	Futterwolke III		die	der	Futterwolke III	Futterwolke III	die	den	Futterwolke III.
+_C141A0A7DEF43F45	abfic04	Futterwolke IV	Futterwolke IV		die	der	Futterwolke IV	Futterwolke IV	die	den	Futterwolke IV.
+_D4D5B2669A711B90	abfic05	Futterwolke V	Futterwolke V		die	der	Futterwolke V	Futterwolke V	die	den	Futterwolke V.

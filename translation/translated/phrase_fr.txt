@@ -82282,3 +82282,52 @@ FISHING_FIGHT_WEAK ()
 
 }
 
+// HASH_VALUE 13E77B7C6CD89FCE
+FISHING_FIGHT_RUN ()
+{
+			[&CHK&Le poisson file ! Donnez du fil !]
+
+}
+
+// HASH_VALUE 13E7BB245409BFCE
+FISHING_FIGHT_TIRE ()
+{
+			[&CHK&Le poisson se fatigue ! Moulinez !]
+
+}
+
+// HASH_VALUE DF10C800859BE9C4
+FISHING_WRONG_ACTION ()
+{
+			[&CHK&Action incorrecte ! Le poisson réagit mal !]
+
+}
+
+// HASH_VALUE 21A7E3D5DE00681E
+FISHING_NO_STAMINA ()
+{
+			[&CHK&Vous êtes trop épuisé pour pêcher !]
+
+}
+
+// HASH_VALUE A90D719D2D3A4CCD
+FISHING_CHUMMED ()
+{
+			[&CHK&Vous amorcez ! Les poissons s'approchent.]
+
+}
+
+// HASH_VALUE 4FA63023E122AB2D
+FISHING_CHUM_ACTIVE ()
+{
+			[&CHK&L'amorçage attire les poissons !]
+
+}
+
+// HASH_VALUE FC09AB8CF3AF0F85
+FISHING_ROD_QUALITY_LOW ()
+{
+			[&CHK&Votre canne est trop faible pour ce poisson !]
+
+}
+
