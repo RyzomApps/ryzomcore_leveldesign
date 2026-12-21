@@ -731,3 +731,24 @@ _80C9965548175036	SCMCA	Erfahren im Magieverstärker-Herstellung	Fortgeschritten
 _7CF7AC665E6FB8A3	SCMCAE	Experte in Magieverstärker-Herstellung	Experte in Magieverstärker-Herstellung	ein	der	Experten in Magieverstärker-Herstellung	Experten in Magieverstärker-Herstellung	\d	die	Fachmännische Zauberverstärker-Herstellung
 _5FDB6AB40ED68708	SCMCAEM	Meister Magieverstärker-Herstellung	Meister Magieverstärker-Herstellung	ein	der	Meister Magieverstärker-Herstellung	Meister in Magieverstärker-Herstellung	\d	die	Meisterliche Zauberverstärker-Herstellung
 _6377FC7AE1E6ECA1	SFI	Angeln	Angeln	das	dem	Angeln	dem	die	den	Angeln
+_1CB6748F5EF99C8F	SFIF	Angelkunst	Angelkunst	eine	die	Angelkünste	Angelkünsten	\d	die	Angelkunst
+_1B2A73AB8C5E32B7	SFIFF	Wald-Angelkunst	Wald-Angelkunst	eine	die	Angelkünste	Angelkünsten	\d	die	Wald-Angelkunst
+_D9944640FCC7C1DD	SFIFFA	Erfahrene Wald-Angelkunst	Erfahrene Wald-Angelkunst	eine	die	Erfahrene Wald-Angelkünste	Erfahrenen Wald-Angelkünsten	\d	die	Erfahrene Wald-Angelkunst
+_C3EDCADF0FD6CED5	SFIFFAE	Wald-Angelkunstexperte	Wald-Angelkunstexperte	ein	der	Wald-Angelkunstexperten	Wald-Angelkunstexperten	\d	die	Wald-Angelkunstexperte
+_43BD36A8634AD930	SFIFFAEM	Wald-Angelkunstmeister	Wald-Angelkunstmeister	ein	der	Wald-Angelkunstmeister	Wald-Angelkunstmeistern	\d	die	Wald-Angelkunstmeister
+_DB3A4B9F4CBE2AB4	SFIFD	Wüsten-Angelkunst	Wüsten-Angelkunst	eine	die	Angelkünste	Angelkünsten	\d	die	Wüsten-Angelkunst
+_17744A357CC799DA	SFIFDA	Erfahrene Wüsten-Angelkunst	Erfahrene Wüsten-Angelkunst	eine	die	Erfahrene Wüsten-Angelkünste	Erfahrenen Wüsten-Angelkünsten	\d	die	Erfahrene Wüsten-Angelkunst
+_43DDD2CC8DB6CED3	SFIFDAE	Wüsten-Angelkunstexperte	Wüsten-Angelkunstexperte	ein	der	Wüsten-Angelkunstexperten	Wüsten-Angelkunstexperten	\d	die	Wüsten-Angelkunstexperte
+_03DDEA9AE34AD92C	SFIFDAEM	Wüsten-Angelkunstmeister	Wüsten-Angelkunstmeister	ein	der	Wüsten-Angelkunstmeister	Wüsten-Angelkunstmeistern	\d	die	Wüsten-Angelkunstmeister
+_DA185FB78CBF06A5	SFIFJ	Dschungel-Angelkunst	Dschungel-Angelkunst	eine	die	Angelkünste	Angelkünsten	\d	die	Dschungel-Angelkunst
+_9AF4FA3FB915E1D2	SFIFJA	Erfahrene Dschungel-Angelkunst	Erfahrene Dschungel-Angelkunst	eine	die	Erfahrene Dschungel-Angelkünste	Erfahrenen Dschungel-Angelkünsten	\d	die	Erfahrene Dschungel-Angelkunst
+_7DBCB2E79316CEBB	SFIFJAE	Dschungel-Angelkunstexperte	Dschungel-Angelkunstexperte	ein	der	Dschungel-Angelkunstexperten	Dschungel-Angelkunstexperten	\d	die	Dschungel-Angelkunstexperte
+_825B56B6644A6117	SFIFJAEM	Dschungel-Angelkunstmeister	Dschungel-Angelkunstmeister	ein	der	Dschungel-Angelkunstmeister	Dschungel-Angelkunstmeistern	\d	die	Dschungel-Angelkunstmeister
+_136F740B1CF4EE37	SFIFL	Seenland-Angelkunst	Seenland-Angelkunst	eine	die	Angelkünste	Angelkünsten	\d	die	Seenland-Angelkunst
+_63AA0ACBA990C5E0	SFIFLA	Erfahrene Seenland-Angelkunst	Erfahrene Seenland-Angelkunst	eine	die	Erfahrene Seenland-Angelkünste	Erfahrenen Seenland-Angelkünsten	\d	die	Erfahrene Seenland-Angelkunst
+_D93B7C93F7B1E02C	SFIFLAE	Seenland-Angelkunstexperte	Seenland-Angelkunstexperte	ein	der	Seenland-Angelkunstexperten	Seenland-Angelkunstexperten	\d	die	Seenland-Angelkunstexperte
+_B2349D38945EA463	SFIFLAEM	Seenland-Angelkunstmeister	Seenland-Angelkunstmeister	ein	der	Seenland-Angelkunstmeister	Seenland-Angelkunstmeistern	\d	die	Seenland-Angelkunstmeister
+_758639293C3FCA48	SFIFP	Urwurzeln-Angelkunst	Urwurzeln-Angelkunst	eine	die	Angelkünste	Angelkünsten	\d	die	Urwurzeln-Angelkunst
+_3EA40EAA18778754	SFIFPA	Erfahrene Urwurzeln-Angelkunst	Erfahrene Urwurzeln-Angelkunst	eine	die	Erfahrene Urwurzeln-Angelkünste	Erfahrenen Urwurzeln-Angelkünsten	\d	die	Erfahrene Urwurzeln-Angelkunst
+_3E2B3640133A890D	SFIFPAE	Urwurzeln-Angelkunstexperte	Urwurzeln-Angelkunstexperte	ein	der	Urwurzeln-Angelkunstexperten	Urwurzeln-Angelkunstexperten	\d	die	Urwurzeln-Angelkunstexperte
+_80BC66C6BBE9E615	SFIFPAEM	Urwurzeln-Angelkunstmeister	Urwurzeln-Angelkunstmeister	ein	der	Urwurzeln-Angelkunstmeister	Urwurzeln-Angelkunstmeistern	\d	die	Urwurzeln-Angelkunstmeister

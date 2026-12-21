@@ -2128,6 +2128,208 @@
           <ATOM Name="MaxSkillValue" Value="20"/>
           <ATOM Name="Type of Stage" Value="0"/>
           <ATOM Name="ParentSkill" Value=""/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="SFIF" Value="SFIF"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="SFIF">
+          <ATOM Name="Skill" Value="SFIF"/>
+          <ATOM Name="SkillCode" Value="SFIF"/>
+          <ATOM Name="MaxSkillValue" Value="50"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFI"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="SFIFF" Value="SFIFF"/>
+            <ATOM Name="SFIFD" Value="SFIFD"/>
+            <ATOM Name="SFIFJ" Value="SFIFJ"/>
+            <ATOM Name="SFIFL" Value="SFIFL"/>
+            <ATOM Name="SFIFP" Value="SFIFP"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="SFIFF">
+          <ATOM Name="Skill" Value="SFIFF"/>
+          <ATOM Name="SkillCode" Value="SFIFF"/>
+          <ATOM Name="MaxSkillValue" Value="100"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIF"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="SFIFFA" Value="SFIFFA"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="SFIFFA">
+          <ATOM Name="Skill" Value="SFIFFA"/>
+          <ATOM Name="SkillCode" Value="SFIFFA"/>
+          <ATOM Name="MaxSkillValue" Value="150"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIFF"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="SFIFFAE" Value="SFIFFAE"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="SFIFFAE">
+          <ATOM Name="Skill" Value="SFIFFAE"/>
+          <ATOM Name="SkillCode" Value="SFIFFAE"/>
+          <ATOM Name="MaxSkillValue" Value="200"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIFFA"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="SFIFFAEM" Value="SFIFFAEM"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="SFIFFAEM">
+          <ATOM Name="Skill" Value="SFIFFAEM"/>
+          <ATOM Name="SkillCode" Value="SFIFFAEM"/>
+          <ATOM Name="MaxSkillValue" Value="250"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIFFAE"/>
+        </STRUCT>
+        <STRUCT Name="SFIFD">
+          <ATOM Name="Skill" Value="SFIFD"/>
+          <ATOM Name="SkillCode" Value="SFIFD"/>
+          <ATOM Name="MaxSkillValue" Value="100"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIF"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="SFIFDA" Value="SFIFDA"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="SFIFDA">
+          <ATOM Name="Skill" Value="SFIFDA"/>
+          <ATOM Name="SkillCode" Value="SFIFDA"/>
+          <ATOM Name="MaxSkillValue" Value="150"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIFD"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="SFIFDAE" Value="SFIFDAE"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="SFIFDAE">
+          <ATOM Name="Skill" Value="SFIFDAE"/>
+          <ATOM Name="SkillCode" Value="SFIFDAE"/>
+          <ATOM Name="MaxSkillValue" Value="200"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIFDA"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="SFIFDAEM" Value="SFIFDAEM"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="SFIFDAEM">
+          <ATOM Name="Skill" Value="SFIFDAEM"/>
+          <ATOM Name="SkillCode" Value="SFIFDAEM"/>
+          <ATOM Name="MaxSkillValue" Value="250"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIFDAE"/>
+        </STRUCT>
+        <STRUCT Name="SFIFJ">
+          <ATOM Name="Skill" Value="SFIFJ"/>
+          <ATOM Name="SkillCode" Value="SFIFJ"/>
+          <ATOM Name="MaxSkillValue" Value="100"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIF"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="SFIFJA" Value="SFIFJA"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="SFIFJA">
+          <ATOM Name="Skill" Value="SFIFJA"/>
+          <ATOM Name="SkillCode" Value="SFIFJA"/>
+          <ATOM Name="MaxSkillValue" Value="150"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIFJ"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="SFIFJAE" Value="SFIFJAE"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="SFIFJAE">
+          <ATOM Name="Skill" Value="SFIFJAE"/>
+          <ATOM Name="SkillCode" Value="SFIFJAE"/>
+          <ATOM Name="MaxSkillValue" Value="200"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIFJA"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="SFIFJAEM" Value="SFIFJAEM"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="SFIFJAEM">
+          <ATOM Name="Skill" Value="SFIFJAEM"/>
+          <ATOM Name="SkillCode" Value="SFIFJAEM"/>
+          <ATOM Name="MaxSkillValue" Value="250"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIFJAE"/>
+        </STRUCT>
+        <STRUCT Name="SFIFL">
+          <ATOM Name="Skill" Value="SFIFL"/>
+          <ATOM Name="SkillCode" Value="SFIFL"/>
+          <ATOM Name="MaxSkillValue" Value="100"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIF"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="SFIFLA" Value="SFIFLA"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="SFIFLA">
+          <ATOM Name="Skill" Value="SFIFLA"/>
+          <ATOM Name="SkillCode" Value="SFIFLA"/>
+          <ATOM Name="MaxSkillValue" Value="150"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIFL"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="SFIFLAE" Value="SFIFLAE"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="SFIFLAE">
+          <ATOM Name="Skill" Value="SFIFLAE"/>
+          <ATOM Name="SkillCode" Value="SFIFLAE"/>
+          <ATOM Name="MaxSkillValue" Value="200"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIFLA"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="SFIFLAEM" Value="SFIFLAEM"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="SFIFLAEM">
+          <ATOM Name="Skill" Value="SFIFLAEM"/>
+          <ATOM Name="SkillCode" Value="SFIFLAEM"/>
+          <ATOM Name="MaxSkillValue" Value="250"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIFLAE"/>
+        </STRUCT>
+        <STRUCT Name="SFIFP">
+          <ATOM Name="Skill" Value="SFIFP"/>
+          <ATOM Name="SkillCode" Value="SFIFP"/>
+          <ATOM Name="MaxSkillValue" Value="100"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIF"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="SFIFPA" Value="SFIFPA"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="SFIFPA">
+          <ATOM Name="Skill" Value="SFIFPA"/>
+          <ATOM Name="SkillCode" Value="SFIFPA"/>
+          <ATOM Name="MaxSkillValue" Value="150"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIFP"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="SFIFPAE" Value="SFIFPAE"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="SFIFPAE">
+          <ATOM Name="Skill" Value="SFIFPAE"/>
+          <ATOM Name="SkillCode" Value="SFIFPAE"/>
+          <ATOM Name="MaxSkillValue" Value="200"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIFPA"/>
+          <ARRAY Name="ChildSkills">
+            <ATOM Name="SFIFPAEM" Value="SFIFPAEM"/>
+          </ARRAY>
+        </STRUCT>
+        <STRUCT Name="SFIFPAEM">
+          <ATOM Name="Skill" Value="SFIFPAEM"/>
+          <ATOM Name="SkillCode" Value="SFIFPAEM"/>
+          <ATOM Name="MaxSkillValue" Value="250"/>
+          <ATOM Name="Type of Stage" Value="0"/>
+          <ATOM Name="ParentSkill" Value="SFIFPAE"/>
         </STRUCT>
 		</ARRAY>
 	</STRUCT>

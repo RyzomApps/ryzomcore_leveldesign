@@ -731,3 +731,24 @@ SCMCA	Advanced Magic Amplifier Crafting	a	the	Advanced Magic Amplifier Crafting	
 SCMCAE	Expert Magic Amplifier Crafting	a	the	Expert Magic Amplifier Crafting		the	Expert Magic Amplifier Crafting
 SCMCAEM	Master Magic Amplifier Crafting	a	the	Master Magic Amplifier Crafting		the	Master Magic Amplifier Crafting
 SFI	Fishing	a	the	Fishing		the	Fishing
+SFIF	Angling	a	the	Angling		the	Angling
+SFIFF	Forest Angling	a	the	Forest Angling		the	Forest Angling
+SFIFFA	Advanced Forest Angling	a	the	Advanced Forest Angling		the	Advanced Forest Angling
+SFIFFAE	Expert Forest Angling	a	the	Expert Forest Angling		the	Expert Forest Angling
+SFIFFAEM	Master Forest Angling	a	the	Master Forest Angling		the	Master Forest Angling
+SFIFD	Desert Angling	a	the	Desert Angling		the	Desert Angling
+SFIFDA	Advanced Desert Angling	a	the	Advanced Desert Angling		the	Advanced Desert Angling
+SFIFDAE	Expert Desert Angling	a	the	Expert Desert Angling		the	Expert Desert Angling
+SFIFDAEM	Master Desert Angling	a	the	Master Desert Angling		the	Master Desert Angling
+SFIFJ	Jungle Angling	a	the	Jungle Angling		the	Jungle Angling
+SFIFJA	Advanced Jungle Angling	a	the	Advanced Jungle Angling		the	Advanced Jungle Angling
+SFIFJAE	Expert Jungle Angling	a	the	Expert Jungle Angling		the	Expert Jungle Angling
+SFIFJAEM	Master Jungle Angling	a	the	Master Jungle Angling		the	Master Jungle Angling
+SFIFL	Lake Angling	a	the	Lake Angling		the	Lake Angling
+SFIFLA	Advanced Lake Angling	a	the	Advanced Lake Angling		the	Advanced Lake Angling
+SFIFLAE	Expert Lake Angling	a	the	Expert Lake Angling		the	Expert Lake Angling
+SFIFLAEM	Master Lake Angling	a	the	Master Lake Angling		the	Master Lake Angling
+SFIFP	Prime Root Angling	a	the	Prime Root Angling		the	Prime Root Angling
+SFIFPA	Advanced Prime Root Angling	a	the	Advanced Prime Root Angling		the	Advanced Prime Root Angling
+SFIFPAE	Expert Prime Root Angling	a	the	Expert Prime Root Angling		the	Expert Prime Root Angling
+SFIFPAEM	Master Prime Root Angling	a	the	Master Prime Root Angling		the	Master Prime Root Angling
