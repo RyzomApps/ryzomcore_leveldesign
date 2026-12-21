@@ -75013,3 +75013,10 @@ FISHING_ROD_QUALITY_LOW ()
 
 }
 
+// HASH_VALUE 3131471BBB686902
+FISHING_NEED_CHUM ()
+{
+			[&CHK&Necesitas carnada en la mano izquierda para cebar el agua.]
+
+}
+
