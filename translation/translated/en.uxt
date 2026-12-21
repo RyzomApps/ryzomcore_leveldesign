@@ -29508,4 +29508,6 @@ uiResaleSetErrForeign	[One of the items does not belong to this type of set.]
 uiResaleSetErrDuplicate	[Each slot can hold only one piece.]
 uiResaleSetErrImage	[Choose one of the pieces as the picture of the set.]
 uiResaleSetErrSlot	[One of the chosen items is no longer in your bag.]
+uiTranslateChatCB	[Translate chat]
+uittTranslateChat	[Shows other players' chat in your language.]
 

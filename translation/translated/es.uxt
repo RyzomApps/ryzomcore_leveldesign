@@ -29510,4 +29510,6 @@ uiResaleSetErrForeign	[Uno de los objetos no pertenece a este tipo de conjunto.]
 uiResaleSetErrDuplicate	[Cada hueco solo puede contener una pieza.]
 uiResaleSetErrImage	[Elige una de las piezas como imagen del conjunto.]
 uiResaleSetErrSlot	[Uno de los objetos elegidos ya no está en tu bolsa.]
+uiTranslateChatCB	[Traducir el chat]
+uittTranslateChat	[Muestra el chat de otros jugadores en tu idioma.]
 

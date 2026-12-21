@@ -29504,4 +29504,6 @@ uiResaleSetErrForeign	[Один из предметов не подходит д
 uiResaleSetErrDuplicate	[В каждой ячейке может быть только один предмет.]
 uiResaleSetErrImage	[Выберите один из предметов в качестве изображения комплекта.]
 uiResaleSetErrSlot	[Одного из выбранных предметов больше нет в вашей сумке.]
+uiTranslateChatCB	[Переводить чат]
+uittTranslateChat	[Показывает сообщения других игроков на вашем языке.]
 

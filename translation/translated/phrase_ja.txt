@@ -51404,6 +51404,18 @@ TELL_PLAYER_UNKNOWN ()
 
 }
 
+CHAT_TRANSLATION_REFUSED ()
+{
+			[&SYS&Translation settings refused.]
+
+}
+
+CHAT_TRANSLATION_STATUS (literal state, literal lang, literal ignored)
+{
+			[&SYS&Chat translation: $state$ (into $lang$, not translated: $ignored$).]
+
+}
+
 // HASH_VALUE C9412FEC0A8D97AC
 CHAT_TOO_FAST ()
 {

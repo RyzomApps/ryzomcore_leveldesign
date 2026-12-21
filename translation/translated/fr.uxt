@@ -29499,4 +29499,6 @@ uiResaleSetErrForeign	[L'un des objets n'appartient pas à ce type de panoplie.]
 uiResaleSetErrDuplicate	[Chaque emplacement ne peut contenir qu'une seule pièce.]
 uiResaleSetErrImage	[Choisissez l'une des pièces comme image de la panoplie.]
 uiResaleSetErrSlot	[L'un des objets choisis n'est plus dans votre sac.]
+uiTranslateChatCB	[Traduire la discussion]
+uittTranslateChat	[Affiche la discussion des autres joueurs dans votre langue.]
 

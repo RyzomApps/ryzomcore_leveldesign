@@ -29491,4 +29491,6 @@ uiResaleSetErrForeign	[Einer der Gegenstände gehört nicht zu diesem Set-Typ.]
 uiResaleSetErrDuplicate	[Jeder Platz kann nur ein Teil aufnehmen.]
 uiResaleSetErrImage	[Wähle eines der Teile als Bild des Sets.]
 uiResaleSetErrSlot	[Einer der gewählten Gegenstände ist nicht mehr in deiner Tasche.]
+uiTranslateChatCB	[Chat übersetzen]
+uittTranslateChat	[Zeigt den Chat anderer Spieler in deiner Sprache an.]
 

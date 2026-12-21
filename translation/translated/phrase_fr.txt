@@ -60568,6 +60568,18 @@ TELL_PLAYER_UNKNOWN ()
 
 }
 
+CHAT_TRANSLATION_REFUSED ()
+{
+			[&SYS&Réglages de traduction refusés.]
+
+}
+
+CHAT_TRANSLATION_STATUS (literal state, literal lang, literal ignored)
+{
+			[&SYS&Traduction du chat : $state$ (vers $lang$, non traduit : $ignored$).]
+
+}
+
 // HASH_VALUE C9412FEC0A8D97AC
 CHAT_TOO_FAST ()
 {
