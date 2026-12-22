@@ -5,19 +5,20 @@
       <ATOM Name="FamilyId" Value="BFIA"/>
       <ATOM Name="IndexInFamily" Value="1"/>
       <ATOM Name="SabrinaCost" Value="0"/>
+      <ATOM Name="SPCost" Value="0"/>
       <ATOM Name="LearnRequiresOneOfSkills" Value="SFI 0"/>
       <ATOM Name="Skill" Value="SFI"/>
       <ATOM Name="Level" Value="1"/>
     </STRUCT>
     <STRUCT Name="Client">
-      <ATOM Name="Icon" Value="ico_over_fauna.png"/>
-      <ATOM Name="IconBack" Value="bk_generic_brick.png"/>
+      <ATOM Name="Icon" Value="ico_fish_bait.png"/>
+      <ATOM Name="IconBack" Value="fo_back.png"/>
     </STRUCT>
     <STRUCT Name="Mandatory">
       <ATOM Name="f0" Value="BFIAQ"/>
     </STRUCT>
     <STRUCT Name="Credit">
-      <ATOM Name="f0" Value="BFIAC"/>
+      <ATOM Name="f0" Value="BHFECA"/>
     </STRUCT>
   </STRUCT>
 </FORM>

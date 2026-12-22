@@ -4445,7 +4445,7 @@ _DAF7F405FA24DF28	bctaea22	トライカー式軽装ショーツの設計図					
 _CC5E0B5D0A330EE8	bctaea23	トライカー式軽装ブラの設計図							トライカー式軽装ブラの設計図です。		
 _DA9AD7DB9BAC650F	bczaea22	ゾライ式軽装ショーツの設計図							ゾライ式軽装ショーツの設計図です。		
 _F6AD9225C44B58FA	bczaea23	ゾライ式軽装ブラの設計図							ゾライ式軽装ブラの設計図です。		
-_2C6EE662396EAC2A	bfia01	釣り							釣りのスタンザです。		
+_AE4FE671FCAEAC2A	bfia01	浮き釣り							浮き釣りのスタンザです。		
 _B0C8C65A844CCFB2	bcctea01	釣竿の設計図				釣竿の設計図			釣竿の設計図です。		
 _DD753E5B3944048E	bfia02	底釣り							底釣りのスタンザです。		
 _2FB2FD2248CAA0DC	bfia03	ルアー釣り							ルアー釣りのスタンザです。		
@@ -4453,15 +4453,15 @@ _69A9B499EA53C35E	bfis01	合わせ							合わせのスタンザです。
 _ED44948EE5A5C23A	bfir01	巻き上げ							巻き上げのスタンザです。		
 _67445CB0E892C23A	bfig01	糸送り							糸送りのスタンザです。		
 _65449CAE28D2C23A	bfic01	撒き餌							撒き餌のスタンザです。		
-_F20B41025086A3C2	bfiaq01	基本キャスト							基本キャストのスタンザです。		
+_68EA3377B02B4487	bfiaq01	基本キャスト I							基本キャスト Iのスタンザです。		
 _C84C3375326BA4C5	bfiac01	キャスト集中 I							キャスト集中 Iのスタンザです。		
-_953EBDB5A3666A6E	bfiaq02	精密キャスト							精密キャストのスタンザです。		
+_2EAFC955B9199E9E	bfiaq02	基本キャスト II							基本キャスト IIのスタンザです。		
 _2160C557FAFBE773	bfiac02	キャスト集中 II							キャスト集中 IIのスタンザです。		
-_429E4C201E676FC7	bfiaq03	選択キャスト							選択キャストのスタンザです。		
+_3EB3855F5E2604F7	bfiaq03	基本キャスト III							基本キャスト IIIのスタンザです。		
 _6E5491602AA8A71A	bfiac03	キャスト集中 III							キャスト集中 IIIのスタンザです。		
-_9222DE35264F5C99	bfiaq04	絶品キャスト							絶品キャストのスタンザです。		
+_71AFC955B9399EAB	bfiaq04	基本キャスト IV							基本キャスト IVのスタンザです。		
 _6460C557FA1BE780	bfiac04	キャスト集中 IV							キャスト集中 IVのスタンザです。		
-_6A72B57920435421	bfiaq05	最上キャスト							最上キャストのスタンザです。		
+_688C3377B06B4487	bfiaq05	基本キャスト V							基本キャスト Vのスタンザです。		
 _C8EE337532ABA4C5	bfiac05	キャスト集中 V							キャスト集中 Vのスタンザです。		
 _9216831ADED3D2AE	bfiss01	合わせ I							合わせ Iのスタンザです。		
 _4AE1B8DC969E0760	bfisc01	合わせ持久力 I							合わせ持久力 Iのスタンザです。		
@@ -4523,3 +4523,121 @@ _C126EEFCFF648D23	bcctfa01	湖の魚料理の設計図				湖の魚料理の設�
 _EE19AE77CF0B589A	bcctfa02	高级湖の魚料理の設計図				高级湖の魚料理の設計図			高级湖の魚料理の設計図です。		
 _9FF32EE5630D233D	bcctfa03	砂漠の魚料理の設計図				砂漠の魚料理の設計図			砂漠の魚料理の設計図です。		
 _76E974165DA78FBA	bcctfa04	高级砂漠の魚料理の設計図				高级砂漠の魚料理の設計図			高级砂漠の魚料理の設計図です。		
+_ABA9B4992C53C35E	bfix01	合わせ							合わせのスタンザです。		
+_23151C4CA7267A6D	bfix02	巻き上げ							巻き上げのスタンザです。		
+_5BD421FB1447E722	bfix03	糸送り							糸送りのスタンザです。		
+_E92A8CA210FB34E6	bfiaq06	精密キャスト I							精密キャスト Iのスタンザです。		
+_C86A55DF34CD34CD	bfiaq07	精密キャスト II							精密キャスト IIのスタンザです。		
+_5DB0290E7F7CA37E	bfiaq08	精密キャスト III							精密キャスト IIIのスタンザです。		
+_C80C55DF34ED34CD	bfiaq09	精密キャスト IV							精密キャスト IVのスタンザです。		
+_E92AC0AF109B38E6	bfiaq10	精密キャスト V							精密キャスト Vのスタンザです。		
+_E421224AEDF52AE3	bfiaq11	選択キャスト I							選択キャスト Iのスタンザです。		
+_5281824752887B13	bfiaq12	選択キャスト II							選択キャスト IIのスタンザです。		
+_149E490EF0FD1B6B	bfiaq13	選択キャスト III							選択キャスト IIIのスタンザです。		
+_5281824752797B20	bfiaq14	選択キャスト IV							選択キャスト IVのスタンザです。		
+_2721224AED352AF0	bfiaq15	選択キャスト V							選択キャスト Vのスタンザです。		
+_403431C010418452	bfiaq16	絶品キャスト I							絶品キャスト Iのスタンザです。		
+_56D767A04DBFCA4B	bfiaq17	絶品キャスト II							絶品キャスト IIのスタンザです。		
+_E25E2B7B307BB8E5	bfiaq18	絶品キャスト III							絶品キャスト IIIのスタンザです。		
+_56D767A090DFCA58	bfiaq19	絶品キャスト IV							絶品キャスト IVのスタンザです。		
+_400531C010B28852	bfiaq20	絶品キャスト V							絶品キャスト Vのスタンザです。		
+_89074A1F1FC6F778	bfiaq21	最上キャスト I							最上キャスト Iのスタンザです。		
+_0A93BC4E6E49A973	bfiaq22	最上キャスト II							最上キャスト IIのスタンザです。		
+_65F082CD35CDD95F	bfiaq23	最上キャスト III							最上キャスト IIIのスタンザです。		
+_0A93BC5B6E69DD73	bfiaq24	最上キャスト IV							最上キャスト IVのスタンザです。		
+_89074A1F1FD7F785	bfiaq25	最上キャスト V							最上キャスト Vのスタンザです。		
+_9216831ADED3D2AC	bfisq01	合わせ I							合わせ Iのスタンザです。		
+_616A550B1C049172	bfisq02	合わせ II							合わせ IIのスタンザです。		
+_B05F5DEACAA2B2EF	bfisq03	合わせ III							合わせ IIIのスタンザです。		
+_616A550B5F24917F	bfisq04	合わせ IV							合わせ IVのスタンザです。		
+_92E7831ADEE4D2AC	bfisq05	合わせ V							合わせ Vのスタンザです。		
+_A46A550B1C159172	bfisq06	合わせ VI							合わせ VIのスタンザです。		
+_B05F5DEACAB3B2FC	bfisq07	合わせ VII							合わせ VIIのスタンザです。		
+_C81EACDA9567BBC7	bfisq08	合わせ VIII							合わせ VIIIのスタンザです。		
+_616A550BE0749181	bfisq09	合わせ IX							合わせ IXのスタンザです。		
+_9207831ADEB4D6AC	bfisq10	合わせ X							合わせ Xのスタンザです。		
+_256A550B1CE59572	bfisq11	合わせ XI							合わせ XIのスタンザです。		
+_B05F5DEACA83B6FE	bfisq12	合わせ XII							合わせ XIIのスタンザです。		
+_C81EACDA9537C7C7	bfisq13	合わせ XIII							合わせ XIIIのスタンザです。		
+_B05F5DF7CA74B6FE	bfisq14	合わせ XIV							合わせ XIVのスタンザです。		
+_256A550B5F25957F	bfisq15	合わせ XV							合わせ XVのスタンザです。		
+_B05F5DEA0DC3EAFE	bfisq16	合わせ XVI							合わせ XVIのスタンザです。		
+_C81EACDAD848C7C7	bfisq17	合わせ XVII							合わせ XVIIのスタンザです。		
+_F0EA7547AA792E11	bfisq18	合わせ XVIII							合わせ XVIIIのスタンザです。		
+_B05F5DF9CAE4B6FE	bfisq19	合わせ XIX							合わせ XIXのスタンザです。		
+_256A550BE0D59981	bfisq20	合わせ XX							合わせ XXのスタンザです。		
+_B05F5DEA8E73F6FE	bfisq21	合わせ XXI							合わせ XXIのスタンザです。		
+_C81EACDA5918CBC7	bfisq22	合わせ XXII							合わせ XXIIのスタンザです。		
+_F0EA7547AC293211	bfisq23	合わせ XXIII							合わせ XXIIIのスタンザです。		
+_C81EE0E75938CBC7	bfisq24	合わせ XXIV							合わせ XXIVのスタンザです。		
+_B05F5DF78E84F6FE	bfisq25	合わせ XXV							合わせ XXVのスタンザです。		
+_057EB1B19D918E55	bfirq01	巻き上げ I							巻き上げ Iのスタンザです。		
+_31CDFCDE470FE7AA	bfirq02	巻き上げ II							巻き上げ IIのスタンザです。		
+_AF9A84BE91A41BF9	bfirq03	巻き上げ III							巻き上げ IIIのスタンザです。		
+_31CDFCEB4700E7AA	bfirq04	巻き上げ IV							巻き上げ IVのスタンザです。		
+_057EB1B1E0D18E62	bfirq05	巻き上げ V							巻き上げ Vのスタンザです。		
+_31CDFCDE8A4F1BAA	bfirq06	巻き上げ VI							巻き上げ VIのスタンザです。		
+_AF9A84BED4B51BF9	bfirq07	巻き上げ VII							巻き上げ VIIのスタンザです。		
+_0C4A0D292A739CD9	bfirq08	巻き上げ VIII							巻き上げ VIIIのスタンザです。		
+_31CDFCED4770E7AA	bfirq09	巻き上げ IX							巻き上げ IXのスタンザです。		
+_057EB1B161819264	bfirq10	巻き上げ X							巻き上げ Xのスタンザです。		
+_31CDFCDE0BFF27AA	bfirq11	巻き上げ XI							巻き上げ XIのスタンザです。		
+_AF9A84BE55851FF9	bfirq12	巻き上げ XII							巻き上げ XIIのスタンザです。		
+_0C4A0D292C23A0D9	bfirq13	巻き上げ XIII							巻き上げ XIIIのスタンザです。		
+_AF9AB8CB55A51FF9	bfirq14	巻き上げ XIV							巻き上げ XIVのスタンザです。		
+_31CDFCEB0B1027AA	bfirq15	巻き上げ XV							巻き上げ XVのスタンザです。		
+_AF9A84CB98C51FF9	bfirq16	巻き上げ XVI							巻き上げ XVIのスタンザです。		
+_0C4A0D432C63A0D9	bfirq17	巻き上げ XVII							巻き上げ XVIIのスタンザです。		
+_6390CE30A717F384	bfirq18	巻き上げ XVIII							巻き上げ XVIIIのスタンザです。		
+_AF9AC0CD55F51FF9	bfirq19	巻き上げ XIX							巻き上げ XIXのスタンザです。		
+_31CDFCED0BE02BAA	bfirq20	巻き上げ XX							巻き上げ XXのスタンザです。		
+_AF9A84CD197523F9	bfirq21	巻き上げ XXI							巻き上げ XXIのスタンザです。		
+_0C4A0D472C13A4D9	bfirq22	巻き上げ XXII							巻き上げ XXIIのスタンザです。		
+_6390D632A7C7F784	bfirq23	巻き上げ XXIII							巻き上げ XXIIIのスタンザです。		
+_0CEC0D472C33A4D9	bfirq24	巻き上げ XXIV							巻き上げ XXIVのスタンザです。		
+_AF9AB8DA19B523F9	bfirq25	巻き上げ XXV							巻き上げ XXVのスタンザです。		
+_AD2AACAA8C7940F7	bfigq01	糸送り I							糸送り Iのスタンザです。		
+_496A95DF2CDB74DF	bfigq02	糸送り II							糸送り IIのスタンザです。		
+_DE314900BA5BE787	bfigq03	糸送り III							糸送り IIIのスタンザです。		
+_490C95DF2CFB74DF	bfigq04	糸送り IV							糸送り IVのスタンザです。		
+_AD2AE0B78CB940F7	bfigq05	糸送り V							糸送り Vのスタンザです。		
+_496AFDDF2C1B74DF	bfigq06	糸送り VI							糸送り VIのスタンザです。		
+_DE027D00BA9BE787	bfigq07	糸送り VII							糸送り VIIのスタンザです。		
+_3DAE4620A6088F1F	bfigq08	糸送り VIII							糸送り VIIIのスタンザです。		
+_494C95DF2C4B74DF	bfigq09	糸送り IX							糸送り IXのスタンザです。		
+_AD2AE8B98C6944F7	bfigq10	糸送り X							糸送り Xのスタンザです。		
+_496A0DDF2CCB78DF	bfigq11	糸送り XI							糸送り XIのスタンザです。		
+_DE228500BA4BEB87	bfigq12	糸送り XII							糸送り XIIのスタンザです。		
+_BEAE4E20A6B8931F	bfigq13	糸送り XIII							糸送り XIIIのスタンザです。		
+_21228500BA6BEB94	bfigq14	糸送り XIV							糸送り XIVのスタンザです。		
+_490C0DDF2C0B78DF	bfigq15	糸送り XV							糸送り XVのスタンザです。		
+_21F38500BA8BEB87	bfigq16	糸送り XVI							糸送り XVIのスタンザです。		
+_BE7F4E20A6F8932C	bfigq17	糸送り XVII							糸送り XVIIのスタンザです。		
+_3141A105ACCB093D	bfigq18	糸送り XVIII							糸送り XVIIIのスタンザです。		
+_A2228500BABBEB96	bfigq19	糸送り XIX							糸送り XIXのスタンザです。		
+_494C0DDF2CBB7CDF	bfigq20	糸送り XX							糸送り XXのスタンザです。		
+_A2138500BA3BEF87	bfigq21	糸送り XXI							糸送り XXIのスタンザです。		
+_BE9F4E20A6A8972E	bfigq22	糸送り XXII							糸送り XXIIのスタンザです。		
+_3161A105AC7B153D	bfigq23	糸送り XXIII							糸送り XXIIIのスタンザです。		
+_BE9F4E20A699973B	bfigq24	糸送り XXIV							糸送り XXIVのスタンザです。		
+_E5138500BA7BEF94	bfigq25	糸送り XXV							糸送り XXVのスタンザです。		
+_96C6837B1A3127A5	bficq06	撒き餌 VI							撒き餌 VIのスタンザです。		
+_B85634FF08738391	bficq07	撒き餌 VII							撒き餌 VIIのスタンザです。		
+_8B3C25B419940653	bficq08	撒き餌 VIII							撒き餌 VIIIのスタンザです。		
+_96C6838AD7616398	bficq09	撒き餌 IX							撒き餌 IXのスタンザです。		
+_158844914C3552A1	bficq10	撒き餌 X							撒き餌 Xのスタンザです。		
+_96C6837B9BE12BA7	bficq11	撒き餌 XI							撒き餌 XIのスタンザです。		
+_B856340108238793	bficq12	撒き餌 XII							撒き餌 XIIのスタンザです。		
+_8B3C2DB419440A55	bficq13	撒き餌 XIII							撒き餌 XIIIのスタンザです。		
+_B827340108148793	bficq14	撒き餌 XIV							撒き餌 XIVのスタンザです。		
+_96C683889B215FA7	bficq15	撒き餌 XV							撒き餌 XVのスタンザです。		
+_B85668010863BB93	bficq16	撒き餌 XVI							撒き餌 XVIのスタンザです。		
+_8B0D2DB419843E55	bficq17	撒き餌 XVII							撒き餌 XVIIのスタンザです。		
+_67CE3CE287314FE2	bficq18	撒き餌 XVIII							撒き餌 XVIIIのスタンザです。		
+_B847340108848793	bficq19	撒き餌 XIX							撒き餌 XIXのスタンザです。		
+_96C6838A9BD16BA7	bficq20	撒き餌 XX							撒き餌 XXのスタンザです。		
+_B85670010813C793	bficq21	撒き餌 XXI							撒き餌 XXIのスタンザです。		
+_8B2D2DB419344A55	bficq22	撒き餌 XXII							撒き餌 XXIIのスタンザです。		
+_E8CE3CE287E15BE2	bficq23	撒き餌 XXIII							撒き餌 XXIIIのスタンザです。		
+_8B2D2DB45C544A62	bficq24	撒き餌 XXIV							撒き餌 XXIVのスタンザです。		
+_B82770010824C793	bficq25	撒き餌 XXV							撒き餌 XXVのスタンザです。		

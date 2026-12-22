@@ -4445,7 +4445,7 @@ _0000000000000000	bcbmea44_hbm2sa_3	Crafting Plan / High Quality Long Axe of the
 _0000000000000000	bcbmea45_hbm1ps_2	Crafting Plan / Medium Quality Spear of the High Tribes				a	the			Crafting Plan / Medium Quality Spear of the High Tribes.	
 _0000000000000000	bcbmea46_hbm1ps_3	Crafting Plan / High Quality Spear of the High Tribes				a	the			Crafting Plan / High Quality Spear of the High Tribes.	
 _0000000000000000	bcbmea47_hbm1ss_2	Crafting Plan / Medium Quality Sword of the High Tribes				a	the			Crafting Plan / Medium Quality Sword of the High Tribes.	
-_2C6EE662396EAC2A	bfia01	Angeln	Angeln	Angeln	Angeln	ein	das		 	Stanza zum Angeln	
+_AE4FE671FCAEAC2A	bfia01	Posenangeln	Posenangeln	Posenangeln	Posenangeln	ein	das		 	Stanza zum Posenangeln	
 _B0C8C65A844CCFB2	bcctea01	Handwerksplan: Angel	Handwerksplan: Angel	Handwerksplan: Angeln	Handwerksplan: Angeln	ein	der		die	Angel	Angel
 _DD753E5B3944048E	bfia02	Grundangeln	Grundangeln	Grundangeln	Grundangeln	ein	das		 	Stanza zum Grundangeln	
 _2FB2FD2248CAA0DC	bfia03	Spinnangeln	Spinnangeln	Spinnangeln	Spinnangeln	ein	das		 	Stanza zum Spinnangeln	
@@ -4453,15 +4453,15 @@ _69A9B499EA53C35E	bfis01	Anschlagen	Anschlagen	Anschlagen	Anschlagen	ein	das		 	
 _ED44948EE5A5C23A	bfir01	Einholen	Einholen	Einholen	Einholen	ein	das		 	Stanza zum Einholen	
 _67445CB0E892C23A	bfig01	Schnurgeben	Schnurgeben	Schnurgeben	Schnurgeben	ein	das		 	Stanza zum Schnurgeben	
 _65449CAE28D2C23A	bfic01	Futterwolke	Futterwolke	Futterwolke	Futterwolke	eine	die		 	Stanza zur Futterwolke	
-_F20B41025086A3C2	bfiaq01	Einfacher Wurf	Einfacher Wurf	Einfacher Wurf	Einfacher Wurf	ein	der		 	Stanza zum Einfacher Wurf	
+_68EA3377B02B4487	bfiaq01	Einfacher Wurf I	Einfacher Wurf I	Einfacher Wurf I	Einfacher Wurf I	ein	der		 	Stanza zum Einfacher Wurf I	
 _C84C3375326BA4C5	bfiac01	Wurf-Fokus I	Wurf-Fokus I	Wurf-Fokus I	Wurf-Fokus I	ein	der		 	Stanza zum Wurf-Fokus I	
-_953EBDB5A3666A6E	bfiaq02	Feiner Wurf	Feiner Wurf	Feiner Wurf	Feiner Wurf	ein	der		 	Stanza zum Feiner Wurf	
+_2EAFC955B9199E9E	bfiaq02	Einfacher Wurf II	Einfacher Wurf II	Einfacher Wurf II	Einfacher Wurf II	ein	der		 	Stanza zum Einfacher Wurf II	
 _2160C557FAFBE773	bfiac02	Wurf-Fokus II	Wurf-Fokus II	Wurf-Fokus II	Wurf-Fokus II	ein	der		 	Stanza zum Wurf-Fokus II	
-_429E4C201E676FC7	bfiaq03	Erlesener Wurf	Erlesener Wurf	Erlesener Wurf	Erlesener Wurf	ein	der		 	Stanza zum Erlesener Wurf	
+_3EB3855F5E2604F7	bfiaq03	Einfacher Wurf III	Einfacher Wurf III	Einfacher Wurf III	Einfacher Wurf III	ein	der		 	Stanza zum Einfacher Wurf III	
 _6E5491602AA8A71A	bfiac03	Wurf-Fokus III	Wurf-Fokus III	Wurf-Fokus III	Wurf-Fokus III	ein	der		 	Stanza zum Wurf-Fokus III	
-_9222DE35264F5C99	bfiaq04	Vortrefflicher Wurf	Vortrefflicher Wurf	Vortrefflicher Wurf	Vortrefflicher Wurf	ein	der		 	Stanza zum Vortrefflicher Wurf	
+_71AFC955B9399EAB	bfiaq04	Einfacher Wurf IV	Einfacher Wurf IV	Einfacher Wurf IV	Einfacher Wurf IV	ein	der		 	Stanza zum Einfacher Wurf IV	
 _6460C557FA1BE780	bfiac04	Wurf-Fokus IV	Wurf-Fokus IV	Wurf-Fokus IV	Wurf-Fokus IV	ein	der		 	Stanza zum Wurf-Fokus IV	
-_6A72B57920435421	bfiaq05	Vollkommener Wurf	Vollkommener Wurf	Vollkommener Wurf	Vollkommener Wurf	ein	der		 	Stanza zum Vollkommener Wurf	
+_688C3377B06B4487	bfiaq05	Einfacher Wurf V	Einfacher Wurf V	Einfacher Wurf V	Einfacher Wurf V	ein	der		 	Stanza zum Einfacher Wurf V	
 _C8EE337532ABA4C5	bfiac05	Wurf-Fokus V	Wurf-Fokus V	Wurf-Fokus V	Wurf-Fokus V	ein	der		 	Stanza zum Wurf-Fokus V	
 _9216831ADED3D2AE	bfiss01	Anschlagen I	Anschlagen I	Anschlagen I	Anschlagen I	ein	das		 	Stanza zum Anschlagen I	
 _4AE1B8DC969E0760	bfisc01	Anschlag-Ausdauer I	Anschlag-Ausdauer I	Anschlag-Ausdauer I	Anschlag-Ausdauer I	eine	die		 	Stanza zur Anschlag-Ausdauer I	
@@ -4523,3 +4523,121 @@ _C126EEFCFF648D23	bcctfa01	Handwerksplan: Seefischgericht	Handwerksplan: Seefisc
 _EE19AE77CF0B589A	bcctfa02	Handwerksplan: Feines Seefischgericht	Handwerksplan: Feines Seefischgericht	Handwerksplan: Feine Seefischgerichte	Handwerksplan: Feine Seefischgerichte	ein	der		die	Feines Seefischgericht	Feines Seefischgericht
 _9FF32EE5630D233D	bcctfa03	Handwerksplan: Wüstenfischgericht	Handwerksplan: Wüstenfischgericht	Handwerksplan: Wüstenfischgerichte	Handwerksplan: Wüstenfischgerichte	ein	der		die	Wüstenfischgericht	Wüstenfischgericht
 _76E974165DA78FBA	bcctfa04	Handwerksplan: Feines Wüstenfischgericht	Handwerksplan: Feines Wüstenfischgericht	Handwerksplan: Feine Wüstenfischgerichte	Handwerksplan: Feine Wüstenfischgerichte	ein	der		die	Feines Wüstenfischgericht	Feines Wüstenfischgericht
+_ABA9B4992C53C35E	bfix01	Anschlagen	Anschlagen	Anschlagen	Anschlagen	ein	das		 	Stanza zum Anschlagen	
+_23151C4CA7267A6D	bfix02	Einholen	Einholen	Einholen	Einholen	ein	das		 	Stanza zum Einholen	
+_5BD421FB1447E722	bfix03	Schnurgeben	Schnurgeben	Schnurgeben	Schnurgeben	ein	das		 	Stanza zum Schnurgeben	
+_E92A8CA210FB34E6	bfiaq06	Feiner Wurf I	Feiner Wurf I	Feiner Wurf I	Feiner Wurf I	ein	der		 	Stanza zum Feiner Wurf I	
+_C86A55DF34CD34CD	bfiaq07	Feiner Wurf II	Feiner Wurf II	Feiner Wurf II	Feiner Wurf II	ein	der		 	Stanza zum Feiner Wurf II	
+_5DB0290E7F7CA37E	bfiaq08	Feiner Wurf III	Feiner Wurf III	Feiner Wurf III	Feiner Wurf III	ein	der		 	Stanza zum Feiner Wurf III	
+_C80C55DF34ED34CD	bfiaq09	Feiner Wurf IV	Feiner Wurf IV	Feiner Wurf IV	Feiner Wurf IV	ein	der		 	Stanza zum Feiner Wurf IV	
+_E92AC0AF109B38E6	bfiaq10	Feiner Wurf V	Feiner Wurf V	Feiner Wurf V	Feiner Wurf V	ein	der		 	Stanza zum Feiner Wurf V	
+_E421224AEDF52AE3	bfiaq11	Erlesener Wurf I	Erlesener Wurf I	Erlesener Wurf I	Erlesener Wurf I	ein	der		 	Stanza zum Erlesener Wurf I	
+_5281824752887B13	bfiaq12	Erlesener Wurf II	Erlesener Wurf II	Erlesener Wurf II	Erlesener Wurf II	ein	der		 	Stanza zum Erlesener Wurf II	
+_149E490EF0FD1B6B	bfiaq13	Erlesener Wurf III	Erlesener Wurf III	Erlesener Wurf III	Erlesener Wurf III	ein	der		 	Stanza zum Erlesener Wurf III	
+_5281824752797B20	bfiaq14	Erlesener Wurf IV	Erlesener Wurf IV	Erlesener Wurf IV	Erlesener Wurf IV	ein	der		 	Stanza zum Erlesener Wurf IV	
+_2721224AED352AF0	bfiaq15	Erlesener Wurf V	Erlesener Wurf V	Erlesener Wurf V	Erlesener Wurf V	ein	der		 	Stanza zum Erlesener Wurf V	
+_403431C010418452	bfiaq16	Vortrefflicher Wurf I	Vortrefflicher Wurf I	Vortrefflicher Wurf I	Vortrefflicher Wurf I	ein	der		 	Stanza zum Vortrefflicher Wurf I	
+_56D767A04DBFCA4B	bfiaq17	Vortrefflicher Wurf II	Vortrefflicher Wurf II	Vortrefflicher Wurf II	Vortrefflicher Wurf II	ein	der		 	Stanza zum Vortrefflicher Wurf II	
+_E25E2B7B307BB8E5	bfiaq18	Vortrefflicher Wurf III	Vortrefflicher Wurf III	Vortrefflicher Wurf III	Vortrefflicher Wurf III	ein	der		 	Stanza zum Vortrefflicher Wurf III	
+_56D767A090DFCA58	bfiaq19	Vortrefflicher Wurf IV	Vortrefflicher Wurf IV	Vortrefflicher Wurf IV	Vortrefflicher Wurf IV	ein	der		 	Stanza zum Vortrefflicher Wurf IV	
+_400531C010B28852	bfiaq20	Vortrefflicher Wurf V	Vortrefflicher Wurf V	Vortrefflicher Wurf V	Vortrefflicher Wurf V	ein	der		 	Stanza zum Vortrefflicher Wurf V	
+_89074A1F1FC6F778	bfiaq21	Vollkommener Wurf I	Vollkommener Wurf I	Vollkommener Wurf I	Vollkommener Wurf I	ein	der		 	Stanza zum Vollkommener Wurf I	
+_0A93BC4E6E49A973	bfiaq22	Vollkommener Wurf II	Vollkommener Wurf II	Vollkommener Wurf II	Vollkommener Wurf II	ein	der		 	Stanza zum Vollkommener Wurf II	
+_65F082CD35CDD95F	bfiaq23	Vollkommener Wurf III	Vollkommener Wurf III	Vollkommener Wurf III	Vollkommener Wurf III	ein	der		 	Stanza zum Vollkommener Wurf III	
+_0A93BC5B6E69DD73	bfiaq24	Vollkommener Wurf IV	Vollkommener Wurf IV	Vollkommener Wurf IV	Vollkommener Wurf IV	ein	der		 	Stanza zum Vollkommener Wurf IV	
+_89074A1F1FD7F785	bfiaq25	Vollkommener Wurf V	Vollkommener Wurf V	Vollkommener Wurf V	Vollkommener Wurf V	ein	der		 	Stanza zum Vollkommener Wurf V	
+_9216831ADED3D2AC	bfisq01	Anschlagen I	Anschlagen I	Anschlagen I	Anschlagen I	ein	das		 	Stanza zum Anschlagen I	
+_616A550B1C049172	bfisq02	Anschlagen II	Anschlagen II	Anschlagen II	Anschlagen II	ein	das		 	Stanza zum Anschlagen II	
+_B05F5DEACAA2B2EF	bfisq03	Anschlagen III	Anschlagen III	Anschlagen III	Anschlagen III	ein	das		 	Stanza zum Anschlagen III	
+_616A550B5F24917F	bfisq04	Anschlagen IV	Anschlagen IV	Anschlagen IV	Anschlagen IV	ein	das		 	Stanza zum Anschlagen IV	
+_92E7831ADEE4D2AC	bfisq05	Anschlagen V	Anschlagen V	Anschlagen V	Anschlagen V	ein	das		 	Stanza zum Anschlagen V	
+_A46A550B1C159172	bfisq06	Anschlagen VI	Anschlagen VI	Anschlagen VI	Anschlagen VI	ein	das		 	Stanza zum Anschlagen VI	
+_B05F5DEACAB3B2FC	bfisq07	Anschlagen VII	Anschlagen VII	Anschlagen VII	Anschlagen VII	ein	das		 	Stanza zum Anschlagen VII	
+_C81EACDA9567BBC7	bfisq08	Anschlagen VIII	Anschlagen VIII	Anschlagen VIII	Anschlagen VIII	ein	das		 	Stanza zum Anschlagen VIII	
+_616A550BE0749181	bfisq09	Anschlagen IX	Anschlagen IX	Anschlagen IX	Anschlagen IX	ein	das		 	Stanza zum Anschlagen IX	
+_9207831ADEB4D6AC	bfisq10	Anschlagen X	Anschlagen X	Anschlagen X	Anschlagen X	ein	das		 	Stanza zum Anschlagen X	
+_256A550B1CE59572	bfisq11	Anschlagen XI	Anschlagen XI	Anschlagen XI	Anschlagen XI	ein	das		 	Stanza zum Anschlagen XI	
+_B05F5DEACA83B6FE	bfisq12	Anschlagen XII	Anschlagen XII	Anschlagen XII	Anschlagen XII	ein	das		 	Stanza zum Anschlagen XII	
+_C81EACDA9537C7C7	bfisq13	Anschlagen XIII	Anschlagen XIII	Anschlagen XIII	Anschlagen XIII	ein	das		 	Stanza zum Anschlagen XIII	
+_B05F5DF7CA74B6FE	bfisq14	Anschlagen XIV	Anschlagen XIV	Anschlagen XIV	Anschlagen XIV	ein	das		 	Stanza zum Anschlagen XIV	
+_256A550B5F25957F	bfisq15	Anschlagen XV	Anschlagen XV	Anschlagen XV	Anschlagen XV	ein	das		 	Stanza zum Anschlagen XV	
+_B05F5DEA0DC3EAFE	bfisq16	Anschlagen XVI	Anschlagen XVI	Anschlagen XVI	Anschlagen XVI	ein	das		 	Stanza zum Anschlagen XVI	
+_C81EACDAD848C7C7	bfisq17	Anschlagen XVII	Anschlagen XVII	Anschlagen XVII	Anschlagen XVII	ein	das		 	Stanza zum Anschlagen XVII	
+_F0EA7547AA792E11	bfisq18	Anschlagen XVIII	Anschlagen XVIII	Anschlagen XVIII	Anschlagen XVIII	ein	das		 	Stanza zum Anschlagen XVIII	
+_B05F5DF9CAE4B6FE	bfisq19	Anschlagen XIX	Anschlagen XIX	Anschlagen XIX	Anschlagen XIX	ein	das		 	Stanza zum Anschlagen XIX	
+_256A550BE0D59981	bfisq20	Anschlagen XX	Anschlagen XX	Anschlagen XX	Anschlagen XX	ein	das		 	Stanza zum Anschlagen XX	
+_B05F5DEA8E73F6FE	bfisq21	Anschlagen XXI	Anschlagen XXI	Anschlagen XXI	Anschlagen XXI	ein	das		 	Stanza zum Anschlagen XXI	
+_C81EACDA5918CBC7	bfisq22	Anschlagen XXII	Anschlagen XXII	Anschlagen XXII	Anschlagen XXII	ein	das		 	Stanza zum Anschlagen XXII	
+_F0EA7547AC293211	bfisq23	Anschlagen XXIII	Anschlagen XXIII	Anschlagen XXIII	Anschlagen XXIII	ein	das		 	Stanza zum Anschlagen XXIII	
+_C81EE0E75938CBC7	bfisq24	Anschlagen XXIV	Anschlagen XXIV	Anschlagen XXIV	Anschlagen XXIV	ein	das		 	Stanza zum Anschlagen XXIV	
+_B05F5DF78E84F6FE	bfisq25	Anschlagen XXV	Anschlagen XXV	Anschlagen XXV	Anschlagen XXV	ein	das		 	Stanza zum Anschlagen XXV	
+_057EB1B19D918E55	bfirq01	Einholen I	Einholen I	Einholen I	Einholen I	ein	das		 	Stanza zum Einholen I	
+_31CDFCDE470FE7AA	bfirq02	Einholen II	Einholen II	Einholen II	Einholen II	ein	das		 	Stanza zum Einholen II	
+_AF9A84BE91A41BF9	bfirq03	Einholen III	Einholen III	Einholen III	Einholen III	ein	das		 	Stanza zum Einholen III	
+_31CDFCEB4700E7AA	bfirq04	Einholen IV	Einholen IV	Einholen IV	Einholen IV	ein	das		 	Stanza zum Einholen IV	
+_057EB1B1E0D18E62	bfirq05	Einholen V	Einholen V	Einholen V	Einholen V	ein	das		 	Stanza zum Einholen V	
+_31CDFCDE8A4F1BAA	bfirq06	Einholen VI	Einholen VI	Einholen VI	Einholen VI	ein	das		 	Stanza zum Einholen VI	
+_AF9A84BED4B51BF9	bfirq07	Einholen VII	Einholen VII	Einholen VII	Einholen VII	ein	das		 	Stanza zum Einholen VII	
+_0C4A0D292A739CD9	bfirq08	Einholen VIII	Einholen VIII	Einholen VIII	Einholen VIII	ein	das		 	Stanza zum Einholen VIII	
+_31CDFCED4770E7AA	bfirq09	Einholen IX	Einholen IX	Einholen IX	Einholen IX	ein	das		 	Stanza zum Einholen IX	
+_057EB1B161819264	bfirq10	Einholen X	Einholen X	Einholen X	Einholen X	ein	das		 	Stanza zum Einholen X	
+_31CDFCDE0BFF27AA	bfirq11	Einholen XI	Einholen XI	Einholen XI	Einholen XI	ein	das		 	Stanza zum Einholen XI	
+_AF9A84BE55851FF9	bfirq12	Einholen XII	Einholen XII	Einholen XII	Einholen XII	ein	das		 	Stanza zum Einholen XII	
+_0C4A0D292C23A0D9	bfirq13	Einholen XIII	Einholen XIII	Einholen XIII	Einholen XIII	ein	das		 	Stanza zum Einholen XIII	
+_AF9AB8CB55A51FF9	bfirq14	Einholen XIV	Einholen XIV	Einholen XIV	Einholen XIV	ein	das		 	Stanza zum Einholen XIV	
+_31CDFCEB0B1027AA	bfirq15	Einholen XV	Einholen XV	Einholen XV	Einholen XV	ein	das		 	Stanza zum Einholen XV	
+_AF9A84CB98C51FF9	bfirq16	Einholen XVI	Einholen XVI	Einholen XVI	Einholen XVI	ein	das		 	Stanza zum Einholen XVI	
+_0C4A0D432C63A0D9	bfirq17	Einholen XVII	Einholen XVII	Einholen XVII	Einholen XVII	ein	das		 	Stanza zum Einholen XVII	
+_6390CE30A717F384	bfirq18	Einholen XVIII	Einholen XVIII	Einholen XVIII	Einholen XVIII	ein	das		 	Stanza zum Einholen XVIII	
+_AF9AC0CD55F51FF9	bfirq19	Einholen XIX	Einholen XIX	Einholen XIX	Einholen XIX	ein	das		 	Stanza zum Einholen XIX	
+_31CDFCED0BE02BAA	bfirq20	Einholen XX	Einholen XX	Einholen XX	Einholen XX	ein	das		 	Stanza zum Einholen XX	
+_AF9A84CD197523F9	bfirq21	Einholen XXI	Einholen XXI	Einholen XXI	Einholen XXI	ein	das		 	Stanza zum Einholen XXI	
+_0C4A0D472C13A4D9	bfirq22	Einholen XXII	Einholen XXII	Einholen XXII	Einholen XXII	ein	das		 	Stanza zum Einholen XXII	
+_6390D632A7C7F784	bfirq23	Einholen XXIII	Einholen XXIII	Einholen XXIII	Einholen XXIII	ein	das		 	Stanza zum Einholen XXIII	
+_0CEC0D472C33A4D9	bfirq24	Einholen XXIV	Einholen XXIV	Einholen XXIV	Einholen XXIV	ein	das		 	Stanza zum Einholen XXIV	
+_AF9AB8DA19B523F9	bfirq25	Einholen XXV	Einholen XXV	Einholen XXV	Einholen XXV	ein	das		 	Stanza zum Einholen XXV	
+_AD2AACAA8C7940F7	bfigq01	Schnurgeben I	Schnurgeben I	Schnurgeben I	Schnurgeben I	ein	das		 	Stanza zum Schnurgeben I	
+_496A95DF2CDB74DF	bfigq02	Schnurgeben II	Schnurgeben II	Schnurgeben II	Schnurgeben II	ein	das		 	Stanza zum Schnurgeben II	
+_DE314900BA5BE787	bfigq03	Schnurgeben III	Schnurgeben III	Schnurgeben III	Schnurgeben III	ein	das		 	Stanza zum Schnurgeben III	
+_490C95DF2CFB74DF	bfigq04	Schnurgeben IV	Schnurgeben IV	Schnurgeben IV	Schnurgeben IV	ein	das		 	Stanza zum Schnurgeben IV	
+_AD2AE0B78CB940F7	bfigq05	Schnurgeben V	Schnurgeben V	Schnurgeben V	Schnurgeben V	ein	das		 	Stanza zum Schnurgeben V	
+_496AFDDF2C1B74DF	bfigq06	Schnurgeben VI	Schnurgeben VI	Schnurgeben VI	Schnurgeben VI	ein	das		 	Stanza zum Schnurgeben VI	
+_DE027D00BA9BE787	bfigq07	Schnurgeben VII	Schnurgeben VII	Schnurgeben VII	Schnurgeben VII	ein	das		 	Stanza zum Schnurgeben VII	
+_3DAE4620A6088F1F	bfigq08	Schnurgeben VIII	Schnurgeben VIII	Schnurgeben VIII	Schnurgeben VIII	ein	das		 	Stanza zum Schnurgeben VIII	
+_494C95DF2C4B74DF	bfigq09	Schnurgeben IX	Schnurgeben IX	Schnurgeben IX	Schnurgeben IX	ein	das		 	Stanza zum Schnurgeben IX	
+_AD2AE8B98C6944F7	bfigq10	Schnurgeben X	Schnurgeben X	Schnurgeben X	Schnurgeben X	ein	das		 	Stanza zum Schnurgeben X	
+_496A0DDF2CCB78DF	bfigq11	Schnurgeben XI	Schnurgeben XI	Schnurgeben XI	Schnurgeben XI	ein	das		 	Stanza zum Schnurgeben XI	
+_DE228500BA4BEB87	bfigq12	Schnurgeben XII	Schnurgeben XII	Schnurgeben XII	Schnurgeben XII	ein	das		 	Stanza zum Schnurgeben XII	
+_BEAE4E20A6B8931F	bfigq13	Schnurgeben XIII	Schnurgeben XIII	Schnurgeben XIII	Schnurgeben XIII	ein	das		 	Stanza zum Schnurgeben XIII	
+_21228500BA6BEB94	bfigq14	Schnurgeben XIV	Schnurgeben XIV	Schnurgeben XIV	Schnurgeben XIV	ein	das		 	Stanza zum Schnurgeben XIV	
+_490C0DDF2C0B78DF	bfigq15	Schnurgeben XV	Schnurgeben XV	Schnurgeben XV	Schnurgeben XV	ein	das		 	Stanza zum Schnurgeben XV	
+_21F38500BA8BEB87	bfigq16	Schnurgeben XVI	Schnurgeben XVI	Schnurgeben XVI	Schnurgeben XVI	ein	das		 	Stanza zum Schnurgeben XVI	
+_BE7F4E20A6F8932C	bfigq17	Schnurgeben XVII	Schnurgeben XVII	Schnurgeben XVII	Schnurgeben XVII	ein	das		 	Stanza zum Schnurgeben XVII	
+_3141A105ACCB093D	bfigq18	Schnurgeben XVIII	Schnurgeben XVIII	Schnurgeben XVIII	Schnurgeben XVIII	ein	das		 	Stanza zum Schnurgeben XVIII	
+_A2228500BABBEB96	bfigq19	Schnurgeben XIX	Schnurgeben XIX	Schnurgeben XIX	Schnurgeben XIX	ein	das		 	Stanza zum Schnurgeben XIX	
+_494C0DDF2CBB7CDF	bfigq20	Schnurgeben XX	Schnurgeben XX	Schnurgeben XX	Schnurgeben XX	ein	das		 	Stanza zum Schnurgeben XX	
+_A2138500BA3BEF87	bfigq21	Schnurgeben XXI	Schnurgeben XXI	Schnurgeben XXI	Schnurgeben XXI	ein	das		 	Stanza zum Schnurgeben XXI	
+_BE9F4E20A6A8972E	bfigq22	Schnurgeben XXII	Schnurgeben XXII	Schnurgeben XXII	Schnurgeben XXII	ein	das		 	Stanza zum Schnurgeben XXII	
+_3161A105AC7B153D	bfigq23	Schnurgeben XXIII	Schnurgeben XXIII	Schnurgeben XXIII	Schnurgeben XXIII	ein	das		 	Stanza zum Schnurgeben XXIII	
+_BE9F4E20A699973B	bfigq24	Schnurgeben XXIV	Schnurgeben XXIV	Schnurgeben XXIV	Schnurgeben XXIV	ein	das		 	Stanza zum Schnurgeben XXIV	
+_E5138500BA7BEF94	bfigq25	Schnurgeben XXV	Schnurgeben XXV	Schnurgeben XXV	Schnurgeben XXV	ein	das		 	Stanza zum Schnurgeben XXV	
+_96C6837B1A3127A5	bficq06	Futterwolke VI	Futterwolke VI	Futterwolke VI	Futterwolke VI	eine	die		 	Stanza zur Futterwolke VI	
+_B85634FF08738391	bficq07	Futterwolke VII	Futterwolke VII	Futterwolke VII	Futterwolke VII	eine	die		 	Stanza zur Futterwolke VII	
+_8B3C25B419940653	bficq08	Futterwolke VIII	Futterwolke VIII	Futterwolke VIII	Futterwolke VIII	eine	die		 	Stanza zur Futterwolke VIII	
+_96C6838AD7616398	bficq09	Futterwolke IX	Futterwolke IX	Futterwolke IX	Futterwolke IX	eine	die		 	Stanza zur Futterwolke IX	
+_158844914C3552A1	bficq10	Futterwolke X	Futterwolke X	Futterwolke X	Futterwolke X	eine	die		 	Stanza zur Futterwolke X	
+_96C6837B9BE12BA7	bficq11	Futterwolke XI	Futterwolke XI	Futterwolke XI	Futterwolke XI	eine	die		 	Stanza zur Futterwolke XI	
+_B856340108238793	bficq12	Futterwolke XII	Futterwolke XII	Futterwolke XII	Futterwolke XII	eine	die		 	Stanza zur Futterwolke XII	
+_8B3C2DB419440A55	bficq13	Futterwolke XIII	Futterwolke XIII	Futterwolke XIII	Futterwolke XIII	eine	die		 	Stanza zur Futterwolke XIII	
+_B827340108148793	bficq14	Futterwolke XIV	Futterwolke XIV	Futterwolke XIV	Futterwolke XIV	eine	die		 	Stanza zur Futterwolke XIV	
+_96C683889B215FA7	bficq15	Futterwolke XV	Futterwolke XV	Futterwolke XV	Futterwolke XV	eine	die		 	Stanza zur Futterwolke XV	
+_B85668010863BB93	bficq16	Futterwolke XVI	Futterwolke XVI	Futterwolke XVI	Futterwolke XVI	eine	die		 	Stanza zur Futterwolke XVI	
+_8B0D2DB419843E55	bficq17	Futterwolke XVII	Futterwolke XVII	Futterwolke XVII	Futterwolke XVII	eine	die		 	Stanza zur Futterwolke XVII	
+_67CE3CE287314FE2	bficq18	Futterwolke XVIII	Futterwolke XVIII	Futterwolke XVIII	Futterwolke XVIII	eine	die		 	Stanza zur Futterwolke XVIII	
+_B847340108848793	bficq19	Futterwolke XIX	Futterwolke XIX	Futterwolke XIX	Futterwolke XIX	eine	die		 	Stanza zur Futterwolke XIX	
+_96C6838A9BD16BA7	bficq20	Futterwolke XX	Futterwolke XX	Futterwolke XX	Futterwolke XX	eine	die		 	Stanza zur Futterwolke XX	
+_B85670010813C793	bficq21	Futterwolke XXI	Futterwolke XXI	Futterwolke XXI	Futterwolke XXI	eine	die		 	Stanza zur Futterwolke XXI	
+_8B2D2DB419344A55	bficq22	Futterwolke XXII	Futterwolke XXII	Futterwolke XXII	Futterwolke XXII	eine	die		 	Stanza zur Futterwolke XXII	
+_E8CE3CE287E15BE2	bficq23	Futterwolke XXIII	Futterwolke XXIII	Futterwolke XXIII	Futterwolke XXIII	eine	die		 	Stanza zur Futterwolke XXIII	
+_8B2D2DB45C544A62	bficq24	Futterwolke XXIV	Futterwolke XXIV	Futterwolke XXIV	Futterwolke XXIV	eine	die		 	Stanza zur Futterwolke XXIV	
+_B82770010824C793	bficq25	Futterwolke XXV	Futterwolke XXV	Futterwolke XXV	Futterwolke XXV	eine	die		 	Stanza zur Futterwolke XXV	

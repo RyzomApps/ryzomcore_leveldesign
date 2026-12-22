@@ -3,7 +3,7 @@
   <STRUCT>
     <ATOM Name="brick 0" Value="bfia03.sbrick"/>
     <ATOM Name="brick 1" Value="bfiaq01.sbrick"/>
-    <ATOM Name="brick 2" Value="bfiac01.sbrick"/>
+    <ATOM Name="brick 2" Value="bhfeca01.sbrick"/>
     <ATOM Name="castable" Value="true"/>
     <ATOM Name="ShowInActionProgression" Value="true"/>
     <ATOM Name="ShowInAPOnlyIfLearnt" Value="false"/>

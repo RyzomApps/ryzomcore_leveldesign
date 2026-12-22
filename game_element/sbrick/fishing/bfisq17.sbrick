@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<FORM Version="4.0" State="modified">
+  <PARENT Filename="_bfisq.sbrick"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="IndexInFamily" Value="17"/>
+      <ATOM Name="SabrinaCost" Value="120"/>
+      <ATOM Name="SPCost" Value="12"/>
+      <ATOM Name="Property 0" Value="FI_QUALITY: 170"/>
+      <ATOM Name="Property 1" Value="FI_STRIKE_WINDOW: 0.93"/>
+      <ATOM Name="Property 2" Value="FI_STRIKE_QUALITY: 20"/>
+      <ATOM Name="LearnRequiresOneOfSkills" Value="SFIF 160"/>
+      <ATOM Name="Skill" Value="SFI"/>
+      <ATOM Name="Level" Value="170"/>
+    </STRUCT>
+  </STRUCT>
+</FORM>

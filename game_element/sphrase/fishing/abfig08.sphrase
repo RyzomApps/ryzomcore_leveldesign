@@ -1,9 +1,9 @@
 <?xml version="1.0"?>
 <FORM Version="4.0" State="modified">
   <STRUCT>
-    <ATOM Name="brick 0" Value="bfig01.sbrick"/>
-    <ATOM Name="brick 1" Value="bfigt08.sbrick"/>
-    <ATOM Name="brick 2" Value="bfigc08.sbrick"/>
+    <ATOM Name="brick 0" Value="bfix03.sbrick"/>
+    <ATOM Name="brick 1" Value="bfigq08.sbrick"/>
+    <ATOM Name="brick 2" Value="bfca05.sbrick"/>
     <ATOM Name="castable" Value="true"/>
     <ATOM Name="ShowInActionProgression" Value="true"/>
     <ATOM Name="ShowInAPOnlyIfLearnt" Value="false"/>

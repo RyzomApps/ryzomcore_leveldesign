@@ -4445,7 +4445,7 @@ bctaea22	Tryker Light Panties Craft Pattern		a	the				Brick Craftman's plan for 
 bctaea23	Tryker Light Bra Craft Pattern		a	the				Brick Craftman's plan for tryker light bra		
 bczaea22	Zorai Light Panties Craft Pattern		a	the				Brick Craftman's plan for zorai light panties		
 bczaea23	Zorai Light Bra Craft Pattern		a	the				Brick Craftman's plan for zorai light bra		
-bfia01	Begin Fishing		a	the				Begin Fishing brick		
+bfia01	Float Fishing		a	the				Float Fishing brick		
 bcctea01	Plan de Canne à Pêche		un	le	Plan de Canne à Pêche	des	les	Stanza de plan de création pour Canne à Pêche		
 bfia02	Bottom Fishing		a	the				Bottom Fishing brick		
 bfia03	Lure Fishing		a	the				Lure Fishing brick		
@@ -4453,15 +4453,15 @@ bfis01	Strike		a	the				Strike brick
 bfir01	Reel		a	the				Reel brick		
 bfig01	Give		a	the				Give brick		
 bfic01	Chum		a	the				Chum brick		
-bfiaq01	Basic Cast		a	the				Basic Cast brick		
+bfiaq01	Basic Cast I		a	the				Basic Cast I brick		
 bfiac01	Cast Focus I		a	the				Cast Focus I brick		
-bfiaq02	Fine Cast		a	the				Fine Cast brick		
+bfiaq02	Basic Cast II		a	the				Basic Cast II brick		
 bfiac02	Cast Focus II		a	the				Cast Focus II brick		
-bfiaq03	Choice Cast		a	the				Choice Cast brick		
+bfiaq03	Basic Cast III		a	the				Basic Cast III brick		
 bfiac03	Cast Focus III		a	the				Cast Focus III brick		
-bfiaq04	Exquisite Cast		a	the				Exquisite Cast brick		
+bfiaq04	Basic Cast IV		a	the				Basic Cast IV brick		
 bfiac04	Cast Focus IV		a	the				Cast Focus IV brick		
-bfiaq05	Supreme Cast		a	the				Supreme Cast brick		
+bfiaq05	Basic Cast V		a	the				Basic Cast V brick		
 bfiac05	Cast Focus V		a	the				Cast Focus V brick		
 bfiss01	Strike I		a	the				Strike I brick		
 bfisc01	Strike Stamina I		a	the				Strike Stamina I brick		
@@ -4523,3 +4523,121 @@ bcctfa01	Plan de Plat de Poisson du Lac		un	le	Plan de Plat de Poisson du Lac	de
 bcctfa02	Plan de Plat Fin de Poisson du Lac		un	le	Plan de Plat Fin de Poisson du Lac	des	les	Stanza de plan de création pour Plat Fin de Poisson du Lac		
 bcctfa03	Plan de Plat de Poisson du Désert		un	le	Plan de Plat de Poisson du Désert	des	les	Stanza de plan de création pour Plat de Poisson du Désert		
 bcctfa04	Plan de Plat Fin de Poisson du Désert		un	le	Plan de Plat Fin de Poisson du Désert	des	les	Stanza de plan de création pour Plat Fin de Poisson du Désert		
+bfix01	Strike		a	the				Strike brick		
+bfix02	Reel In		a	the				Reel In brick		
+bfix03	Give Line		a	the				Give Line brick		
+bfiaq06	Fine Cast I		a	the				Fine Cast I brick		
+bfiaq07	Fine Cast II		a	the				Fine Cast II brick		
+bfiaq08	Fine Cast III		a	the				Fine Cast III brick		
+bfiaq09	Fine Cast IV		a	the				Fine Cast IV brick		
+bfiaq10	Fine Cast V		a	the				Fine Cast V brick		
+bfiaq11	Choice Cast I		a	the				Choice Cast I brick		
+bfiaq12	Choice Cast II		a	the				Choice Cast II brick		
+bfiaq13	Choice Cast III		a	the				Choice Cast III brick		
+bfiaq14	Choice Cast IV		a	the				Choice Cast IV brick		
+bfiaq15	Choice Cast V		a	the				Choice Cast V brick		
+bfiaq16	Exquisite Cast I		a	the				Exquisite Cast I brick		
+bfiaq17	Exquisite Cast II		a	the				Exquisite Cast II brick		
+bfiaq18	Exquisite Cast III		a	the				Exquisite Cast III brick		
+bfiaq19	Exquisite Cast IV		a	the				Exquisite Cast IV brick		
+bfiaq20	Exquisite Cast V		a	the				Exquisite Cast V brick		
+bfiaq21	Supreme Cast I		a	the				Supreme Cast I brick		
+bfiaq22	Supreme Cast II		a	the				Supreme Cast II brick		
+bfiaq23	Supreme Cast III		a	the				Supreme Cast III brick		
+bfiaq24	Supreme Cast IV		a	the				Supreme Cast IV brick		
+bfiaq25	Supreme Cast V		a	the				Supreme Cast V brick		
+bfisq01	Strike I		a	the				Strike I brick		
+bfisq02	Strike II		a	the				Strike II brick		
+bfisq03	Strike III		a	the				Strike III brick		
+bfisq04	Strike IV		a	the				Strike IV brick		
+bfisq05	Strike V		a	the				Strike V brick		
+bfisq06	Strike VI		a	the				Strike VI brick		
+bfisq07	Strike VII		a	the				Strike VII brick		
+bfisq08	Strike VIII		a	the				Strike VIII brick		
+bfisq09	Strike IX		a	the				Strike IX brick		
+bfisq10	Strike X		a	the				Strike X brick		
+bfisq11	Strike XI		a	the				Strike XI brick		
+bfisq12	Strike XII		a	the				Strike XII brick		
+bfisq13	Strike XIII		a	the				Strike XIII brick		
+bfisq14	Strike XIV		a	the				Strike XIV brick		
+bfisq15	Strike XV		a	the				Strike XV brick		
+bfisq16	Strike XVI		a	the				Strike XVI brick		
+bfisq17	Strike XVII		a	the				Strike XVII brick		
+bfisq18	Strike XVIII		a	the				Strike XVIII brick		
+bfisq19	Strike XIX		a	the				Strike XIX brick		
+bfisq20	Strike XX		a	the				Strike XX brick		
+bfisq21	Strike XXI		a	the				Strike XXI brick		
+bfisq22	Strike XXII		a	the				Strike XXII brick		
+bfisq23	Strike XXIII		a	the				Strike XXIII brick		
+bfisq24	Strike XXIV		a	the				Strike XXIV brick		
+bfisq25	Strike XXV		a	the				Strike XXV brick		
+bfirq01	Reel In I		a	the				Reel In I brick		
+bfirq02	Reel In II		a	the				Reel In II brick		
+bfirq03	Reel In III		a	the				Reel In III brick		
+bfirq04	Reel In IV		a	the				Reel In IV brick		
+bfirq05	Reel In V		a	the				Reel In V brick		
+bfirq06	Reel In VI		a	the				Reel In VI brick		
+bfirq07	Reel In VII		a	the				Reel In VII brick		
+bfirq08	Reel In VIII		a	the				Reel In VIII brick		
+bfirq09	Reel In IX		a	the				Reel In IX brick		
+bfirq10	Reel In X		a	the				Reel In X brick		
+bfirq11	Reel In XI		a	the				Reel In XI brick		
+bfirq12	Reel In XII		a	the				Reel In XII brick		
+bfirq13	Reel In XIII		a	the				Reel In XIII brick		
+bfirq14	Reel In XIV		a	the				Reel In XIV brick		
+bfirq15	Reel In XV		a	the				Reel In XV brick		
+bfirq16	Reel In XVI		a	the				Reel In XVI brick		
+bfirq17	Reel In XVII		a	the				Reel In XVII brick		
+bfirq18	Reel In XVIII		a	the				Reel In XVIII brick		
+bfirq19	Reel In XIX		a	the				Reel In XIX brick		
+bfirq20	Reel In XX		a	the				Reel In XX brick		
+bfirq21	Reel In XXI		a	the				Reel In XXI brick		
+bfirq22	Reel In XXII		a	the				Reel In XXII brick		
+bfirq23	Reel In XXIII		a	the				Reel In XXIII brick		
+bfirq24	Reel In XXIV		a	the				Reel In XXIV brick		
+bfirq25	Reel In XXV		a	the				Reel In XXV brick		
+bfigq01	Give Line I		a	the				Give Line I brick		
+bfigq02	Give Line II		a	the				Give Line II brick		
+bfigq03	Give Line III		a	the				Give Line III brick		
+bfigq04	Give Line IV		a	the				Give Line IV brick		
+bfigq05	Give Line V		a	the				Give Line V brick		
+bfigq06	Give Line VI		a	the				Give Line VI brick		
+bfigq07	Give Line VII		a	the				Give Line VII brick		
+bfigq08	Give Line VIII		a	the				Give Line VIII brick		
+bfigq09	Give Line IX		a	the				Give Line IX brick		
+bfigq10	Give Line X		a	the				Give Line X brick		
+bfigq11	Give Line XI		a	the				Give Line XI brick		
+bfigq12	Give Line XII		a	the				Give Line XII brick		
+bfigq13	Give Line XIII		a	the				Give Line XIII brick		
+bfigq14	Give Line XIV		a	the				Give Line XIV brick		
+bfigq15	Give Line XV		a	the				Give Line XV brick		
+bfigq16	Give Line XVI		a	the				Give Line XVI brick		
+bfigq17	Give Line XVII		a	the				Give Line XVII brick		
+bfigq18	Give Line XVIII		a	the				Give Line XVIII brick		
+bfigq19	Give Line XIX		a	the				Give Line XIX brick		
+bfigq20	Give Line XX		a	the				Give Line XX brick		
+bfigq21	Give Line XXI		a	the				Give Line XXI brick		
+bfigq22	Give Line XXII		a	the				Give Line XXII brick		
+bfigq23	Give Line XXIII		a	the				Give Line XXIII brick		
+bfigq24	Give Line XXIV		a	the				Give Line XXIV brick		
+bfigq25	Give Line XXV		a	the				Give Line XXV brick		
+bficq06	Chum VI		a	the				Chum VI brick		
+bficq07	Chum VII		a	the				Chum VII brick		
+bficq08	Chum VIII		a	the				Chum VIII brick		
+bficq09	Chum IX		a	the				Chum IX brick		
+bficq10	Chum X		a	the				Chum X brick		
+bficq11	Chum XI		a	the				Chum XI brick		
+bficq12	Chum XII		a	the				Chum XII brick		
+bficq13	Chum XIII		a	the				Chum XIII brick		
+bficq14	Chum XIV		a	the				Chum XIV brick		
+bficq15	Chum XV		a	the				Chum XV brick		
+bficq16	Chum XVI		a	the				Chum XVI brick		
+bficq17	Chum XVII		a	the				Chum XVII brick		
+bficq18	Chum XVIII		a	the				Chum XVIII brick		
+bficq19	Chum XIX		a	the				Chum XIX brick		
+bficq20	Chum XX		a	the				Chum XX brick		
+bficq21	Chum XXI		a	the				Chum XXI brick		
+bficq22	Chum XXII		a	the				Chum XXII brick		
+bficq23	Chum XXIII		a	the				Chum XXIII brick		
+bficq24	Chum XXIV		a	the				Chum XXIV brick		
+bficq25	Chum XXV		a	the				Chum XXV brick		

@@ -3985,12 +3985,12 @@ _7D7BB330E9E9B5F4	abckamsea03	Grade 3 Kamist Shield Pattern		a	the				Plan For G
 _21081181BB08D15F	abckarsea01	Grade 1 Karavaneer Shield Pattern		a	the				Plan For Grade 1 Karavaneer Shield
 _21181581FB08D15F	abckarsea02	Grade 2 Karavaneer Shield Pattern		a	the				Plan For Grade 2 Karavaneer Shield
 _212819813B08D15F	abckarsea03	Grade 3 Karavaneer Shield Pattern		a	the				Plan For Grade 3 Karavaneer Shield
-_9B857CA69ED4877C	abfia01	Fishing							Fishing.
+_601F290DA244A330	abfia01	Float Fishing I							Float Fishing I.
 _407EEDA97AB17430	abcctea01	Fishing Rod Plan		a	the				Crafting Plan for Fishing Rods.
-_E816943314A19B99	abfia02	Fishing II							Fishing II.
-_60E4FB7A17F1838B	abfia03	Fishing III							Fishing III.
-_E8E7944014C19B99	abfia04	Fishing IV							Fishing IV.
-_674980667BCE9BA1	abfia05	Fishing V							Fishing V.
+_465E4D09DA773CE1	abfia02	Float Fishing II							Float Fishing II.
+_43EE3D376B55FE7C	abfia03	Float Fishing III							Float Fishing III.
+_465E4D09DA393CE1	abfia04	Float Fishing IV							Float Fishing IV.
+_601F290DA284D73D	abfia05	Float Fishing V							Float Fishing V.
 _46206D25D403C00A	abfib01	Bottom Fishing I							Bottom Fishing I.
 _471085371F1F1213	abfib02	Bottom Fishing II							Bottom Fishing II.
 _0704CE1B4C773613	abfib03	Bottom Fishing III							Bottom Fishing III.
@@ -4004,26 +4004,26 @@ _C4FB0B0B6477377B	abfil05	Lure Fishing V							Lure Fishing V.
 _EA28B4AB1D70846D	abfis01	Strike I							Strike I.
 _2749A87104BCA2AC	abfis02	Strike II							Strike II.
 _28D7C4670AB386A3	abfis03	Strike III							Strike III.
-_13E56262DB015382	abfir01	Reel I							Reel I.
-_40319894A1C4FF56	abfir02	Reel II							Reel II.
-_06884C8DD980D634	abfir03	Reel III							Reel III.
-_C1319894A1E43363	abfir04	Reel IV							Reel IV.
-_13B672621E41538F	abfir05	Reel V							Reel V.
-_84319894A104FF63	abfir06	Reel VI							Reel VI.
-_06884C8DD9C0E64E	abfir07	Reel VII							Reel VII.
-_16A8386146AE0751	abfir08	Reel VIII							Reel VIII.
-_02319894A1343B65	abfir09	Reel IX							Reel IX.
-_13D65E639FF15791	abfir10	Reel X							Reel X.
-_14C4A65F99410B88	abfig01	Give I							Give I.
-_40C194A91D240F40	abfig02	Give II							Give II.
-_43A8D49554CFD629	abfig03	Give III							Give III.
-_C1C194A91D44434D	abfig04	Give IV							Give IV.
-_1495B65FDC810B95	abfig05	Give V							Give V.
-_84C194A91D640F4D	abfig06	Give VI							Give VI.
-_43A8D495540FE643	abfig07	Give VII							Give VII.
-_54498C5A83AEDB46	abfig08	Give VIII							Give VIII.
-_02C194A91D944B4F	abfig09	Give IX							Give IX.
-_14B5A2605D310F97	abfig10	Give X							Give X.
+_16A838613AFE6744	abfir01	Reel In I							Reel In I.
+_13168C2F1D4F9289	abfir02	Reel In II							Reel In II.
+_0DE5C37DD15DAF69	abfir03	Reel In III							Reel In III.
+_13E78C3C1D6F9289	abfir04	Reel In IV							Reel In IV.
+_16A8386E7E3E6744	abfir05	Reel In V							Reel In V.
+_1316C02F608F9289	abfir06	Reel In VI							Reel In VI.
+_0DB6C37D149DAF69	abfir07	Reel In VII							Reel In VII.
+_8BC2FC5889DF3369	abfir08	Reel In VIII							Reel In VIII.
+_13078C3E1DBF9289	abfir09	Reel In IX							Reel In IX.
+_16A83870BEFE6B44	abfir10	Reel In X							Reel In X.
+_C4864053D6217F72	abfig01	Give Line I							Give Line I.
+_8C362C368AF3633C	abfig02	Give Line II							Give Line II.
+_4FE6B853D5148A5F	abfig03	Give Line III							Give Line III.
+_8C072C368AE4633C	abfig04	Give Line IV							Give Line IV.
+_C4867453D6617F7F	abfig05	Give Line V							Give Line V.
+_8C3660368A33973C	abfig06	Give Line VI							Give Line VI.
+_4FE6EC53D5258A5F	abfig07	Give Line VII							Give Line VII.
+_0EA860985C01176A	abfig08	Give Line VIII							Give Line VIII.
+_8C272C368A54633C	abfig09	Give Line IX							Give Line IX.
+_C4867C53D6118381	abfig10	Give Line X							Give Line X.
 _D404A26657311B83	abfic01	Chum I							Chum I.
 _4041A0A7DED40B38	abfic02	Chum II							Chum II.
 _42A8CC93128FD625	abfic03	Chum III							Chum III.
@@ -4033,3 +4033,135 @@ _8B36043170541AD1	abcctfa01	Lake Fish Dish Plan		a	the				Crafting Plan for Lake
 _54A9FA972DDD7663	abcctfa02	Fine Lake Fish Dish Plan		a	the				Crafting Plan for Fine Lake Fish Dishes.
 _2D98D4B008EC63D4	abcctfa03	Desert Fish Dish Plan		a	the				Crafting Plan for Desert Fish Dishes.
 _80724639B2F22F20	abcctfa04	Fine Desert Fish Dish Plan		a	the				Crafting Plan for Fine Desert Fish Dishes.
+_465E4D09DAB7A4E1	abfia06	Float Fishing VI							Float Fishing VI.
+_43EE3D376B66327C	abfia07	Float Fishing VII							Float Fishing VII.
+_8542F630E5B1A070	abfia08	Float Fishing VIII							Float Fishing VIII.
+_465E4D09DAC93CE1	abfia09	Float Fishing IX							Float Fishing IX.
+_601F290DA234E33F	abfia10	Float Fishing X							Float Fishing X.
+_465E4D09DA67B8E1	abfia11	Float Fishing XI							Float Fishing XI.
+_43EE3D376B363E7C	abfia12	Float Fishing XII							Float Fishing XII.
+_8542F6306661AC70	abfia13	Float Fishing XIII							Float Fishing XIII.
+_43EE3D44AE563E7C	abfia14	Float Fishing XIV							Float Fishing XIV.
+_465E4D09DA49B8E1	abfia15	Float Fishing XV							Float Fishing XV.
+_43EE3D37AE473E7C	abfia16	Float Fishing XVI							Float Fishing XVI.
+_8542F63D6672AC70	abfia17	Float Fishing XVII							Float Fishing XVII.
+_D7910E1CCF3B7CC2	abfia18	Float Fishing XVIII							Float Fishing XVIII.
+_43EE3D462FA63E7C	abfia19	Float Fishing XIX							Float Fishing XIX.
+_465E4D09DA39BCE1	abfia20	Float Fishing XX							Float Fishing XX.
+_43EE3D372F17427C	abfia21	Float Fishing XXI							Float Fishing XXI.
+_8542F63F6642B070	abfia22	Float Fishing XXII							Float Fishing XXII.
+_D791161CCF0B80C2	abfia23	Float Fishing XXIII							Float Fishing XXIII.
+_8513F64C6662B070	abfia24	Float Fishing XXIV							Float Fishing XXIV.
+_43EE3D447257427C	abfia25	Float Fishing XXV							Float Fishing XXV.
+_4710853762301213	abfib06	Bottom Fishing VI							Bottom Fishing VI.
+_0704CE284C883613	abfib07	Bottom Fishing VII							Bottom Fishing VII.
+_D99192CC7028365B	abfib08	Bottom Fishing VIII							Bottom Fishing VIII.
+_47108546E38F1213	abfib09	Bottom Fishing IX							Bottom Fishing IX.
+_46206D25D4D5C40A	abfib10	Bottom Fishing X							Bottom Fishing X.
+_47108537E3001613	abfib11	Bottom Fishing XI							Bottom Fishing XI.
+_0704CE2A4C583A13	abfib12	Bottom Fishing XII							Bottom Fishing XII.
+_D9919ACC70F83A5B	abfib13	Bottom Fishing XIII							Bottom Fishing XIII.
+_07D5CE374C783A13	abfib14	Bottom Fishing XIV							Bottom Fishing XIV.
+_4710854426401613	abfib15	Bottom Fishing XV							Bottom Fishing XV.
+_0704022A8F983A13	abfib16	Bottom Fishing XVI							Bottom Fishing XVI.
+_D9629ACCB3383A5B	abfib17	Bottom Fishing XVII							Bottom Fishing XVII.
+_4FC02060F5DD5B61	abfib18	Bottom Fishing XVIII							Bottom Fishing XVIII.
+_07F5CE394CC83A13	abfib19	Bottom Fishing XIX							Bottom Fishing XIX.
+_47108546A7F01A13	abfib20	Bottom Fishing XX							Bottom Fishing XX.
+_07040A2A10483E13	abfib21	Bottom Fishing XXI							Bottom Fishing XXI.
+_D9829ACC34E83E5B	abfib22	Bottom Fishing XXII							Bottom Fishing XXII.
+_D0C02060768D5F61	abfib23	Bottom Fishing XXIII							Bottom Fishing XXIII.
+_D982CECC34083E68	abfib24	Bottom Fishing XXIV							Bottom Fishing XXIV.
+_07D50A3710883E13	abfib25	Bottom Fishing XXV							Bottom Fishing XXV.
+_90363D1FE4E457BA	abfil06	Lure Fishing VI							Lure Fishing VI.
+_7AFE8D1D5A0954A4	abfil07	Lure Fishing VII							Lure Fishing VII.
+_9C3F853CAD78FC48	abfil08	Lure Fishing VIII							Lure Fishing VIII.
+_4D363D1FE41493BC	abfil09	Lure Fishing IX							Lure Fishing IX.
+_C41B0B0B64273B7D	abfil10	Lure Fishing X							Lure Fishing X.
+_11363D1FE4945BBC	abfil11	Lure Fishing XI							Lure Fishing XI.
+_7AFE8D1D5AB958A8	abfil12	Lure Fishing XII							Lure Fishing XII.
+_9C3F853CAD28084A	abfil13	Lure Fishing XIII							Lure Fishing XIII.
+_7AFE8D1D5A7B58A8	abfil14	Lure Fishing XIV							Lure Fishing XIV.
+_11363D1FE4D48FC9	abfil15	Lure Fishing XV							Lure Fishing XV.
+_7AFE8D1D5AF9C0A8	abfil16	Lure Fishing XVI							Lure Fishing XVI.
+_9C3F853CAD393C4A	abfil17	Lure Fishing XVII							Lure Fishing XVII.
+_A1B302446E37C2D6	abfil18	Lure Fishing XVIII							Lure Fishing XVIII.
+_7AFE8D1D5A0B58A8	abfil19	Lure Fishing XIX							Lure Fishing XIX.
+_11363D1FE4849BCB	abfil20	Lure Fishing XX							Lure Fishing XX.
+_7AFE8D1D5AA9D4A8	abfil21	Lure Fishing XXI							Lure Fishing XXI.
+_9C3F853CAD09484A	abfil22	Lure Fishing XXII							Lure Fishing XXII.
+_A1B30244EFE7CED6	abfil23	Lure Fishing XXIII							Lure Fishing XXIII.
+_9C3F8549F029484A	abfil24	Lure Fishing XXIV							Lure Fishing XXIV.
+_7AFE8D1D5A8BD4A8	abfil25	Lure Fishing XXV							Lure Fishing XXV.
+_2749A87EC8DCA2AC	abfis04	Strike IV							Strike IV.
+_EA28B4AB1D52946D	abfis05	Strike V							Strike V.
+_2749A87148CDA2AC	abfis06	Strike VI							Strike VI.
+_28D7C4740AC486A3	abfis07	Strike VII							Strike VII.
+_A3C5D03E18C46A93	abfis08	Strike VIII							Strike VIII.
+_2749A8808A2CA2AC	abfis09	Strike IX							Strike IX.
+_EA28B4AB1D42846E	abfis10	Strike X							Strike X.
+_2749A87188ADA6AC	abfis11	Strike XI							Strike XI.
+_28D7C4760A948AA3	abfis12	Strike XII							Strike XII.
+_A3C5D83E18946E93	abfis13	Strike XIII							Strike XIII.
+_28A8C4830AB48AA3	abfis14	Strike XIV							Strike XIV.
+_2749A87ECCEDA6AC	abfis15	Strike XV							Strike XV.
+_28D7F8764DD48AA3	abfis16	Strike XVI							Strike XVI.
+_A396D83E5BD46E93	abfis17	Strike XVII							Strike XVII.
+_9D15F7839B323295	abfis18	Strike XVIII							Strike XVIII.
+_28C8C4850A048AA3	abfis19	Strike XIX							Strike XIX.
+_2749A8800CADAAAC	abfis20	Strike XX							Strike XX.
+_28D70076CE848EA3	abfis21	Strike XXI							Strike XXI.
+_A3B6D83EDC847293	abfis22	Strike XXII							Strike XXII.
+_1E15F7831CE23695	abfis23	Strike XXIII							Strike XXIII.
+_A3B60C3EDCA472A0	abfis24	Strike XXIV							Strike XXIV.
+_28A80083CEC48EA3	abfis25	Strike XXV							Strike XXV.
+_1316C82FE13F9689	abfir11	Reel In XI							Reel In XI.
+_0DD6C37D954DB369	abfir12	Reel In XII							Reel In XII.
+_0CC2FC580A8F3769	abfir13	Reel In XIII							Reel In XIII.
+_0DD6F77D956DB376	abfir14	Reel In XIV							Reel In XIV.
+_13E7C83CE17F9689	abfir15	Reel In XV							Reel In XV.
+_50D6C38A958DB369	abfir16	Reel In XVI							Reel In XVI.
+_0CC2FC650ACF3776	abfir17	Reel In XVII							Reel In XVII.
+_BCA66885176F6B65	abfir18	Reel In XVIII							Reel In XVIII.
+_0DD6FF7D95BDB378	abfir19	Reel In XIX							Reel In XIX.
+_1307C83EE12F9A89	abfir20	Reel In XX							Reel In XX.
+_D1D6C38C953DB769	abfir21	Reel In XXI							Reel In XXI.
+_0CC2FC670A7F3B78	abfir22	Reel In XXII							Reel In XXII.
+_BCA66887171F7765	abfir23	Reel In XXIII							Reel In XXIII.
+_0C93FC670A703B78	abfir24	Reel In XXIV							Reel In XXIV.
+_D1D6F78C957DB776	abfir25	Reel In XXV							Reel In XXV.
+_8C3668368AE3A33C	abfig11	Give Line XI							Give Line XI.
+_4FE6F453D5F58E5F	abfig12	Give Line XII							Give Line XII.
+_0EA86898DDB11B6A	abfig13	Give Line XIII							Give Line XIII.
+_92E6F460D5158E5F	abfig14	Give Line XIV							Give Line XIV.
+_8C0768368AF4A33C	abfig15	Give Line XV							Give Line XV.
+_4FB7F45318358E5F	abfig16	Give Line XVI							Give Line XVI.
+_0E7968A5DDF11B6A	abfig17	Give Line XVII							Give Line XVII.
+_19B7B1B88C3347AE	abfig18	Give Line XVIII							Give Line XVIII.
+_13E6F462D5658E5F	abfig19	Give Line XIX							Give Line XIX.
+_8C2768368AC4A73C	abfig20	Give Line XX							Give Line XX.
+_4FD7F45399E5925F	abfig21	Give Line XXI							Give Line XXI.
+_0E9968A7DDA11F6A	abfig22	Give Line XXII							Give Line XXII.
+_19D7B9B88CE34BAE	abfig23	Give Line XXIII							Give Line XXIII.
+_0E6A68A7DDC11F77	abfig24	Give Line XXIV							Give Line XXIV.
+_92D7F4609925925F	abfig25	Give Line XXV							Give Line XXV.
+_8441A0A7DE140B45	abfic06	Chum VI							Chum VI.
+_42A8CC9312CFE63F	abfic07	Chum VII							Chum VII.
+_56B9845582AECB42	abfic08	Chum VIII							Chum VIII.
+_0241A0A7DE444747	abfic09	Chum IX							Chum IX.
+_D4F59E671B211F92	abfic10	Chum X							Chum X.
+_C451A0A7DEC40F47	abfic11	Chum XI							Chum XI.
+_42A8CC93127FD644	abfic12	Chum XII							Chum XII.
+_56B98455406ED744	abfic13	Chum XIII							Chum XIII.
+_42A8CC931241DE44	abfic14	Chum XIV							Chum XIV.
+_C551A0A7DE044354	abfic15	Chum XV							Chum XV.
+_42A8CC9312BF4E44	abfic16	Chum XVI							Chum XVI.
+_56B98455417F0B44	abfic17	Chum XVII							Chum XVII.
+_1756905B8F32368A	abfic18	Chum XVIII							Chum XVIII.
+_42A8CC9312D1F244	abfic19	Chum XIX							Chum XIX.
+_8461A0A7DEB44F56	abfic20	Chum XX							Chum XX.
+_42A8CC93126F4E45	abfic21	Chum XXI							Chum XXI.
+_56B98455005F1744	abfic22	Chum XXII							Chum XXII.
+_1756905B10E2428A	abfic23	Chum XXIII							Chum XXIII.
+_56B98462C47F1744	abfic24	Chum XXIV							Chum XXIV.
+_42A8CC9312515E45	abfic25	Chum XXV							Chum XXV.

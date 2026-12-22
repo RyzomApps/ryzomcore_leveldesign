@@ -1,19 +1,16 @@
 <?xml version="1.0"?>
 <FORM Version="4.0" State="modified">
+  <PARENT Filename="_bficq.sbrick"/>
   <STRUCT>
     <STRUCT Name="Basics">
-      <ATOM Name="FamilyId" Value="BFICQ"/>
       <ATOM Name="IndexInFamily" Value="4"/>
-      <ATOM Name="SabrinaCost" Value="115"/>
-      <ATOM Name="SPCost" Value="11"/>
-      <ATOM Name="Property 0" Value="FI_CHUM: 4"/>
-      <ATOM Name="LearnRequiresOneOfSkills" Value="SFI 15"/>
+      <ATOM Name="SabrinaCost" Value="50"/>
+      <ATOM Name="SPCost" Value="7"/>
+      <ATOM Name="Property 0" Value="FI_QUALITY: 40"/>
+      <ATOM Name="Property 1" Value="FI_CHUM: 4"/>
+      <ATOM Name="LearnRequiresOneOfSkills" Value="SFIF 30"/>
       <ATOM Name="Skill" Value="SFI"/>
-      <ATOM Name="Level" Value="160"/>
-    </STRUCT>
-    <STRUCT Name="Client">
-      <ATOM Name="Icon" Value="ico_over_fauna.png"/>
-      <ATOM Name="IconBack" Value="bk_generic_brick.png"/>
+      <ATOM Name="Level" Value="40"/>
     </STRUCT>
   </STRUCT>
 </FORM>
