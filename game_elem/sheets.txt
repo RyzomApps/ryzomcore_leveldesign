@@ -130245,3 +130245,4 @@
  id: 9225769 file: tryker_story4_spectator_3.creature
  id: 9226025 file: tryker_story4_spectator_4.creature
  id: 9226281 file: tryker_story4_wardrobe.creature
+ id: 9400105 file: bul_mount.creature
