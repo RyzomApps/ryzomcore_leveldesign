@@ -4059,12 +4059,12 @@ _BC44A3884092BD8F	abctmea42_tts_3	Plan de bâton d'apprivoisement tryker/Qlt Hau
 _CDC5F2EA815D9F27	abczmea40_zts	Plan de bâton d'apprivoisement zoraï		un	le				Plan pour bâton d'apprivoisement zoraï.
 _A14AC9BD889A5245	abczmea41_zts_2	Plan de bâton d'apprivoisement zoraï/Qlt Moyenne		un	le				Plan pour bâton d'apprivoisement zoraï de qualité moyenne.
 _4064DEBC27D956EF	abczmea42_zts_3	Plan de bâton d'apprivoisement zoraï/Qlt Haute		un	le				Plan pour bâton d'apprivoisement zoraï de qualité haute.
-_9B857CA69ED4877C	abfia01	Pêche							Pêche.
+_601F290DA244A330	abfia01	Pêche au flotteur I							Pêche au flotteur I.
 _407EEDA97AB17430	abcctea01	Plan de Canne à Pêche		un	le	Plans de Canne à Pêche	des	les	Plan de création pour Canne à Pêche
-_E816943314A19B99	abfia02	Pêche II							Pêche II.
-_60E4FB7A17F1838B	abfia03	Pêche III							Pêche III.
-_E8E7944014C19B99	abfia04	Pêche IV							Pêche IV.
-_674980667BCE9BA1	abfia05	Pêche V							Pêche V.
+_465E4D09DA773CE1	abfia02	Pêche au flotteur II							Pêche au flotteur II.
+_43EE3D376B55FE7C	abfia03	Pêche au flotteur III							Pêche au flotteur III.
+_465E4D09DA393CE1	abfia04	Pêche au flotteur IV							Pêche au flotteur IV.
+_601F290DA284D73D	abfia05	Pêche au flotteur V							Pêche au flotteur V.
 _46206D25D403C00A	abfib01	Pêche au fond I							Pêche au fond I.
 _471085371F1F1213	abfib02	Pêche au fond II							Pêche au fond II.
 _0704CE1B4C773613	abfib03	Pêche au fond III							Pêche au fond III.
@@ -4078,26 +4078,26 @@ _C4FB0B0B6477377B	abfil05	Pêche au leurre V							Pêche au leurre V.
 _EA28B4AB1D70846D	abfis01	Ferrage I							Ferrage I.
 _2749A87104BCA2AC	abfis02	Ferrage II							Ferrage II.
 _28D7C4670AB386A3	abfis03	Ferrage III							Ferrage III.
-_13E56262DB015382	abfir01	Moulinage I							Moulinage I.
-_40319894A1C4FF56	abfir02	Moulinage II							Moulinage II.
-_06884C8DD980D634	abfir03	Moulinage III							Moulinage III.
-_C1319894A1E43363	abfir04	Moulinage IV							Moulinage IV.
-_13B672621E41538F	abfir05	Moulinage V							Moulinage V.
-_84319894A104FF63	abfir06	Moulinage VI							Moulinage VI.
-_06884C8DD9C0E64E	abfir07	Moulinage VII							Moulinage VII.
-_16A8386146AE0751	abfir08	Moulinage VIII							Moulinage VIII.
-_02319894A1343B65	abfir09	Moulinage IX							Moulinage IX.
-_13D65E639FF15791	abfir10	Moulinage X							Moulinage X.
-_14C4A65F99410B88	abfig01	Don de fil I							Don de fil I.
-_40C194A91D240F40	abfig02	Don de fil II							Don de fil II.
-_43A8D49554CFD629	abfig03	Don de fil III							Don de fil III.
-_C1C194A91D44434D	abfig04	Don de fil IV							Don de fil IV.
-_1495B65FDC810B95	abfig05	Don de fil V							Don de fil V.
-_84C194A91D640F4D	abfig06	Don de fil VI							Don de fil VI.
-_43A8D495540FE643	abfig07	Don de fil VII							Don de fil VII.
-_54498C5A83AEDB46	abfig08	Don de fil VIII							Don de fil VIII.
-_02C194A91D944B4F	abfig09	Don de fil IX							Don de fil IX.
-_14B5A2605D310F97	abfig10	Don de fil X							Don de fil X.
+_16A838613AFE6744	abfir01	Moulinage I							Moulinage I.
+_13168C2F1D4F9289	abfir02	Moulinage II							Moulinage II.
+_0DE5C37DD15DAF69	abfir03	Moulinage III							Moulinage III.
+_13E78C3C1D6F9289	abfir04	Moulinage IV							Moulinage IV.
+_16A8386E7E3E6744	abfir05	Moulinage V							Moulinage V.
+_1316C02F608F9289	abfir06	Moulinage VI							Moulinage VI.
+_0DB6C37D149DAF69	abfir07	Moulinage VII							Moulinage VII.
+_8BC2FC5889DF3369	abfir08	Moulinage VIII							Moulinage VIII.
+_13078C3E1DBF9289	abfir09	Moulinage IX							Moulinage IX.
+_16A83870BEFE6B44	abfir10	Moulinage X							Moulinage X.
+_C4864053D6217F72	abfig01	Don de fil I							Don de fil I.
+_8C362C368AF3633C	abfig02	Don de fil II							Don de fil II.
+_4FE6B853D5148A5F	abfig03	Don de fil III							Don de fil III.
+_8C072C368AE4633C	abfig04	Don de fil IV							Don de fil IV.
+_C4867453D6617F7F	abfig05	Don de fil V							Don de fil V.
+_8C3660368A33973C	abfig06	Don de fil VI							Don de fil VI.
+_4FE6EC53D5258A5F	abfig07	Don de fil VII							Don de fil VII.
+_0EA860985C01176A	abfig08	Don de fil VIII							Don de fil VIII.
+_8C272C368A54633C	abfig09	Don de fil IX							Don de fil IX.
+_C4867C53D6118381	abfig10	Don de fil X							Don de fil X.
 _D404A26657311B83	abfic01	Amorçage I							Amorçage I.
 _4041A0A7DED40B38	abfic02	Amorçage II							Amorçage II.
 _42A8CC93128FD625	abfic03	Amorçage III							Amorçage III.
@@ -4107,3 +4107,135 @@ _8B36043170541AD1	abcctfa01	Plan de Plat de Poisson du Lac		un	le	Plans de Plat 
 _54A9FA972DDD7663	abcctfa02	Plan de Plat Fin de Poisson du Lac		un	le	Plans de Plat Fin de Poisson du Lac	des	les	Plan de création pour Plat Fin de Poisson du Lac
 _2D98D4B008EC63D4	abcctfa03	Plan de Plat de Poisson du Désert		un	le	Plans de Plat de Poisson du Désert	des	les	Plan de création pour Plat de Poisson du Désert
 _80724639B2F22F20	abcctfa04	Plan de Plat Fin de Poisson du Désert		un	le	Plans de Plat Fin de Poisson du Désert	des	les	Plan de création pour Plat Fin de Poisson du Désert
+_465E4D09DAB7A4E1	abfia06	Pêche au flotteur VI							Pêche au flotteur VI.
+_43EE3D376B66327C	abfia07	Pêche au flotteur VII							Pêche au flotteur VII.
+_8542F630E5B1A070	abfia08	Pêche au flotteur VIII							Pêche au flotteur VIII.
+_465E4D09DAC93CE1	abfia09	Pêche au flotteur IX							Pêche au flotteur IX.
+_601F290DA234E33F	abfia10	Pêche au flotteur X							Pêche au flotteur X.
+_465E4D09DA67B8E1	abfia11	Pêche au flotteur XI							Pêche au flotteur XI.
+_43EE3D376B363E7C	abfia12	Pêche au flotteur XII							Pêche au flotteur XII.
+_8542F6306661AC70	abfia13	Pêche au flotteur XIII							Pêche au flotteur XIII.
+_43EE3D44AE563E7C	abfia14	Pêche au flotteur XIV							Pêche au flotteur XIV.
+_465E4D09DA49B8E1	abfia15	Pêche au flotteur XV							Pêche au flotteur XV.
+_43EE3D37AE473E7C	abfia16	Pêche au flotteur XVI							Pêche au flotteur XVI.
+_8542F63D6672AC70	abfia17	Pêche au flotteur XVII							Pêche au flotteur XVII.
+_D7910E1CCF3B7CC2	abfia18	Pêche au flotteur XVIII							Pêche au flotteur XVIII.
+_43EE3D462FA63E7C	abfia19	Pêche au flotteur XIX							Pêche au flotteur XIX.
+_465E4D09DA39BCE1	abfia20	Pêche au flotteur XX							Pêche au flotteur XX.
+_43EE3D372F17427C	abfia21	Pêche au flotteur XXI							Pêche au flotteur XXI.
+_8542F63F6642B070	abfia22	Pêche au flotteur XXII							Pêche au flotteur XXII.
+_D791161CCF0B80C2	abfia23	Pêche au flotteur XXIII							Pêche au flotteur XXIII.
+_8513F64C6662B070	abfia24	Pêche au flotteur XXIV							Pêche au flotteur XXIV.
+_43EE3D447257427C	abfia25	Pêche au flotteur XXV							Pêche au flotteur XXV.
+_4710853762301213	abfib06	Pêche au fond VI							Pêche au fond VI.
+_0704CE284C883613	abfib07	Pêche au fond VII							Pêche au fond VII.
+_D99192CC7028365B	abfib08	Pêche au fond VIII							Pêche au fond VIII.
+_47108546E38F1213	abfib09	Pêche au fond IX							Pêche au fond IX.
+_46206D25D4D5C40A	abfib10	Pêche au fond X							Pêche au fond X.
+_47108537E3001613	abfib11	Pêche au fond XI							Pêche au fond XI.
+_0704CE2A4C583A13	abfib12	Pêche au fond XII							Pêche au fond XII.
+_D9919ACC70F83A5B	abfib13	Pêche au fond XIII							Pêche au fond XIII.
+_07D5CE374C783A13	abfib14	Pêche au fond XIV							Pêche au fond XIV.
+_4710854426401613	abfib15	Pêche au fond XV							Pêche au fond XV.
+_0704022A8F983A13	abfib16	Pêche au fond XVI							Pêche au fond XVI.
+_D9629ACCB3383A5B	abfib17	Pêche au fond XVII							Pêche au fond XVII.
+_4FC02060F5DD5B61	abfib18	Pêche au fond XVIII							Pêche au fond XVIII.
+_07F5CE394CC83A13	abfib19	Pêche au fond XIX							Pêche au fond XIX.
+_47108546A7F01A13	abfib20	Pêche au fond XX							Pêche au fond XX.
+_07040A2A10483E13	abfib21	Pêche au fond XXI							Pêche au fond XXI.
+_D9829ACC34E83E5B	abfib22	Pêche au fond XXII							Pêche au fond XXII.
+_D0C02060768D5F61	abfib23	Pêche au fond XXIII							Pêche au fond XXIII.
+_D982CECC34083E68	abfib24	Pêche au fond XXIV							Pêche au fond XXIV.
+_07D50A3710883E13	abfib25	Pêche au fond XXV							Pêche au fond XXV.
+_90363D1FE4E457BA	abfil06	Pêche au leurre VI							Pêche au leurre VI.
+_7AFE8D1D5A0954A4	abfil07	Pêche au leurre VII							Pêche au leurre VII.
+_9C3F853CAD78FC48	abfil08	Pêche au leurre VIII							Pêche au leurre VIII.
+_4D363D1FE41493BC	abfil09	Pêche au leurre IX							Pêche au leurre IX.
+_C41B0B0B64273B7D	abfil10	Pêche au leurre X							Pêche au leurre X.
+_11363D1FE4945BBC	abfil11	Pêche au leurre XI							Pêche au leurre XI.
+_7AFE8D1D5AB958A8	abfil12	Pêche au leurre XII							Pêche au leurre XII.
+_9C3F853CAD28084A	abfil13	Pêche au leurre XIII							Pêche au leurre XIII.
+_7AFE8D1D5A7B58A8	abfil14	Pêche au leurre XIV							Pêche au leurre XIV.
+_11363D1FE4D48FC9	abfil15	Pêche au leurre XV							Pêche au leurre XV.
+_7AFE8D1D5AF9C0A8	abfil16	Pêche au leurre XVI							Pêche au leurre XVI.
+_9C3F853CAD393C4A	abfil17	Pêche au leurre XVII							Pêche au leurre XVII.
+_A1B302446E37C2D6	abfil18	Pêche au leurre XVIII							Pêche au leurre XVIII.
+_7AFE8D1D5A0B58A8	abfil19	Pêche au leurre XIX							Pêche au leurre XIX.
+_11363D1FE4849BCB	abfil20	Pêche au leurre XX							Pêche au leurre XX.
+_7AFE8D1D5AA9D4A8	abfil21	Pêche au leurre XXI							Pêche au leurre XXI.
+_9C3F853CAD09484A	abfil22	Pêche au leurre XXII							Pêche au leurre XXII.
+_A1B30244EFE7CED6	abfil23	Pêche au leurre XXIII							Pêche au leurre XXIII.
+_9C3F8549F029484A	abfil24	Pêche au leurre XXIV							Pêche au leurre XXIV.
+_7AFE8D1D5A8BD4A8	abfil25	Pêche au leurre XXV							Pêche au leurre XXV.
+_2749A87EC8DCA2AC	abfis04	Ferrage IV							Ferrage IV.
+_EA28B4AB1D52946D	abfis05	Ferrage V							Ferrage V.
+_2749A87148CDA2AC	abfis06	Ferrage VI							Ferrage VI.
+_28D7C4740AC486A3	abfis07	Ferrage VII							Ferrage VII.
+_A3C5D03E18C46A93	abfis08	Ferrage VIII							Ferrage VIII.
+_2749A8808A2CA2AC	abfis09	Ferrage IX							Ferrage IX.
+_EA28B4AB1D42846E	abfis10	Ferrage X							Ferrage X.
+_2749A87188ADA6AC	abfis11	Ferrage XI							Ferrage XI.
+_28D7C4760A948AA3	abfis12	Ferrage XII							Ferrage XII.
+_A3C5D83E18946E93	abfis13	Ferrage XIII							Ferrage XIII.
+_28A8C4830AB48AA3	abfis14	Ferrage XIV							Ferrage XIV.
+_2749A87ECCEDA6AC	abfis15	Ferrage XV							Ferrage XV.
+_28D7F8764DD48AA3	abfis16	Ferrage XVI							Ferrage XVI.
+_A396D83E5BD46E93	abfis17	Ferrage XVII							Ferrage XVII.
+_9D15F7839B323295	abfis18	Ferrage XVIII							Ferrage XVIII.
+_28C8C4850A048AA3	abfis19	Ferrage XIX							Ferrage XIX.
+_2749A8800CADAAAC	abfis20	Ferrage XX							Ferrage XX.
+_28D70076CE848EA3	abfis21	Ferrage XXI							Ferrage XXI.
+_A3B6D83EDC847293	abfis22	Ferrage XXII							Ferrage XXII.
+_1E15F7831CE23695	abfis23	Ferrage XXIII							Ferrage XXIII.
+_A3B60C3EDCA472A0	abfis24	Ferrage XXIV							Ferrage XXIV.
+_28A80083CEC48EA3	abfis25	Ferrage XXV							Ferrage XXV.
+_1316C82FE13F9689	abfir11	Moulinage XI							Moulinage XI.
+_0DD6C37D954DB369	abfir12	Moulinage XII							Moulinage XII.
+_0CC2FC580A8F3769	abfir13	Moulinage XIII							Moulinage XIII.
+_0DD6F77D956DB376	abfir14	Moulinage XIV							Moulinage XIV.
+_13E7C83CE17F9689	abfir15	Moulinage XV							Moulinage XV.
+_50D6C38A958DB369	abfir16	Moulinage XVI							Moulinage XVI.
+_0CC2FC650ACF3776	abfir17	Moulinage XVII							Moulinage XVII.
+_BCA66885176F6B65	abfir18	Moulinage XVIII							Moulinage XVIII.
+_0DD6FF7D95BDB378	abfir19	Moulinage XIX							Moulinage XIX.
+_1307C83EE12F9A89	abfir20	Moulinage XX							Moulinage XX.
+_D1D6C38C953DB769	abfir21	Moulinage XXI							Moulinage XXI.
+_0CC2FC670A7F3B78	abfir22	Moulinage XXII							Moulinage XXII.
+_BCA66887171F7765	abfir23	Moulinage XXIII							Moulinage XXIII.
+_0C93FC670A703B78	abfir24	Moulinage XXIV							Moulinage XXIV.
+_D1D6F78C957DB776	abfir25	Moulinage XXV							Moulinage XXV.
+_8C3668368AE3A33C	abfig11	Don de fil XI							Don de fil XI.
+_4FE6F453D5F58E5F	abfig12	Don de fil XII							Don de fil XII.
+_0EA86898DDB11B6A	abfig13	Don de fil XIII							Don de fil XIII.
+_92E6F460D5158E5F	abfig14	Don de fil XIV							Don de fil XIV.
+_8C0768368AF4A33C	abfig15	Don de fil XV							Don de fil XV.
+_4FB7F45318358E5F	abfig16	Don de fil XVI							Don de fil XVI.
+_0E7968A5DDF11B6A	abfig17	Don de fil XVII							Don de fil XVII.
+_19B7B1B88C3347AE	abfig18	Don de fil XVIII							Don de fil XVIII.
+_13E6F462D5658E5F	abfig19	Don de fil XIX							Don de fil XIX.
+_8C2768368AC4A73C	abfig20	Don de fil XX							Don de fil XX.
+_4FD7F45399E5925F	abfig21	Don de fil XXI							Don de fil XXI.
+_0E9968A7DDA11F6A	abfig22	Don de fil XXII							Don de fil XXII.
+_19D7B9B88CE34BAE	abfig23	Don de fil XXIII							Don de fil XXIII.
+_0E6A68A7DDC11F77	abfig24	Don de fil XXIV							Don de fil XXIV.
+_92D7F4609925925F	abfig25	Don de fil XXV							Don de fil XXV.
+_8441A0A7DE140B45	abfic06	Amorçage VI							Amorçage VI.
+_42A8CC9312CFE63F	abfic07	Amorçage VII							Amorçage VII.
+_56B9845582AECB42	abfic08	Amorçage VIII							Amorçage VIII.
+_0241A0A7DE444747	abfic09	Amorçage IX							Amorçage IX.
+_D4F59E671B211F92	abfic10	Amorçage X							Amorçage X.
+_C451A0A7DEC40F47	abfic11	Amorçage XI							Amorçage XI.
+_42A8CC93127FD644	abfic12	Amorçage XII							Amorçage XII.
+_56B98455406ED744	abfic13	Amorçage XIII							Amorçage XIII.
+_42A8CC931241DE44	abfic14	Amorçage XIV							Amorçage XIV.
+_C551A0A7DE044354	abfic15	Amorçage XV							Amorçage XV.
+_42A8CC9312BF4E44	abfic16	Amorçage XVI							Amorçage XVI.
+_56B98455417F0B44	abfic17	Amorçage XVII							Amorçage XVII.
+_1756905B8F32368A	abfic18	Amorçage XVIII							Amorçage XVIII.
+_42A8CC9312D1F244	abfic19	Amorçage XIX							Amorçage XIX.
+_8461A0A7DEB44F56	abfic20	Amorçage XX							Amorçage XX.
+_42A8CC93126F4E45	abfic21	Amorçage XXI							Amorçage XXI.
+_56B98455005F1744	abfic22	Amorçage XXII							Amorçage XXII.
+_1756905B10E2428A	abfic23	Amorçage XXIII							Amorçage XXIII.
+_56B98462C47F1744	abfic24	Amorçage XXIV							Amorçage XXIV.
+_42A8CC9312515E45	abfic25	Amorçage XXV							Amorçage XXV.

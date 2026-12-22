@@ -477,6 +477,10 @@
   <DEFINITION Label="BFIRC" Value="BFIRC"/>
   <DEFINITION Label="BFIGC" Value="BFIGC"/>
   <DEFINITION Label="BFICC" Value="BFICC"/>
+  <DEFINITION Label="BFIX" Value="BFIX"/>
+  <DEFINITION Label="BFISQ" Value="BFISQ"/>
+  <DEFINITION Label="BFIRQ" Value="BFIRQ"/>
+  <DEFINITION Label="BFIGQ" Value="BFIGQ"/>
   <DEFINITION Label="BTTR" Value="BTTR"/>
   <DEFINITION Label="BTTL" Value="BTTL"/>
   <DEFINITION Label="BTTOP" Value="BTTOP"/>

@@ -4043,12 +4043,12 @@ abttoe02	Ecosystem Lore: Forest		a	the				Adds 15% to the chance of taming beast
 abttoe03	Ecosystem Lore: Lakes		a	the				Adds 15% to the chance of taming beasts of the Lakes.
 abttoe04	Ecosystem Lore: Jungle		a	the				Adds 15% to the chance of taming beasts of the Jungle.
 abttoe05	Ecosystem Lore: Prime Roots		a	the				Adds 15% to the chance of taming beasts of the Prime Roots.
-abfia01	Fishing							Fishing
+abfia01	Float Fishing I							Float Fishing I
 abcctea01	Plan de Canne à Pêche		un	le	Plans de Canne à Pêche	des	les	Plan de création pour Canne à Pêche
-abfia02	Fishing II							Fishing II
-abfia03	Fishing III							Fishing III
-abfia04	Fishing IV							Fishing IV
-abfia05	Fishing V							Fishing V
+abfia02	Float Fishing II							Float Fishing II
+abfia03	Float Fishing III							Float Fishing III
+abfia04	Float Fishing IV							Float Fishing IV
+abfia05	Float Fishing V							Float Fishing V
 abfib01	Bottom Fishing I							Bottom Fishing I
 abfib02	Bottom Fishing II							Bottom Fishing II
 abfib03	Bottom Fishing III							Bottom Fishing III
@@ -4062,26 +4062,26 @@ abfil05	Lure Fishing V							Lure Fishing V
 abfis01	Strike I							Strike I
 abfis02	Strike II							Strike II
 abfis03	Strike III							Strike III
-abfir01	Reel I							Reel I
-abfir02	Reel II							Reel II
-abfir03	Reel III							Reel III
-abfir04	Reel IV							Reel IV
-abfir05	Reel V							Reel V
-abfir06	Reel VI							Reel VI
-abfir07	Reel VII							Reel VII
-abfir08	Reel VIII							Reel VIII
-abfir09	Reel IX							Reel IX
-abfir10	Reel X							Reel X
-abfig01	Give I							Give I
-abfig02	Give II							Give II
-abfig03	Give III							Give III
-abfig04	Give IV							Give IV
-abfig05	Give V							Give V
-abfig06	Give VI							Give VI
-abfig07	Give VII							Give VII
-abfig08	Give VIII							Give VIII
-abfig09	Give IX							Give IX
-abfig10	Give X							Give X
+abfir01	Reel In I							Reel In I
+abfir02	Reel In II							Reel In II
+abfir03	Reel In III							Reel In III
+abfir04	Reel In IV							Reel In IV
+abfir05	Reel In V							Reel In V
+abfir06	Reel In VI							Reel In VI
+abfir07	Reel In VII							Reel In VII
+abfir08	Reel In VIII							Reel In VIII
+abfir09	Reel In IX							Reel In IX
+abfir10	Reel In X							Reel In X
+abfig01	Give Line I							Give Line I
+abfig02	Give Line II							Give Line II
+abfig03	Give Line III							Give Line III
+abfig04	Give Line IV							Give Line IV
+abfig05	Give Line V							Give Line V
+abfig06	Give Line VI							Give Line VI
+abfig07	Give Line VII							Give Line VII
+abfig08	Give Line VIII							Give Line VIII
+abfig09	Give Line IX							Give Line IX
+abfig10	Give Line X							Give Line X
 abfic01	Chum I							Chum I
 abfic02	Chum II							Chum II
 abfic03	Chum III							Chum III
@@ -4091,3 +4091,135 @@ abcctfa01	Plan de Plat de Poisson du Lac		un	le	Plans de Plat de Poisson du Lac	
 abcctfa02	Plan de Plat Fin de Poisson du Lac		un	le	Plans de Plat Fin de Poisson du Lac	des	les	Plan de création pour Plat Fin de Poisson du Lac
 abcctfa03	Plan de Plat de Poisson du Désert		un	le	Plans de Plat de Poisson du Désert	des	les	Plan de création pour Plat de Poisson du Désert
 abcctfa04	Plan de Plat Fin de Poisson du Désert		un	le	Plans de Plat Fin de Poisson du Désert	des	les	Plan de création pour Plat Fin de Poisson du Désert
+abfia06	Float Fishing VI							Float Fishing VI
+abfia07	Float Fishing VII							Float Fishing VII
+abfia08	Float Fishing VIII							Float Fishing VIII
+abfia09	Float Fishing IX							Float Fishing IX
+abfia10	Float Fishing X							Float Fishing X
+abfia11	Float Fishing XI							Float Fishing XI
+abfia12	Float Fishing XII							Float Fishing XII
+abfia13	Float Fishing XIII							Float Fishing XIII
+abfia14	Float Fishing XIV							Float Fishing XIV
+abfia15	Float Fishing XV							Float Fishing XV
+abfia16	Float Fishing XVI							Float Fishing XVI
+abfia17	Float Fishing XVII							Float Fishing XVII
+abfia18	Float Fishing XVIII							Float Fishing XVIII
+abfia19	Float Fishing XIX							Float Fishing XIX
+abfia20	Float Fishing XX							Float Fishing XX
+abfia21	Float Fishing XXI							Float Fishing XXI
+abfia22	Float Fishing XXII							Float Fishing XXII
+abfia23	Float Fishing XXIII							Float Fishing XXIII
+abfia24	Float Fishing XXIV							Float Fishing XXIV
+abfia25	Float Fishing XXV							Float Fishing XXV
+abfib06	Bottom Fishing VI							Bottom Fishing VI
+abfib07	Bottom Fishing VII							Bottom Fishing VII
+abfib08	Bottom Fishing VIII							Bottom Fishing VIII
+abfib09	Bottom Fishing IX							Bottom Fishing IX
+abfib10	Bottom Fishing X							Bottom Fishing X
+abfib11	Bottom Fishing XI							Bottom Fishing XI
+abfib12	Bottom Fishing XII							Bottom Fishing XII
+abfib13	Bottom Fishing XIII							Bottom Fishing XIII
+abfib14	Bottom Fishing XIV							Bottom Fishing XIV
+abfib15	Bottom Fishing XV							Bottom Fishing XV
+abfib16	Bottom Fishing XVI							Bottom Fishing XVI
+abfib17	Bottom Fishing XVII							Bottom Fishing XVII
+abfib18	Bottom Fishing XVIII							Bottom Fishing XVIII
+abfib19	Bottom Fishing XIX							Bottom Fishing XIX
+abfib20	Bottom Fishing XX							Bottom Fishing XX
+abfib21	Bottom Fishing XXI							Bottom Fishing XXI
+abfib22	Bottom Fishing XXII							Bottom Fishing XXII
+abfib23	Bottom Fishing XXIII							Bottom Fishing XXIII
+abfib24	Bottom Fishing XXIV							Bottom Fishing XXIV
+abfib25	Bottom Fishing XXV							Bottom Fishing XXV
+abfil06	Lure Fishing VI							Lure Fishing VI
+abfil07	Lure Fishing VII							Lure Fishing VII
+abfil08	Lure Fishing VIII							Lure Fishing VIII
+abfil09	Lure Fishing IX							Lure Fishing IX
+abfil10	Lure Fishing X							Lure Fishing X
+abfil11	Lure Fishing XI							Lure Fishing XI
+abfil12	Lure Fishing XII							Lure Fishing XII
+abfil13	Lure Fishing XIII							Lure Fishing XIII
+abfil14	Lure Fishing XIV							Lure Fishing XIV
+abfil15	Lure Fishing XV							Lure Fishing XV
+abfil16	Lure Fishing XVI							Lure Fishing XVI
+abfil17	Lure Fishing XVII							Lure Fishing XVII
+abfil18	Lure Fishing XVIII							Lure Fishing XVIII
+abfil19	Lure Fishing XIX							Lure Fishing XIX
+abfil20	Lure Fishing XX							Lure Fishing XX
+abfil21	Lure Fishing XXI							Lure Fishing XXI
+abfil22	Lure Fishing XXII							Lure Fishing XXII
+abfil23	Lure Fishing XXIII							Lure Fishing XXIII
+abfil24	Lure Fishing XXIV							Lure Fishing XXIV
+abfil25	Lure Fishing XXV							Lure Fishing XXV
+abfis04	Strike IV							Strike IV
+abfis05	Strike V							Strike V
+abfis06	Strike VI							Strike VI
+abfis07	Strike VII							Strike VII
+abfis08	Strike VIII							Strike VIII
+abfis09	Strike IX							Strike IX
+abfis10	Strike X							Strike X
+abfis11	Strike XI							Strike XI
+abfis12	Strike XII							Strike XII
+abfis13	Strike XIII							Strike XIII
+abfis14	Strike XIV							Strike XIV
+abfis15	Strike XV							Strike XV
+abfis16	Strike XVI							Strike XVI
+abfis17	Strike XVII							Strike XVII
+abfis18	Strike XVIII							Strike XVIII
+abfis19	Strike XIX							Strike XIX
+abfis20	Strike XX							Strike XX
+abfis21	Strike XXI							Strike XXI
+abfis22	Strike XXII							Strike XXII
+abfis23	Strike XXIII							Strike XXIII
+abfis24	Strike XXIV							Strike XXIV
+abfis25	Strike XXV							Strike XXV
+abfir11	Reel In XI							Reel In XI
+abfir12	Reel In XII							Reel In XII
+abfir13	Reel In XIII							Reel In XIII
+abfir14	Reel In XIV							Reel In XIV
+abfir15	Reel In XV							Reel In XV
+abfir16	Reel In XVI							Reel In XVI
+abfir17	Reel In XVII							Reel In XVII
+abfir18	Reel In XVIII							Reel In XVIII
+abfir19	Reel In XIX							Reel In XIX
+abfir20	Reel In XX							Reel In XX
+abfir21	Reel In XXI							Reel In XXI
+abfir22	Reel In XXII							Reel In XXII
+abfir23	Reel In XXIII							Reel In XXIII
+abfir24	Reel In XXIV							Reel In XXIV
+abfir25	Reel In XXV							Reel In XXV
+abfig11	Give Line XI							Give Line XI
+abfig12	Give Line XII							Give Line XII
+abfig13	Give Line XIII							Give Line XIII
+abfig14	Give Line XIV							Give Line XIV
+abfig15	Give Line XV							Give Line XV
+abfig16	Give Line XVI							Give Line XVI
+abfig17	Give Line XVII							Give Line XVII
+abfig18	Give Line XVIII							Give Line XVIII
+abfig19	Give Line XIX							Give Line XIX
+abfig20	Give Line XX							Give Line XX
+abfig21	Give Line XXI							Give Line XXI
+abfig22	Give Line XXII							Give Line XXII
+abfig23	Give Line XXIII							Give Line XXIII
+abfig24	Give Line XXIV							Give Line XXIV
+abfig25	Give Line XXV							Give Line XXV
+abfic06	Chum VI							Chum VI
+abfic07	Chum VII							Chum VII
+abfic08	Chum VIII							Chum VIII
+abfic09	Chum IX							Chum IX
+abfic10	Chum X							Chum X
+abfic11	Chum XI							Chum XI
+abfic12	Chum XII							Chum XII
+abfic13	Chum XIII							Chum XIII
+abfic14	Chum XIV							Chum XIV
+abfic15	Chum XV							Chum XV
+abfic16	Chum XVI							Chum XVI
+abfic17	Chum XVII							Chum XVII
+abfic18	Chum XVIII							Chum XVIII
+abfic19	Chum XIX							Chum XIX
+abfic20	Chum XX							Chum XX
+abfic21	Chum XXI							Chum XXI
+abfic22	Chum XXII							Chum XXII
+abfic23	Chum XXIII							Chum XXIII
+abfic24	Chum XXIV							Chum XXIV
+abfic25	Chum XXV							Chum XXV

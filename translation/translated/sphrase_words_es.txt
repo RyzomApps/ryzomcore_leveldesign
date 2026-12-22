@@ -4059,12 +4059,12 @@ _BC44A3884092BD8F	abctmea42_tts_3	Plan de Vara de Doma Tryker - Calidad Alta		un
 _CDC5F2EA815D9F27	abczmea40_zts	Plan de Vara de Doma Zoraï - Calidad Básica		un	el				Plan de fabricación de varas de doma Zoraï.
 _A14AC9BD889A5245	abczmea41_zts_2	Plan de Vara de Doma Zoraï - Calidad Media		un	el				Plan de fabricación de varas de doma Zoraï de calidad media.
 _4064DEBC27D956EF	abczmea42_zts_3	Plan de Vara de Doma Zoraï - Calidad Alta		un	el				Plan de fabricación de varas de doma Zoraï de calidad alta.
-_9B857CA69ED4877C	abfia01	Pesca							Pesca.
+_601F290DA244A330	abfia01	Pesca con flotador I							Pesca con flotador I.
 _407EEDA97AB17430	abcctea01	Plan de Caña de Pescar		un	el	Planes de Caña de Pescar		los	Plan de fabricación de Cañas de Pescar.
-_E816943314A19B99	abfia02	Pesca II							Pesca II.
-_60E4FB7A17F1838B	abfia03	Pesca III							Pesca III.
-_E8E7944014C19B99	abfia04	Pesca IV							Pesca IV.
-_674980667BCE9BA1	abfia05	Pesca V							Pesca V.
+_465E4D09DA773CE1	abfia02	Pesca con flotador II							Pesca con flotador II.
+_43EE3D376B55FE7C	abfia03	Pesca con flotador III							Pesca con flotador III.
+_465E4D09DA393CE1	abfia04	Pesca con flotador IV							Pesca con flotador IV.
+_601F290DA284D73D	abfia05	Pesca con flotador V							Pesca con flotador V.
 _46206D25D403C00A	abfib01	Pesca al fondo I							Pesca al fondo I.
 _471085371F1F1213	abfib02	Pesca al fondo II							Pesca al fondo II.
 _0704CE1B4C773613	abfib03	Pesca al fondo III							Pesca al fondo III.
@@ -4078,26 +4078,26 @@ _C4FB0B0B6477377B	abfil05	Pesca con señuelo V							Pesca con señuelo V.
 _EA28B4AB1D70846D	abfis01	Enganche I							Enganche I.
 _2749A87104BCA2AC	abfis02	Enganche II							Enganche II.
 _28D7C4670AB386A3	abfis03	Enganche III							Enganche III.
-_13E56262DB015382	abfir01	Recogida I							Recogida I.
-_40319894A1C4FF56	abfir02	Recogida II							Recogida II.
-_06884C8DD980D634	abfir03	Recogida III							Recogida III.
-_C1319894A1E43363	abfir04	Recogida IV							Recogida IV.
-_13B672621E41538F	abfir05	Recogida V							Recogida V.
-_84319894A104FF63	abfir06	Recogida VI							Recogida VI.
-_06884C8DD9C0E64E	abfir07	Recogida VII							Recogida VII.
-_16A8386146AE0751	abfir08	Recogida VIII							Recogida VIII.
-_02319894A1343B65	abfir09	Recogida IX							Recogida IX.
-_13D65E639FF15791	abfir10	Recogida X							Recogida X.
-_14C4A65F99410B88	abfig01	Dar cuerda I							Dar cuerda I.
-_40C194A91D240F40	abfig02	Dar cuerda II							Dar cuerda II.
-_43A8D49554CFD629	abfig03	Dar cuerda III							Dar cuerda III.
-_C1C194A91D44434D	abfig04	Dar cuerda IV							Dar cuerda IV.
-_1495B65FDC810B95	abfig05	Dar cuerda V							Dar cuerda V.
-_84C194A91D640F4D	abfig06	Dar cuerda VI							Dar cuerda VI.
-_43A8D495540FE643	abfig07	Dar cuerda VII							Dar cuerda VII.
-_54498C5A83AEDB46	abfig08	Dar cuerda VIII							Dar cuerda VIII.
-_02C194A91D944B4F	abfig09	Dar cuerda IX							Dar cuerda IX.
-_14B5A2605D310F97	abfig10	Dar cuerda X							Dar cuerda X.
+_16A838613AFE6744	abfir01	Recogida I							Recogida I.
+_13168C2F1D4F9289	abfir02	Recogida II							Recogida II.
+_0DE5C37DD15DAF69	abfir03	Recogida III							Recogida III.
+_13E78C3C1D6F9289	abfir04	Recogida IV							Recogida IV.
+_16A8386E7E3E6744	abfir05	Recogida V							Recogida V.
+_1316C02F608F9289	abfir06	Recogida VI							Recogida VI.
+_0DB6C37D149DAF69	abfir07	Recogida VII							Recogida VII.
+_8BC2FC5889DF3369	abfir08	Recogida VIII							Recogida VIII.
+_13078C3E1DBF9289	abfir09	Recogida IX							Recogida IX.
+_16A83870BEFE6B44	abfir10	Recogida X							Recogida X.
+_C4864053D6217F72	abfig01	Dar cuerda I							Dar cuerda I.
+_8C362C368AF3633C	abfig02	Dar cuerda II							Dar cuerda II.
+_4FE6B853D5148A5F	abfig03	Dar cuerda III							Dar cuerda III.
+_8C072C368AE4633C	abfig04	Dar cuerda IV							Dar cuerda IV.
+_C4867453D6617F7F	abfig05	Dar cuerda V							Dar cuerda V.
+_8C3660368A33973C	abfig06	Dar cuerda VI							Dar cuerda VI.
+_4FE6EC53D5258A5F	abfig07	Dar cuerda VII							Dar cuerda VII.
+_0EA860985C01176A	abfig08	Dar cuerda VIII							Dar cuerda VIII.
+_8C272C368A54633C	abfig09	Dar cuerda IX							Dar cuerda IX.
+_C4867C53D6118381	abfig10	Dar cuerda X							Dar cuerda X.
 _D404A26657311B83	abfic01	Cebado I							Cebado I.
 _4041A0A7DED40B38	abfic02	Cebado II							Cebado II.
 _42A8CC93128FD625	abfic03	Cebado III							Cebado III.
@@ -4107,3 +4107,135 @@ _8B36043170541AD1	abcctfa01	Plan de Plato de Pescado del Lago		un	el	Planes de P
 _54A9FA972DDD7663	abcctfa02	Plan de Plato Fino de Pescado del Lago		un	el	Planes de Planes Finos de Pescado de Pescado del Lago		los	Plan de fabricación de Platos Finos de Pescado del Lago.
 _2D98D4B008EC63D4	abcctfa03	Plan de Plato de Pescado del Desierto		un	el	Planes de Planes de Pescado de Pescado del Desierto		los	Plan de fabricación de Platos de Pescado del Desierto.
 _80724639B2F22F20	abcctfa04	Plan de Plato Fino de Pescado del Desierto		un	el	Planes de Planes Finos de Pescado de Pescado del Desierto		los	Plan de fabricación de Platos Finos de Pescado del Desierto.
+_465E4D09DAB7A4E1	abfia06	Pesca con flotador VI							Pesca con flotador VI.
+_43EE3D376B66327C	abfia07	Pesca con flotador VII							Pesca con flotador VII.
+_8542F630E5B1A070	abfia08	Pesca con flotador VIII							Pesca con flotador VIII.
+_465E4D09DAC93CE1	abfia09	Pesca con flotador IX							Pesca con flotador IX.
+_601F290DA234E33F	abfia10	Pesca con flotador X							Pesca con flotador X.
+_465E4D09DA67B8E1	abfia11	Pesca con flotador XI							Pesca con flotador XI.
+_43EE3D376B363E7C	abfia12	Pesca con flotador XII							Pesca con flotador XII.
+_8542F6306661AC70	abfia13	Pesca con flotador XIII							Pesca con flotador XIII.
+_43EE3D44AE563E7C	abfia14	Pesca con flotador XIV							Pesca con flotador XIV.
+_465E4D09DA49B8E1	abfia15	Pesca con flotador XV							Pesca con flotador XV.
+_43EE3D37AE473E7C	abfia16	Pesca con flotador XVI							Pesca con flotador XVI.
+_8542F63D6672AC70	abfia17	Pesca con flotador XVII							Pesca con flotador XVII.
+_D7910E1CCF3B7CC2	abfia18	Pesca con flotador XVIII							Pesca con flotador XVIII.
+_43EE3D462FA63E7C	abfia19	Pesca con flotador XIX							Pesca con flotador XIX.
+_465E4D09DA39BCE1	abfia20	Pesca con flotador XX							Pesca con flotador XX.
+_43EE3D372F17427C	abfia21	Pesca con flotador XXI							Pesca con flotador XXI.
+_8542F63F6642B070	abfia22	Pesca con flotador XXII							Pesca con flotador XXII.
+_D791161CCF0B80C2	abfia23	Pesca con flotador XXIII							Pesca con flotador XXIII.
+_8513F64C6662B070	abfia24	Pesca con flotador XXIV							Pesca con flotador XXIV.
+_43EE3D447257427C	abfia25	Pesca con flotador XXV							Pesca con flotador XXV.
+_4710853762301213	abfib06	Pesca al fondo VI							Pesca al fondo VI.
+_0704CE284C883613	abfib07	Pesca al fondo VII							Pesca al fondo VII.
+_D99192CC7028365B	abfib08	Pesca al fondo VIII							Pesca al fondo VIII.
+_47108546E38F1213	abfib09	Pesca al fondo IX							Pesca al fondo IX.
+_46206D25D4D5C40A	abfib10	Pesca al fondo X							Pesca al fondo X.
+_47108537E3001613	abfib11	Pesca al fondo XI							Pesca al fondo XI.
+_0704CE2A4C583A13	abfib12	Pesca al fondo XII							Pesca al fondo XII.
+_D9919ACC70F83A5B	abfib13	Pesca al fondo XIII							Pesca al fondo XIII.
+_07D5CE374C783A13	abfib14	Pesca al fondo XIV							Pesca al fondo XIV.
+_4710854426401613	abfib15	Pesca al fondo XV							Pesca al fondo XV.
+_0704022A8F983A13	abfib16	Pesca al fondo XVI							Pesca al fondo XVI.
+_D9629ACCB3383A5B	abfib17	Pesca al fondo XVII							Pesca al fondo XVII.
+_4FC02060F5DD5B61	abfib18	Pesca al fondo XVIII							Pesca al fondo XVIII.
+_07F5CE394CC83A13	abfib19	Pesca al fondo XIX							Pesca al fondo XIX.
+_47108546A7F01A13	abfib20	Pesca al fondo XX							Pesca al fondo XX.
+_07040A2A10483E13	abfib21	Pesca al fondo XXI							Pesca al fondo XXI.
+_D9829ACC34E83E5B	abfib22	Pesca al fondo XXII							Pesca al fondo XXII.
+_D0C02060768D5F61	abfib23	Pesca al fondo XXIII							Pesca al fondo XXIII.
+_D982CECC34083E68	abfib24	Pesca al fondo XXIV							Pesca al fondo XXIV.
+_07D50A3710883E13	abfib25	Pesca al fondo XXV							Pesca al fondo XXV.
+_90363D1FE4E457BA	abfil06	Pesca con señuelo VI							Pesca con señuelo VI.
+_7AFE8D1D5A0954A4	abfil07	Pesca con señuelo VII							Pesca con señuelo VII.
+_9C3F853CAD78FC48	abfil08	Pesca con señuelo VIII							Pesca con señuelo VIII.
+_4D363D1FE41493BC	abfil09	Pesca con señuelo IX							Pesca con señuelo IX.
+_C41B0B0B64273B7D	abfil10	Pesca con señuelo X							Pesca con señuelo X.
+_11363D1FE4945BBC	abfil11	Pesca con señuelo XI							Pesca con señuelo XI.
+_7AFE8D1D5AB958A8	abfil12	Pesca con señuelo XII							Pesca con señuelo XII.
+_9C3F853CAD28084A	abfil13	Pesca con señuelo XIII							Pesca con señuelo XIII.
+_7AFE8D1D5A7B58A8	abfil14	Pesca con señuelo XIV							Pesca con señuelo XIV.
+_11363D1FE4D48FC9	abfil15	Pesca con señuelo XV							Pesca con señuelo XV.
+_7AFE8D1D5AF9C0A8	abfil16	Pesca con señuelo XVI							Pesca con señuelo XVI.
+_9C3F853CAD393C4A	abfil17	Pesca con señuelo XVII							Pesca con señuelo XVII.
+_A1B302446E37C2D6	abfil18	Pesca con señuelo XVIII							Pesca con señuelo XVIII.
+_7AFE8D1D5A0B58A8	abfil19	Pesca con señuelo XIX							Pesca con señuelo XIX.
+_11363D1FE4849BCB	abfil20	Pesca con señuelo XX							Pesca con señuelo XX.
+_7AFE8D1D5AA9D4A8	abfil21	Pesca con señuelo XXI							Pesca con señuelo XXI.
+_9C3F853CAD09484A	abfil22	Pesca con señuelo XXII							Pesca con señuelo XXII.
+_A1B30244EFE7CED6	abfil23	Pesca con señuelo XXIII							Pesca con señuelo XXIII.
+_9C3F8549F029484A	abfil24	Pesca con señuelo XXIV							Pesca con señuelo XXIV.
+_7AFE8D1D5A8BD4A8	abfil25	Pesca con señuelo XXV							Pesca con señuelo XXV.
+_2749A87EC8DCA2AC	abfis04	Enganche IV							Enganche IV.
+_EA28B4AB1D52946D	abfis05	Enganche V							Enganche V.
+_2749A87148CDA2AC	abfis06	Enganche VI							Enganche VI.
+_28D7C4740AC486A3	abfis07	Enganche VII							Enganche VII.
+_A3C5D03E18C46A93	abfis08	Enganche VIII							Enganche VIII.
+_2749A8808A2CA2AC	abfis09	Enganche IX							Enganche IX.
+_EA28B4AB1D42846E	abfis10	Enganche X							Enganche X.
+_2749A87188ADA6AC	abfis11	Enganche XI							Enganche XI.
+_28D7C4760A948AA3	abfis12	Enganche XII							Enganche XII.
+_A3C5D83E18946E93	abfis13	Enganche XIII							Enganche XIII.
+_28A8C4830AB48AA3	abfis14	Enganche XIV							Enganche XIV.
+_2749A87ECCEDA6AC	abfis15	Enganche XV							Enganche XV.
+_28D7F8764DD48AA3	abfis16	Enganche XVI							Enganche XVI.
+_A396D83E5BD46E93	abfis17	Enganche XVII							Enganche XVII.
+_9D15F7839B323295	abfis18	Enganche XVIII							Enganche XVIII.
+_28C8C4850A048AA3	abfis19	Enganche XIX							Enganche XIX.
+_2749A8800CADAAAC	abfis20	Enganche XX							Enganche XX.
+_28D70076CE848EA3	abfis21	Enganche XXI							Enganche XXI.
+_A3B6D83EDC847293	abfis22	Enganche XXII							Enganche XXII.
+_1E15F7831CE23695	abfis23	Enganche XXIII							Enganche XXIII.
+_A3B60C3EDCA472A0	abfis24	Enganche XXIV							Enganche XXIV.
+_28A80083CEC48EA3	abfis25	Enganche XXV							Enganche XXV.
+_1316C82FE13F9689	abfir11	Recogida XI							Recogida XI.
+_0DD6C37D954DB369	abfir12	Recogida XII							Recogida XII.
+_0CC2FC580A8F3769	abfir13	Recogida XIII							Recogida XIII.
+_0DD6F77D956DB376	abfir14	Recogida XIV							Recogida XIV.
+_13E7C83CE17F9689	abfir15	Recogida XV							Recogida XV.
+_50D6C38A958DB369	abfir16	Recogida XVI							Recogida XVI.
+_0CC2FC650ACF3776	abfir17	Recogida XVII							Recogida XVII.
+_BCA66885176F6B65	abfir18	Recogida XVIII							Recogida XVIII.
+_0DD6FF7D95BDB378	abfir19	Recogida XIX							Recogida XIX.
+_1307C83EE12F9A89	abfir20	Recogida XX							Recogida XX.
+_D1D6C38C953DB769	abfir21	Recogida XXI							Recogida XXI.
+_0CC2FC670A7F3B78	abfir22	Recogida XXII							Recogida XXII.
+_BCA66887171F7765	abfir23	Recogida XXIII							Recogida XXIII.
+_0C93FC670A703B78	abfir24	Recogida XXIV							Recogida XXIV.
+_D1D6F78C957DB776	abfir25	Recogida XXV							Recogida XXV.
+_8C3668368AE3A33C	abfig11	Dar cuerda XI							Dar cuerda XI.
+_4FE6F453D5F58E5F	abfig12	Dar cuerda XII							Dar cuerda XII.
+_0EA86898DDB11B6A	abfig13	Dar cuerda XIII							Dar cuerda XIII.
+_92E6F460D5158E5F	abfig14	Dar cuerda XIV							Dar cuerda XIV.
+_8C0768368AF4A33C	abfig15	Dar cuerda XV							Dar cuerda XV.
+_4FB7F45318358E5F	abfig16	Dar cuerda XVI							Dar cuerda XVI.
+_0E7968A5DDF11B6A	abfig17	Dar cuerda XVII							Dar cuerda XVII.
+_19B7B1B88C3347AE	abfig18	Dar cuerda XVIII							Dar cuerda XVIII.
+_13E6F462D5658E5F	abfig19	Dar cuerda XIX							Dar cuerda XIX.
+_8C2768368AC4A73C	abfig20	Dar cuerda XX							Dar cuerda XX.
+_4FD7F45399E5925F	abfig21	Dar cuerda XXI							Dar cuerda XXI.
+_0E9968A7DDA11F6A	abfig22	Dar cuerda XXII							Dar cuerda XXII.
+_19D7B9B88CE34BAE	abfig23	Dar cuerda XXIII							Dar cuerda XXIII.
+_0E6A68A7DDC11F77	abfig24	Dar cuerda XXIV							Dar cuerda XXIV.
+_92D7F4609925925F	abfig25	Dar cuerda XXV							Dar cuerda XXV.
+_8441A0A7DE140B45	abfic06	Cebado VI							Cebado VI.
+_42A8CC9312CFE63F	abfic07	Cebado VII							Cebado VII.
+_56B9845582AECB42	abfic08	Cebado VIII							Cebado VIII.
+_0241A0A7DE444747	abfic09	Cebado IX							Cebado IX.
+_D4F59E671B211F92	abfic10	Cebado X							Cebado X.
+_C451A0A7DEC40F47	abfic11	Cebado XI							Cebado XI.
+_42A8CC93127FD644	abfic12	Cebado XII							Cebado XII.
+_56B98455406ED744	abfic13	Cebado XIII							Cebado XIII.
+_42A8CC931241DE44	abfic14	Cebado XIV							Cebado XIV.
+_C551A0A7DE044354	abfic15	Cebado XV							Cebado XV.
+_42A8CC9312BF4E44	abfic16	Cebado XVI							Cebado XVI.
+_56B98455417F0B44	abfic17	Cebado XVII							Cebado XVII.
+_1756905B8F32368A	abfic18	Cebado XVIII							Cebado XVIII.
+_42A8CC9312D1F244	abfic19	Cebado XIX							Cebado XIX.
+_8461A0A7DEB44F56	abfic20	Cebado XX							Cebado XX.
+_42A8CC93126F4E45	abfic21	Cebado XXI							Cebado XXI.
+_56B98455005F1744	abfic22	Cebado XXII							Cebado XXII.
+_1756905B10E2428A	abfic23	Cebado XXIII							Cebado XXIII.
+_56B98462C47F1744	abfic24	Cebado XXIV							Cebado XXIV.
+_42A8CC9312515E45	abfic25	Cebado XXV							Cebado XXV.
