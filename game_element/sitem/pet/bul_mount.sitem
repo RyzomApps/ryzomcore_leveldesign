@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<FORM Version="0.0" State="modified">
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="Bodoc Mount"/>
+      <ATOM Name="family" Value="pet animal ticket"/>
+      <ATOM Name="ItemType" Value="MektoubMountTicket"/>
+      <ATOM Name="origin" Value="common"/>
+      <ATOM Name="quality" Value="10"/>
+      <ATOM Name="Drop or Sell" Value="false"/>
+      <ATOM Name="Saleable" Value="true"/>
+    </STRUCT>
+    <STRUCT Name="pet">
+      <ATOM Name="Pet Sheet" Value="bul_mount.creature"/>
+      <ATOM Name="Pet Price" Value="50000"/>
+      <ATOM Name="Hunger Count" Value="1000"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="icon" Value="mektoub_steed.tga"/>
+      <ATOM Name="icon background" Value="BK_generic.tga"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+</FORM>

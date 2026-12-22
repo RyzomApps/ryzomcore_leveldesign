@@ -5988,3 +5988,4 @@ chxjf_zig	Gubani Zig	a	the			Gubani Zig		the
 cpegf7	Cratchaki	a	the			 Cratchaki		the
 chxjf2_zig	Frippo Zig	a	the			Frippo Zig		the
 ckhpf7	Kipeekoo							
+bul_mount	Bodoc	a	the			Bodocs		the

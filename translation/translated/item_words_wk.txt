@@ -8481,3 +8481,4 @@ _A990C81DF746B815	it_fishing_dish_lake	Lake Fish Dish	a	the	Lake Fish Dishes		th
 _EA71642D65540EED	it_fishing_dish_lake_fine	Fine Lake Fish Dish	a	the	Fine Lake Fish Dishes		the	A fine cooked dish of lake fish from Aeden Aqueous, prized by travellers.
 _15056E2DF7EDA054	it_fishing_dish_desert	Desert Fish Dish	a	the	Desert Fish Dishes		the	A cooked dish of desert fish from the Burning Desert. It restores more energy than raw fish.
 _51343C77B6B15339	it_fishing_dish_desert_fine	Fine Desert Fish Dish	a	the	Fine Desert Fish Dishes		the	A fine cooked dish of desert fish from the Burning Desert, prized by travellers.
+_5FFB77C9912DBC7B	bul_mount	Bodoc Mount	a	the	Bodoc Mounts		the	Riding Bodoc
