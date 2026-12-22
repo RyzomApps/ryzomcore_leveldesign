@@ -4445,7 +4445,7 @@ _0000000000000000	bcbmea44_hbm2sa_3	Crafting Plan / High Quality Long Axe of the
 _0000000000000000	bcbmea45_hbm1ps_2	Crafting Plan / Medium Quality Spear of the High Tribes	a	the				Crafting Plan / Medium Quality Spear of the High Tribes.	
 _0000000000000000	bcbmea46_hbm1ps_3	Crafting Plan / High Quality Spear of the High Tribes	a	the				Crafting Plan / High Quality Spear of the High Tribes.	
 _0000000000000000	bcbmea47_hbm1ss_2	Crafting Plan / Medium Quality Sword of the High Tribes	a	the				Crafting Plan / Medium Quality Sword of the High Tribes.	
-_2C6EE662396EAC2A	bfia01	Pêche	un	le	Pêche	des	les	Brique de pêche	
+_AE4FE671FCAEAC2A	bfia01	Pêche au flotteur	une	la	Pêche au flotteur	des	les	Brique de pêche : Pêche au flotteur	
 _B0C8C65A844CCFB2	bcctea01	Plan de Canne à Pêche	un	le	Plan de Canne à Pêche	des	les	Brique de plan de création pour Canne à Pêche	
 _DD753E5B3944048E	bfia02	Pêche au fond	une	la	Pêche au fond	des	les	Brique de pêche : Pêche au fond	
 _2FB2FD2248CAA0DC	bfia03	Pêche au leurre	une	la	Pêche au leurre	des	les	Brique de pêche : Pêche au leurre	
@@ -4453,15 +4453,15 @@ _69A9B499EA53C35E	bfis01	Ferrage	un	le	Ferrage	des	les	Brique de pêche : Ferrag
 _ED44948EE5A5C23A	bfir01	Moulinage	un	le	Moulinage	des	les	Brique de pêche : Moulinage	
 _67445CB0E892C23A	bfig01	Don de fil	un	le	Don de fil	des	les	Brique de pêche : Don de fil	
 _65449CAE28D2C23A	bfic01	Amorçage	un	le	Amorçage	des	les	Brique de pêche : Amorçage	
-_F20B41025086A3C2	bfiaq01	Lancer simple	un	le	Lancer simple	des	les	Brique de pêche : Lancer simple	
+_68EA3377B02B4487	bfiaq01	Lancer simple I	un	le	Lancer simple I	des	les	Brique de pêche : Lancer simple I	
 _C84C3375326BA4C5	bfiac01	Concentration du lancer I	une	la	Concentration du lancer I	des	les	Brique de pêche : Concentration du lancer I	
-_953EBDB5A3666A6E	bfiaq02	Lancer soigné	un	le	Lancer soigné	des	les	Brique de pêche : Lancer soigné	
+_2EAFC955B9199E9E	bfiaq02	Lancer simple II	un	le	Lancer simple II	des	les	Brique de pêche : Lancer simple II	
 _2160C557FAFBE773	bfiac02	Concentration du lancer II	une	la	Concentration du lancer II	des	les	Brique de pêche : Concentration du lancer II	
-_429E4C201E676FC7	bfiaq03	Lancer choisi	un	le	Lancer choisi	des	les	Brique de pêche : Lancer choisi	
+_3EB3855F5E2604F7	bfiaq03	Lancer simple III	un	le	Lancer simple III	des	les	Brique de pêche : Lancer simple III	
 _6E5491602AA8A71A	bfiac03	Concentration du lancer III	une	la	Concentration du lancer III	des	les	Brique de pêche : Concentration du lancer III	
-_9222DE35264F5C99	bfiaq04	Lancer exquis	un	le	Lancer exquis	des	les	Brique de pêche : Lancer exquis	
+_71AFC955B9399EAB	bfiaq04	Lancer simple IV	un	le	Lancer simple IV	des	les	Brique de pêche : Lancer simple IV	
 _6460C557FA1BE780	bfiac04	Concentration du lancer IV	une	la	Concentration du lancer IV	des	les	Brique de pêche : Concentration du lancer IV	
-_6A72B57920435421	bfiaq05	Lancer suprême	un	le	Lancer suprême	des	les	Brique de pêche : Lancer suprême	
+_688C3377B06B4487	bfiaq05	Lancer simple V	un	le	Lancer simple V	des	les	Brique de pêche : Lancer simple V	
 _C8EE337532ABA4C5	bfiac05	Concentration du lancer V	une	la	Concentration du lancer V	des	les	Brique de pêche : Concentration du lancer V	
 _9216831ADED3D2AE	bfiss01	Ferrage I	un	le	Ferrage I	des	les	Brique de pêche : Ferrage I	
 _4AE1B8DC969E0760	bfisc01	Endurance du ferrage I	une	la	Endurance du ferrage I	des	les	Brique de pêche : Endurance du ferrage I	
@@ -4523,3 +4523,121 @@ _C126EEFCFF648D23	bcctfa01	Plan de Plat de Poisson du Lac	un	le	Plan de Plat de 
 _EE19AE77CF0B589A	bcctfa02	Plan de Plat Fin de Poisson du Lac	un	le	Plan de Plat Fin de Poisson du Lac	des	les	Brique de plan de création pour Plat Fin de Poisson du Lac	
 _9FF32EE5630D233D	bcctfa03	Plan de Plat de Poisson du Désert	un	le	Plan de Plat de Poisson du Désert	des	les	Brique de plan de création pour Plat de Poisson du Désert	
 _76E974165DA78FBA	bcctfa04	Plan de Plat Fin de Poisson du Désert	un	le	Plan de Plat Fin de Poisson du Désert	des	les	Brique de plan de création pour Plat Fin de Poisson du Désert	
+_ABA9B4992C53C35E	bfix01	Ferrage	un	le	Ferrage	des	les	Brique de pêche : Ferrage	
+_23151C4CA7267A6D	bfix02	Moulinage	un	le	Moulinage	des	les	Brique de pêche : Moulinage	
+_5BD421FB1447E722	bfix03	Don de fil	un	le	Don de fil	des	les	Brique de pêche : Don de fil	
+_E92A8CA210FB34E6	bfiaq06	Lancer soigné I	un	le	Lancer soigné I	des	les	Brique de pêche : Lancer soigné I	
+_C86A55DF34CD34CD	bfiaq07	Lancer soigné II	un	le	Lancer soigné II	des	les	Brique de pêche : Lancer soigné II	
+_5DB0290E7F7CA37E	bfiaq08	Lancer soigné III	un	le	Lancer soigné III	des	les	Brique de pêche : Lancer soigné III	
+_C80C55DF34ED34CD	bfiaq09	Lancer soigné IV	un	le	Lancer soigné IV	des	les	Brique de pêche : Lancer soigné IV	
+_E92AC0AF109B38E6	bfiaq10	Lancer soigné V	un	le	Lancer soigné V	des	les	Brique de pêche : Lancer soigné V	
+_E421224AEDF52AE3	bfiaq11	Lancer choisi I	un	le	Lancer choisi I	des	les	Brique de pêche : Lancer choisi I	
+_5281824752887B13	bfiaq12	Lancer choisi II	un	le	Lancer choisi II	des	les	Brique de pêche : Lancer choisi II	
+_149E490EF0FD1B6B	bfiaq13	Lancer choisi III	un	le	Lancer choisi III	des	les	Brique de pêche : Lancer choisi III	
+_5281824752797B20	bfiaq14	Lancer choisi IV	un	le	Lancer choisi IV	des	les	Brique de pêche : Lancer choisi IV	
+_2721224AED352AF0	bfiaq15	Lancer choisi V	un	le	Lancer choisi V	des	les	Brique de pêche : Lancer choisi V	
+_403431C010418452	bfiaq16	Lancer exquis I	un	le	Lancer exquis I	des	les	Brique de pêche : Lancer exquis I	
+_56D767A04DBFCA4B	bfiaq17	Lancer exquis II	un	le	Lancer exquis II	des	les	Brique de pêche : Lancer exquis II	
+_E25E2B7B307BB8E5	bfiaq18	Lancer exquis III	un	le	Lancer exquis III	des	les	Brique de pêche : Lancer exquis III	
+_56D767A090DFCA58	bfiaq19	Lancer exquis IV	un	le	Lancer exquis IV	des	les	Brique de pêche : Lancer exquis IV	
+_400531C010B28852	bfiaq20	Lancer exquis V	un	le	Lancer exquis V	des	les	Brique de pêche : Lancer exquis V	
+_89074A1F1FC6F778	bfiaq21	Lancer suprême I	un	le	Lancer suprême I	des	les	Brique de pêche : Lancer suprême I	
+_0A93BC4E6E49A973	bfiaq22	Lancer suprême II	un	le	Lancer suprême II	des	les	Brique de pêche : Lancer suprême II	
+_65F082CD35CDD95F	bfiaq23	Lancer suprême III	un	le	Lancer suprême III	des	les	Brique de pêche : Lancer suprême III	
+_0A93BC5B6E69DD73	bfiaq24	Lancer suprême IV	un	le	Lancer suprême IV	des	les	Brique de pêche : Lancer suprême IV	
+_89074A1F1FD7F785	bfiaq25	Lancer suprême V	un	le	Lancer suprême V	des	les	Brique de pêche : Lancer suprême V	
+_9216831ADED3D2AC	bfisq01	Ferrage I	un	le	Ferrage I	des	les	Brique de pêche : Ferrage I	
+_616A550B1C049172	bfisq02	Ferrage II	un	le	Ferrage II	des	les	Brique de pêche : Ferrage II	
+_B05F5DEACAA2B2EF	bfisq03	Ferrage III	un	le	Ferrage III	des	les	Brique de pêche : Ferrage III	
+_616A550B5F24917F	bfisq04	Ferrage IV	un	le	Ferrage IV	des	les	Brique de pêche : Ferrage IV	
+_92E7831ADEE4D2AC	bfisq05	Ferrage V	un	le	Ferrage V	des	les	Brique de pêche : Ferrage V	
+_A46A550B1C159172	bfisq06	Ferrage VI	un	le	Ferrage VI	des	les	Brique de pêche : Ferrage VI	
+_B05F5DEACAB3B2FC	bfisq07	Ferrage VII	un	le	Ferrage VII	des	les	Brique de pêche : Ferrage VII	
+_C81EACDA9567BBC7	bfisq08	Ferrage VIII	un	le	Ferrage VIII	des	les	Brique de pêche : Ferrage VIII	
+_616A550BE0749181	bfisq09	Ferrage IX	un	le	Ferrage IX	des	les	Brique de pêche : Ferrage IX	
+_9207831ADEB4D6AC	bfisq10	Ferrage X	un	le	Ferrage X	des	les	Brique de pêche : Ferrage X	
+_256A550B1CE59572	bfisq11	Ferrage XI	un	le	Ferrage XI	des	les	Brique de pêche : Ferrage XI	
+_B05F5DEACA83B6FE	bfisq12	Ferrage XII	un	le	Ferrage XII	des	les	Brique de pêche : Ferrage XII	
+_C81EACDA9537C7C7	bfisq13	Ferrage XIII	un	le	Ferrage XIII	des	les	Brique de pêche : Ferrage XIII	
+_B05F5DF7CA74B6FE	bfisq14	Ferrage XIV	un	le	Ferrage XIV	des	les	Brique de pêche : Ferrage XIV	
+_256A550B5F25957F	bfisq15	Ferrage XV	un	le	Ferrage XV	des	les	Brique de pêche : Ferrage XV	
+_B05F5DEA0DC3EAFE	bfisq16	Ferrage XVI	un	le	Ferrage XVI	des	les	Brique de pêche : Ferrage XVI	
+_C81EACDAD848C7C7	bfisq17	Ferrage XVII	un	le	Ferrage XVII	des	les	Brique de pêche : Ferrage XVII	
+_F0EA7547AA792E11	bfisq18	Ferrage XVIII	un	le	Ferrage XVIII	des	les	Brique de pêche : Ferrage XVIII	
+_B05F5DF9CAE4B6FE	bfisq19	Ferrage XIX	un	le	Ferrage XIX	des	les	Brique de pêche : Ferrage XIX	
+_256A550BE0D59981	bfisq20	Ferrage XX	un	le	Ferrage XX	des	les	Brique de pêche : Ferrage XX	
+_B05F5DEA8E73F6FE	bfisq21	Ferrage XXI	un	le	Ferrage XXI	des	les	Brique de pêche : Ferrage XXI	
+_C81EACDA5918CBC7	bfisq22	Ferrage XXII	un	le	Ferrage XXII	des	les	Brique de pêche : Ferrage XXII	
+_F0EA7547AC293211	bfisq23	Ferrage XXIII	un	le	Ferrage XXIII	des	les	Brique de pêche : Ferrage XXIII	
+_C81EE0E75938CBC7	bfisq24	Ferrage XXIV	un	le	Ferrage XXIV	des	les	Brique de pêche : Ferrage XXIV	
+_B05F5DF78E84F6FE	bfisq25	Ferrage XXV	un	le	Ferrage XXV	des	les	Brique de pêche : Ferrage XXV	
+_057EB1B19D918E55	bfirq01	Moulinage I	un	le	Moulinage I	des	les	Brique de pêche : Moulinage I	
+_31CDFCDE470FE7AA	bfirq02	Moulinage II	un	le	Moulinage II	des	les	Brique de pêche : Moulinage II	
+_AF9A84BE91A41BF9	bfirq03	Moulinage III	un	le	Moulinage III	des	les	Brique de pêche : Moulinage III	
+_31CDFCEB4700E7AA	bfirq04	Moulinage IV	un	le	Moulinage IV	des	les	Brique de pêche : Moulinage IV	
+_057EB1B1E0D18E62	bfirq05	Moulinage V	un	le	Moulinage V	des	les	Brique de pêche : Moulinage V	
+_31CDFCDE8A4F1BAA	bfirq06	Moulinage VI	un	le	Moulinage VI	des	les	Brique de pêche : Moulinage VI	
+_AF9A84BED4B51BF9	bfirq07	Moulinage VII	un	le	Moulinage VII	des	les	Brique de pêche : Moulinage VII	
+_0C4A0D292A739CD9	bfirq08	Moulinage VIII	un	le	Moulinage VIII	des	les	Brique de pêche : Moulinage VIII	
+_31CDFCED4770E7AA	bfirq09	Moulinage IX	un	le	Moulinage IX	des	les	Brique de pêche : Moulinage IX	
+_057EB1B161819264	bfirq10	Moulinage X	un	le	Moulinage X	des	les	Brique de pêche : Moulinage X	
+_31CDFCDE0BFF27AA	bfirq11	Moulinage XI	un	le	Moulinage XI	des	les	Brique de pêche : Moulinage XI	
+_AF9A84BE55851FF9	bfirq12	Moulinage XII	un	le	Moulinage XII	des	les	Brique de pêche : Moulinage XII	
+_0C4A0D292C23A0D9	bfirq13	Moulinage XIII	un	le	Moulinage XIII	des	les	Brique de pêche : Moulinage XIII	
+_AF9AB8CB55A51FF9	bfirq14	Moulinage XIV	un	le	Moulinage XIV	des	les	Brique de pêche : Moulinage XIV	
+_31CDFCEB0B1027AA	bfirq15	Moulinage XV	un	le	Moulinage XV	des	les	Brique de pêche : Moulinage XV	
+_AF9A84CB98C51FF9	bfirq16	Moulinage XVI	un	le	Moulinage XVI	des	les	Brique de pêche : Moulinage XVI	
+_0C4A0D432C63A0D9	bfirq17	Moulinage XVII	un	le	Moulinage XVII	des	les	Brique de pêche : Moulinage XVII	
+_6390CE30A717F384	bfirq18	Moulinage XVIII	un	le	Moulinage XVIII	des	les	Brique de pêche : Moulinage XVIII	
+_AF9AC0CD55F51FF9	bfirq19	Moulinage XIX	un	le	Moulinage XIX	des	les	Brique de pêche : Moulinage XIX	
+_31CDFCED0BE02BAA	bfirq20	Moulinage XX	un	le	Moulinage XX	des	les	Brique de pêche : Moulinage XX	
+_AF9A84CD197523F9	bfirq21	Moulinage XXI	un	le	Moulinage XXI	des	les	Brique de pêche : Moulinage XXI	
+_0C4A0D472C13A4D9	bfirq22	Moulinage XXII	un	le	Moulinage XXII	des	les	Brique de pêche : Moulinage XXII	
+_6390D632A7C7F784	bfirq23	Moulinage XXIII	un	le	Moulinage XXIII	des	les	Brique de pêche : Moulinage XXIII	
+_0CEC0D472C33A4D9	bfirq24	Moulinage XXIV	un	le	Moulinage XXIV	des	les	Brique de pêche : Moulinage XXIV	
+_AF9AB8DA19B523F9	bfirq25	Moulinage XXV	un	le	Moulinage XXV	des	les	Brique de pêche : Moulinage XXV	
+_AD2AACAA8C7940F7	bfigq01	Don de fil I	un	le	Don de fil I	des	les	Brique de pêche : Don de fil I	
+_496A95DF2CDB74DF	bfigq02	Don de fil II	un	le	Don de fil II	des	les	Brique de pêche : Don de fil II	
+_DE314900BA5BE787	bfigq03	Don de fil III	un	le	Don de fil III	des	les	Brique de pêche : Don de fil III	
+_490C95DF2CFB74DF	bfigq04	Don de fil IV	un	le	Don de fil IV	des	les	Brique de pêche : Don de fil IV	
+_AD2AE0B78CB940F7	bfigq05	Don de fil V	un	le	Don de fil V	des	les	Brique de pêche : Don de fil V	
+_496AFDDF2C1B74DF	bfigq06	Don de fil VI	un	le	Don de fil VI	des	les	Brique de pêche : Don de fil VI	
+_DE027D00BA9BE787	bfigq07	Don de fil VII	un	le	Don de fil VII	des	les	Brique de pêche : Don de fil VII	
+_3DAE4620A6088F1F	bfigq08	Don de fil VIII	un	le	Don de fil VIII	des	les	Brique de pêche : Don de fil VIII	
+_494C95DF2C4B74DF	bfigq09	Don de fil IX	un	le	Don de fil IX	des	les	Brique de pêche : Don de fil IX	
+_AD2AE8B98C6944F7	bfigq10	Don de fil X	un	le	Don de fil X	des	les	Brique de pêche : Don de fil X	
+_496A0DDF2CCB78DF	bfigq11	Don de fil XI	un	le	Don de fil XI	des	les	Brique de pêche : Don de fil XI	
+_DE228500BA4BEB87	bfigq12	Don de fil XII	un	le	Don de fil XII	des	les	Brique de pêche : Don de fil XII	
+_BEAE4E20A6B8931F	bfigq13	Don de fil XIII	un	le	Don de fil XIII	des	les	Brique de pêche : Don de fil XIII	
+_21228500BA6BEB94	bfigq14	Don de fil XIV	un	le	Don de fil XIV	des	les	Brique de pêche : Don de fil XIV	
+_490C0DDF2C0B78DF	bfigq15	Don de fil XV	un	le	Don de fil XV	des	les	Brique de pêche : Don de fil XV	
+_21F38500BA8BEB87	bfigq16	Don de fil XVI	un	le	Don de fil XVI	des	les	Brique de pêche : Don de fil XVI	
+_BE7F4E20A6F8932C	bfigq17	Don de fil XVII	un	le	Don de fil XVII	des	les	Brique de pêche : Don de fil XVII	
+_3141A105ACCB093D	bfigq18	Don de fil XVIII	un	le	Don de fil XVIII	des	les	Brique de pêche : Don de fil XVIII	
+_A2228500BABBEB96	bfigq19	Don de fil XIX	un	le	Don de fil XIX	des	les	Brique de pêche : Don de fil XIX	
+_494C0DDF2CBB7CDF	bfigq20	Don de fil XX	un	le	Don de fil XX	des	les	Brique de pêche : Don de fil XX	
+_A2138500BA3BEF87	bfigq21	Don de fil XXI	un	le	Don de fil XXI	des	les	Brique de pêche : Don de fil XXI	
+_BE9F4E20A6A8972E	bfigq22	Don de fil XXII	un	le	Don de fil XXII	des	les	Brique de pêche : Don de fil XXII	
+_3161A105AC7B153D	bfigq23	Don de fil XXIII	un	le	Don de fil XXIII	des	les	Brique de pêche : Don de fil XXIII	
+_BE9F4E20A699973B	bfigq24	Don de fil XXIV	un	le	Don de fil XXIV	des	les	Brique de pêche : Don de fil XXIV	
+_E5138500BA7BEF94	bfigq25	Don de fil XXV	un	le	Don de fil XXV	des	les	Brique de pêche : Don de fil XXV	
+_96C6837B1A3127A5	bficq06	Amorçage VI	un	le	Amorçage VI	des	les	Brique de pêche : Amorçage VI	
+_B85634FF08738391	bficq07	Amorçage VII	un	le	Amorçage VII	des	les	Brique de pêche : Amorçage VII	
+_8B3C25B419940653	bficq08	Amorçage VIII	un	le	Amorçage VIII	des	les	Brique de pêche : Amorçage VIII	
+_96C6838AD7616398	bficq09	Amorçage IX	un	le	Amorçage IX	des	les	Brique de pêche : Amorçage IX	
+_158844914C3552A1	bficq10	Amorçage X	un	le	Amorçage X	des	les	Brique de pêche : Amorçage X	
+_96C6837B9BE12BA7	bficq11	Amorçage XI	un	le	Amorçage XI	des	les	Brique de pêche : Amorçage XI	
+_B856340108238793	bficq12	Amorçage XII	un	le	Amorçage XII	des	les	Brique de pêche : Amorçage XII	
+_8B3C2DB419440A55	bficq13	Amorçage XIII	un	le	Amorçage XIII	des	les	Brique de pêche : Amorçage XIII	
+_B827340108148793	bficq14	Amorçage XIV	un	le	Amorçage XIV	des	les	Brique de pêche : Amorçage XIV	
+_96C683889B215FA7	bficq15	Amorçage XV	un	le	Amorçage XV	des	les	Brique de pêche : Amorçage XV	
+_B85668010863BB93	bficq16	Amorçage XVI	un	le	Amorçage XVI	des	les	Brique de pêche : Amorçage XVI	
+_8B0D2DB419843E55	bficq17	Amorçage XVII	un	le	Amorçage XVII	des	les	Brique de pêche : Amorçage XVII	
+_67CE3CE287314FE2	bficq18	Amorçage XVIII	un	le	Amorçage XVIII	des	les	Brique de pêche : Amorçage XVIII	
+_B847340108848793	bficq19	Amorçage XIX	un	le	Amorçage XIX	des	les	Brique de pêche : Amorçage XIX	
+_96C6838A9BD16BA7	bficq20	Amorçage XX	un	le	Amorçage XX	des	les	Brique de pêche : Amorçage XX	
+_B85670010813C793	bficq21	Amorçage XXI	un	le	Amorçage XXI	des	les	Brique de pêche : Amorçage XXI	
+_8B2D2DB419344A55	bficq22	Amorçage XXII	un	le	Amorçage XXII	des	les	Brique de pêche : Amorçage XXII	
+_E8CE3CE287E15BE2	bficq23	Amorçage XXIII	un	le	Amorçage XXIII	des	les	Brique de pêche : Amorçage XXIII	
+_8B2D2DB45C544A62	bficq24	Amorçage XXIV	un	le	Amorçage XXIV	des	les	Brique de pêche : Amorçage XXIV	
+_B82770010824C793	bficq25	Amorçage XXV	un	le	Amorçage XXV	des	les	Brique de pêche : Amorçage XXV	

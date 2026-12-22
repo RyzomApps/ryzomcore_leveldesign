@@ -477,6 +477,10 @@
   <DEFINITION Label="BFIRC" Value="BFIRC"/>
   <DEFINITION Label="BFIGC" Value="BFIGC"/>
   <DEFINITION Label="BFICC" Value="BFICC"/>
+  <DEFINITION Label="BFIX" Value="BFIX"/>
+  <DEFINITION Label="BFISQ" Value="BFISQ"/>
+  <DEFINITION Label="BFIRQ" Value="BFIRQ"/>
+  <DEFINITION Label="BFIGQ" Value="BFIGQ"/>
   <LOG>Wed Jan 14 19:26:40 2004 (fleury) Type Predef = 
 Thu Jan 15 11:28:54 2004 (fleury) Type Predef = 
 Wed Feb 11 18:21:53 2004 (fleury) Type Predef = 

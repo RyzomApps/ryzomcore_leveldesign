@@ -3985,12 +3985,12 @@ _0000000000000000	abckamsea03	Grade 3 Kamist Shield Pattern			Plan For Grade 3 K
 _0000000000000000	abckarsea01	Grade 1 Karavaneer Shield Pattern			Plan For Grade 1 Karavaneer Shield
 _0000000000000000	abckarsea02	Grade 2 Karavaneer Shield Pattern			Plan For Grade 2 Karavaneer Shield
 _0000000000000000	abckarsea03	Grade 3 Karavaneer Shield Pattern			Plan For Grade 3 Karavaneer Shield
-_9B857CA69ED4877C	abfia01	Рыбная ловля			Рыбалка.
+_601F290DA244A330	abfia01	Поплавочная ловля I			Поплавочная ловля I.
 _407EEDA97AB17430	abcctea01	Чертеж удочки		Чертежи удочки	Чертеж для изготовления удочки.
-_E816943314A19B99	abfia02	Рыбная ловля II			Рыбная ловля II.
-_60E4FB7A17F1838B	abfia03	Рыбная ловля III			Рыбная ловля III.
-_E8E7944014C19B99	abfia04	Рыбная ловля IV			Рыбная ловля IV.
-_674980667BCE9BA1	abfia05	Рыбная ловля V			Рыбная ловля V.
+_465E4D09DA773CE1	abfia02	Поплавочная ловля II			Поплавочная ловля II.
+_43EE3D376B55FE7C	abfia03	Поплавочная ловля III			Поплавочная ловля III.
+_465E4D09DA393CE1	abfia04	Поплавочная ловля IV			Поплавочная ловля IV.
+_601F290DA284D73D	abfia05	Поплавочная ловля V			Поплавочная ловля V.
 _46206D25D403C00A	abfib01	Донная ловля I			Донная ловля I.
 _471085371F1F1213	abfib02	Донная ловля II			Донная ловля II.
 _0704CE1B4C773613	abfib03	Донная ловля III			Донная ловля III.
@@ -4004,26 +4004,26 @@ _C4FB0B0B6477377B	abfil05	Ловля на приманку V			Ловля на �
 _EA28B4AB1D70846D	abfis01	Подсечка I			Подсечка I.
 _2749A87104BCA2AC	abfis02	Подсечка II			Подсечка II.
 _28D7C4670AB386A3	abfis03	Подсечка III			Подсечка III.
-_13E56262DB015382	abfir01	Подмотка I			Подмотка I.
-_40319894A1C4FF56	abfir02	Подмотка II			Подмотка II.
-_06884C8DD980D634	abfir03	Подмотка III			Подмотка III.
-_C1319894A1E43363	abfir04	Подмотка IV			Подмотка IV.
-_13B672621E41538F	abfir05	Подмотка V			Подмотка V.
-_84319894A104FF63	abfir06	Подмотка VI			Подмотка VI.
-_06884C8DD9C0E64E	abfir07	Подмотка VII			Подмотка VII.
-_16A8386146AE0751	abfir08	Подмотка VIII			Подмотка VIII.
-_02319894A1343B65	abfir09	Подмотка IX			Подмотка IX.
-_13D65E639FF15791	abfir10	Подмотка X			Подмотка X.
-_14C4A65F99410B88	abfig01	Дача лески I			Дача лески I.
-_40C194A91D240F40	abfig02	Дача лески II			Дача лески II.
-_43A8D49554CFD629	abfig03	Дача лески III			Дача лески III.
-_C1C194A91D44434D	abfig04	Дача лески IV			Дача лески IV.
-_1495B65FDC810B95	abfig05	Дача лески V			Дача лески V.
-_84C194A91D640F4D	abfig06	Дача лески VI			Дача лески VI.
-_43A8D495540FE643	abfig07	Дача лески VII			Дача лески VII.
-_54498C5A83AEDB46	abfig08	Дача лески VIII			Дача лески VIII.
-_02C194A91D944B4F	abfig09	Дача лески IX			Дача лески IX.
-_14B5A2605D310F97	abfig10	Дача лески X			Дача лески X.
+_16A838613AFE6744	abfir01	Подмотка I			Подмотка I.
+_13168C2F1D4F9289	abfir02	Подмотка II			Подмотка II.
+_0DE5C37DD15DAF69	abfir03	Подмотка III			Подмотка III.
+_13E78C3C1D6F9289	abfir04	Подмотка IV			Подмотка IV.
+_16A8386E7E3E6744	abfir05	Подмотка V			Подмотка V.
+_1316C02F608F9289	abfir06	Подмотка VI			Подмотка VI.
+_0DB6C37D149DAF69	abfir07	Подмотка VII			Подмотка VII.
+_8BC2FC5889DF3369	abfir08	Подмотка VIII			Подмотка VIII.
+_13078C3E1DBF9289	abfir09	Подмотка IX			Подмотка IX.
+_16A83870BEFE6B44	abfir10	Подмотка X			Подмотка X.
+_C4864053D6217F72	abfig01	Дача лески I			Дача лески I.
+_8C362C368AF3633C	abfig02	Дача лески II			Дача лески II.
+_4FE6B853D5148A5F	abfig03	Дача лески III			Дача лески III.
+_8C072C368AE4633C	abfig04	Дача лески IV			Дача лески IV.
+_C4867453D6617F7F	abfig05	Дача лески V			Дача лески V.
+_8C3660368A33973C	abfig06	Дача лески VI			Дача лески VI.
+_4FE6EC53D5258A5F	abfig07	Дача лески VII			Дача лески VII.
+_0EA860985C01176A	abfig08	Дача лески VIII			Дача лески VIII.
+_8C272C368A54633C	abfig09	Дача лески IX			Дача лески IX.
+_C4867C53D6118381	abfig10	Дача лески X			Дача лески X.
 _D404A26657311B83	abfic01	Прикормка I			Прикормка I.
 _4041A0A7DED40B38	abfic02	Прикормка II			Прикормка II.
 _42A8CC93128FD625	abfic03	Прикормка III			Прикормка III.
@@ -4033,3 +4033,135 @@ _8B36043170541AD1	abcctfa01	Чертеж блюда из озёрной рыбы
 _54A9FA972DDD7663	abcctfa02	Чертеж изысканного блюда из озёрной рыбы		Чертежи изысканного блюда из озёрной рыбы	Чертеж для изготовления изысканного блюда из озёрной рыбы.
 _2D98D4B008EC63D4	abcctfa03	Чертеж блюда из пустынной рыбы		Чертежи блюда из пустынной рыбы	Чертеж для изготовления блюда из пустынной рыбы.
 _80724639B2F22F20	abcctfa04	Чертеж изысканного блюда из пустынной рыбы		Чертежи изысканного блюда из пустынной рыбы	Чертеж для изготовления изысканного блюда из пустынной рыбы.
+_465E4D09DAB7A4E1	abfia06	Поплавочная ловля VI			Поплавочная ловля VI.
+_43EE3D376B66327C	abfia07	Поплавочная ловля VII			Поплавочная ловля VII.
+_8542F630E5B1A070	abfia08	Поплавочная ловля VIII			Поплавочная ловля VIII.
+_465E4D09DAC93CE1	abfia09	Поплавочная ловля IX			Поплавочная ловля IX.
+_601F290DA234E33F	abfia10	Поплавочная ловля X			Поплавочная ловля X.
+_465E4D09DA67B8E1	abfia11	Поплавочная ловля XI			Поплавочная ловля XI.
+_43EE3D376B363E7C	abfia12	Поплавочная ловля XII			Поплавочная ловля XII.
+_8542F6306661AC70	abfia13	Поплавочная ловля XIII			Поплавочная ловля XIII.
+_43EE3D44AE563E7C	abfia14	Поплавочная ловля XIV			Поплавочная ловля XIV.
+_465E4D09DA49B8E1	abfia15	Поплавочная ловля XV			Поплавочная ловля XV.
+_43EE3D37AE473E7C	abfia16	Поплавочная ловля XVI			Поплавочная ловля XVI.
+_8542F63D6672AC70	abfia17	Поплавочная ловля XVII			Поплавочная ловля XVII.
+_D7910E1CCF3B7CC2	abfia18	Поплавочная ловля XVIII			Поплавочная ловля XVIII.
+_43EE3D462FA63E7C	abfia19	Поплавочная ловля XIX			Поплавочная ловля XIX.
+_465E4D09DA39BCE1	abfia20	Поплавочная ловля XX			Поплавочная ловля XX.
+_43EE3D372F17427C	abfia21	Поплавочная ловля XXI			Поплавочная ловля XXI.
+_8542F63F6642B070	abfia22	Поплавочная ловля XXII			Поплавочная ловля XXII.
+_D791161CCF0B80C2	abfia23	Поплавочная ловля XXIII			Поплавочная ловля XXIII.
+_8513F64C6662B070	abfia24	Поплавочная ловля XXIV			Поплавочная ловля XXIV.
+_43EE3D447257427C	abfia25	Поплавочная ловля XXV			Поплавочная ловля XXV.
+_4710853762301213	abfib06	Донная ловля VI			Донная ловля VI.
+_0704CE284C883613	abfib07	Донная ловля VII			Донная ловля VII.
+_D99192CC7028365B	abfib08	Донная ловля VIII			Донная ловля VIII.
+_47108546E38F1213	abfib09	Донная ловля IX			Донная ловля IX.
+_46206D25D4D5C40A	abfib10	Донная ловля X			Донная ловля X.
+_47108537E3001613	abfib11	Донная ловля XI			Донная ловля XI.
+_0704CE2A4C583A13	abfib12	Донная ловля XII			Донная ловля XII.
+_D9919ACC70F83A5B	abfib13	Донная ловля XIII			Донная ловля XIII.
+_07D5CE374C783A13	abfib14	Донная ловля XIV			Донная ловля XIV.
+_4710854426401613	abfib15	Донная ловля XV			Донная ловля XV.
+_0704022A8F983A13	abfib16	Донная ловля XVI			Донная ловля XVI.
+_D9629ACCB3383A5B	abfib17	Донная ловля XVII			Донная ловля XVII.
+_4FC02060F5DD5B61	abfib18	Донная ловля XVIII			Донная ловля XVIII.
+_07F5CE394CC83A13	abfib19	Донная ловля XIX			Донная ловля XIX.
+_47108546A7F01A13	abfib20	Донная ловля XX			Донная ловля XX.
+_07040A2A10483E13	abfib21	Донная ловля XXI			Донная ловля XXI.
+_D9829ACC34E83E5B	abfib22	Донная ловля XXII			Донная ловля XXII.
+_D0C02060768D5F61	abfib23	Донная ловля XXIII			Донная ловля XXIII.
+_D982CECC34083E68	abfib24	Донная ловля XXIV			Донная ловля XXIV.
+_07D50A3710883E13	abfib25	Донная ловля XXV			Донная ловля XXV.
+_90363D1FE4E457BA	abfil06	Ловля на приманку VI			Ловля на приманку VI.
+_7AFE8D1D5A0954A4	abfil07	Ловля на приманку VII			Ловля на приманку VII.
+_9C3F853CAD78FC48	abfil08	Ловля на приманку VIII			Ловля на приманку VIII.
+_4D363D1FE41493BC	abfil09	Ловля на приманку IX			Ловля на приманку IX.
+_C41B0B0B64273B7D	abfil10	Ловля на приманку X			Ловля на приманку X.
+_11363D1FE4945BBC	abfil11	Ловля на приманку XI			Ловля на приманку XI.
+_7AFE8D1D5AB958A8	abfil12	Ловля на приманку XII			Ловля на приманку XII.
+_9C3F853CAD28084A	abfil13	Ловля на приманку XIII			Ловля на приманку XIII.
+_7AFE8D1D5A7B58A8	abfil14	Ловля на приманку XIV			Ловля на приманку XIV.
+_11363D1FE4D48FC9	abfil15	Ловля на приманку XV			Ловля на приманку XV.
+_7AFE8D1D5AF9C0A8	abfil16	Ловля на приманку XVI			Ловля на приманку XVI.
+_9C3F853CAD393C4A	abfil17	Ловля на приманку XVII			Ловля на приманку XVII.
+_A1B302446E37C2D6	abfil18	Ловля на приманку XVIII			Ловля на приманку XVIII.
+_7AFE8D1D5A0B58A8	abfil19	Ловля на приманку XIX			Ловля на приманку XIX.
+_11363D1FE4849BCB	abfil20	Ловля на приманку XX			Ловля на приманку XX.
+_7AFE8D1D5AA9D4A8	abfil21	Ловля на приманку XXI			Ловля на приманку XXI.
+_9C3F853CAD09484A	abfil22	Ловля на приманку XXII			Ловля на приманку XXII.
+_A1B30244EFE7CED6	abfil23	Ловля на приманку XXIII			Ловля на приманку XXIII.
+_9C3F8549F029484A	abfil24	Ловля на приманку XXIV			Ловля на приманку XXIV.
+_7AFE8D1D5A8BD4A8	abfil25	Ловля на приманку XXV			Ловля на приманку XXV.
+_2749A87EC8DCA2AC	abfis04	Подсечка IV			Подсечка IV.
+_EA28B4AB1D52946D	abfis05	Подсечка V			Подсечка V.
+_2749A87148CDA2AC	abfis06	Подсечка VI			Подсечка VI.
+_28D7C4740AC486A3	abfis07	Подсечка VII			Подсечка VII.
+_A3C5D03E18C46A93	abfis08	Подсечка VIII			Подсечка VIII.
+_2749A8808A2CA2AC	abfis09	Подсечка IX			Подсечка IX.
+_EA28B4AB1D42846E	abfis10	Подсечка X			Подсечка X.
+_2749A87188ADA6AC	abfis11	Подсечка XI			Подсечка XI.
+_28D7C4760A948AA3	abfis12	Подсечка XII			Подсечка XII.
+_A3C5D83E18946E93	abfis13	Подсечка XIII			Подсечка XIII.
+_28A8C4830AB48AA3	abfis14	Подсечка XIV			Подсечка XIV.
+_2749A87ECCEDA6AC	abfis15	Подсечка XV			Подсечка XV.
+_28D7F8764DD48AA3	abfis16	Подсечка XVI			Подсечка XVI.
+_A396D83E5BD46E93	abfis17	Подсечка XVII			Подсечка XVII.
+_9D15F7839B323295	abfis18	Подсечка XVIII			Подсечка XVIII.
+_28C8C4850A048AA3	abfis19	Подсечка XIX			Подсечка XIX.
+_2749A8800CADAAAC	abfis20	Подсечка XX			Подсечка XX.
+_28D70076CE848EA3	abfis21	Подсечка XXI			Подсечка XXI.
+_A3B6D83EDC847293	abfis22	Подсечка XXII			Подсечка XXII.
+_1E15F7831CE23695	abfis23	Подсечка XXIII			Подсечка XXIII.
+_A3B60C3EDCA472A0	abfis24	Подсечка XXIV			Подсечка XXIV.
+_28A80083CEC48EA3	abfis25	Подсечка XXV			Подсечка XXV.
+_1316C82FE13F9689	abfir11	Подмотка XI			Подмотка XI.
+_0DD6C37D954DB369	abfir12	Подмотка XII			Подмотка XII.
+_0CC2FC580A8F3769	abfir13	Подмотка XIII			Подмотка XIII.
+_0DD6F77D956DB376	abfir14	Подмотка XIV			Подмотка XIV.
+_13E7C83CE17F9689	abfir15	Подмотка XV			Подмотка XV.
+_50D6C38A958DB369	abfir16	Подмотка XVI			Подмотка XVI.
+_0CC2FC650ACF3776	abfir17	Подмотка XVII			Подмотка XVII.
+_BCA66885176F6B65	abfir18	Подмотка XVIII			Подмотка XVIII.
+_0DD6FF7D95BDB378	abfir19	Подмотка XIX			Подмотка XIX.
+_1307C83EE12F9A89	abfir20	Подмотка XX			Подмотка XX.
+_D1D6C38C953DB769	abfir21	Подмотка XXI			Подмотка XXI.
+_0CC2FC670A7F3B78	abfir22	Подмотка XXII			Подмотка XXII.
+_BCA66887171F7765	abfir23	Подмотка XXIII			Подмотка XXIII.
+_0C93FC670A703B78	abfir24	Подмотка XXIV			Подмотка XXIV.
+_D1D6F78C957DB776	abfir25	Подмотка XXV			Подмотка XXV.
+_8C3668368AE3A33C	abfig11	Дача лески XI			Дача лески XI.
+_4FE6F453D5F58E5F	abfig12	Дача лески XII			Дача лески XII.
+_0EA86898DDB11B6A	abfig13	Дача лески XIII			Дача лески XIII.
+_92E6F460D5158E5F	abfig14	Дача лески XIV			Дача лески XIV.
+_8C0768368AF4A33C	abfig15	Дача лески XV			Дача лески XV.
+_4FB7F45318358E5F	abfig16	Дача лески XVI			Дача лески XVI.
+_0E7968A5DDF11B6A	abfig17	Дача лески XVII			Дача лески XVII.
+_19B7B1B88C3347AE	abfig18	Дача лески XVIII			Дача лески XVIII.
+_13E6F462D5658E5F	abfig19	Дача лески XIX			Дача лески XIX.
+_8C2768368AC4A73C	abfig20	Дача лески XX			Дача лески XX.
+_4FD7F45399E5925F	abfig21	Дача лески XXI			Дача лески XXI.
+_0E9968A7DDA11F6A	abfig22	Дача лески XXII			Дача лески XXII.
+_19D7B9B88CE34BAE	abfig23	Дача лески XXIII			Дача лески XXIII.
+_0E6A68A7DDC11F77	abfig24	Дача лески XXIV			Дача лески XXIV.
+_92D7F4609925925F	abfig25	Дача лески XXV			Дача лески XXV.
+_8441A0A7DE140B45	abfic06	Прикормка VI			Прикормка VI.
+_42A8CC9312CFE63F	abfic07	Прикормка VII			Прикормка VII.
+_56B9845582AECB42	abfic08	Прикормка VIII			Прикормка VIII.
+_0241A0A7DE444747	abfic09	Прикормка IX			Прикормка IX.
+_D4F59E671B211F92	abfic10	Прикормка X			Прикормка X.
+_C451A0A7DEC40F47	abfic11	Прикормка XI			Прикормка XI.
+_42A8CC93127FD644	abfic12	Прикормка XII			Прикормка XII.
+_56B98455406ED744	abfic13	Прикормка XIII			Прикормка XIII.
+_42A8CC931241DE44	abfic14	Прикормка XIV			Прикормка XIV.
+_C551A0A7DE044354	abfic15	Прикормка XV			Прикормка XV.
+_42A8CC9312BF4E44	abfic16	Прикормка XVI			Прикормка XVI.
+_56B98455417F0B44	abfic17	Прикормка XVII			Прикормка XVII.
+_1756905B8F32368A	abfic18	Прикормка XVIII			Прикормка XVIII.
+_42A8CC9312D1F244	abfic19	Прикормка XIX			Прикормка XIX.
+_8461A0A7DEB44F56	abfic20	Прикормка XX			Прикормка XX.
+_42A8CC93126F4E45	abfic21	Прикормка XXI			Прикормка XXI.
+_56B98455005F1744	abfic22	Прикормка XXII			Прикормка XXII.
+_1756905B10E2428A	abfic23	Прикормка XXIII			Прикормка XXIII.
+_56B98462C47F1744	abfic24	Прикормка XXIV			Прикормка XXIV.
+_42A8CC9312515E45	abfic25	Прикормка XXV			Прикормка XXV.

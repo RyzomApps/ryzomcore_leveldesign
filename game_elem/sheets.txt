@@ -77449,530 +77449,662 @@
  id: 2825518 file: mdobcdseo01.sitem
  id: 2825729 file: shears_lvl_01_05.item
  id: 2825762 file: bfmrf01.sbrick
+ id: 2825763 file: abfia06.sphrase
  id: 2825769 file: chvje1.creature
  id: 2825774 file: mdobcdshf01.sitem
  id: 2825985 file: shears_lvl_06_10.item
  id: 2826018 file: bfmrff01.sbrick
+ id: 2826019 file: abfia07.sphrase
  id: 2826025 file: chvje2.creature
  id: 2826030 file: mdobcdsho01.sitem
  id: 2826241 file: shears_lvl_11_15.item
  id: 2826274 file: bfmrffp01.sbrick
+ id: 2826275 file: abfia08.sphrase
  id: 2826281 file: chvje3.creature
  id: 2826286 file: mdobcdspf01.sitem
  id: 2826497 file: shears_lvl_16_20.item
  id: 2826530 file: bfmrfh01.sbrick
+ id: 2826531 file: abfia09.sphrase
  id: 2826537 file: chvje4.creature
  id: 2826542 file: mdobcdspo01.sitem
  id: 2826753 file: shears_lvl_21_25.item
  id: 2826786 file: bfmrfhp01.sbrick
+ id: 2826787 file: abfia10.sphrase
  id: 2826793 file: chxjf1.creature
  id: 2826798 file: mdobcdw f01.sitem
  id: 2827009 file: spade_lvl_01_05.item
  id: 2827042 file: bfmrfs01.sbrick
+ id: 2827043 file: abfia11.sphrase
  id: 2827049 file: chxjf2.creature
  id: 2827054 file: mdobcdw o01.sitem
  id: 2827265 file: spade_lvl_06_10.item
  id: 2827298 file: bfmrfsp01.sbrick
+ id: 2827299 file: abfia12.sphrase
  id: 2827305 file: chxjf3.creature
  id: 2827310 file: mdobcdwbf01.sitem
  id: 2827521 file: spade_lvl_11_15.item
  id: 2827554 file: bfmrr01.sbrick
+ id: 2827555 file: abfia13.sphrase
  id: 2827561 file: chxjf4.creature
  id: 2827566 file: mdobcdwbo01.sitem
  id: 2827777 file: spade_lvl_16_20.item
  id: 2827810 file: bfmrrf01.sbrick
+ id: 2827811 file: abfia14.sphrase
  id: 2827817 file: ckaje1.creature
  id: 2827822 file: mdobcdwkf01.sitem
  id: 2828033 file: spade_lvl_21_25.item
  id: 2828066 file: bfmrrfp01.sbrick
+ id: 2828067 file: abfia15.sphrase
  id: 2828073 file: ckaje2.creature
  id: 2828078 file: mdobcdwko01.sitem
  id: 2828289 file: cattleprod_lvl_01_05.item
  id: 2828322 file: bfmrrh01.sbrick
+ id: 2828323 file: abfia16.sphrase
  id: 2828329 file: ckaje3.creature
  id: 2828334 file: mdobcdwof01.sitem
  id: 2828545 file: cattleprod_lvl_06_10.item
  id: 2828578 file: bfmrrhp01.sbrick
+ id: 2828579 file: abfia17.sphrase
  id: 2828585 file: ckaje4.creature
  id: 2828590 file: mdobcdwoo01.sitem
  id: 2828801 file: cattleprod_lvl_11_15.item
  id: 2828834 file: bfmrrs01.sbrick
+ id: 2828835 file: abfia18.sphrase
  id: 2828841 file: ckajf1.creature
  id: 2828846 file: mdobceexk01.sitem
  id: 2829057 file: cattleprod_lvl_16_20.item
  id: 2829090 file: bfmrrsp01.sbrick
+ id: 2829091 file: abfia19.sphrase
  id: 2829097 file: ckajf2.creature
  id: 2829102 file: mdobceexm01.sitem
  id: 2829313 file: cattleprod_lvl_21_25.item
  id: 2829346 file: bfmrt01.sbrick
+ id: 2829347 file: abfia20.sphrase
  id: 2829353 file: ckajf3.creature
  id: 2829358 file: mdobcefrf01.sitem
  id: 2829569 file: stick_lvl_01_05.item
  id: 2829602 file: bfmrtf01.sbrick
+ id: 2829603 file: abfia21.sphrase
  id: 2829609 file: ckajf4.creature
  id: 2829614 file: mdobcefro01.sitem
  id: 2829825 file: stick_lvl_06_10.item
  id: 2829858 file: bfmrtfp01.sbrick
+ id: 2829859 file: abfia22.sphrase
  id: 2829865 file: ckbje1.creature
  id: 2829870 file: mdobcekif01.sitem
  id: 2830081 file: stick_lvl_11_15.item
  id: 2830114 file: bfmrth01.sbrick
+ id: 2830115 file: abfia23.sphrase
  id: 2830121 file: ckbje2.creature
  id: 2830126 file: mdobcekio01.sitem
  id: 2830337 file: stick_lvl_16_20.item
  id: 2830370 file: bfmrthp01.sbrick
+ id: 2830371 file: abfia24.sphrase
  id: 2830377 file: ckbje3.creature
  id: 2830382 file: mdobcelai01.sitem
  id: 2830593 file: stick_lvl_21_25.item
  id: 2830626 file: bfmrts01.sbrick
+ id: 2830627 file: abfia25.sphrase
  id: 2830633 file: ckbje4.creature
  id: 2830638 file: mdobcelak01.sitem
  id: 2830849 file: whip_lvl_01_05.item
  id: 2830882 file: bfmrtsp01.sbrick
+ id: 2830883 file: abfib06.sphrase
  id: 2830889 file: ckbjf1.creature
  id: 2830894 file: mdobcemof01.sitem
  id: 2831105 file: whip_lvl_06_10.item
  id: 2831138 file: bfmrw01.sbrick
+ id: 2831139 file: abfib07.sphrase
  id: 2831145 file: ckbjf2.creature
  id: 2831150 file: mdobcemoo01.sitem
  id: 2831361 file: whip_lvl_11_15.item
  id: 2831394 file: bfmrwf01.sbrick
+ id: 2831395 file: abfib08.sphrase
  id: 2831401 file: ckbjf3.creature
  id: 2831406 file: mdobcemuf01.sitem
  id: 2831617 file: whip_lvl_16_20.item
  id: 2831650 file: bfmrwfp01.sbrick
+ id: 2831651 file: abfib09.sphrase
  id: 2831657 file: ckbjf4.creature
  id: 2831662 file: mdobcemuo01.sitem
  id: 2831873 file: whip_lvl_21_25.item
  id: 2831906 file: bfmrwh01.sbrick
+ id: 2831907 file: abfib10.sphrase
  id: 2831913 file: ckeje1.creature
  id: 2831918 file: mdobceref01.sitem
  id: 2832129 file: tryker_cleaver_lvl_01_05.item
  id: 2832162 file: bfmrwhp01.sbrick
+ id: 2832163 file: abfib11.sphrase
  id: 2832169 file: ckeje2.creature
  id: 2832174 file: mdobcereo01.sitem
  id: 2832385 file: tryker_cleaver_lvl_06_10.item
  id: 2832418 file: bfmrws01.sbrick
+ id: 2832419 file: abfib12.sphrase
  id: 2832425 file: ckeje3.creature
  id: 2832430 file: mdobceruf01.sitem
  id: 2832641 file: tryker_cleaver_lvl_11_15.item
  id: 2832674 file: bfmrwsp01.sbrick
+ id: 2832675 file: abfib13.sphrase
  id: 2832681 file: ckeje4.creature
  id: 2832686 file: mdobceruo01.sitem
  id: 2832897 file: tryker_cleaver_lvl_16_20.item
  id: 2832930 file: bfoc05.sbrick
+ id: 2832931 file: abfib14.sphrase
  id: 2832937 file: ckejf1.creature
  id: 2832942 file: mdobcesef01.sitem
  id: 2833153 file: tryker_cleaver_lvl_21_25.item
  id: 2833186 file: bfoc06.sbrick
+ id: 2833187 file: abfib15.sphrase
  id: 2833193 file: ckejf2.creature
  id: 2833198 file: mdobceseo01.sitem
  id: 2833409 file: tryker_fishingrod_11_15.item
  id: 2833442 file: bfoc07.sbrick
+ id: 2833443 file: abfib16.sphrase
  id: 2833449 file: ckejf3.creature
  id: 2833454 file: mdobceshf01.sitem
  id: 2833665 file: tryker_fishingrod_lvl_01_05.item
  id: 2833698 file: bfmrctb.sbrick
+ id: 2833699 file: abfib17.sphrase
  id: 2833705 file: ckejf4.creature
  id: 2833710 file: mdobcesho01.sitem
  id: 2833921 file: tryker_fishingrod_lvl_06_10.item
  id: 2833954 file: bfmrctb01.sbrick
+ id: 2833955 file: abfib18.sphrase
  id: 2833961 file: ckfjf6.creature
  id: 2833966 file: mdobcespf01.sitem
  id: 2834177 file: tryker_fishingrod_lvl_16_20.item
  id: 2834210 file: bfmrctd.sbrick
+ id: 2834211 file: abfib19.sphrase
  id: 2834217 file: ckgje1.creature
  id: 2834222 file: mdobcespo01.sitem
  id: 2834433 file: tryker_fishingrod_lvl_lvl_21_25.item
  id: 2834466 file: bfmrctd01.sbrick
+ id: 2834467 file: abfib20.sphrase
  id: 2834473 file: ckgje2.creature
  id: 2834478 file: mdobcew f01.sitem
  id: 2834689 file: tryker_searake_lvl_01_05.item
  id: 2834722 file: bfmrctf.sbrick
+ id: 2834723 file: abfib21.sphrase
  id: 2834729 file: ckgje3.creature
  id: 2834734 file: mdobcew o01.sitem
  id: 2834945 file: tryker_searake_lvl_06_10.item
  id: 2834978 file: bfmrctf01.sbrick
+ id: 2834979 file: abfib22.sphrase
  id: 2834985 file: ckgje4.creature
  id: 2834990 file: mdobcewbf01.sitem
  id: 2835201 file: tryker_searake_lvl_11_15.item
  id: 2835234 file: bfmrctn.sbrick
+ id: 2835235 file: abfib23.sphrase
  id: 2835241 file: ckgjf1.creature
  id: 2835246 file: mdobcewbo01.sitem
  id: 2835457 file: tryker_searake_lvl_16_20.item
  id: 2835490 file: bfmrctn01.sbrick
+ id: 2835491 file: abfib24.sphrase
  id: 2835497 file: ckgjf2.creature
  id: 2835502 file: mdobcewkf01.sitem
  id: 2835713 file: tryker_searake_lvl_21_25.item
  id: 2835746 file: bfmrctr.sbrick
+ id: 2835747 file: abfib25.sphrase
  id: 2835753 file: ckgjf3.creature
  id: 2835758 file: mdobcewko01.sitem
  id: 2835969 file: tryker_shears_lvl_01_05.item
  id: 2836002 file: bfmrctr01.sbrick
+ id: 2836003 file: abfil06.sphrase
  id: 2836009 file: ckgjf4.creature
  id: 2836014 file: mdobcewof01.sitem
  id: 2836225 file: tryker_shears_lvl_06_10.item
  id: 2836258 file: bfmrctu.sbrick
+ id: 2836259 file: abfil07.sphrase
  id: 2836265 file: ckhja1.creature
  id: 2836270 file: mdobcewoo01.sitem
  id: 2836481 file: tryker_shears_lvl_11_15.item
  id: 2836514 file: bfmrctu01.sbrick
+ id: 2836515 file: abfil08.sphrase
  id: 2836521 file: ckijc5.creature
  id: 2836526 file: mdobcfexk01.sitem
  id: 2836737 file: tryker_shears_lvl_16_20.item
  id: 2836770 file: bfmrctw.sbrick
+ id: 2836771 file: abfil09.sphrase
  id: 2836777 file: ckjjd1.creature
  id: 2836782 file: mdobcfexm01.sitem
  id: 2836993 file: tryker_shears_lvl_21_25.item
  id: 2837026 file: bfmrctw01.sbrick
+ id: 2837027 file: abfil10.sphrase
  id: 2837033 file: ckjjd2.creature
  id: 2837038 file: mdobcffrf01.sitem
  id: 2837249 file: tryker_spade_lvl_01_05.item
  id: 2837282 file: bfmrctz.sbrick
+ id: 2837283 file: abfil11.sphrase
  id: 2837289 file: ckjjd3.creature
  id: 2837294 file: mdobcffro01.sitem
  id: 2837505 file: tryker_spade_lvl_06_10.item
  id: 2837538 file: bfmrctz01.sbrick
+ id: 2837539 file: abfil12.sphrase
  id: 2837545 file: ckjjd4.creature
  id: 2837550 file: mdobcfkif01.sitem
  id: 2837761 file: tryker_spade_lvl_11_15.item
  id: 2837794 file: bfmrb.sbrick
+ id: 2837795 file: abfil13.sphrase
  id: 2837801 file: ckjje1.creature
  id: 2837806 file: mdobcfkio01.sitem
  id: 2838017 file: tryker_spade_lvl_16_20.item
  id: 2838050 file: bfmrbc01.sbrick
+ id: 2838051 file: abfil14.sphrase
  id: 2838057 file: ckjje2.creature
  id: 2838062 file: mdobcflai01.sitem
  id: 2838273 file: tryker_spade_lvl_21_25.item
  id: 2838306 file: bfmrd.sbrick
+ id: 2838307 file: abfil15.sphrase
  id: 2838313 file: ckjje3.creature
  id: 2838318 file: mdobcflak01.sitem
  id: 2838529 file: aridpalm_coal_lvl_11_15.item
  id: 2838562 file: bfmrdc01.sbrick
+ id: 2838563 file: abfil16.sphrase
  id: 2838569 file: ckjje4.creature
  id: 2838574 file: mdobcfmof01.sitem
  id: 2838785 file: arma_coal_lvl_06_10.item
  id: 2838818 file: bfmrf.sbrick
+ id: 2838819 file: abfil17.sphrase
  id: 2838825 file: ckjjf1.creature
  id: 2838830 file: mdobcfmoo01.sitem
  id: 2839041 file: coal_lvl_01_05.item
  id: 2839074 file: bfmrfc01.sbrick
+ id: 2839075 file: abfil18.sphrase
  id: 2839081 file: ckjjf2.creature
  id: 2839086 file: mdobcfmuf01.sitem
  id: 2839297 file: hatarid_coal_lvl_21_25.item
  id: 2839330 file: bfmrn.sbrick
+ id: 2839331 file: abfil19.sphrase
  id: 2839337 file: ckjjf3.creature
  id: 2839342 file: mdobcfmuo01.sitem
  id: 2839553 file: varinx_coal_lvl_16_20.item
  id: 2839586 file: bfmrnc01.sbrick
+ id: 2839587 file: abfil20.sphrase
  id: 2839593 file: ckjjf4.creature
  id: 2839598 file: mdobcfref01.sitem
  id: 2839809 file: aridpalm_scorching_coal_lvl_11_15.item
  id: 2839842 file: bfmrr.sbrick
+ id: 2839843 file: abfil21.sphrase
  id: 2839849 file: cpcje1.creature
  id: 2839854 file: mdobcfreo01.sitem
  id: 2840065 file: arma_scorching_coal_lvl_06_10.item
  id: 2840098 file: bfmrrc01.sbrick
+ id: 2840099 file: abfil22.sphrase
  id: 2840105 file: cpcje2.creature
  id: 2840110 file: mdobcfruf01.sitem
  id: 2840321 file: hatarid_scorching_coal_lvl_21_25.item
  id: 2840354 file: bfmru.sbrick
+ id: 2840355 file: abfil23.sphrase
  id: 2840361 file: cpcje3.creature
  id: 2840366 file: mdobcfruo01.sitem
  id: 2840577 file: scorching_coal_lvl_01_05.item
  id: 2840610 file: bfmruc01.sbrick
+ id: 2840611 file: abfil24.sphrase
  id: 2840617 file: cpcje4.creature
  id: 2840622 file: mdobcfsef01.sitem
  id: 2840833 file: varinx_scorching_coal_lvl_16_20.item
  id: 2840866 file: bfmrw.sbrick
+ id: 2840867 file: abfil25.sphrase
  id: 2840873 file: cpdjb1.creature
  id: 2840878 file: mdobcfseo01.sitem
  id: 2841089 file: aridpalm_ash_lvl_11_15.item
  id: 2841122 file: bfmrwc01.sbrick
+ id: 2841123 file: abfis04.sphrase
  id: 2841129 file: cpdjb2.creature
  id: 2841134 file: mdobcfshf01.sitem
  id: 2841345 file: arma_ash_lvl_06_10.item
  id: 2841378 file: bfmrz.sbrick
+ id: 2841379 file: abfis05.sphrase
  id: 2841385 file: cpdjb3.creature
  id: 2841390 file: mdobcfsho01.sitem
  id: 2841601 file: ash_lvl_01_05.item
  id: 2841634 file: bfmrzc01.sbrick
+ id: 2841635 file: abfis06.sphrase
  id: 2841641 file: cpdjb4.creature
  id: 2841646 file: mdobcfspf01.sitem
  id: 2841857 file: hatarid_ash_lvl_21_25.item
  id: 2841890 file: bfreb.sbrick
+ id: 2841891 file: abfis07.sphrase
  id: 2841897 file: cpdjc1.creature
  id: 2841902 file: mdobcfspo01.sitem
  id: 2842113 file: varinx_ash_lvl_16_20.item
  id: 2842146 file: bfrebc01.sbrick
+ id: 2842147 file: abfis08.sphrase
  id: 2842153 file: cpdjc2.creature
  id: 2842158 file: mdobcfw f01.sitem
  id: 2842369 file: aridpalm_smoldering_ash_lvl_11_15.item
  id: 2842402 file: bfred.sbrick
+ id: 2842403 file: abfis09.sphrase
  id: 2842409 file: cpdjc3.creature
  id: 2842414 file: mdobcfw o01.sitem
  id: 2842625 file: arma_smoldering_ash_lvl_06_10.item
  id: 2842658 file: bfredc01.sbrick
+ id: 2842659 file: abfis10.sphrase
  id: 2842665 file: cpdjc4.creature
  id: 2842670 file: mdobcfwbf01.sitem
  id: 2842881 file: hatarid_smoldering_ash_lvl_21_25.item
  id: 2842914 file: bfref.sbrick
+ id: 2842915 file: abfis11.sphrase
  id: 2842921 file: cbblc1.creature
  id: 2842926 file: mdobcfwbo01.sitem
  id: 2843137 file: smoldering_ash_lvl_01_05.item
  id: 2843170 file: bfrefc01.sbrick
+ id: 2843171 file: abfis12.sphrase
  id: 2843177 file: cbblc2.creature
  id: 2843182 file: mdobcfwkf01.sitem
  id: 2843393 file: varinx_smoldering_ash_lvl_16_20.item
  id: 2843426 file: bfren.sbrick
+ id: 2843427 file: abfis13.sphrase
  id: 2843433 file: cbblc3.creature
  id: 2843438 file: mdobcfwko01.sitem
  id: 2843649 file: aridpalm_embers_lvl_11_15.item
  id: 2843682 file: bfrenc01.sbrick
+ id: 2843683 file: abfis14.sphrase
  id: 2843689 file: cbblc4.creature
  id: 2843694 file: mdobcfwof01.sitem
  id: 2843905 file: arma_embers_lvl_06_10.item
  id: 2843938 file: bfrer.sbrick
+ id: 2843939 file: abfis15.sphrase
  id: 2843945 file: cbcla1.creature
  id: 2843950 file: mdobcfwoo01.sitem
  id: 2844161 file: embers_lvl_01_05.item
  id: 2844194 file: bfrerc01.sbrick
+ id: 2844195 file: abfis16.sphrase
  id: 2844201 file: cbcla2.creature
  id: 2844206 file: mdoccbexk01.sitem
  id: 2844417 file: hatarid_embers_lvl_21_25.item
  id: 2844450 file: bfreu.sbrick
+ id: 2844451 file: abfis17.sphrase
  id: 2844457 file: cbclb1.creature
  id: 2844462 file: mdoccbexm01.sitem
  id: 2844673 file: varinx_embers_lvl_16_20.item
  id: 2844706 file: bfreuc01.sbrick
+ id: 2844707 file: abfis18.sphrase
  id: 2844713 file: cbclb2.creature
  id: 2844718 file: mdoccbfrf01.sitem
  id: 2844929 file: aridpalm_blazing_embers_lvl_11_15.item
  id: 2844962 file: bfrew.sbrick
+ id: 2844963 file: abfis19.sphrase
  id: 2844969 file: cbclb3.creature
  id: 2844974 file: mdoccbfro01.sitem
  id: 2845185 file: arma_blazing_embers_lvl_06_10.item
  id: 2845218 file: bfrewc01.sbrick
+ id: 2845219 file: abfis20.sphrase
  id: 2845225 file: cbclb4.creature
  id: 2845230 file: mdoccbkif01.sitem
  id: 2845441 file: blazing_embers_lvl_01_05.item
  id: 2845474 file: bfrez.sbrick
+ id: 2845475 file: abfis21.sphrase
  id: 2845481 file: cbclc1.creature
  id: 2845486 file: mdoccbkio01.sitem
  id: 2845697 file: hatarid_blazing_embers_lvl_21_25.item
  id: 2845730 file: bfrezc01.sbrick
+ id: 2845731 file: abfis22.sphrase
  id: 2845737 file: cbclc2.creature
  id: 2845742 file: mdoccblai01.sitem
  id: 2845953 file: varinx_blazing_embers_lvl_16_20.item
  id: 2845986 file: bfrebt.sbrick
+ id: 2845987 file: abfis23.sphrase
  id: 2845993 file: cbclc3.creature
  id: 2845998 file: mdoccblak01.sitem
  id: 2846209 file: aridpalm_torchwood_lvl_11_15.item
  id: 2846242 file: bfrebtm01.sbrick
+ id: 2846243 file: abfis24.sphrase
  id: 2846249 file: cbclc4.creature
  id: 2846254 file: mdoccbmof01.sitem
  id: 2846465 file: arma_torchwood_lvl_06_10.item
  id: 2846498 file: bfredt.sbrick
+ id: 2846499 file: abfis25.sphrase
  id: 2846505 file: ccbla1.creature
  id: 2846510 file: mdoccbmoo01.sitem
  id: 2846721 file: hatarid_torchwood_lvl_21_25.item
  id: 2846754 file: bfredtm01.sbrick
+ id: 2846755 file: abfir11.sphrase
  id: 2846761 file: ccbla2.creature
  id: 2846766 file: mdoccbmuf01.sitem
  id: 2846977 file: torchwood_lvl_01_05.item
  id: 2847010 file: bfreft.sbrick
+ id: 2847011 file: abfir12.sphrase
  id: 2847017 file: ccblb1.creature
  id: 2847022 file: mdoccbmuo01.sitem
  id: 2847233 file: varinx_torchwood_lvl_16_20.item
  id: 2847266 file: bfreftm01.sbrick
+ id: 2847267 file: abfir13.sphrase
  id: 2847273 file: ccblb2.creature
  id: 2847278 file: mdoccbref01.sitem
  id: 2847489 file: aridpalm_searing_torchwood_lvl_11_15.item
  id: 2847522 file: bfrent.sbrick
+ id: 2847523 file: abfir14.sphrase
  id: 2847529 file: ccblb3.creature
  id: 2847534 file: mdoccbreo01.sitem
  id: 2847745 file: arma_searing_torchwood_lvl_06_10.item
  id: 2847778 file: bfrentm01.sbrick
+ id: 2847779 file: abfir15.sphrase
  id: 2847785 file: ccblb4.creature
  id: 2847790 file: mdoccbruf01.sitem
  id: 2848001 file: hatarid_searing_torchwood_lvl_21_25.item
  id: 2848034 file: bfrert.sbrick
+ id: 2848035 file: abfir16.sphrase
  id: 2848041 file: ccblc1.creature
  id: 2848046 file: mdoccbruo01.sitem
  id: 2848257 file: searing_torchwood_lvl_01_05.item
  id: 2848290 file: bfrertm01.sbrick
+ id: 2848291 file: abfir17.sphrase
  id: 2848297 file: ccblc2.creature
  id: 2848302 file: mdoccbsef01.sitem
  id: 2848513 file: varinx_searing_torchwood_lvl_16_20.item
  id: 2848546 file: bfreut.sbrick
+ id: 2848547 file: abfir18.sphrase
  id: 2848553 file: ccblc3.creature
  id: 2848558 file: mdoccbseo01.sitem
  id: 2848769 file: aridpalm_fire_sap_lvl_11_15.item
  id: 2848802 file: bfreutm01.sbrick
+ id: 2848803 file: abfir19.sphrase
  id: 2848809 file: ccblc4.creature
  id: 2848814 file: mdoccbshf01.sitem
  id: 2849025 file: arma_fire_sap_lvl_06_10.item
  id: 2849058 file: bfrewt.sbrick
+ id: 2849059 file: abfir20.sphrase
  id: 2849065 file: cccla1.creature
  id: 2849070 file: mdoccbsho01.sitem
  id: 2849281 file: fire_sap_lvl_01_05.item
  id: 2849314 file: bfrewtm01.sbrick
+ id: 2849315 file: abfir21.sphrase
  id: 2849321 file: cccla2.creature
  id: 2849326 file: mdoccbspf01.sitem
  id: 2849537 file: hatarid_fire_sap_lvl_21_25.item
  id: 2849570 file: bfrezt.sbrick
+ id: 2849571 file: abfir22.sphrase
  id: 2849577 file: ccclb1.creature
  id: 2849582 file: mdoccbspo01.sitem
  id: 2849793 file: varinx_fire_sap_lvl_16_20.item
  id: 2849826 file: bfreztm01.sbrick
+ id: 2849827 file: abfir23.sphrase
  id: 2849833 file: ccclb2.creature
  id: 2849838 file: mdoccbw f01.sitem
  id: 2850049 file: aridpalm_heavy_fire_sap_lvl_11_15.item
  id: 2850082 file: bfod07.sbrick
+ id: 2850083 file: abfir24.sphrase
  id: 2850089 file: ccclb3.creature
  id: 2850094 file: mdoccbw o01.sitem
  id: 2850305 file: arma_heavy_fire_sap_lvl_06_10.item
  id: 2850338 file: bfod08.sbrick
+ id: 2850339 file: abfir25.sphrase
  id: 2850345 file: ccclb4.creature
  id: 2850350 file: mdoccbwbf01.sitem
  id: 2850561 file: hatarid_heavy_fire_sap_lvl_21_25.item
  id: 2850594 file: bfmrf02.sbrick
+ id: 2850595 file: abfig11.sphrase
  id: 2850601 file: ccelc6.creature
  id: 2850606 file: mdoccbwbo01.sitem
  id: 2850817 file: heavy_fire_sap_lvl_01_05.item
  id: 2850850 file: bfmrf03.sbrick
+ id: 2850851 file: abfig12.sphrase
  id: 2850857 file: ccnlf1.creature
  id: 2850862 file: mdoccbwkf01.sitem
  id: 2851073 file: varinx_heavy_fire_sap_lvl_16_20.item
  id: 2851106 file: bfreb01.sbrick
+ id: 2851107 file: abfig13.sphrase
  id: 2851113 file: ccnlf2.creature
  id: 2851118 file: mdoccbwko01.sitem
  id: 2851329 file: aridpalm_splinters_lvl_11_15.item
  id: 2851362 file: bfreb02.sbrick
+ id: 2851363 file: abfig14.sphrase
  id: 2851369 file: ccnlf3.creature
  id: 2851374 file: mdoccbwof01.sitem
  id: 2851585 file: arma_splinters_lvl_06_10.item
  id: 2851618 file: bfrebh01.sbrick
+ id: 2851619 file: abfig15.sphrase
  id: 2851625 file: ccnlf4.creature
  id: 2851630 file: mdoccbwoo01.sitem
  id: 2851841 file: hatarid_splinters_lvl_21_25.item
  id: 2851874 file: bfrebt01.sbrick
+ id: 2851875 file: abfig16.sphrase
  id: 2851881 file: chalf1.creature
  id: 2851886 file: mdocccexk01.sitem
  id: 2852097 file: splinters_lvl_01_05.item
  id: 2852130 file: bfred01.sbrick
+ id: 2852131 file: abfig17.sphrase
  id: 2852137 file: chalf2.creature
  id: 2852142 file: mdocccexm01.sitem
  id: 2852353 file: varinx_splinters_lvl_16_20.item
  id: 2852386 file: bfredt01.sbrick
+ id: 2852387 file: abfig18.sphrase
  id: 2852393 file: chalf3.creature
  id: 2852398 file: mdocccfrf01.sitem
  id: 2852609 file: aridpalm_scorching_splinters_lvl_11_15.item
  id: 2852642 file: bfref01.sbrick
+ id: 2852643 file: abfig19.sphrase
  id: 2852649 file: chalf4.creature
  id: 2852654 file: mdocccfro01.sitem
  id: 2852865 file: arma_scorching_splinters_lvl_06_10.item
  id: 2852898 file: bfreft01.sbrick
+ id: 2852899 file: abfig20.sphrase
  id: 2852905 file: chfla1.creature
  id: 2852910 file: mdoccckif01.sitem
  id: 2853121 file: hatarid_scorching_splinters_lvl_21_25.item
  id: 2853154 file: bfren01.sbrick
+ id: 2853155 file: abfig21.sphrase
  id: 2853161 file: chfla2.creature
  id: 2853166 file: mdoccckio01.sitem
  id: 2853377 file: scorching_splinters_lvl_01_05.item
  id: 2853410 file: bfrent01.sbrick
+ id: 2853411 file: abfig22.sphrase
  id: 2853417 file: chflb1.creature
  id: 2853422 file: mdoccclai01.sitem
  id: 2853633 file: varinx_scorching_splinters_lvl_16_20.item
  id: 2853666 file: bfrer01.sbrick
+ id: 2853667 file: abfig23.sphrase
  id: 2853673 file: chflb2.creature
  id: 2853678 file: mdoccclak01.sitem
  id: 2853889 file: aridpalm_sparks_lvl_11_15.item
  id: 2853922 file: bfrert01.sbrick
+ id: 2853923 file: abfig24.sphrase
  id: 2853929 file: chflb3.creature
  id: 2853934 file: mdocccmof01.sitem
  id: 2854145 file: arma_sparks_lvl_06_10.item
  id: 2854178 file: bfreu01.sbrick
+ id: 2854179 file: abfig25.sphrase
  id: 2854185 file: chflb4.creature
  id: 2854190 file: mdocccmoo01.sitem
  id: 2854401 file: hatarid_sparks_lvl_21_25.item
  id: 2854434 file: bfreu02.sbrick
+ id: 2854435 file: abfic06.sphrase
  id: 2854441 file: chlld1.creature
  id: 2854446 file: mdocccmuf01.sitem
  id: 2854657 file: sparks_lvl_01_05.item
  id: 2854690 file: bfreuh01.sbrick
+ id: 2854691 file: abfic07.sphrase
  id: 2854697 file: chlld2.creature
  id: 2854702 file: mdocccmuo01.sitem
  id: 2854913 file: varinx_sparks_lvl_16_20.item
  id: 2854946 file: bfreut01.sbrick
+ id: 2854947 file: abfic08.sphrase
  id: 2854953 file: chlld3.creature
  id: 2854958 file: mdocccref01.sitem
  id: 2855169 file: aridpalm_firey_sparks_lvl_11_15.item
  id: 2855202 file: bfrew01.sbrick
+ id: 2855203 file: abfic09.sphrase
  id: 2855209 file: chlld4.creature
  id: 2855214 file: mdocccreo01.sitem
  id: 2855425 file: arma_firey_sparks_lvl_06_10.item
  id: 2855458 file: bfrewt01.sbrick
+ id: 2855459 file: abfic10.sphrase
  id: 2855465 file: chqlc1.creature
  id: 2855470 file: mdocccruf01.sitem
  id: 2855681 file: firey_sparks_lvl_01_05.item
  id: 2855714 file: bfrez01.sbrick
+ id: 2855715 file: abfic11.sphrase
  id: 2855721 file: chqlc2.creature
  id: 2855726 file: mdocccruo01.sitem
  id: 2855937 file: hatarid_firey_sparks_lvl_21_25.item
  id: 2855970 file: bfrezt01.sbrick
+ id: 2855971 file: abfic12.sphrase
  id: 2855977 file: chqlc3.creature
  id: 2855982 file: mdocccsef01.sitem
  id: 2856193 file: varinx_firey_sparks_lvl_16_20.item
  id: 2856226 file: bfrfe01.sbrick
+ id: 2856227 file: abfic13.sphrase
  id: 2856233 file: chqlc4.creature
  id: 2856238 file: mdocccseo01.sitem
  id: 2856449 file: abeliwood_exploding_spores_lvl_11_15.item
  id: 2856482 file: bfrfe02.sbrick
+ id: 2856483 file: abfic14.sphrase
  id: 2856489 file: chrlf1.creature
  id: 2856494 file: mdocccshf01.sitem
  id: 2856705 file: capryni_exploding_spores_lvl_06_10.item
  id: 2856738 file: bfrfe03.sbrick
+ id: 2856739 file: abfic15.sphrase
  id: 2856745 file: chrlf2.creature
  id: 2856750 file: mdocccsho01.sitem
  id: 2856961 file: exploding_spores_lvl_01_05.item
  id: 2856994 file: bfrfef01.sbrick
+ id: 2856995 file: abfic16.sphrase
  id: 2857001 file: chrlf3.creature
  id: 2857006 file: mdocccspf01.sitem
  id: 2857217 file: kitinagan_exploding_spores_lvl_16_20.item
  id: 2857250 file: bfrfeh01.sbrick
+ id: 2857251 file: abfic17.sphrase
  id: 2857257 file: chrlf4.creature
  id: 2857262 file: mdocccspo01.sitem
  id: 2857473 file: sequowood_exploding_spores_lvl_21_25.item
  id: 2857506 file: bfrfes01.sbrick
+ id: 2857507 file: abfic18.sphrase
  id: 2857513 file: chsle1.creature
  id: 2857518 file: mdocccw f01.sitem
  id: 2857729 file: abeliwood_gaseous_spores_lvl_11_15.item
  id: 2857762 file: bfrae01.sbrick
+ id: 2857763 file: abfic19.sphrase
  id: 2857769 file: chsle2.creature
  id: 2857774 file: mdocccw o01.sitem
  id: 2857985 file: capryni_gaseous_spores_lvl_06_10.item
  id: 2858018 file: bfrae02.sbrick
+ id: 2858019 file: abfic20.sphrase
  id: 2858025 file: chsle3.creature
  id: 2858030 file: mdocccwbf01.sitem
  id: 2858241 file: gaseous_spores_lvl_01_05.item
  id: 2858274 file: bfrae03.sbrick
+ id: 2858275 file: abfic21.sphrase
  id: 2858281 file: chsle4.creature
  id: 2858286 file: mdocccwbo01.sitem
  id: 2858497 file: kitinagan_gaseous_spores_lvl_16_20.item
  id: 2858530 file: bfraef01.sbrick
+ id: 2858531 file: abfic22.sphrase
  id: 2858537 file: chulf1.creature
  id: 2858542 file: mdocccwkf01.sitem
  id: 2858753 file: sequowood_gaseous_spores_lvl_21_25.item
  id: 2858786 file: bfraeh01.sbrick
+ id: 2858787 file: abfic23.sphrase
  id: 2858793 file: chulf2.creature
  id: 2858798 file: mdocccwko01.sitem
  id: 2859009 file: abeliwood_longstems_lvl_11_15.item
  id: 2859042 file: bfrasp01.sbrick
+ id: 2859043 file: abfic24.sphrase
  id: 2859049 file: chulf3.creature
  id: 2859054 file: mdocccwof01.sitem
  id: 2859265 file: capryni_longstems_lvl_06_10.item
  id: 2859298 file: bfrce01.sbrick
+ id: 2859299 file: abfic25.sphrase
  id: 2859305 file: chulf4.creature
  id: 2859310 file: mdocccwoo01.sitem
  id: 2859521 file: kitinagan_longstems_lvl_16_20.item
@@ -83177,15 +83309,12 @@
  id: 3193641 file: object_jar.creature
  id: 3193646 file: mdufcbsao01.sitem
  id: 3193857 file: ka_armor02_armpad.item
- id: 3193890 file: bfis01.sbrick
  id: 3193897 file: object_paddock.creature
  id: 3193902 file: mdufcbshf01.sitem
  id: 3194113 file: ka_armor02_bottes.item
- id: 3194146 file: bfir01.sbrick
  id: 3194153 file: object_roadsign.creature
  id: 3194158 file: mdufcbsho01.sitem
  id: 3194369 file: ka_armor02_gilet.item
- id: 3194402 file: bfig01.sbrick
  id: 3194409 file: object_stele.creature
  id: 3194414 file: mdufcbtuf01.sitem
  id: 3194625 file: ka_armor02_hand.item
@@ -83197,7 +83326,6 @@
  id: 3194921 file: object_stump.creature
  id: 3194926 file: mdufcbwdf01.sitem
  id: 3195137 file: ka_helmet_02.item
- id: 3195170 file: bfiac01.sbrick
  id: 3195177 file: object_tent.creature
  id: 3195182 file: mdufcbwdo01.sitem
  id: 3195393 file: fy_cheveux_long02.item
@@ -83205,7 +83333,6 @@
  id: 3195433 file: object_tomb_1.creature
  id: 3195438 file: mdufcbwof01.sitem
  id: 3195649 file: fy_cheveux_medium02.item
- id: 3195682 file: bfiac02.sbrick
  id: 3195689 file: object_tomb_2.creature
  id: 3195694 file: mdufcbwoo01.sitem
  id: 3195905 file: fy_cheveux_short02.item
@@ -83213,7 +83340,6 @@
  id: 3195945 file: object_tomb_3.creature
  id: 3195950 file: mdufccamf01.sitem
  id: 3196161 file: c1_light_slashing_chest.item
- id: 3196194 file: bfiac03.sbrick
  id: 3196201 file: object_tomb_4.creature
  id: 3196206 file: mdufccamo01.sitem
  id: 3196417 file: c2_medium_slashing_blunt_chest.item
@@ -83221,7 +83347,6 @@
  id: 3196457 file: object_tomb_5.creature
  id: 3196462 file: mdufcccop01.sitem
  id: 3196673 file: c3_medium_slashing_chest.item
- id: 3196706 file: bfiac04.sbrick
  id: 3196713 file: object_totem_bird.creature
  id: 3196718 file: mdufcccou01.sitem
  id: 3196929 file: c4_medium_slashing_blunt_chest.item
@@ -83229,191 +83354,144 @@
  id: 3196969 file: object_totem_kami.creature
  id: 3196974 file: mdufccegf01.sitem
  id: 3197185 file: c5_heavy_slashing_piercing_chest.item
- id: 3197218 file: bfiac05.sbrick
  id: 3197225 file: object_totem_kitin.creature
  id: 3197230 file: mdufccego01.sitem
  id: 3197441 file: c6_medium_blunt_chest.item
- id: 3197474 file: bfiss01.sbrick
  id: 3197481 file: object_totem_pachyderm.creature
  id: 3197486 file: mdufccfif01.sitem
  id: 3197697 file: c7_medium_slashing_blunt_chest.item
- id: 3197730 file: bfisc01.sbrick
  id: 3197737 file: object_tower_ruin.creature
  id: 3197742 file: mdufccfio01.sitem
  id: 3197953 file: h10_heavy_blunt_slashing_piercing_chest.item
- id: 3197986 file: bfiss02.sbrick
  id: 3197993 file: object_wind_turbine.creature
  id: 3197998 file: mdufccmuf01.sitem
  id: 3198209 file: h11_medium_blunt_chest.item
- id: 3198242 file: bfisc02.sbrick
  id: 3198249 file: ckdje7.creature
  id: 3198254 file: mdufccmuo01.sitem
  id: 3198465 file: h12_medium_slashing_chest.item
- id: 3198498 file: bfiss03.sbrick
  id: 3198505 file: ckeje7.creature
  id: 3198510 file: mdufccoif01.sitem
  id: 3198721 file: h1_heavy_slashing_piercing_chest.item
- id: 3198754 file: bfisc03.sbrick
  id: 3198761 file: ckfje7.creature
  id: 3198766 file: mdufccoio01.sitem
  id: 3198977 file: h2_medium_slashing_blunt_chest.item
- id: 3199010 file: bfirp01.sbrick
  id: 3199017 file: ccdle7.creature
  id: 3199022 file: mdufccref01.sitem
  id: 3199233 file: h3_light_slashing_chest.item
- id: 3199266 file: bfirc01.sbrick
  id: 3199273 file: ffbcrf.creature
  id: 3199278 file: mdufccreo01.sitem
  id: 3199489 file: h4_heavy_slashing_piercing_chest.item
- id: 3199522 file: bfirp02.sbrick
  id: 3199529 file: ffbcrg.creature
  id: 3199534 file: mdufccsaf01.sitem
  id: 3199745 file: h5_medium_slashing_chest.item
- id: 3199778 file: bfirc02.sbrick
  id: 3199785 file: ffbcrh.creature
  id: 3199790 file: mdufccsao01.sitem
  id: 3200001 file: h6_medium_slashing_blunt_chest.item
- id: 3200034 file: bfirp03.sbrick
  id: 3200041 file: ffccrf.creature
  id: 3200046 file: mdufccshf01.sitem
  id: 3200257 file: h7_medium_blunt_chest.item
- id: 3200290 file: bfirc03.sbrick
  id: 3200297 file: ffccrg.creature
  id: 3200302 file: mdufccsho01.sitem
  id: 3200513 file: h8_heavy_blunt_slashing_piercing_chest.item
- id: 3200546 file: bfirp04.sbrick
  id: 3200553 file: ffccrh.creature
  id: 3200558 file: mdufcctuf01.sitem
  id: 3200769 file: h9_medium_slashing_blunt_chest.item
- id: 3200802 file: bfirc04.sbrick
  id: 3200809 file: ffdcrf.creature
  id: 3200814 file: mdufcctuo01.sitem
  id: 3201025 file: ka_helmet_03.item
- id: 3201058 file: bfirp05.sbrick
  id: 3201065 file: ffdcrg.creature
  id: 3201070 file: mdufccwdf01.sitem
  id: 3201281 file: ka_helmet_04.item
- id: 3201314 file: bfirc05.sbrick
  id: 3201321 file: ffdcrh.creature
  id: 3201326 file: mdufccwdo01.sitem
  id: 3201537 file: boss_arma_heavy_blunt_slashing_piercing_chest.item
- id: 3201570 file: bfirp06.sbrick
  id: 3201577 file: ffecrf.creature
  id: 3201582 file: mdufccwof01.sitem
  id: 3201793 file: boss_balduse_light_blunt_chest.item
- id: 3201826 file: bfirc06.sbrick
  id: 3201833 file: ffecrg.creature
  id: 3201838 file: mdufccwoo01.sitem
  id: 3202049 file: boss_bul_heavy_Blunt_piercing_chest.item
- id: 3202082 file: bfirp07.sbrick
  id: 3202089 file: ffecrh.creature
  id: 3202094 file: mdufcdamf01.sitem
  id: 3202305 file: boss_c1_light_slashing_chest.item
- id: 3202338 file: bfirc07.sbrick
  id: 3202345 file: fffcrf.creature
  id: 3202350 file: mdufcdamo01.sitem
  id: 3202561 file: boss_c2_medium_slashing_blunt_chest.item
- id: 3202594 file: bfirp08.sbrick
  id: 3202601 file: fffcrg.creature
  id: 3202606 file: mdufcdcop01.sitem
  id: 3202817 file: boss_c3_medium_slashing_chest.item
- id: 3202850 file: bfirc08.sbrick
  id: 3202857 file: fffcrh.creature
  id: 3202862 file: mdufcdcou01.sitem
  id: 3203073 file: boss_c4_medium_slashing_blunt_chest.item
- id: 3203106 file: bfirp09.sbrick
  id: 3203113 file: fmbcrf.creature
  id: 3203118 file: mdufcdegf01.sitem
  id: 3203329 file: boss_c5_heavy_slashing_piercing_chest.item
- id: 3203362 file: bfirc09.sbrick
  id: 3203369 file: fmbcrg.creature
  id: 3203374 file: mdufcdego01.sitem
  id: 3203585 file: boss_c6_medium_blunt_chest.item
- id: 3203618 file: bfirp10.sbrick
  id: 3203625 file: fmbcrh.creature
  id: 3203630 file: mdufcdfif01.sitem
  id: 3203841 file: boss_c7_medium_slashing_blunt_chest.item
- id: 3203874 file: bfirc10.sbrick
  id: 3203881 file: fmccrf.creature
  id: 3203886 file: mdufcdfio01.sitem
  id: 3204097 file: boss_capryni_heavy_slashing_piercing_chest.item
- id: 3204130 file: bfigt01.sbrick
  id: 3204137 file: fmccrg.creature
  id: 3204142 file: mdufcdmuf01.sitem
  id: 3204353 file: boss_chonari_light_slashing_chest.item
- id: 3204386 file: bfigc01.sbrick
  id: 3204393 file: fmccrh.creature
  id: 3204398 file: mdufcdmuo01.sitem
  id: 3204609 file: boss_clapclap_heavy_slashing_chest.item
- id: 3204642 file: bfigt02.sbrick
  id: 3204649 file: fmdcrf.creature
  id: 3204654 file: mdufcdoif01.sitem
  id: 3204865 file: boss_cococlaw_heavy_slashing_piercing_chest.item
- id: 3204898 file: bfigc02.sbrick
  id: 3204905 file: fmdcrg.creature
  id: 3204910 file: mdufcdoio01.sitem
  id: 3205121 file: boss_cute_light_slashing_chest.item
- id: 3205154 file: bfigt03.sbrick
  id: 3205161 file: fmdcrh.creature
  id: 3205166 file: mdufcdref01.sitem
  id: 3205377 file: boss_dag_light_slashing_chest.item
- id: 3205410 file: bfigc03.sbrick
  id: 3205417 file: fmecrf.creature
  id: 3205422 file: mdufcdreo01.sitem
  id: 3205633 file: boss_diranak_heavy_slashing_piercing_chest.item
- id: 3205666 file: bfigt04.sbrick
  id: 3205673 file: fmecrg.creature
  id: 3205678 file: mdufcdsaf01.sitem
  id: 3205889 file: boss_estrasson_heavy_slashing_chest.item
- id: 3205922 file: bfigc04.sbrick
  id: 3205929 file: fmecrh.creature
  id: 3205934 file: mdufcdsao01.sitem
  id: 3206145 file: boss_filin_light_slashing_chest.item
- id: 3206178 file: bfigt05.sbrick
  id: 3206185 file: fmfcrf.creature
  id: 3206190 file: mdufcdshf01.sitem
  id: 3206401 file: boss_frahar_medium_blunt_chest.item
- id: 3206434 file: bfigc05.sbrick
  id: 3206441 file: fmfcrg.creature
  id: 3206446 file: mdufcdsho01.sitem
  id: 3206657 file: boss_gibbai_medium_blunt_chest.item
- id: 3206690 file: bfigt06.sbrick
  id: 3206697 file: fmfcrh.creature
  id: 3206702 file: mdufcdtuf01.sitem
  id: 3206913 file: boss_h10_heavy_blunt_slashing_piercing_chest.item
- id: 3206946 file: bfigc06.sbrick
  id: 3206953 file: ftbcrf.creature
  id: 3206958 file: mdufcdtuo01.sitem
  id: 3207169 file: boss_h11_medium_blunt_chest.item
- id: 3207202 file: bfigt07.sbrick
  id: 3207209 file: ftbcrg.creature
  id: 3207214 file: mdufcdwdf01.sitem
  id: 3207425 file: boss_h12_medium_slashing_chest.item
- id: 3207458 file: bfigc07.sbrick
  id: 3207465 file: ftbcrh.creature
  id: 3207470 file: mdufcdwdo01.sitem
  id: 3207681 file: boss_h1_heavy_slashing_piercing_chest.item
- id: 3207714 file: bfigt08.sbrick
  id: 3207721 file: ftccrf.creature
  id: 3207726 file: mdufcdwof01.sitem
  id: 3207937 file: boss_h2_medium_slashing_blunt_chest.item
- id: 3207970 file: bfigc08.sbrick
  id: 3207977 file: ftccrg.creature
  id: 3207982 file: mdufcdwoo01.sitem
  id: 3208193 file: boss_h3_light_slashing_chest.item
- id: 3208226 file: bfigt09.sbrick
  id: 3208233 file: ftccrh.creature
  id: 3208238 file: mdufceamf01.sitem
  id: 3208449 file: boss_h4_heavy_slashing_piercing_chest.item
- id: 3208482 file: bfigc09.sbrick
  id: 3208489 file: ftdcrf.creature
  id: 3208494 file: mdufceamo01.sitem
  id: 3208705 file: boss_h5_medium_slashing_chest.item
- id: 3208738 file: bfigt10.sbrick
  id: 3208745 file: ftdcrg.creature
  id: 3208750 file: mdufcecop01.sitem
  id: 3208961 file: boss_h6_medium_slashing_blunt_chest.item
- id: 3208994 file: bfigc10.sbrick
  id: 3209001 file: ftdcrh.creature
  id: 3209006 file: mdufcecou01.sitem
  id: 3209217 file: boss_h7_medium_blunt_chest.item
@@ -83421,7 +83499,6 @@
  id: 3209257 file: ftecrf.creature
  id: 3209262 file: mdufceegf01.sitem
  id: 3209473 file: boss_h8_heavy_blunt_slashing_piercing_chest.item
- id: 3209506 file: bficc01.sbrick
  id: 3209513 file: ftecrg.creature
  id: 3209518 file: mdufceego01.sitem
  id: 3209729 file: boss_h9_medium_slashing_blunt_chest.item
@@ -83429,7 +83506,6 @@
  id: 3209769 file: ftecrh.creature
  id: 3209774 file: mdufcefif01.sitem
  id: 3209985 file: boss_hachtaha_heavy_slashing_piercing_chest.item
- id: 3210018 file: bficc02.sbrick
  id: 3210025 file: ftfcrf.creature
  id: 3210030 file: mdufcefio01.sitem
  id: 3210241 file: boss_jungler_medium_slashing_chest.item
@@ -83437,7 +83513,6 @@
  id: 3210281 file: ftfcrg.creature
  id: 3210286 file: mdufcemuf01.sitem
  id: 3210497 file: boss_kakty_medium_slashing_blunt_chest.item
- id: 3210530 file: bficc03.sbrick
  id: 3210537 file: ftfcrh.creature
  id: 3210542 file: mdufcemuo01.sitem
  id: 3210753 file: boss_kazoar_medium_slashing_blunt_chest.item
@@ -83445,7 +83520,6 @@
  id: 3210793 file: fzbcrf.creature
  id: 3210798 file: mdufceoif01.sitem
  id: 3211009 file: boss_kitifly_medium_piercing_chest.item
- id: 3211042 file: bficc04.sbrick
  id: 3211049 file: fzbcrg.creature
  id: 3211054 file: mdufceoio01.sitem
  id: 3211265 file: boss_kitihank_heavy_slashing_piercing_chest.item
@@ -83453,7 +83527,6 @@
  id: 3211305 file: fzbcrh.creature
  id: 3211310 file: mdufceref01.sitem
  id: 3211521 file: boss_kitiharak_heavy_slashing_piercing_chest.item
- id: 3211554 file: bficc05.sbrick
  id: 3211561 file: fzccrf.creature
  id: 3211566 file: mdufcereo01.sitem
  id: 3211777 file: boss_kitikil_medium_slashing_piercing_chest.item
@@ -83473,357 +83546,475 @@
  id: 3212585 file: fzdcrg.creature
  id: 3212590 file: mdufcesho01.sitem
  id: 3212801 file: boss_kitinocto_heavy_slashing_piercing_chest.item
+ id: 3212834 file: bfix01.sbrick
  id: 3212841 file: fzdcrh.creature
  id: 3212846 file: mdufcetuf01.sitem
  id: 3213057 file: boss_lightbird_light_slashing_chest.item
+ id: 3213090 file: bfix02.sbrick
  id: 3213097 file: fzecrf.creature
  id: 3213102 file: mdufcetuo01.sitem
  id: 3213313 file: boss_mektoub_medium_slashing_chest.item
+ id: 3213346 file: bfix03.sbrick
  id: 3213353 file: fzecrg.creature
  id: 3213358 file: mdufcewdf01.sitem
  id: 3213569 file: boss_mektoub_mount_medium_slashing_chest.item
+ id: 3213602 file: bfiaq06.sbrick
  id: 3213609 file: fzecrh.creature
  id: 3213614 file: mdufcewdo01.sitem
  id: 3213825 file: boss_mektoub_packer_medium_slashing_chest.item
+ id: 3213858 file: bfiaq07.sbrick
  id: 3213865 file: fzfcrf.creature
  id: 3213870 file: mdufcewof01.sitem
  id: 3214081 file: boss_pucetron_heavy_slashing_piercing_chest.item
+ id: 3214114 file: bfiaq08.sbrick
  id: 3214121 file: fzfcrg.creature
  id: 3214126 file: mdufcewoo01.sitem
  id: 3214337 file: boss_regus_light_piercing_chest.item
+ id: 3214370 file: bfiaq09.sbrick
  id: 3214377 file: fzfcrh.creature
  id: 3214382 file: mdufcfamf01.sitem
  id: 3214593 file: boss_ryzerb_medium_blunt_chest.item
+ id: 3214626 file: bfiaq10.sbrick
  id: 3214633 file: kafa3.creature
  id: 3214638 file: mdufcfamo01.sitem
  id: 3214849 file: boss_ryzoholo_medium_slashing_blunt_chest.item
+ id: 3214882 file: bfiaq11.sbrick
  id: 3214889 file: kafa4.creature
  id: 3214894 file: mdufcfcop01.sitem
  id: 3215105 file: boss_ryzoholok_heavy_blunt_slashing_piercing_chest.item
+ id: 3215138 file: bfiaq12.sbrick
  id: 3215145 file: kaha3.creature
  id: 3215150 file: mdufcfcou01.sitem
  id: 3215361 file: boss_vampignon_heavy_blunt_chest.item
+ id: 3215394 file: bfiaq13.sbrick
  id: 3215401 file: kaha4.creature
  id: 3215406 file: mdufcfegf01.sitem
  id: 3215617 file: boss_varinx_medium_slashing_blunt_chest.item
+ id: 3215650 file: bfiaq14.sbrick
  id: 3215657 file: object_broken_barrel.creature
  id: 3215662 file: mdufcfego01.sitem
  id: 3215873 file: boss_yber_light_slashing_chest.item
+ id: 3215906 file: bfiaq15.sbrick
  id: 3215913 file: object_watch_tower.creature
  id: 3215918 file: mdufcffif01.sitem
  id: 3216129 file: boss_zerx_light_blunt_chest.item
+ id: 3216162 file: bfiaq16.sbrick
  id: 3216169 file: object_1_barrel_broken.creature
  id: 3216174 file: mdufcffio01.sitem
  id: 3216385 file: boss_cephaloplant_heavy_slashing_chest.item
+ id: 3216418 file: bfiaq17.sbrick
  id: 3216425 file: object_bag_a.creature
  id: 3216430 file: mdufcfmuf01.sitem
  id: 3216641 file: boss_electroalgs_light_blunt_chest.item
+ id: 3216674 file: bfiaq18.sbrick
  id: 3216681 file: object_bag_b.creature
  id: 3216686 file: mdufcfmuo01.sitem
  id: 3216897 file: boss_phytopsy_heavy_blunt_piercing_chest.item
+ id: 3216930 file: bfiaq19.sbrick
  id: 3216937 file: object_banner_kami.creature
  id: 3216942 file: mdufcfoif01.sitem
  id: 3217153 file: boss_sap_enslaver_heavy_blunt_chest.item
+ id: 3217186 file: bfiaq20.sbrick
  id: 3217193 file: object_banner_karavan.creature
  id: 3217198 file: mdufcfoio01.sitem
  id: 3217409 file: boss_spitting_weeds_heavy_blunt_slashing_piercing_chest.item
+ id: 3217442 file: bfiaq21.sbrick
  id: 3217449 file: object_barrier_T.creature
  id: 3217454 file: mdufcfref01.sitem
  id: 3217665 file: boss_swarmplants_heavy_slashing_chest.item
+ id: 3217698 file: bfiaq22.sbrick
  id: 3217705 file: object_bones_b.creature
  id: 3217710 file: mdufcfreo01.sitem
  id: 3217921 file: goo_c4_medium_slashing_blunt_chest.item
+ id: 3217954 file: bfiaq23.sbrick
  id: 3217961 file: object_bones_homin_a.creature
  id: 3217966 file: mdufcfsaf01.sitem
  id: 3218177 file: goo_c5_heavy_slashing_piercing_chest.item
+ id: 3218210 file: bfiaq24.sbrick
  id: 3218217 file: object_bones_homin_b.creature
  id: 3218222 file: mdufcfsao01.sitem
  id: 3218433 file: goo_h3_light_slashing_chest.item
+ id: 3218466 file: bfiaq25.sbrick
  id: 3218473 file: object_campfire_out.creature
  id: 3218478 file: mdufcfshf01.sitem
  id: 3218689 file: handling.item
+ id: 3218722 file: bfisq01.sbrick
  id: 3218729 file: object_carapace_2.creature
  id: 3218734 file: mdufcfsho01.sitem
  id: 3218945 file: sheath.item
+ id: 3218978 file: bfisq02.sbrick
  id: 3218985 file: object_carapace_bul.creature
  id: 3218990 file: mdufcftuf01.sitem
  id: 3219201 file: 2_slots_bags_lvl_01_05.item
+ id: 3219234 file: bfisq03.sbrick
  id: 3219241 file: object_chariot_working.creature
  id: 3219246 file: mdufcftuo01.sitem
  id: 3219457 file: 2_slots_bags_lvl_06_10.item
+ id: 3219490 file: bfisq04.sbrick
  id: 3219497 file: object_chest_old.creature
  id: 3219502 file: mdufcfwdf01.sitem
  id: 3219713 file: 2_slots_bags_lvl_11_15.item
+ id: 3219746 file: bfisq05.sbrick
  id: 3219753 file: object_counter.creature
  id: 3219758 file: mdufcfwdo01.sitem
  id: 3219969 file: 2_slots_bags_lvl_16_20.item
+ id: 3220002 file: bfisq06.sbrick
  id: 3220009 file: object_giant_skull.creature
  id: 3220014 file: mdufcfwof01.sitem
  id: 3220225 file: 2_slots_bags_lvl_21_25.item
+ id: 3220258 file: bfisq07.sbrick
  id: 3220265 file: object_homin_body_fyros.creature
  id: 3220270 file: mdufcfwoo01.sitem
  id: 3220481 file: 4_slots_bags_lvl_01_05.item
+ id: 3220514 file: bfisq08.sbrick
  id: 3220521 file: object_homin_body_matis.creature
  id: 3220526 file: mdugcbamf01.sitem
  id: 3220737 file: 4_slots_bags_lvl_06_10.item
+ id: 3220770 file: bfisq09.sbrick
  id: 3220777 file: object_homin_body_tryker.creature
  id: 3220782 file: mdugcbamo01.sitem
  id: 3220993 file: 4_slots_bags_lvl_11_15.item
+ id: 3221026 file: bfisq10.sbrick
  id: 3221033 file: object_homin_body_zorai.creature
  id: 3221038 file: mdugcbcop01.sitem
  id: 3221249 file: 4_slots_bags_lvl_16_20.item
+ id: 3221282 file: bfisq11.sbrick
  id: 3221289 file: object_jar_3.creature
  id: 3221294 file: mdugcbcou01.sitem
  id: 3221505 file: 4_slots_bags_lvl_21_25.item
+ id: 3221538 file: bfisq12.sbrick
  id: 3221545 file: object_jar_fallen.creature
  id: 3221550 file: mdugcbegf01.sitem
  id: 3221761 file: 8_slots_bags_lvl_01_05.item
+ id: 3221794 file: bfisq13.sbrick
  id: 3221801 file: object_karavan_device.creature
  id: 3221806 file: mdugcbego01.sitem
  id: 3222017 file: 8_slots_bags_lvl_06_10.item
+ id: 3222050 file: bfisq14.sbrick
  id: 3222057 file: object_kitin_egg.creature
  id: 3222062 file: mdugcbfif01.sitem
  id: 3222273 file: 8_slots_bags_lvl_11_15.item
+ id: 3222306 file: bfisq15.sbrick
  id: 3222313 file: object_landslide_desert.creature
  id: 3222318 file: mdugcbfio01.sitem
  id: 3222529 file: 8_slots_bags_lvl_16_20.item
+ id: 3222562 file: bfisq16.sbrick
  id: 3222569 file: object_landslide_jungle.creature
  id: 3222574 file: mdugcbmuf01.sitem
  id: 3222785 file: 8_slots_bags_lvl_21_25.item
+ id: 3222818 file: bfisq17.sbrick
  id: 3222825 file: object_landslide_lake.creature
  id: 3222830 file: mdugcbmuo01.sitem
  id: 3223041 file: fyros_2h_axe_lvl_01_05.item
+ id: 3223074 file: bfisq18.sbrick
  id: 3223081 file: object_merchant_RM.creature
  id: 3223086 file: mdugcboif01.sitem
  id: 3223297 file: fyros_2h_axe_lvl_06_10.item
+ id: 3223330 file: bfisq19.sbrick
  id: 3223337 file: object_merchant_armor.creature
  id: 3223342 file: mdugcboio01.sitem
  id: 3223553 file: fyros_2h_axe_lvl_11_15.item
+ id: 3223586 file: bfisq20.sbrick
  id: 3223593 file: object_merchant_focus.creature
  id: 3223598 file: mdugcbref01.sitem
  id: 3223809 file: fyros_2h_axe_lvl_16_20.item
+ id: 3223842 file: bfisq21.sbrick
  id: 3223849 file: object_merchant_melee.creature
  id: 3223854 file: mdugcbreo01.sitem
  id: 3224065 file: fyros_2h_axe_lvl_21_25.item
+ id: 3224098 file: bfisq22.sbrick
  id: 3224105 file: object_merchant_range.creature
  id: 3224110 file: mdugcbsaf01.sitem
  id: 3224321 file: fyros_2h_lance_lvl_01_05.item
+ id: 3224354 file: bfisq23.sbrick
  id: 3224361 file: object_merchant_tool.creature
  id: 3224366 file: mdugcbsao01.sitem
  id: 3224577 file: fyros_2h_lance_lvl_06_10.item
+ id: 3224610 file: bfisq24.sbrick
  id: 3224617 file: object_milestone.creature
  id: 3224622 file: mdugcbshf01.sitem
  id: 3224833 file: fyros_2h_lance_lvl_11_15.item
+ id: 3224866 file: bfisq25.sbrick
  id: 3224873 file: object_roadsign_fyros.creature
  id: 3224878 file: mdugcbsho01.sitem
  id: 3225089 file: fyros_2h_lance_lvl_16_20.item
+ id: 3225122 file: bfirq01.sbrick
  id: 3225129 file: object_roadsign_tryker.creature
  id: 3225134 file: mdugcbtuf01.sitem
  id: 3225345 file: fyros_2h_lance_lvl_21_25.item
+ id: 3225378 file: bfirq02.sbrick
  id: 3225385 file: object_roadsign_zorai.creature
  id: 3225390 file: mdugcbtuo01.sitem
  id: 3225601 file: fyros_2h_mace_lvl_01_05.item
+ id: 3225634 file: bfirq03.sbrick
  id: 3225641 file: object_ruin_tower.creature
  id: 3225646 file: mdugcbwdf01.sitem
  id: 3225857 file: fyros_2h_mace_lvl_06_10.item
+ id: 3225890 file: bfirq04.sbrick
  id: 3225897 file: object_ruin_wall.creature
  id: 3225902 file: mdugcbwdo01.sitem
  id: 3226113 file: fyros_2h_mace_lvl_11_15.item
+ id: 3226146 file: bfirq05.sbrick
  id: 3226153 file: object_ruin_wall_b.creature
  id: 3226158 file: mdugcbwof01.sitem
  id: 3226369 file: fyros_2h_mace_lvl_16_20.item
+ id: 3226402 file: bfirq06.sbrick
  id: 3226409 file: object_runic_circle.creature
  id: 3226414 file: mdugcbwoo01.sitem
  id: 3226625 file: fyros_2h_mace_lvl_21_25.item
+ id: 3226658 file: bfirq07.sbrick
  id: 3226665 file: object_spot_goo.creature
  id: 3226670 file: mdugccamf01.sitem
  id: 3226881 file: fyros_2h_sword_lvl_01_05.item
+ id: 3226914 file: bfirq08.sbrick
  id: 3226921 file: object_spot_kitin.creature
  id: 3226926 file: mdugccamo01.sitem
  id: 3227137 file: fyros_2h_sword_lvl_06_10.item
+ id: 3227170 file: bfirq09.sbrick
  id: 3227177 file: ccgpf8.creature
  id: 3227182 file: mdugcccop01.sitem
  id: 3227393 file: fyros_2h_sword_lvl_11_15.item
+ id: 3227426 file: bfirq10.sbrick
  id: 3227433 file: ccmpf8.creature
  id: 3227438 file: mdugcccou01.sitem
  id: 3227649 file: fyros_2h_sword_lvl_16_20.item
+ id: 3227682 file: bfirq11.sbrick
  id: 3227689 file: ccopf8.creature
  id: 3227694 file: mdugccegf01.sitem
  id: 3227905 file: fyros_2h_sword_lvl_21_25.item
+ id: 3227938 file: bfirq12.sbrick
  id: 3227945 file: cdapf8.creature
  id: 3227950 file: mdugccego01.sitem
  id: 3228161 file: fyros_axe_lvl_01_05.item
+ id: 3228194 file: bfirq13.sbrick
  id: 3228201 file: chgpf8.creature
  id: 3228206 file: mdugccfif01.sitem
  id: 3228417 file: fyros_axe_lvl_06_10.item
+ id: 3228450 file: bfirq14.sbrick
  id: 3228457 file: chhpf8.creature
  id: 3228462 file: mdugccfio01.sitem
  id: 3228673 file: fyros_axe_lvl_11_15.item
+ id: 3228706 file: bfirq15.sbrick
  id: 3228713 file: chxpf8.creature
  id: 3228718 file: mdugccmuf01.sitem
  id: 3228929 file: fyros_axe_lvl_16_20.item
+ id: 3228962 file: bfirq16.sbrick
  id: 3228969 file: ckdpf8.creature
  id: 3228974 file: mdugccmuo01.sitem
  id: 3229185 file: fyros_axe_lvl_21_25.item
+ id: 3229218 file: bfirq17.sbrick
  id: 3229225 file: ckepf8.creature
  id: 3229230 file: mdugccoif01.sitem
  id: 3229441 file: fyros_dagger_lvl_01_05.item
+ id: 3229474 file: bfirq18.sbrick
  id: 3229481 file: ckfpf8.creature
  id: 3229486 file: mdugccoio01.sitem
  id: 3229697 file: fyros_dagger_lvl_06_10.item
+ id: 3229730 file: bfirq19.sbrick
  id: 3229737 file: ckgpf8.creature
  id: 3229742 file: mdugccref01.sitem
  id: 3229953 file: fyros_dagger_lvl_11_15.item
+ id: 3229986 file: bfirq20.sbrick
  id: 3229993 file: ckhpf8.creature
  id: 3229998 file: mdugccreo01.sitem
  id: 3230209 file: fyros_dagger_lvl_16_20.item
+ id: 3230242 file: bfirq21.sbrick
  id: 3230249 file: ckipf8.creature
  id: 3230254 file: mdugccsaf01.sitem
  id: 3230465 file: fyros_dagger_lvl_21_25.item
+ id: 3230498 file: bfirq22.sbrick
  id: 3230505 file: ckjpf8.creature
  id: 3230510 file: mdugccsao01.sitem
  id: 3230721 file: fyros_lance_lvl_01_05.item
+ id: 3230754 file: bfirq23.sbrick
  id: 3230761 file: object_pack_1.creature
  id: 3230766 file: mdugccshf01.sitem
  id: 3230977 file: fyros_lance_lvl_06_10.item
+ id: 3231010 file: bfirq24.sbrick
  id: 3231017 file: object_pack_2.creature
  id: 3231022 file: mdugccsho01.sitem
  id: 3231233 file: fyros_lance_lvl_11_15.item
+ id: 3231266 file: bfirq25.sbrick
  id: 3231273 file: object_pack_3.creature
  id: 3231278 file: mdugcctuf01.sitem
  id: 3231489 file: fyros_lance_lvl_16_20.item
+ id: 3231522 file: bfigq01.sbrick
  id: 3231529 file: object_pack_4.creature
  id: 3231534 file: mdugcctuo01.sitem
  id: 3231745 file: fyros_lance_lvl_21_25.item
+ id: 3231778 file: bfigq02.sbrick
  id: 3231785 file: object_pack_5.creature
  id: 3231790 file: mdugccwdf01.sitem
  id: 3232001 file: fyros_mace_lvl_01_05.item
+ id: 3232034 file: bfigq03.sbrick
  id: 3232041 file: tribe_cute.creature
  id: 3232046 file: mdugccwdo01.sitem
  id: 3232257 file: fyros_mace_lvl_06_10.item
+ id: 3232290 file: bfigq04.sbrick
  id: 3232297 file: tribe_frahar.creature
  id: 3232302 file: mdugccwof01.sitem
  id: 3232513 file: fyros_mace_lvl_11_15.item
+ id: 3232546 file: bfigq05.sbrick
  id: 3232553 file: tribe_gibbai.creature
  id: 3232558 file: mdugccwoo01.sitem
  id: 3232769 file: fyros_mace_lvl_16_20.item
+ id: 3232802 file: bfigq06.sbrick
  id: 3232809 file: ffbfhc.creature
  id: 3232814 file: mdugcdamf01.sitem
  id: 3233025 file: fyros_mace_lvl_21_25.item
+ id: 3233058 file: bfigq07.sbrick
  id: 3233065 file: ffbfhd.creature
  id: 3233070 file: mdugcdamo01.sitem
  id: 3233281 file: fyros_staff_lvl_01_05.item
+ id: 3233314 file: bfigq08.sbrick
  id: 3233321 file: ffcfhc.creature
  id: 3233326 file: mdugcdcop01.sitem
  id: 3233537 file: fyros_staff_lvl_06_10.item
+ id: 3233570 file: bfigq09.sbrick
  id: 3233577 file: ffcfhd.creature
  id: 3233582 file: mdugcdcou01.sitem
  id: 3233793 file: fyros_staff_lvl_11_15.item
+ id: 3233826 file: bfigq10.sbrick
  id: 3233833 file: ffdfhc.creature
  id: 3233838 file: mdugcdegf01.sitem
  id: 3234049 file: fyros_staff_lvl_16_20.item
+ id: 3234082 file: bfigq11.sbrick
  id: 3234089 file: ffdfhd.creature
  id: 3234094 file: mdugcdego01.sitem
  id: 3234305 file: fyros_staff_lvl_21_25.item
+ id: 3234338 file: bfigq12.sbrick
  id: 3234345 file: ffefhc.creature
  id: 3234350 file: mdugcdfif01.sitem
  id: 3234561 file: fyros_sword_lvl_01_05.item
+ id: 3234594 file: bfigq13.sbrick
  id: 3234601 file: ffefhd.creature
  id: 3234606 file: mdugcdfio01.sitem
  id: 3234817 file: fyros_sword_lvl_06_10.item
+ id: 3234850 file: bfigq14.sbrick
  id: 3234857 file: ffffhc.creature
  id: 3234862 file: mdugcdmuf01.sitem
  id: 3235073 file: fyros_sword_lvl_11_15.item
+ id: 3235106 file: bfigq15.sbrick
  id: 3235113 file: ffffhd.creature
  id: 3235118 file: mdugcdmuo01.sitem
  id: 3235329 file: fyros_sword_lvl_16_20.item
+ id: 3235362 file: bfigq16.sbrick
  id: 3235369 file: ftbctc.creature
  id: 3235374 file: mdugcdoif01.sitem
  id: 3235585 file: fyros_sword_lvl_21_25.item
+ id: 3235618 file: bfigq17.sbrick
  id: 3235625 file: ftbctd.creature
  id: 3235630 file: mdugcdoio01.sitem
  id: 3235841 file: matis_2h_axe_lvl_01_05.item
+ id: 3235874 file: bfigq18.sbrick
  id: 3235881 file: ftcctc.creature
  id: 3235886 file: mdugcdref01.sitem
  id: 3236097 file: matis_2h_axe_lvl_06_10.item
+ id: 3236130 file: bfigq19.sbrick
  id: 3236137 file: ftcctd.creature
  id: 3236142 file: mdugcdreo01.sitem
  id: 3236353 file: matis_2h_axe_lvl_11_15.item
+ id: 3236386 file: bfigq20.sbrick
  id: 3236393 file: ftdctc.creature
  id: 3236398 file: mdugcdsaf01.sitem
  id: 3236609 file: matis_2h_axe_lvl_16_20.item
+ id: 3236642 file: bfigq21.sbrick
  id: 3236649 file: ftdctd.creature
  id: 3236654 file: mdugcdsao01.sitem
  id: 3236865 file: matis_2h_axe_lvl_21_25.item
+ id: 3236898 file: bfigq22.sbrick
  id: 3236905 file: ftectc.creature
  id: 3236910 file: mdugcdshf01.sitem
  id: 3237121 file: matis_2h_lance_lvl_01_05.item
+ id: 3237154 file: bfigq23.sbrick
  id: 3237161 file: ftectd.creature
  id: 3237166 file: mdugcdsho01.sitem
  id: 3237377 file: matis_2h_lance_lvl_06_10.item
+ id: 3237410 file: bfigq24.sbrick
  id: 3237417 file: ftfctc.creature
  id: 3237422 file: mdugcdtuf01.sitem
  id: 3237633 file: matis_2h_lance_lvl_11_15.item
+ id: 3237666 file: bfigq25.sbrick
  id: 3237673 file: ftfctd.creature
  id: 3237678 file: mdugcdtuo01.sitem
  id: 3237889 file: matis_2h_lance_lvl_16_20.item
+ id: 3237922 file: bficq06.sbrick
  id: 3237929 file: fyros_guard_b_f.creature
  id: 3237934 file: mdugcdwdf01.sitem
  id: 3238145 file: matis_2h_lance_lvl_21_25.item
+ id: 3238178 file: bficq07.sbrick
  id: 3238185 file: fyros_guard_b_h.creature
  id: 3238190 file: mdugcdwdo01.sitem
  id: 3238401 file: matis_2h_mace_lvl_01_05.item
+ id: 3238434 file: bficq08.sbrick
  id: 3238441 file: fyros_guard_c_f.creature
  id: 3238446 file: mdugcdwof01.sitem
  id: 3238657 file: matis_2h_mace_lvl_06_10.item
+ id: 3238690 file: bficq09.sbrick
  id: 3238697 file: fyros_guard_c_h.creature
  id: 3238702 file: mdugcdwoo01.sitem
  id: 3238913 file: matis_2h_mace_lvl_11_15.item
+ id: 3238946 file: bficq10.sbrick
  id: 3238953 file: fyros_guard_d_f.creature
  id: 3238958 file: mdugceamf01.sitem
  id: 3239169 file: matis_2h_mace_lvl_16_20.item
+ id: 3239202 file: bficq11.sbrick
  id: 3239209 file: fyros_guard_d_h.creature
  id: 3239214 file: mdugceamo01.sitem
  id: 3239425 file: matis_2h_mace_lvl_21_25.item
+ id: 3239458 file: bficq12.sbrick
  id: 3239465 file: fyros_guard_e_f.creature
  id: 3239470 file: mdugcecop01.sitem
  id: 3239681 file: matis_2h_sword_lvl_01_05.item
+ id: 3239714 file: bficq13.sbrick
  id: 3239721 file: fyros_guard_e_h.creature
  id: 3239726 file: mdugcecou01.sitem
  id: 3239937 file: matis_2h_sword_lvl_06_10.item
+ id: 3239970 file: bficq14.sbrick
  id: 3239977 file: fzbgbc.creature
  id: 3239982 file: mdugceegf01.sitem
  id: 3240193 file: matis_2h_sword_lvl_11_15.item
+ id: 3240226 file: bficq15.sbrick
  id: 3240233 file: fzbgbd.creature
  id: 3240238 file: mdugceego01.sitem
  id: 3240449 file: matis_2h_sword_lvl_16_20.item
+ id: 3240482 file: bficq16.sbrick
  id: 3240489 file: fzcgbc.creature
  id: 3240494 file: mdugcefif01.sitem
  id: 3240705 file: matis_2h_sword_lvl_21_25.item
+ id: 3240738 file: bficq17.sbrick
  id: 3240745 file: fzcgbd.creature
  id: 3240750 file: mdugcefio01.sitem
  id: 3240961 file: matis_axe_lvl_01_05.item
+ id: 3240994 file: bficq18.sbrick
  id: 3241001 file: fzdgbc.creature
  id: 3241006 file: mdugcemuf01.sitem
  id: 3241217 file: matis_axe_lvl_06_10.item
+ id: 3241250 file: bficq19.sbrick
  id: 3241257 file: fzdgbd.creature
  id: 3241262 file: mdugcemuo01.sitem
  id: 3241473 file: matis_axe_lvl_11_15.item
+ id: 3241506 file: bficq20.sbrick
  id: 3241513 file: fzegbc.creature
  id: 3241518 file: mdugceoif01.sitem
  id: 3241729 file: matis_axe_lvl_16_20.item
+ id: 3241762 file: bficq21.sbrick
  id: 3241769 file: fzegbd.creature
  id: 3241774 file: mdugceoio01.sitem
  id: 3241985 file: matis_axe_lvl_21_25.item
+ id: 3242018 file: bficq22.sbrick
  id: 3242025 file: fzfgbc.creature
  id: 3242030 file: mdugceref01.sitem
  id: 3242241 file: matis_dagger_lvl_01_05.item
+ id: 3242274 file: bficq23.sbrick
  id: 3242281 file: fzfgbd.creature
  id: 3242286 file: mdugcereo01.sitem
  id: 3242497 file: matis_dagger_lvl_06_10.item
+ id: 3242530 file: bficq24.sbrick
  id: 3242537 file: matis_guard_b_f.creature
  id: 3242542 file: mdugcesaf01.sitem
  id: 3242753 file: matis_dagger_lvl_11_15.item
+ id: 3242786 file: bficq25.sbrick
  id: 3242793 file: matis_guard_b_h.creature
  id: 3242798 file: mdugcesao01.sitem
  id: 3243009 file: matis_dagger_lvl_16_20.item
