@@ -12,6 +12,10 @@
       <ATOM Name="MaxQuality" Value="250"/>
       <ATOM Name="StatEnergy" Value="25"/>
     </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="icon" Value="it_fishing_kavor.png"/>
+      <ATOM Name="icon background" Value="bk_fyros.png"/>
+    </STRUCT>
   </STRUCT>
   <STRUCT/>
   <STRUCT/>
