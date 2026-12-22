@@ -12,6 +12,10 @@
       <ATOM Name="MaxQuality" Value="250"/>
       <ATOM Name="StatEnergy" Value="10"/>
     </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="icon" Value="it_fishing_vlura.png"/>
+      <ATOM Name="icon background" Value="bk_primes.png"/>
+    </STRUCT>
   </STRUCT>
   <STRUCT/>
   <STRUCT/>
