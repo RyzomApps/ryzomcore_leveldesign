@@ -4523,23 +4523,23 @@ _E83BFE56A08A57E3	bctmea42_tts_3	Plan de Création/Bâton d'apprivoisement tryke
 _3BF318A0786146B8	bczmea40_zts	Plan de Création/Bâton d'apprivoisement zoraï	un	le				Plan de fabrication de bâtons d'apprivoisement zoraï.	
 _2678367DAD04F093	bczmea41_zts_2	Plan de Création/Bâton d'apprivoisement zoraï/Qlt Moyenne	un	le				Plan de fabrication de bâtons d'apprivoisement zoraï de qualité moyenne.	
 _867BC036795537AC	bczmea42_zts_3	Plan de Création/Bâton d'apprivoisement zoraï/Qlt Haute	un	le				Plan de fabrication de bâtons d'apprivoisement zoraï de haute qualité.	
-_AE4FE671FCAEAC2A	bfia01	Pêche au flotteur	une	la	Pêche au flotteur	des	les	Brique de pêche : Pêche au flotteur	
+_0EC0A98DBA6EB921	bfia01	Pêche au flotteur	une	la	Pêche au flotteur	des	les	Pêche au flotteur : méthode de pêche au flotteur en eau calme. Elle coûte le moins de concentration et offre la fenêtre de ferrage la plus large.	
 _B0C8C65A844CCFB2	bcctea01	Plan de Canne à Pêche	un	le	Plan de Canne à Pêche	des	les	Brique de plan de création pour Canne à Pêche	
-_DD753E5B3944048E	bfia02	Pêche au fond	une	la	Pêche au fond	des	les	Brique de pêche : Pêche au fond	
-_2FB2FD2248CAA0DC	bfia03	Pêche au leurre	une	la	Pêche au leurre	des	les	Brique de pêche : Pêche au leurre	
+_E25EABA30A1A484C	bfia02	Pêche au fond	une	la	Pêche au fond	des	les	Pêche au fond : méthode de pêche au fond de l'eau. Les aboiements viennent plus lentement et coûtent plus de concentration, mais son biais de qualité améliore la qualité de capture.	
+_C38E221132C7353F	bfia03	Pêche au leurre	une	la	Pêche au leurre	des	les	Pêche au leurre : méthode de pêche au leurre. Les aboiements viennent le plus vite, mais coûtent le plus de concentration et leur fenêtre de ferrage est la plus étroite.	
 _69A9B499EA53C35E	bfis01	Ferrage	un	le	Ferrage	des	les	Brique de pêche : Ferrage	
 _ED44948EE5A5C23A	bfir01	Moulinage	un	le	Moulinage	des	les	Brique de pêche : Moulinage	
 _67445CB0E892C23A	bfig01	Don de fil	un	le	Don de fil	des	les	Brique de pêche : Don de fil	
-_65449CAE28D2C23A	bfic01	Amorçage	un	le	Amorçage	des	les	Brique de pêche : Amorçage	
-_68EA3377B02B4487	bfiaq01	Lancer simple I	un	le	Lancer simple I	des	les	Brique de pêche : Lancer simple I	
+_CD02DD5917B8C225	bfic01	Amorçage	un	le	Amorçage	des	les	Amorçage : action pour disperser de l'amorce sur la zone de pêche. Tant qu'elle agit, les aboiements sont plus forts et les poissons capturés gagnent en qualité de capture. Il vous faut de l'amorce dans la main gauche.	
+_96A799F2189AC48B	bfiaq01	Lancer simple I	un	le	Lancer simple I	des	les	Lancer simple I : pêche les poissons de qualité 1-10 ; nécessite une canne de qualité 10 ou meilleure.	
 _C84C3375326BA4C5	bfiac01	Concentration du lancer I	une	la	Concentration du lancer I	des	les	Brique de pêche : Concentration du lancer I	
-_2EAFC955B9199E9E	bfiaq02	Lancer simple II	un	le	Lancer simple II	des	les	Brique de pêche : Lancer simple II	
+_E2956A79FF86AF88	bfiaq02	Lancer simple II	un	le	Lancer simple II	des	les	Lancer simple II : pêche les poissons de qualité 1-20 ; nécessite une canne de qualité 20 ou meilleure.	
 _2160C557FAFBE773	bfiac02	Concentration du lancer II	une	la	Concentration du lancer II	des	les	Brique de pêche : Concentration du lancer II	
-_3EB3855F5E2604F7	bfiaq03	Lancer simple III	un	le	Lancer simple III	des	les	Brique de pêche : Lancer simple III	
+_A62205630CE36A74	bfiaq03	Lancer simple III	un	le	Lancer simple III	des	les	Lancer simple III : pêche les poissons de qualité 1-30 ; nécessite une canne de qualité 30 ou meilleure.	
 _6E5491602AA8A71A	bfiac03	Concentration du lancer III	une	la	Concentration du lancer III	des	les	Brique de pêche : Concentration du lancer III	
-_71AFC955B9399EAB	bfiaq04	Lancer simple IV	un	le	Lancer simple IV	des	les	Brique de pêche : Lancer simple IV	
+_25B56A79FFA6B795	bfiaq04	Lancer simple IV	un	le	Lancer simple IV	des	les	Lancer simple IV : pêche les poissons de qualité 1-40 ; nécessite une canne de qualité 40 ou meilleure.	
 _6460C557FA1BE780	bfiac04	Concentration du lancer IV	une	la	Concentration du lancer IV	des	les	Brique de pêche : Concentration du lancer IV	
-_688C3377B06B4487	bfiaq05	Lancer simple V	un	le	Lancer simple V	des	les	Brique de pêche : Lancer simple V	
+_974999F618DAC48B	bfiaq05	Lancer simple V	un	le	Lancer simple V	des	les	Lancer simple V : pêche les poissons de qualité 1-50 ; nécessite une canne de qualité 50 ou meilleure.	
 _C8EE337532ABA4C5	bfiac05	Concentration du lancer V	une	la	Concentration du lancer V	des	les	Brique de pêche : Concentration du lancer V	
 _9216831ADED3D2AE	bfiss01	Ferrage I	un	le	Ferrage I	des	les	Brique de pêche : Ferrage I	
 _4AE1B8DC969E0760	bfisc01	Endurance du ferrage I	une	la	Endurance du ferrage I	des	les	Brique de pêche : Endurance du ferrage I	
@@ -4587,135 +4587,135 @@ _D786878BD861439C	bfigt09	Don de fil IX	un	le	Don de fil IX	des	les	Brique de p�
 _3972C5686F79994C	bfigc09	Endurance du don de fil IX	une	la	Endurance du don de fil IX	des	les	Brique de pêche : Endurance du don de fil IX	
 _561858924D35529C	bfigt10	Don de fil X	un	le	Don de fil X	des	les	Brique de pêche : Don de fil X	
 _F9C4C65C6B1A1A3F	bfigc10	Endurance du don de fil X	une	la	Endurance du don de fil X	des	les	Brique de pêche : Endurance du don de fil X	
-_158844914C544E92	bficq01	Amorçage I	un	le	Amorçage I	des	les	Brique de pêche : Amorçage I	
+_5DAFB8B67554ED83	bficq01	Amorçage I	un	le	Amorçage I	des	les	Amorçage I : amorce de rang 1 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
 _486A4383326BA4C5	bficc01	Concentration de l'amorçage I	une	la	Concentration de l'amorçage I	des	les	Brique de pêche : Concentration de l'amorçage I	
-_96C6837BD7F12798	bficq02	Amorçage II	un	le	Amorçage II	des	les	Brique de pêche : Amorçage II	
+_3946E92E2D3DE537	bficq02	Amorçage II	un	le	Amorçage II	des	les	Amorçage II : amorce de rang 2 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
 _DF0FE95EFAFBE773	bficc02	Concentration de l'amorçage II	une	la	Concentration de l'amorçage II	des	les	Brique de pêche : Concentration de l'amorçage II	
-_B85634F208338384	bficq03	Amorçage III	un	le	Amorçage III	des	les	Brique de pêche : Amorçage III	
+_BBBC5CE3505AF7A9	bficq03	Amorçage III	un	le	Amorçage III	des	les	Amorçage III : amorce de rang 3 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
 _6F5399672AA8A713	bficc03	Concentration de l'amorçage III	une	la	Concentration de l'amorçage III	des	les	Brique de pêche : Concentration de l'amorçage III	
-_96C68388D7115B98	bficq04	Amorçage IV	un	le	Amorçage IV	des	les	Brique de pêche : Amorçage IV	
+_3946F13B2D5D1937	bficq04	Amorçage IV	un	le	Amorçage IV	des	les	Amorçage IV : amorce de rang 4 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
 _220FE95EFA1BE780	bficc04	Concentration de l'amorçage IV	une	la	Concentration de l'amorçage IV	des	les	Brique de pêche : Concentration de l'amorçage IV	
-_158844914C654E9F	bficq05	Amorçage V	un	le	Amorçage V	des	les	Brique de pêche : Amorçage V	
+_5DAFB8B67665ED90	bficq05	Amorçage V	un	le	Amorçage V	des	les	Amorçage V : amorce de rang 5 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
 _480C438332ABA4C5	bficc05	Concentration de l'amorçage V	une	la	Concentration de l'amorçage V	des	les	Brique de pêche : Concentration de l'amorçage V	
 _C126EEFCFF648D23	bcctfa01	Plan de Plat de Poisson du Lac	un	le	Plan de Plat de Poisson du Lac	des	les	Brique de plan de création pour Plat de Poisson du Lac	
 _EE19AE77CF0B589A	bcctfa02	Plan de Plat Fin de Poisson du Lac	un	le	Plan de Plat Fin de Poisson du Lac	des	les	Brique de plan de création pour Plat Fin de Poisson du Lac	
 _9FF32EE5630D233D	bcctfa03	Plan de Plat de Poisson du Désert	un	le	Plan de Plat de Poisson du Désert	des	les	Brique de plan de création pour Plat de Poisson du Désert	
 _76E974165DA78FBA	bcctfa04	Plan de Plat Fin de Poisson du Désert	un	le	Plan de Plat Fin de Poisson du Désert	des	les	Brique de plan de création pour Plat Fin de Poisson du Désert	
-_ABA9B4992C53C35E	bfix01	Ferrage	un	le	Ferrage	des	les	Brique de pêche : Ferrage	
-_23151C4CA7267A6D	bfix02	Moulinage	un	le	Moulinage	des	les	Brique de pêche : Moulinage	
-_5BD421FB1447E722	bfix03	Don de fil	un	le	Don de fil	des	les	Brique de pêche : Don de fil	
-_E92A8CA210FB34E6	bfiaq06	Lancer soigné I	un	le	Lancer soigné I	des	les	Brique de pêche : Lancer soigné I	
-_C86A55DF34CD34CD	bfiaq07	Lancer soigné II	un	le	Lancer soigné II	des	les	Brique de pêche : Lancer soigné II	
-_5DB0290E7F7CA37E	bfiaq08	Lancer soigné III	un	le	Lancer soigné III	des	les	Brique de pêche : Lancer soigné III	
-_C80C55DF34ED34CD	bfiaq09	Lancer soigné IV	un	le	Lancer soigné IV	des	les	Brique de pêche : Lancer soigné IV	
-_E92AC0AF109B38E6	bfiaq10	Lancer soigné V	un	le	Lancer soigné V	des	les	Brique de pêche : Lancer soigné V	
-_E421224AEDF52AE3	bfiaq11	Lancer choisi I	un	le	Lancer choisi I	des	les	Brique de pêche : Lancer choisi I	
-_5281824752887B13	bfiaq12	Lancer choisi II	un	le	Lancer choisi II	des	les	Brique de pêche : Lancer choisi II	
-_149E490EF0FD1B6B	bfiaq13	Lancer choisi III	un	le	Lancer choisi III	des	les	Brique de pêche : Lancer choisi III	
-_5281824752797B20	bfiaq14	Lancer choisi IV	un	le	Lancer choisi IV	des	les	Brique de pêche : Lancer choisi IV	
-_2721224AED352AF0	bfiaq15	Lancer choisi V	un	le	Lancer choisi V	des	les	Brique de pêche : Lancer choisi V	
-_403431C010418452	bfiaq16	Lancer exquis I	un	le	Lancer exquis I	des	les	Brique de pêche : Lancer exquis I	
-_56D767A04DBFCA4B	bfiaq17	Lancer exquis II	un	le	Lancer exquis II	des	les	Brique de pêche : Lancer exquis II	
-_E25E2B7B307BB8E5	bfiaq18	Lancer exquis III	un	le	Lancer exquis III	des	les	Brique de pêche : Lancer exquis III	
-_56D767A090DFCA58	bfiaq19	Lancer exquis IV	un	le	Lancer exquis IV	des	les	Brique de pêche : Lancer exquis IV	
-_400531C010B28852	bfiaq20	Lancer exquis V	un	le	Lancer exquis V	des	les	Brique de pêche : Lancer exquis V	
-_89074A1F1FC6F778	bfiaq21	Lancer suprême I	un	le	Lancer suprême I	des	les	Brique de pêche : Lancer suprême I	
-_0A93BC4E6E49A973	bfiaq22	Lancer suprême II	un	le	Lancer suprême II	des	les	Brique de pêche : Lancer suprême II	
-_65F082CD35CDD95F	bfiaq23	Lancer suprême III	un	le	Lancer suprême III	des	les	Brique de pêche : Lancer suprême III	
-_0A93BC5B6E69DD73	bfiaq24	Lancer suprême IV	un	le	Lancer suprême IV	des	les	Brique de pêche : Lancer suprême IV	
-_89074A1F1FD7F785	bfiaq25	Lancer suprême V	un	le	Lancer suprême V	des	les	Brique de pêche : Lancer suprême V	
-_9216831ADED3D2AC	bfisq01	Ferrage I	un	le	Ferrage I	des	les	Brique de pêche : Ferrage I	
-_616A550B1C049172	bfisq02	Ferrage II	un	le	Ferrage II	des	les	Brique de pêche : Ferrage II	
-_B05F5DEACAA2B2EF	bfisq03	Ferrage III	un	le	Ferrage III	des	les	Brique de pêche : Ferrage III	
-_616A550B5F24917F	bfisq04	Ferrage IV	un	le	Ferrage IV	des	les	Brique de pêche : Ferrage IV	
-_92E7831ADEE4D2AC	bfisq05	Ferrage V	un	le	Ferrage V	des	les	Brique de pêche : Ferrage V	
-_A46A550B1C159172	bfisq06	Ferrage VI	un	le	Ferrage VI	des	les	Brique de pêche : Ferrage VI	
-_B05F5DEACAB3B2FC	bfisq07	Ferrage VII	un	le	Ferrage VII	des	les	Brique de pêche : Ferrage VII	
-_C81EACDA9567BBC7	bfisq08	Ferrage VIII	un	le	Ferrage VIII	des	les	Brique de pêche : Ferrage VIII	
-_616A550BE0749181	bfisq09	Ferrage IX	un	le	Ferrage IX	des	les	Brique de pêche : Ferrage IX	
-_9207831ADEB4D6AC	bfisq10	Ferrage X	un	le	Ferrage X	des	les	Brique de pêche : Ferrage X	
-_256A550B1CE59572	bfisq11	Ferrage XI	un	le	Ferrage XI	des	les	Brique de pêche : Ferrage XI	
-_B05F5DEACA83B6FE	bfisq12	Ferrage XII	un	le	Ferrage XII	des	les	Brique de pêche : Ferrage XII	
-_C81EACDA9537C7C7	bfisq13	Ferrage XIII	un	le	Ferrage XIII	des	les	Brique de pêche : Ferrage XIII	
-_B05F5DF7CA74B6FE	bfisq14	Ferrage XIV	un	le	Ferrage XIV	des	les	Brique de pêche : Ferrage XIV	
-_256A550B5F25957F	bfisq15	Ferrage XV	un	le	Ferrage XV	des	les	Brique de pêche : Ferrage XV	
-_B05F5DEA0DC3EAFE	bfisq16	Ferrage XVI	un	le	Ferrage XVI	des	les	Brique de pêche : Ferrage XVI	
-_C81EACDAD848C7C7	bfisq17	Ferrage XVII	un	le	Ferrage XVII	des	les	Brique de pêche : Ferrage XVII	
-_F0EA7547AA792E11	bfisq18	Ferrage XVIII	un	le	Ferrage XVIII	des	les	Brique de pêche : Ferrage XVIII	
-_B05F5DF9CAE4B6FE	bfisq19	Ferrage XIX	un	le	Ferrage XIX	des	les	Brique de pêche : Ferrage XIX	
-_256A550BE0D59981	bfisq20	Ferrage XX	un	le	Ferrage XX	des	les	Brique de pêche : Ferrage XX	
-_B05F5DEA8E73F6FE	bfisq21	Ferrage XXI	un	le	Ferrage XXI	des	les	Brique de pêche : Ferrage XXI	
-_C81EACDA5918CBC7	bfisq22	Ferrage XXII	un	le	Ferrage XXII	des	les	Brique de pêche : Ferrage XXII	
-_F0EA7547AC293211	bfisq23	Ferrage XXIII	un	le	Ferrage XXIII	des	les	Brique de pêche : Ferrage XXIII	
-_C81EE0E75938CBC7	bfisq24	Ferrage XXIV	un	le	Ferrage XXIV	des	les	Brique de pêche : Ferrage XXIV	
-_B05F5DF78E84F6FE	bfisq25	Ferrage XXV	un	le	Ferrage XXV	des	les	Brique de pêche : Ferrage XXV	
-_057EB1B19D918E55	bfirq01	Moulinage I	un	le	Moulinage I	des	les	Brique de pêche : Moulinage I	
-_31CDFCDE470FE7AA	bfirq02	Moulinage II	un	le	Moulinage II	des	les	Brique de pêche : Moulinage II	
-_AF9A84BE91A41BF9	bfirq03	Moulinage III	un	le	Moulinage III	des	les	Brique de pêche : Moulinage III	
-_31CDFCEB4700E7AA	bfirq04	Moulinage IV	un	le	Moulinage IV	des	les	Brique de pêche : Moulinage IV	
-_057EB1B1E0D18E62	bfirq05	Moulinage V	un	le	Moulinage V	des	les	Brique de pêche : Moulinage V	
-_31CDFCDE8A4F1BAA	bfirq06	Moulinage VI	un	le	Moulinage VI	des	les	Brique de pêche : Moulinage VI	
-_AF9A84BED4B51BF9	bfirq07	Moulinage VII	un	le	Moulinage VII	des	les	Brique de pêche : Moulinage VII	
-_0C4A0D292A739CD9	bfirq08	Moulinage VIII	un	le	Moulinage VIII	des	les	Brique de pêche : Moulinage VIII	
-_31CDFCED4770E7AA	bfirq09	Moulinage IX	un	le	Moulinage IX	des	les	Brique de pêche : Moulinage IX	
-_057EB1B161819264	bfirq10	Moulinage X	un	le	Moulinage X	des	les	Brique de pêche : Moulinage X	
-_31CDFCDE0BFF27AA	bfirq11	Moulinage XI	un	le	Moulinage XI	des	les	Brique de pêche : Moulinage XI	
-_AF9A84BE55851FF9	bfirq12	Moulinage XII	un	le	Moulinage XII	des	les	Brique de pêche : Moulinage XII	
-_0C4A0D292C23A0D9	bfirq13	Moulinage XIII	un	le	Moulinage XIII	des	les	Brique de pêche : Moulinage XIII	
-_AF9AB8CB55A51FF9	bfirq14	Moulinage XIV	un	le	Moulinage XIV	des	les	Brique de pêche : Moulinage XIV	
-_31CDFCEB0B1027AA	bfirq15	Moulinage XV	un	le	Moulinage XV	des	les	Brique de pêche : Moulinage XV	
-_AF9A84CB98C51FF9	bfirq16	Moulinage XVI	un	le	Moulinage XVI	des	les	Brique de pêche : Moulinage XVI	
-_0C4A0D432C63A0D9	bfirq17	Moulinage XVII	un	le	Moulinage XVII	des	les	Brique de pêche : Moulinage XVII	
-_6390CE30A717F384	bfirq18	Moulinage XVIII	un	le	Moulinage XVIII	des	les	Brique de pêche : Moulinage XVIII	
-_AF9AC0CD55F51FF9	bfirq19	Moulinage XIX	un	le	Moulinage XIX	des	les	Brique de pêche : Moulinage XIX	
-_31CDFCED0BE02BAA	bfirq20	Moulinage XX	un	le	Moulinage XX	des	les	Brique de pêche : Moulinage XX	
-_AF9A84CD197523F9	bfirq21	Moulinage XXI	un	le	Moulinage XXI	des	les	Brique de pêche : Moulinage XXI	
-_0C4A0D472C13A4D9	bfirq22	Moulinage XXII	un	le	Moulinage XXII	des	les	Brique de pêche : Moulinage XXII	
-_6390D632A7C7F784	bfirq23	Moulinage XXIII	un	le	Moulinage XXIII	des	les	Brique de pêche : Moulinage XXIII	
-_0CEC0D472C33A4D9	bfirq24	Moulinage XXIV	un	le	Moulinage XXIV	des	les	Brique de pêche : Moulinage XXIV	
-_AF9AB8DA19B523F9	bfirq25	Moulinage XXV	un	le	Moulinage XXV	des	les	Brique de pêche : Moulinage XXV	
-_AD2AACAA8C7940F7	bfigq01	Don de fil I	un	le	Don de fil I	des	les	Brique de pêche : Don de fil I	
-_496A95DF2CDB74DF	bfigq02	Don de fil II	un	le	Don de fil II	des	les	Brique de pêche : Don de fil II	
-_DE314900BA5BE787	bfigq03	Don de fil III	un	le	Don de fil III	des	les	Brique de pêche : Don de fil III	
-_490C95DF2CFB74DF	bfigq04	Don de fil IV	un	le	Don de fil IV	des	les	Brique de pêche : Don de fil IV	
-_AD2AE0B78CB940F7	bfigq05	Don de fil V	un	le	Don de fil V	des	les	Brique de pêche : Don de fil V	
-_496AFDDF2C1B74DF	bfigq06	Don de fil VI	un	le	Don de fil VI	des	les	Brique de pêche : Don de fil VI	
-_DE027D00BA9BE787	bfigq07	Don de fil VII	un	le	Don de fil VII	des	les	Brique de pêche : Don de fil VII	
-_3DAE4620A6088F1F	bfigq08	Don de fil VIII	un	le	Don de fil VIII	des	les	Brique de pêche : Don de fil VIII	
-_494C95DF2C4B74DF	bfigq09	Don de fil IX	un	le	Don de fil IX	des	les	Brique de pêche : Don de fil IX	
-_AD2AE8B98C6944F7	bfigq10	Don de fil X	un	le	Don de fil X	des	les	Brique de pêche : Don de fil X	
-_496A0DDF2CCB78DF	bfigq11	Don de fil XI	un	le	Don de fil XI	des	les	Brique de pêche : Don de fil XI	
-_DE228500BA4BEB87	bfigq12	Don de fil XII	un	le	Don de fil XII	des	les	Brique de pêche : Don de fil XII	
-_BEAE4E20A6B8931F	bfigq13	Don de fil XIII	un	le	Don de fil XIII	des	les	Brique de pêche : Don de fil XIII	
-_21228500BA6BEB94	bfigq14	Don de fil XIV	un	le	Don de fil XIV	des	les	Brique de pêche : Don de fil XIV	
-_490C0DDF2C0B78DF	bfigq15	Don de fil XV	un	le	Don de fil XV	des	les	Brique de pêche : Don de fil XV	
-_21F38500BA8BEB87	bfigq16	Don de fil XVI	un	le	Don de fil XVI	des	les	Brique de pêche : Don de fil XVI	
-_BE7F4E20A6F8932C	bfigq17	Don de fil XVII	un	le	Don de fil XVII	des	les	Brique de pêche : Don de fil XVII	
-_3141A105ACCB093D	bfigq18	Don de fil XVIII	un	le	Don de fil XVIII	des	les	Brique de pêche : Don de fil XVIII	
-_A2228500BABBEB96	bfigq19	Don de fil XIX	un	le	Don de fil XIX	des	les	Brique de pêche : Don de fil XIX	
-_494C0DDF2CBB7CDF	bfigq20	Don de fil XX	un	le	Don de fil XX	des	les	Brique de pêche : Don de fil XX	
-_A2138500BA3BEF87	bfigq21	Don de fil XXI	un	le	Don de fil XXI	des	les	Brique de pêche : Don de fil XXI	
-_BE9F4E20A6A8972E	bfigq22	Don de fil XXII	un	le	Don de fil XXII	des	les	Brique de pêche : Don de fil XXII	
-_3161A105AC7B153D	bfigq23	Don de fil XXIII	un	le	Don de fil XXIII	des	les	Brique de pêche : Don de fil XXIII	
-_BE9F4E20A699973B	bfigq24	Don de fil XXIV	un	le	Don de fil XXIV	des	les	Brique de pêche : Don de fil XXIV	
-_E5138500BA7BEF94	bfigq25	Don de fil XXV	un	le	Don de fil XXV	des	les	Brique de pêche : Don de fil XXV	
-_96C6837B1A3127A5	bficq06	Amorçage VI	un	le	Amorçage VI	des	les	Brique de pêche : Amorçage VI	
-_B85634FF08738391	bficq07	Amorçage VII	un	le	Amorçage VII	des	les	Brique de pêche : Amorçage VII	
-_8B3C25B419940653	bficq08	Amorçage VIII	un	le	Amorçage VIII	des	les	Brique de pêche : Amorçage VIII	
-_96C6838AD7616398	bficq09	Amorçage IX	un	le	Amorçage IX	des	les	Brique de pêche : Amorçage IX	
-_158844914C3552A1	bficq10	Amorçage X	un	le	Amorçage X	des	les	Brique de pêche : Amorçage X	
-_96C6837B9BE12BA7	bficq11	Amorçage XI	un	le	Amorçage XI	des	les	Brique de pêche : Amorçage XI	
-_B856340108238793	bficq12	Amorçage XII	un	le	Amorçage XII	des	les	Brique de pêche : Amorçage XII	
-_8B3C2DB419440A55	bficq13	Amorçage XIII	un	le	Amorçage XIII	des	les	Brique de pêche : Amorçage XIII	
-_B827340108148793	bficq14	Amorçage XIV	un	le	Amorçage XIV	des	les	Brique de pêche : Amorçage XIV	
-_96C683889B215FA7	bficq15	Amorçage XV	un	le	Amorçage XV	des	les	Brique de pêche : Amorçage XV	
-_B85668010863BB93	bficq16	Amorçage XVI	un	le	Amorçage XVI	des	les	Brique de pêche : Amorçage XVI	
-_8B0D2DB419843E55	bficq17	Amorçage XVII	un	le	Amorçage XVII	des	les	Brique de pêche : Amorçage XVII	
-_67CE3CE287314FE2	bficq18	Amorçage XVIII	un	le	Amorçage XVIII	des	les	Brique de pêche : Amorçage XVIII	
-_B847340108848793	bficq19	Amorçage XIX	un	le	Amorçage XIX	des	les	Brique de pêche : Amorçage XIX	
-_96C6838A9BD16BA7	bficq20	Amorçage XX	un	le	Amorçage XX	des	les	Brique de pêche : Amorçage XX	
-_B85670010813C793	bficq21	Amorçage XXI	un	le	Amorçage XXI	des	les	Brique de pêche : Amorçage XXI	
-_8B2D2DB419344A55	bficq22	Amorçage XXII	un	le	Amorçage XXII	des	les	Brique de pêche : Amorçage XXII	
-_E8CE3CE287E15BE2	bficq23	Amorçage XXIII	un	le	Amorçage XXIII	des	les	Brique de pêche : Amorçage XXIII	
-_8B2D2DB45C544A62	bficq24	Amorçage XXIV	un	le	Amorçage XXIV	des	les	Brique de pêche : Amorçage XXIV	
-_B82770010824C793	bficq25	Amorçage XXV	un	le	Amorçage XXV	des	les	Brique de pêche : Amorçage XXV	
+_218288AA27FCC199	bfix01	Ferrage	un	le	Ferrage	des	les	Ferrage : action pour ferrer quand un poisson aboie. Un ferrage de rang supérieur resserre la fenêtre de ferrage et ajoute de la qualité de capture.	
+_74A36F9BAC3075A1	bfix02	Moulinage	un	le	Moulinage	des	les	Moulinage : action de combat. Chaque clic lance une courte barre puis augmente la tension de la ligne et ramène le poisson vers la rive ; utilisez-la quand le poisson est à droite de la zone verte. Un poisson dans le vert se maintient sans clic. Un poisson fatigué sort au prochain moulinage ; le combat a une limite de temps.	
+_2D24C3F5555B2C0D	bfix03	Don de fil	un	le	Don de fil	des	les	Don de fil : action de combat. Chaque clic lance une courte barre puis rend du fil et baisse la tension pour laisser le poisson s'éloigner ; utilisez-la quand le poisson est à gauche de la zone verte. Évitez les extrémités rouges de la barre de tension : trop de tension casse la ligne, pas assez la détend.	
+_FFAE45DC8A010BB2	bfiaq06	Lancer soigné I	un	le	Lancer soigné I	des	les	Lancer soigné I : pêche les poissons de qualité 51-60 ; nécessite une canne de qualité 60 ou meilleure.	
+_B02C2B6DFFB7B034	bfiaq07	Lancer soigné II	un	le	Lancer soigné II	des	les	Lancer soigné II : pêche les poissons de qualité 51-70 ; nécessite une canne de qualité 70 ou meilleure.	
+_58B600DA95205CB8	bfiaq08	Lancer soigné III	un	le	Lancer soigné III	des	les	Lancer soigné III : pêche les poissons de qualité 51-80 ; nécessite une canne de qualité 80 ou meilleure.	
+_B0CE336DFFD7B036	bfiaq09	Lancer soigné IV	un	le	Lancer soigné IV	des	les	Lancer soigné IV : pêche les poissons de qualité 51-90 ; nécessite une canne de qualité 90 ou meilleure.	
+_53DCB17E5F741AF1	bfiaq10	Lancer soigné V	un	le	Lancer soigné V	des	les	Lancer soigné V : pêche les poissons de qualité 51-100 ; nécessite une canne de qualité 100 ou meilleure.	
+_2E2D849F14B87D8B	bfiaq11	Lancer choisi I	un	le	Lancer choisi I	des	les	Lancer choisi I : pêche les poissons de qualité 101-110 ; nécessite une canne de qualité 110 ou meilleure.	
+_16F510A132303AF1	bfiaq12	Lancer choisi II	un	le	Lancer choisi II	des	les	Lancer choisi II : pêche les poissons de qualité 101-120 ; nécessite une canne de qualité 120 ou meilleure.	
+_3B61A4B63A0985C0	bfiaq13	Lancer choisi III	un	le	Lancer choisi III	des	les	Lancer choisi III : pêche les poissons de qualité 101-130 ; nécessite une canne de qualité 130 ou meilleure.	
+_97F510A1B3213AFE	bfiaq14	Lancer choisi IV	un	le	Lancer choisi IV	des	les	Lancer choisi IV : pêche les poissons de qualité 101-140 ; nécessite une canne de qualité 140 ou meilleure.	
+_712D949F14F88D98	bfiaq15	Lancer choisi V	un	le	Lancer choisi V	des	les	Lancer choisi V : pêche les poissons de qualité 101-150 ; nécessite une canne de qualité 150 ou meilleure.	
+_21DCF09E16B512AC	bfiaq16	Lancer exquis I	un	le	Lancer exquis I	des	les	Lancer exquis I : pêche les poissons de qualité 151-160 ; nécessite une canne de qualité 160 ou meilleure.	
+_A0E3F5F5748235F3	bfiaq17	Lancer exquis II	un	le	Lancer exquis II	des	les	Lancer exquis II : pêche les poissons de qualité 151-170 ; nécessite une canne de qualité 170 ou meilleure.	
+_69D2B9D5922377C3	bfiaq18	Lancer exquis III	un	le	Lancer exquis III	des	les	Lancer exquis III : pêche les poissons de qualité 151-180 ; nécessite une canne de qualité 180 ou meilleure.	
+_A0E3FDF5B7A23D00	bfiaq19	Lancer exquis IV	un	le	Lancer exquis IV	des	les	Lancer exquis IV : pêche les poissons de qualité 151-190 ; nécessite une canne de qualité 190 ou meilleure.	
+_A0BDF09E953616AC	bfiaq20	Lancer exquis V	un	le	Lancer exquis V	des	les	Lancer exquis V : pêche les poissons de qualité 151-200 ; nécessite une canne de qualité 200 ou meilleure.	
+_0D9BD879BF7EB656	bfiaq21	Lancer suprême I	un	le	Lancer suprême I	des	les	Lancer suprême I : pêche les poissons de qualité 201-210 ; nécessite une canne de qualité 210 ou meilleure.	
+_315613F7B8550FCA	bfiaq22	Lancer suprême II	un	le	Lancer suprême II	des	les	Lancer suprême II : pêche les poissons de qualité 201-220 ; nécessite une canne de qualité 220 ou meilleure.	
+_85A841AB396167B9	bfiaq23	Lancer suprême III	un	le	Lancer suprême III	des	les	Lancer suprême III : pêche les poissons de qualité 201-230 ; nécessite une canne de qualité 230 ou meilleure.	
+_31561B04B8754BCA	bfiaq24	Lancer suprême IV	un	le	Lancer suprême IV	des	les	Lancer suprême IV : pêche les poissons de qualité 201-240 ; nécessite une canne de qualité 240 ou meilleure.	
+_0E9BD879C08FB663	bfiaq25	Lancer suprême V	un	le	Lancer suprême V	des	les	Lancer suprême V : pêche les poissons de qualité 201-250 ; nécessite une canne de qualité 250 ou meilleure.	
+_7B3DDC61D583CFF2	bfisq01	Ferrage I	un	le	Ferrage I	des	les	Ferrage I : fenêtre de ferrage x1.5 de la fenêtre de base ; bonus de qualité de capture 0.	
+_4627186A806470A6	bfisq02	Ferrage II	un	le	Ferrage II	des	les	Ferrage II : fenêtre de ferrage x1.46 de la fenêtre de base ; bonus de qualité de capture 1.	
+_3B33CD3D24324AE8	bfisq03	Ferrage III	un	le	Ferrage III	des	les	Ferrage III : fenêtre de ferrage x1.42 de la fenêtre de base ; bonus de qualité de capture 3.	
+_4627186D828470B6	bfisq04	Ferrage IV	un	le	Ferrage IV	des	les	Ferrage IV : fenêtre de ferrage x1.39 de la fenêtre de base ; bonus de qualité de capture 4.	
+_EC971B1369E83EFF	bfisq05	Ferrage V	un	le	Ferrage V	des	les	Ferrage V : fenêtre de ferrage x1.35 de la fenêtre de base ; bonus de qualité de capture 5.	
+_892718663F7570AB	bfisq06	Ferrage VI	un	le	Ferrage VI	des	les	Ferrage VI : fenêtre de ferrage x1.32 de la fenêtre de base ; bonus de qualité de capture 6.	
+_3B93C53D24934AF5	bfisq07	Ferrage VII	un	le	Ferrage VII	des	les	Ferrage VII : fenêtre de ferrage x1.28 de la fenêtre de base ; bonus de qualité de capture 8.	
+_AB7E8B167A247E25	bfisq08	Ferrage VIII	un	le	Ferrage VIII	des	les	Ferrage VIII : fenêtre de ferrage x1.25 de la fenêtre de base ; bonus de qualité de capture 9.	
+_46271865C3B678B5	bfisq09	Ferrage IX	un	le	Ferrage IX	des	les	Ferrage IX : fenêtre de ferrage x1.21 de la fenêtre de base ; bonus de qualité de capture 10.	
+_AD771B1369E83A2D	bfisq10	Ferrage X	un	le	Ferrage X	des	les	Ferrage X : fenêtre de ferrage x1.18 de la fenêtre de base ; bonus de qualité de capture 11.	
+_0A271868BF2788A6	bfisq11	Ferrage XI	un	le	Ferrage XI	des	les	Ferrage XI : fenêtre de ferrage x1.14 de la fenêtre de base ; bonus de qualité de capture 13.	
+_3B23C16BA6F34EF7	bfisq12	Ferrage XII	un	le	Ferrage XII	des	les	Ferrage XII : fenêtre de ferrage x1.11 de la fenêtre de base ; bonus de qualité de capture 14.	
+_2B60A70E7AF48A27	bfisq13	Ferrage XIII	un	le	Ferrage XIII	des	les	Ferrage XIII : fenêtre de ferrage x1.07 de la fenêtre de base ; bonus de qualité de capture 15.	
+_3B43BD7826E44EF7	bfisq14	Ferrage XIV	un	le	Ferrage XIV	des	les	Ferrage XIV : fenêtre de ferrage x1.03 de la fenêtre de base ; bonus de qualité de capture 16.	
+_580DEF334BB51538	bfisq15	Ferrage XV	un	le	Ferrage XV	des	les	Ferrage XV : fenêtre de ferrage x1.0 de la fenêtre de base ; bonus de qualité de capture 18.	
+_3B73E16BEA3382F7	bfisq16	Ferrage XVI	un	le	Ferrage XVI	des	les	Ferrage XVI : fenêtre de ferrage x0.96 de la fenêtre de base ; bonus de qualité de capture 19.	
+_6D608F0FBD058A23	bfisq17	Ferrage XVII	un	le	Ferrage XVII	des	les	Ferrage XVII : fenêtre de ferrage x0.93 de la fenêtre de base ; bonus de qualité de capture 20.	
+_CB6A0D4035BDAE92	bfisq18	Ferrage XVIII	un	le	Ferrage XVIII	des	les	Ferrage XVIII : fenêtre de ferrage x0.89 de la fenêtre de base ; bonus de qualité de capture 21.	
+_3B73DD7A25644EF7	bfisq19	Ferrage XIX	un	le	Ferrage XIX	des	les	Ferrage XIX : fenêtre de ferrage x0.86 de la fenêtre de base ; bonus de qualité de capture 23.	
+_0A27186645178CB6	bfisq20	Ferrage XX	un	le	Ferrage XX	des	les	Ferrage XX : fenêtre de ferrage x0.82 de la fenêtre de base ; bonus de qualité de capture 24.	
+_3BA3D96B6AF38EF7	bfisq21	Ferrage XXI	un	le	Ferrage XXI	des	les	Ferrage XXI : fenêtre de ferrage x0.79 de la fenêtre de base ; bonus de qualité de capture 25.	
+_EC60A70F3ED58E25	bfisq22	Ferrage XXII	un	le	Ferrage XXII	des	les	Ferrage XXII : fenêtre de ferrage x0.75 de la fenêtre de base ; bonus de qualité de capture 26.	
+_8D6A0D4037FDAE92	bfisq23	Ferrage XXIII	un	le	Ferrage XXIII	des	les	Ferrage XXIII : fenêtre de ferrage x0.72 de la fenêtre de base ; bonus de qualité de capture 28.	
+_AC60E71C3EF58E28	bfisq24	Ferrage XXIV	un	le	Ferrage XXIV	des	les	Ferrage XXIV : fenêtre de ferrage x0.68 de la fenêtre de base ; bonus de qualité de capture 29.	
+_3B63D57829148EF7	bfisq25	Ferrage XXV	un	le	Ferrage XXV	des	les	Ferrage XXV : fenêtre de ferrage x0.65 de la fenêtre de base ; bonus de qualité de capture 30.	
+_8A3F15713E610E4A	bfirq01	Moulinage I	un	le	Moulinage I	des	les	Moulinage I : un clic lance une courte barre puis augmente la tension de la ligne de 1 points.	
+_B6F732E98D8B7AD5	bfirq02	Moulinage II	un	le	Moulinage II	des	les	Moulinage II : un clic lance une courte barre puis augmente la tension de la ligne de 2 points.	
+_506A04B316857FB9	bfirq03	Moulinage III	un	le	Moulinage III	des	les	Moulinage III : un clic lance une courte barre puis augmente la tension de la ligne de 3 points.	
+_B6F732F68D7C7AD7	bfirq04	Moulinage IV	un	le	Moulinage IV	des	les	Moulinage IV : un clic lance une courte barre puis augmente la tension de la ligne de 4 points.	
+_8A7F157181A10E57	bfirq05	Moulinage V	un	le	Moulinage V	des	les	Moulinage V : un clic lance une courte barre puis augmente la tension de la ligne de 5 points.	
+_B6F732E9D0CBAED9	bfirq06	Moulinage VI	un	le	Moulinage VI	des	les	Moulinage VI : un clic lance une courte barre puis augmente la tension de la ligne de 6 points.	
+_506A04B359D67FB9	bfirq07	Moulinage VII	un	le	Moulinage VII	des	les	Moulinage VII : un clic lance une courte barre puis augmente la tension de la ligne de 7 points.	
+_52C6A05AAF9DD2E4	bfirq08	Moulinage VIII	un	le	Moulinage VIII	des	les	Moulinage VIII : un clic lance une courte barre puis augmente la tension de la ligne de 8 points.	
+_B6F732F88DEC7ADC	bfirq09	Moulinage IX	un	le	Moulinage IX	des	les	Moulinage IX : un clic lance une courte barre puis augmente la tension de la ligne de 9 points.	
+_0B3F157102511287	bfirq10	Moulinage X	un	le	Moulinage X	des	les	Moulinage X : un clic lance une courte barre puis augmente la tension de la ligne de 10 points.	
+_B6F732E9515DC6D4	bfirq11	Moulinage XI	un	le	Moulinage XI	des	les	Moulinage XI : un clic lance une courte barre puis augmente la tension de la ligne de 11 points.	
+_506A04E1DB4683B9	bfirq12	Moulinage XII	un	le	Moulinage XII	des	les	Moulinage XII : un clic lance une courte barre puis augmente la tension de la ligne de 12 points.	
+_52A8B453B14DD6E4	bfirq13	Moulinage XIII	un	le	Moulinage XIII	des	les	Moulinage XIII : un clic lance une courte barre puis augmente la tension de la ligne de 13 points.	
+_506A38EE5C6683B9	bfirq14	Moulinage XIV	un	le	Moulinage XIV	des	les	Moulinage XIV : un clic lance une courte barre puis augmente la tension de la ligne de 14 points.	
+_B6F732F6516ED6D4	bfirq15	Moulinage XV	un	le	Moulinage XV	des	les	Moulinage XV : un clic lance une courte barre puis augmente la tension de la ligne de 15 points.	
+_506A04EE1F8683B9	bfirq16	Moulinage XVI	un	le	Moulinage XVI	des	les	Moulinage XVI : un clic lance une courte barre puis augmente la tension de la ligne de 16 points.	
+_52A8C46DB18DD6E4	bfirq17	Moulinage XVII	un	le	Moulinage XVII	des	les	Moulinage XVII : un clic lance une courte barre puis augmente la tension de la ligne de 17 points.	
+_6B5132F048E773A7	bfirq18	Moulinage XVIII	un	le	Moulinage XVIII	des	les	Moulinage XVIII : un clic lance une courte barre puis augmente la tension de la ligne de 18 points.	
+_506A40F09DB683B9	bfirq19	Moulinage XIX	un	le	Moulinage XIX	des	les	Moulinage XIX : un clic lance une courte barre puis augmente la tension de la ligne de 19 points.	
+_B6F732F8513EC6D5	bfirq20	Moulinage XX	un	le	Moulinage XX	des	les	Moulinage XX : un clic lance une courte barre puis augmente la tension de la ligne de 20 points.	
+_506A04F05F4687B9	bfirq21	Moulinage XXI	un	le	Moulinage XXI	des	les	Moulinage XXI : un clic lance une courte barre puis augmente la tension de la ligne de 21 points.	
+_52A8B072B13DDAE4	bfirq22	Moulinage XXII	un	le	Moulinage XXII	des	les	Moulinage XXII : un clic lance une courte barre puis augmente la tension de la ligne de 22 points.	
+_29613AF2489777A7	bfirq23	Moulinage XXIII	un	le	Moulinage XXIII	des	les	Moulinage XXIII : un clic lance une courte barre puis augmente la tension de la ligne de 23 points.	
+_524AB872B15DDAE4	bfirq24	Moulinage XXIV	un	le	Moulinage XXIV	des	les	Moulinage XXIV : un clic lance une courte barre puis augmente la tension de la ligne de 24 points.	
+_506A38FD608687B9	bfirq25	Moulinage XXV	un	le	Moulinage XXV	des	les	Moulinage XXV : un clic lance une courte barre puis augmente la tension de la ligne de 25 points.	
+_F6D9BA2803648BF5	bfigq01	Don de fil I	un	le	Don de fil I	des	les	Don de fil I : un clic lance une courte barre puis rend du fil, la tension baisse de 1 points.	
+_887F37BB2EE84707	bfigq02	Don de fil II	un	le	Don de fil II	des	les	Don de fil II : un clic lance une courte barre puis rend du fil, la tension baisse de 2 points.	
+_551C94FE830AF505	bfigq03	Don de fil III	un	le	Don de fil III	des	les	Don de fil III : un clic lance une courte barre puis rend du fil, la tension baisse de 3 points.	
+_882137BB2E084F07	bfigq04	Don de fil IV	un	le	Don de fil IV	des	les	Don de fil IV : un clic lance une courte barre puis rend du fil, la tension baisse de 4 points.	
+_F7D9EE3503A48BF5	bfigq05	Don de fil V	un	le	Don de fil V	des	les	Don de fil V : un clic lance une courte barre puis rend du fil, la tension baisse de 5 points.	
+_887F9FBB2E285707	bfigq06	Don de fil VI	un	le	Don de fil VI	des	les	Don de fil VI : un clic lance une courte barre puis rend du fil, la tension baisse de 6 points.	
+_55EDC8FE844AF505	bfigq07	Don de fil VII	un	le	Don de fil VII	des	les	Don de fil VII : un clic lance une courte barre puis rend du fil, la tension baisse de 7 points.	
+_3FBB3148E51D31FB	bfigq08	Don de fil VIII	un	le	Don de fil VIII	des	les	Don de fil VIII : un clic lance une courte barre puis rend du fil, la tension baisse de 8 points.	
+_886137BB2E586307	bfigq09	Don de fil IX	un	le	Don de fil IX	des	les	Don de fil IX : un clic lance une courte barre puis rend du fil, la tension baisse de 9 points.	
+_F6D9F637035447F7	bfigq10	Don de fil X	un	le	Don de fil X	des	les	Don de fil X : un clic lance une courte barre puis rend du fil, la tension baisse de 10 points.	
+_887FAFBBB9094707	bfigq11	Don de fil XI	un	le	Don de fil XI	des	les	Don de fil XI : un clic lance une courte barre puis rend du fil, la tension baisse de 11 points.	
+_550D880203FAF905	bfigq12	Don de fil XII	un	le	Don de fil XII	des	les	Don de fil XII : un clic lance une courte barre puis rend du fil, la tension baisse de 12 points.	
+_4B0C1D48E5CD35FB	bfigq13	Don de fil XIII	un	le	Don de fil XIII	des	les	Don de fil XIII : un clic lance une courte barre puis rend du fil, la tension baisse de 13 points.	
+_980D8804031AF912	bfigq14	Don de fil XIV	un	le	Don de fil XIV	des	les	Don de fil XIV : un clic lance une courte barre puis rend du fil, la tension baisse de 14 points.	
+_8821AFBBB9894707	bfigq15	Don de fil XV	un	le	Don de fil XV	des	les	Don de fil XV : un clic lance une courte barre puis rend du fil, la tension baisse de 15 points.	
+_98DE8806033AF905	bfigq16	Don de fil XVI	un	le	Don de fil XVI	des	les	Don de fil XVI : un clic lance une courte barre puis rend du fil, la tension baisse de 16 points.	
+_4B1D1D48E50D3508	bfigq17	Don de fil XVII	un	le	Don de fil XVII	des	les	Don de fil XVII : un clic lance une courte barre puis rend du fil, la tension baisse de 17 points.	
+_7AF0AF8323B60C45	bfigq18	Don de fil XVIII	un	le	Don de fil XVIII	des	les	Don de fil XVIII : un clic lance une courte barre puis rend du fil, la tension baisse de 18 points.	
+_190D8809036AF914	bfigq19	Don de fil XIX	un	le	Don de fil XIX	des	les	Don de fil XIX : un clic lance une courte barre puis rend du fil, la tension baisse de 19 points.	
+_8861AFBBB9E94F07	bfigq20	Don de fil XX	un	le	Don de fil XX	des	les	Don de fil XX : un clic lance une courte barre puis rend du fil, la tension baisse de 20 points.	
+_19FE880143EAFD05	bfigq21	Don de fil XXI	un	le	Don de fil XXI	des	les	Don de fil XXI : un clic lance une courte barre puis rend du fil, la tension baisse de 21 points.	
+_4BED2148E5BD390A	bfigq22	Don de fil XXII	un	le	Don de fil XXII	des	les	Don de fil XXII : un clic lance une courte barre puis rend du fil, la tension baisse de 22 points.	
+_BA10AF8323661840	bfigq23	Don de fil XXIII	un	le	Don de fil XXIII	des	les	Don de fil XXIII : un clic lance une courte barre puis rend du fil, la tension baisse de 23 points.	
+_4B0D2148E5AE3917	bfigq24	Don de fil XXIV	un	le	Don de fil XXIV	des	les	Don de fil XXIV : un clic lance une courte barre puis rend du fil, la tension baisse de 24 points.	
+_5CFE8805432AFD12	bfigq25	Don de fil XXV	un	le	Don de fil XXV	des	les	Don de fil XXV : un clic lance une courte barre puis rend du fil, la tension baisse de 25 points.	
+_3946F92E707DE544	bficq06	Amorçage VI	un	le	Amorçage VI	des	les	Amorçage VI : amorce de rang 6 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_BCBC5CF0509AF7B6	bficq07	Amorçage VII	un	le	Amorçage VII	des	les	Amorçage VII : amorce de rang 7 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_7988E353BC148406	bficq08	Amorçage VIII	un	le	Amorçage VIII	des	les	Amorçage VIII : amorce de rang 8 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_3946053D2DAD2137	bficq09	Amorçage IX	un	le	Amorçage IX	des	les	Amorçage IX : amorce de rang 9 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_3A00C805232812C1	bficq10	Amorçage X	un	le	Amorçage X	des	les	Amorçage X : amorce de rang 10 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_393CDF4D0420B75B	bficq11	Amorçage XI	un	le	Amorçage XI	des	les	Amorçage XI : amorce de rang 11 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_E9AF7D212D9B0B09	bficq12	Amorçage XII	un	le	Amorçage XII	des	les	Amorçage XII : amorce de rang 12 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_8C7BB968BCDA6627	bficq13	Amorçage XIII	un	le	Amorçage XIII	des	les	Amorçage XIII : amorce de rang 13 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_E9807D212D8C0B0B	bficq14	Amorçage XIV	un	le	Amorçage XIV	des	les	Amorçage XIV : amorce de rang 14 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_397CDF5A0460EB5B	bficq15	Amorçage XV	un	le	Amorçage XV	des	les	Amorçage XV : amorce de rang 15 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_E9AFB1212DDB3F0D	bficq16	Amorçage XVI	un	le	Amorçage XVI	des	les	Amorçage XVI : amorce de rang 16 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_8C4CB968BC5A9A27	bficq17	Amorçage XVII	un	le	Amorçage XVII	des	les	Amorçage XVII : amorce de rang 17 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_8C46C05EB88A9802	bficq18	Amorçage XVIII	un	le	Amorçage XVIII	des	les	Amorçage XVIII : amorce de rang 18 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_E9A07D212DFC0B10	bficq19	Amorçage XIX	un	le	Amorçage XIX	des	les	Amorçage XIX : amorce de rang 19 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_392CE35C0410F75B	bficq20	Amorçage XX	un	le	Amorçage XX	des	les	Amorçage XX : amorce de rang 20 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_29AFB9212D8B4B08	bficq21	Amorçage XXI	un	le	Amorçage XXI	des	les	Amorçage XXI : amorce de rang 21 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_8C6CB968BCBAAA27	bficq22	Amorçage XXII	un	le	Amorçage XXII	des	les	Amorçage XXII : amorce de rang 22 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_0D46C059F83AA402	bficq23	Amorçage XXIII	un	le	Amorçage XXIII	des	les	Amorçage XXIII : amorce de rang 23 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_8C6CB968FFFAAA34	bficq24	Amorçage XXIV	un	le	Amorçage XXIV	des	les	Amorçage XXIV : amorce de rang 24 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	
+_2980B9212D9C4B0C	bficq25	Amorçage XXV	un	le	Amorçage XXV	des	les	Amorçage XXV : amorce de rang 25 ; une amorce plus forte donne des aboiements plus forts et un bonus de qualité plus élevé.	

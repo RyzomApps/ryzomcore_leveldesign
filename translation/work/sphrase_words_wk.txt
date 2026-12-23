@@ -4043,183 +4043,183 @@ abttoe02	Ecosystem Lore: Forest		a	the				Adds 15% to the chance of taming beast
 abttoe03	Ecosystem Lore: Lakes		a	the				Adds 15% to the chance of taming beasts of the Lakes.
 abttoe04	Ecosystem Lore: Jungle		a	the				Adds 15% to the chance of taming beasts of the Jungle.
 abttoe05	Ecosystem Lore: Prime Roots		a	the				Adds 15% to the chance of taming beasts of the Prime Roots.
-abfia01	Float Fishing I							Float Fishing I
+abfia01	Float Fishing I							Float Fishing I: cast a float into calm water for fish of quality 1-10; needs a rod of quality 10 or better. Low focus cost, forgiving strike window.
 abcctea01	Plan de Canne à Pêche		un	le	Plans de Canne à Pêche	des	les	Plan de création pour Canne à Pêche
-abfia02	Float Fishing II							Float Fishing II
-abfia03	Float Fishing III							Float Fishing III
-abfia04	Float Fishing IV							Float Fishing IV
-abfia05	Float Fishing V							Float Fishing V
-abfib01	Bottom Fishing I							Bottom Fishing I
-abfib02	Bottom Fishing II							Bottom Fishing II
-abfib03	Bottom Fishing III							Bottom Fishing III
-abfib04	Bottom Fishing IV							Bottom Fishing IV
-abfib05	Bottom Fishing V							Bottom Fishing V
-abfil01	Lure Fishing I							Lure Fishing I
-abfil02	Lure Fishing II							Lure Fishing II
-abfil03	Lure Fishing III							Lure Fishing III
-abfil04	Lure Fishing IV							Lure Fishing IV
-abfil05	Lure Fishing V							Lure Fishing V
-abfis01	Strike I							Strike I
-abfis02	Strike II							Strike II
-abfis03	Strike III							Strike III
-abfir01	Reel In I							Reel In I
-abfir02	Reel In II							Reel In II
-abfir03	Reel In III							Reel In III
-abfir04	Reel In IV							Reel In IV
-abfir05	Reel In V							Reel In V
-abfir06	Reel In VI							Reel In VI
-abfir07	Reel In VII							Reel In VII
-abfir08	Reel In VIII							Reel In VIII
-abfir09	Reel In IX							Reel In IX
-abfir10	Reel In X							Reel In X
-abfig01	Give Line I							Give Line I
-abfig02	Give Line II							Give Line II
-abfig03	Give Line III							Give Line III
-abfig04	Give Line IV							Give Line IV
-abfig05	Give Line V							Give Line V
-abfig06	Give Line VI							Give Line VI
-abfig07	Give Line VII							Give Line VII
-abfig08	Give Line VIII							Give Line VIII
-abfig09	Give Line IX							Give Line IX
-abfig10	Give Line X							Give Line X
-abfic01	Chum I							Chum I
-abfic02	Chum II							Chum II
-abfic03	Chum III							Chum III
-abfic04	Chum IV							Chum IV
-abfic05	Chum V							Chum V
+abfia02	Float Fishing II							Float Fishing II: cast a float into calm water for fish of quality 1-20; needs a rod of quality 20 or better. Low focus cost, forgiving strike window.
+abfia03	Float Fishing III							Float Fishing III: cast a float into calm water for fish of quality 1-30; needs a rod of quality 30 or better. Low focus cost, forgiving strike window.
+abfia04	Float Fishing IV							Float Fishing IV: cast a float into calm water for fish of quality 1-40; needs a rod of quality 40 or better. Low focus cost, forgiving strike window.
+abfia05	Float Fishing V							Float Fishing V: cast a float into calm water for fish of quality 1-50; needs a rod of quality 50 or better. Low focus cost, forgiving strike window.
+abfib01	Bottom Fishing I							Bottom Fishing I: fish the bed for fish of quality 1-10; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 10 or better.
+abfib02	Bottom Fishing II							Bottom Fishing II: fish the bed for fish of quality 1-20; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 20 or better.
+abfib03	Bottom Fishing III							Bottom Fishing III: fish the bed for fish of quality 1-30; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 30 or better.
+abfib04	Bottom Fishing IV							Bottom Fishing IV: fish the bed for fish of quality 1-40; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 40 or better.
+abfib05	Bottom Fishing V							Bottom Fishing V: fish the bed for fish of quality 1-50; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 50 or better.
+abfil01	Lure Fishing I							Lure Fishing I: work a lure for fish of quality 1-10; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 10 or better.
+abfil02	Lure Fishing II							Lure Fishing II: work a lure for fish of quality 1-20; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 20 or better.
+abfil03	Lure Fishing III							Lure Fishing III: work a lure for fish of quality 1-30; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 30 or better.
+abfil04	Lure Fishing IV							Lure Fishing IV: work a lure for fish of quality 1-40; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 40 or better.
+abfil05	Lure Fishing V							Lure Fishing V: work a lure for fish of quality 1-50; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 50 or better.
+abfis01	Strike I							Strike I: set the hook on a bite; strike window x1.5, catch quality bonus 0.
+abfis02	Strike II							Strike II: set the hook on a bite; strike window x1.46, catch quality bonus 1.
+abfis03	Strike III							Strike III: set the hook on a bite; strike window x1.42, catch quality bonus 3.
+abfir01	Reel In I							Reel In I: one click runs a short bar and then raises tension by 1; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir02	Reel In II							Reel In II: one click runs a short bar and then raises tension by 2; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir03	Reel In III							Reel In III: one click runs a short bar and then raises tension by 3; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir04	Reel In IV							Reel In IV: one click runs a short bar and then raises tension by 4; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir05	Reel In V							Reel In V: one click runs a short bar and then raises tension by 5; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir06	Reel In VI							Reel In VI: one click runs a short bar and then raises tension by 6; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir07	Reel In VII							Reel In VII: one click runs a short bar and then raises tension by 7; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir08	Reel In VIII							Reel In VIII: one click runs a short bar and then raises tension by 8; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir09	Reel In IX							Reel In IX: one click runs a short bar and then raises tension by 9; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir10	Reel In X							Reel In X: one click runs a short bar and then raises tension by 10; use it while the fish is right of the green band. A tired fish lands on this click.
+abfig01	Give Line I							Give Line I: one click runs a short bar and then releases line, lowering tension by 1; use it while the fish is left of the green band, and keep the line from going slack.
+abfig02	Give Line II							Give Line II: one click runs a short bar and then releases line, lowering tension by 2; use it while the fish is left of the green band, and keep the line from going slack.
+abfig03	Give Line III							Give Line III: one click runs a short bar and then releases line, lowering tension by 3; use it while the fish is left of the green band, and keep the line from going slack.
+abfig04	Give Line IV							Give Line IV: one click runs a short bar and then releases line, lowering tension by 4; use it while the fish is left of the green band, and keep the line from going slack.
+abfig05	Give Line V							Give Line V: one click runs a short bar and then releases line, lowering tension by 5; use it while the fish is left of the green band, and keep the line from going slack.
+abfig06	Give Line VI							Give Line VI: one click runs a short bar and then releases line, lowering tension by 6; use it while the fish is left of the green band, and keep the line from going slack.
+abfig07	Give Line VII							Give Line VII: one click runs a short bar and then releases line, lowering tension by 7; use it while the fish is left of the green band, and keep the line from going slack.
+abfig08	Give Line VIII							Give Line VIII: one click runs a short bar and then releases line, lowering tension by 8; use it while the fish is left of the green band, and keep the line from going slack.
+abfig09	Give Line IX							Give Line IX: one click runs a short bar and then releases line, lowering tension by 9; use it while the fish is left of the green band, and keep the line from going slack.
+abfig10	Give Line X							Give Line X: one click runs a short bar and then releases line, lowering tension by 10; use it while the fish is left of the green band, and keep the line from going slack.
+abfic01	Chum I							Chum I: scatter chum of grade 1 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic02	Chum II							Chum II: scatter chum of grade 2 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic03	Chum III							Chum III: scatter chum of grade 3 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic04	Chum IV							Chum IV: scatter chum of grade 4 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic05	Chum V							Chum V: scatter chum of grade 5 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
 abcctfa01	Plan de Plat de Poisson du Lac		un	le	Plans de Plat de Poisson du Lac	des	les	Plan de création pour Plat de Poisson du Lac
 abcctfa02	Plan de Plat Fin de Poisson du Lac		un	le	Plans de Plat Fin de Poisson du Lac	des	les	Plan de création pour Plat Fin de Poisson du Lac
 abcctfa03	Plan de Plat de Poisson du Désert		un	le	Plans de Plat de Poisson du Désert	des	les	Plan de création pour Plat de Poisson du Désert
 abcctfa04	Plan de Plat Fin de Poisson du Désert		un	le	Plans de Plat Fin de Poisson du Désert	des	les	Plan de création pour Plat Fin de Poisson du Désert
-abfia06	Float Fishing VI							Float Fishing VI
-abfia07	Float Fishing VII							Float Fishing VII
-abfia08	Float Fishing VIII							Float Fishing VIII
-abfia09	Float Fishing IX							Float Fishing IX
-abfia10	Float Fishing X							Float Fishing X
-abfia11	Float Fishing XI							Float Fishing XI
-abfia12	Float Fishing XII							Float Fishing XII
-abfia13	Float Fishing XIII							Float Fishing XIII
-abfia14	Float Fishing XIV							Float Fishing XIV
-abfia15	Float Fishing XV							Float Fishing XV
-abfia16	Float Fishing XVI							Float Fishing XVI
-abfia17	Float Fishing XVII							Float Fishing XVII
-abfia18	Float Fishing XVIII							Float Fishing XVIII
-abfia19	Float Fishing XIX							Float Fishing XIX
-abfia20	Float Fishing XX							Float Fishing XX
-abfia21	Float Fishing XXI							Float Fishing XXI
-abfia22	Float Fishing XXII							Float Fishing XXII
-abfia23	Float Fishing XXIII							Float Fishing XXIII
-abfia24	Float Fishing XXIV							Float Fishing XXIV
-abfia25	Float Fishing XXV							Float Fishing XXV
-abfib06	Bottom Fishing VI							Bottom Fishing VI
-abfib07	Bottom Fishing VII							Bottom Fishing VII
-abfib08	Bottom Fishing VIII							Bottom Fishing VIII
-abfib09	Bottom Fishing IX							Bottom Fishing IX
-abfib10	Bottom Fishing X							Bottom Fishing X
-abfib11	Bottom Fishing XI							Bottom Fishing XI
-abfib12	Bottom Fishing XII							Bottom Fishing XII
-abfib13	Bottom Fishing XIII							Bottom Fishing XIII
-abfib14	Bottom Fishing XIV							Bottom Fishing XIV
-abfib15	Bottom Fishing XV							Bottom Fishing XV
-abfib16	Bottom Fishing XVI							Bottom Fishing XVI
-abfib17	Bottom Fishing XVII							Bottom Fishing XVII
-abfib18	Bottom Fishing XVIII							Bottom Fishing XVIII
-abfib19	Bottom Fishing XIX							Bottom Fishing XIX
-abfib20	Bottom Fishing XX							Bottom Fishing XX
-abfib21	Bottom Fishing XXI							Bottom Fishing XXI
-abfib22	Bottom Fishing XXII							Bottom Fishing XXII
-abfib23	Bottom Fishing XXIII							Bottom Fishing XXIII
-abfib24	Bottom Fishing XXIV							Bottom Fishing XXIV
-abfib25	Bottom Fishing XXV							Bottom Fishing XXV
-abfil06	Lure Fishing VI							Lure Fishing VI
-abfil07	Lure Fishing VII							Lure Fishing VII
-abfil08	Lure Fishing VIII							Lure Fishing VIII
-abfil09	Lure Fishing IX							Lure Fishing IX
-abfil10	Lure Fishing X							Lure Fishing X
-abfil11	Lure Fishing XI							Lure Fishing XI
-abfil12	Lure Fishing XII							Lure Fishing XII
-abfil13	Lure Fishing XIII							Lure Fishing XIII
-abfil14	Lure Fishing XIV							Lure Fishing XIV
-abfil15	Lure Fishing XV							Lure Fishing XV
-abfil16	Lure Fishing XVI							Lure Fishing XVI
-abfil17	Lure Fishing XVII							Lure Fishing XVII
-abfil18	Lure Fishing XVIII							Lure Fishing XVIII
-abfil19	Lure Fishing XIX							Lure Fishing XIX
-abfil20	Lure Fishing XX							Lure Fishing XX
-abfil21	Lure Fishing XXI							Lure Fishing XXI
-abfil22	Lure Fishing XXII							Lure Fishing XXII
-abfil23	Lure Fishing XXIII							Lure Fishing XXIII
-abfil24	Lure Fishing XXIV							Lure Fishing XXIV
-abfil25	Lure Fishing XXV							Lure Fishing XXV
-abfis04	Strike IV							Strike IV
-abfis05	Strike V							Strike V
-abfis06	Strike VI							Strike VI
-abfis07	Strike VII							Strike VII
-abfis08	Strike VIII							Strike VIII
-abfis09	Strike IX							Strike IX
-abfis10	Strike X							Strike X
-abfis11	Strike XI							Strike XI
-abfis12	Strike XII							Strike XII
-abfis13	Strike XIII							Strike XIII
-abfis14	Strike XIV							Strike XIV
-abfis15	Strike XV							Strike XV
-abfis16	Strike XVI							Strike XVI
-abfis17	Strike XVII							Strike XVII
-abfis18	Strike XVIII							Strike XVIII
-abfis19	Strike XIX							Strike XIX
-abfis20	Strike XX							Strike XX
-abfis21	Strike XXI							Strike XXI
-abfis22	Strike XXII							Strike XXII
-abfis23	Strike XXIII							Strike XXIII
-abfis24	Strike XXIV							Strike XXIV
-abfis25	Strike XXV							Strike XXV
-abfir11	Reel In XI							Reel In XI
-abfir12	Reel In XII							Reel In XII
-abfir13	Reel In XIII							Reel In XIII
-abfir14	Reel In XIV							Reel In XIV
-abfir15	Reel In XV							Reel In XV
-abfir16	Reel In XVI							Reel In XVI
-abfir17	Reel In XVII							Reel In XVII
-abfir18	Reel In XVIII							Reel In XVIII
-abfir19	Reel In XIX							Reel In XIX
-abfir20	Reel In XX							Reel In XX
-abfir21	Reel In XXI							Reel In XXI
-abfir22	Reel In XXII							Reel In XXII
-abfir23	Reel In XXIII							Reel In XXIII
-abfir24	Reel In XXIV							Reel In XXIV
-abfir25	Reel In XXV							Reel In XXV
-abfig11	Give Line XI							Give Line XI
-abfig12	Give Line XII							Give Line XII
-abfig13	Give Line XIII							Give Line XIII
-abfig14	Give Line XIV							Give Line XIV
-abfig15	Give Line XV							Give Line XV
-abfig16	Give Line XVI							Give Line XVI
-abfig17	Give Line XVII							Give Line XVII
-abfig18	Give Line XVIII							Give Line XVIII
-abfig19	Give Line XIX							Give Line XIX
-abfig20	Give Line XX							Give Line XX
-abfig21	Give Line XXI							Give Line XXI
-abfig22	Give Line XXII							Give Line XXII
-abfig23	Give Line XXIII							Give Line XXIII
-abfig24	Give Line XXIV							Give Line XXIV
-abfig25	Give Line XXV							Give Line XXV
-abfic06	Chum VI							Chum VI
-abfic07	Chum VII							Chum VII
-abfic08	Chum VIII							Chum VIII
-abfic09	Chum IX							Chum IX
-abfic10	Chum X							Chum X
-abfic11	Chum XI							Chum XI
-abfic12	Chum XII							Chum XII
-abfic13	Chum XIII							Chum XIII
-abfic14	Chum XIV							Chum XIV
-abfic15	Chum XV							Chum XV
-abfic16	Chum XVI							Chum XVI
-abfic17	Chum XVII							Chum XVII
-abfic18	Chum XVIII							Chum XVIII
-abfic19	Chum XIX							Chum XIX
-abfic20	Chum XX							Chum XX
-abfic21	Chum XXI							Chum XXI
-abfic22	Chum XXII							Chum XXII
-abfic23	Chum XXIII							Chum XXIII
-abfic24	Chum XXIV							Chum XXIV
-abfic25	Chum XXV							Chum XXV
+abfia06	Float Fishing VI							Float Fishing VI: cast a float into calm water for fish of quality 51-60; needs a rod of quality 60 or better. Low focus cost, forgiving strike window.
+abfia07	Float Fishing VII							Float Fishing VII: cast a float into calm water for fish of quality 51-70; needs a rod of quality 70 or better. Low focus cost, forgiving strike window.
+abfia08	Float Fishing VIII							Float Fishing VIII: cast a float into calm water for fish of quality 51-80; needs a rod of quality 80 or better. Low focus cost, forgiving strike window.
+abfia09	Float Fishing IX							Float Fishing IX: cast a float into calm water for fish of quality 51-90; needs a rod of quality 90 or better. Low focus cost, forgiving strike window.
+abfia10	Float Fishing X							Float Fishing X: cast a float into calm water for fish of quality 51-100; needs a rod of quality 100 or better. Low focus cost, forgiving strike window.
+abfia11	Float Fishing XI							Float Fishing XI: cast a float into calm water for fish of quality 101-110; needs a rod of quality 110 or better. Low focus cost, forgiving strike window.
+abfia12	Float Fishing XII							Float Fishing XII: cast a float into calm water for fish of quality 101-120; needs a rod of quality 120 or better. Low focus cost, forgiving strike window.
+abfia13	Float Fishing XIII							Float Fishing XIII: cast a float into calm water for fish of quality 101-130; needs a rod of quality 130 or better. Low focus cost, forgiving strike window.
+abfia14	Float Fishing XIV							Float Fishing XIV: cast a float into calm water for fish of quality 101-140; needs a rod of quality 140 or better. Low focus cost, forgiving strike window.
+abfia15	Float Fishing XV							Float Fishing XV: cast a float into calm water for fish of quality 101-150; needs a rod of quality 150 or better. Low focus cost, forgiving strike window.
+abfia16	Float Fishing XVI							Float Fishing XVI: cast a float into calm water for fish of quality 151-160; needs a rod of quality 160 or better. Low focus cost, forgiving strike window.
+abfia17	Float Fishing XVII							Float Fishing XVII: cast a float into calm water for fish of quality 151-170; needs a rod of quality 170 or better. Low focus cost, forgiving strike window.
+abfia18	Float Fishing XVIII							Float Fishing XVIII: cast a float into calm water for fish of quality 151-180; needs a rod of quality 180 or better. Low focus cost, forgiving strike window.
+abfia19	Float Fishing XIX							Float Fishing XIX: cast a float into calm water for fish of quality 151-190; needs a rod of quality 190 or better. Low focus cost, forgiving strike window.
+abfia20	Float Fishing XX							Float Fishing XX: cast a float into calm water for fish of quality 151-200; needs a rod of quality 200 or better. Low focus cost, forgiving strike window.
+abfia21	Float Fishing XXI							Float Fishing XXI: cast a float into calm water for fish of quality 201-210; needs a rod of quality 210 or better. Low focus cost, forgiving strike window.
+abfia22	Float Fishing XXII							Float Fishing XXII: cast a float into calm water for fish of quality 201-220; needs a rod of quality 220 or better. Low focus cost, forgiving strike window.
+abfia23	Float Fishing XXIII							Float Fishing XXIII: cast a float into calm water for fish of quality 201-230; needs a rod of quality 230 or better. Low focus cost, forgiving strike window.
+abfia24	Float Fishing XXIV							Float Fishing XXIV: cast a float into calm water for fish of quality 201-240; needs a rod of quality 240 or better. Low focus cost, forgiving strike window.
+abfia25	Float Fishing XXV							Float Fishing XXV: cast a float into calm water for fish of quality 201-250; needs a rod of quality 250 or better. Low focus cost, forgiving strike window.
+abfib06	Bottom Fishing VI							Bottom Fishing VI: fish the bed for fish of quality 51-60; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 60 or better.
+abfib07	Bottom Fishing VII							Bottom Fishing VII: fish the bed for fish of quality 51-70; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 70 or better.
+abfib08	Bottom Fishing VIII							Bottom Fishing VIII: fish the bed for fish of quality 51-80; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 80 or better.
+abfib09	Bottom Fishing IX							Bottom Fishing IX: fish the bed for fish of quality 51-90; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 90 or better.
+abfib10	Bottom Fishing X							Bottom Fishing X: fish the bed for fish of quality 51-100; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 100 or better.
+abfib11	Bottom Fishing XI							Bottom Fishing XI: fish the bed for fish of quality 101-110; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 110 or better.
+abfib12	Bottom Fishing XII							Bottom Fishing XII: fish the bed for fish of quality 101-120; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 120 or better.
+abfib13	Bottom Fishing XIII							Bottom Fishing XIII: fish the bed for fish of quality 101-130; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 130 or better.
+abfib14	Bottom Fishing XIV							Bottom Fishing XIV: fish the bed for fish of quality 101-140; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 140 or better.
+abfib15	Bottom Fishing XV							Bottom Fishing XV: fish the bed for fish of quality 101-150; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 150 or better.
+abfib16	Bottom Fishing XVI							Bottom Fishing XVI: fish the bed for fish of quality 151-160; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 160 or better.
+abfib17	Bottom Fishing XVII							Bottom Fishing XVII: fish the bed for fish of quality 151-170; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 170 or better.
+abfib18	Bottom Fishing XVIII							Bottom Fishing XVIII: fish the bed for fish of quality 151-180; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 180 or better.
+abfib19	Bottom Fishing XIX							Bottom Fishing XIX: fish the bed for fish of quality 151-190; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 190 or better.
+abfib20	Bottom Fishing XX							Bottom Fishing XX: fish the bed for fish of quality 151-200; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 200 or better.
+abfib21	Bottom Fishing XXI							Bottom Fishing XXI: fish the bed for fish of quality 201-210; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 210 or better.
+abfib22	Bottom Fishing XXII							Bottom Fishing XXII: fish the bed for fish of quality 201-220; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 220 or better.
+abfib23	Bottom Fishing XXIII							Bottom Fishing XXIII: fish the bed for fish of quality 201-230; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 230 or better.
+abfib24	Bottom Fishing XXIV							Bottom Fishing XXIV: fish the bed for fish of quality 201-240; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 240 or better.
+abfib25	Bottom Fishing XXV							Bottom Fishing XXV: fish the bed for fish of quality 201-250; bites are slower and cost more focus, but the method's quality bias raises catch quality; needs a rod of quality 250 or better.
+abfil06	Lure Fishing VI							Lure Fishing VI: work a lure for fish of quality 51-60; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 60 or better.
+abfil07	Lure Fishing VII							Lure Fishing VII: work a lure for fish of quality 51-70; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 70 or better.
+abfil08	Lure Fishing VIII							Lure Fishing VIII: work a lure for fish of quality 51-80; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 80 or better.
+abfil09	Lure Fishing IX							Lure Fishing IX: work a lure for fish of quality 51-90; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 90 or better.
+abfil10	Lure Fishing X							Lure Fishing X: work a lure for fish of quality 51-100; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 100 or better.
+abfil11	Lure Fishing XI							Lure Fishing XI: work a lure for fish of quality 101-110; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 110 or better.
+abfil12	Lure Fishing XII							Lure Fishing XII: work a lure for fish of quality 101-120; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 120 or better.
+abfil13	Lure Fishing XIII							Lure Fishing XIII: work a lure for fish of quality 101-130; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 130 or better.
+abfil14	Lure Fishing XIV							Lure Fishing XIV: work a lure for fish of quality 101-140; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 140 or better.
+abfil15	Lure Fishing XV							Lure Fishing XV: work a lure for fish of quality 101-150; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 150 or better.
+abfil16	Lure Fishing XVI							Lure Fishing XVI: work a lure for fish of quality 151-160; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 160 or better.
+abfil17	Lure Fishing XVII							Lure Fishing XVII: work a lure for fish of quality 151-170; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 170 or better.
+abfil18	Lure Fishing XVIII							Lure Fishing XVIII: work a lure for fish of quality 151-180; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 180 or better.
+abfil19	Lure Fishing XIX							Lure Fishing XIX: work a lure for fish of quality 151-190; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 190 or better.
+abfil20	Lure Fishing XX							Lure Fishing XX: work a lure for fish of quality 151-200; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 200 or better.
+abfil21	Lure Fishing XXI							Lure Fishing XXI: work a lure for fish of quality 201-210; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 210 or better.
+abfil22	Lure Fishing XXII							Lure Fishing XXII: work a lure for fish of quality 201-220; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 220 or better.
+abfil23	Lure Fishing XXIII							Lure Fishing XXIII: work a lure for fish of quality 201-230; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 230 or better.
+abfil24	Lure Fishing XXIV							Lure Fishing XXIV: work a lure for fish of quality 201-240; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 240 or better.
+abfil25	Lure Fishing XXV							Lure Fishing XXV: work a lure for fish of quality 201-250; fastest bites, highest focus cost, narrowest strike window; needs a rod of quality 250 or better.
+abfis04	Strike IV							Strike IV: set the hook on a bite; strike window x1.39, catch quality bonus 4.
+abfis05	Strike V							Strike V: set the hook on a bite; strike window x1.35, catch quality bonus 5.
+abfis06	Strike VI							Strike VI: set the hook on a bite; strike window x1.32, catch quality bonus 6.
+abfis07	Strike VII							Strike VII: set the hook on a bite; strike window x1.28, catch quality bonus 8.
+abfis08	Strike VIII							Strike VIII: set the hook on a bite; strike window x1.25, catch quality bonus 9.
+abfis09	Strike IX							Strike IX: set the hook on a bite; strike window x1.21, catch quality bonus 10.
+abfis10	Strike X							Strike X: set the hook on a bite; strike window x1.18, catch quality bonus 11.
+abfis11	Strike XI							Strike XI: set the hook on a bite; strike window x1.14, catch quality bonus 13.
+abfis12	Strike XII							Strike XII: set the hook on a bite; strike window x1.11, catch quality bonus 14.
+abfis13	Strike XIII							Strike XIII: set the hook on a bite; strike window x1.07, catch quality bonus 15.
+abfis14	Strike XIV							Strike XIV: set the hook on a bite; strike window x1.03, catch quality bonus 16.
+abfis15	Strike XV							Strike XV: set the hook on a bite; strike window x1.0, catch quality bonus 18.
+abfis16	Strike XVI							Strike XVI: set the hook on a bite; strike window x0.96, catch quality bonus 19.
+abfis17	Strike XVII							Strike XVII: set the hook on a bite; strike window x0.93, catch quality bonus 20.
+abfis18	Strike XVIII							Strike XVIII: set the hook on a bite; strike window x0.89, catch quality bonus 21.
+abfis19	Strike XIX							Strike XIX: set the hook on a bite; strike window x0.86, catch quality bonus 23.
+abfis20	Strike XX							Strike XX: set the hook on a bite; strike window x0.82, catch quality bonus 24.
+abfis21	Strike XXI							Strike XXI: set the hook on a bite; strike window x0.79, catch quality bonus 25.
+abfis22	Strike XXII							Strike XXII: set the hook on a bite; strike window x0.75, catch quality bonus 26.
+abfis23	Strike XXIII							Strike XXIII: set the hook on a bite; strike window x0.72, catch quality bonus 28.
+abfis24	Strike XXIV							Strike XXIV: set the hook on a bite; strike window x0.68, catch quality bonus 29.
+abfis25	Strike XXV							Strike XXV: set the hook on a bite; strike window x0.65, catch quality bonus 30.
+abfir11	Reel In XI							Reel In XI: one click runs a short bar and then raises tension by 11; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir12	Reel In XII							Reel In XII: one click runs a short bar and then raises tension by 12; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir13	Reel In XIII							Reel In XIII: one click runs a short bar and then raises tension by 13; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir14	Reel In XIV							Reel In XIV: one click runs a short bar and then raises tension by 14; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir15	Reel In XV							Reel In XV: one click runs a short bar and then raises tension by 15; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir16	Reel In XVI							Reel In XVI: one click runs a short bar and then raises tension by 16; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir17	Reel In XVII							Reel In XVII: one click runs a short bar and then raises tension by 17; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir18	Reel In XVIII							Reel In XVIII: one click runs a short bar and then raises tension by 18; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir19	Reel In XIX							Reel In XIX: one click runs a short bar and then raises tension by 19; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir20	Reel In XX							Reel In XX: one click runs a short bar and then raises tension by 20; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir21	Reel In XXI							Reel In XXI: one click runs a short bar and then raises tension by 21; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir22	Reel In XXII							Reel In XXII: one click runs a short bar and then raises tension by 22; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir23	Reel In XXIII							Reel In XXIII: one click runs a short bar and then raises tension by 23; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir24	Reel In XXIV							Reel In XXIV: one click runs a short bar and then raises tension by 24; use it while the fish is right of the green band. A tired fish lands on this click.
+abfir25	Reel In XXV							Reel In XXV: one click runs a short bar and then raises tension by 25; use it while the fish is right of the green band. A tired fish lands on this click.
+abfig11	Give Line XI							Give Line XI: one click runs a short bar and then releases line, lowering tension by 11; use it while the fish is left of the green band, and keep the line from going slack.
+abfig12	Give Line XII							Give Line XII: one click runs a short bar and then releases line, lowering tension by 12; use it while the fish is left of the green band, and keep the line from going slack.
+abfig13	Give Line XIII							Give Line XIII: one click runs a short bar and then releases line, lowering tension by 13; use it while the fish is left of the green band, and keep the line from going slack.
+abfig14	Give Line XIV							Give Line XIV: one click runs a short bar and then releases line, lowering tension by 14; use it while the fish is left of the green band, and keep the line from going slack.
+abfig15	Give Line XV							Give Line XV: one click runs a short bar and then releases line, lowering tension by 15; use it while the fish is left of the green band, and keep the line from going slack.
+abfig16	Give Line XVI							Give Line XVI: one click runs a short bar and then releases line, lowering tension by 16; use it while the fish is left of the green band, and keep the line from going slack.
+abfig17	Give Line XVII							Give Line XVII: one click runs a short bar and then releases line, lowering tension by 17; use it while the fish is left of the green band, and keep the line from going slack.
+abfig18	Give Line XVIII							Give Line XVIII: one click runs a short bar and then releases line, lowering tension by 18; use it while the fish is left of the green band, and keep the line from going slack.
+abfig19	Give Line XIX							Give Line XIX: one click runs a short bar and then releases line, lowering tension by 19; use it while the fish is left of the green band, and keep the line from going slack.
+abfig20	Give Line XX							Give Line XX: one click runs a short bar and then releases line, lowering tension by 20; use it while the fish is left of the green band, and keep the line from going slack.
+abfig21	Give Line XXI							Give Line XXI: one click runs a short bar and then releases line, lowering tension by 21; use it while the fish is left of the green band, and keep the line from going slack.
+abfig22	Give Line XXII							Give Line XXII: one click runs a short bar and then releases line, lowering tension by 22; use it while the fish is left of the green band, and keep the line from going slack.
+abfig23	Give Line XXIII							Give Line XXIII: one click runs a short bar and then releases line, lowering tension by 23; use it while the fish is left of the green band, and keep the line from going slack.
+abfig24	Give Line XXIV							Give Line XXIV: one click runs a short bar and then releases line, lowering tension by 24; use it while the fish is left of the green band, and keep the line from going slack.
+abfig25	Give Line XXV							Give Line XXV: one click runs a short bar and then releases line, lowering tension by 25; use it while the fish is left of the green band, and keep the line from going slack.
+abfic06	Chum VI							Chum VI: scatter chum of grade 6 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic07	Chum VII							Chum VII: scatter chum of grade 7 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic08	Chum VIII							Chum VIII: scatter chum of grade 8 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic09	Chum IX							Chum IX: scatter chum of grade 9 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic10	Chum X							Chum X: scatter chum of grade 10 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic11	Chum XI							Chum XI: scatter chum of grade 11 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic12	Chum XII							Chum XII: scatter chum of grade 12 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic13	Chum XIII							Chum XIII: scatter chum of grade 13 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic14	Chum XIV							Chum XIV: scatter chum of grade 14 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic15	Chum XV							Chum XV: scatter chum of grade 15 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic16	Chum XVI							Chum XVI: scatter chum of grade 16 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic17	Chum XVII							Chum XVII: scatter chum of grade 17 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic18	Chum XVIII							Chum XVIII: scatter chum of grade 18 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic19	Chum XIX							Chum XIX: scatter chum of grade 19 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic20	Chum XX							Chum XX: scatter chum of grade 20 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic21	Chum XXI							Chum XXI: scatter chum of grade 21 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic22	Chum XXII							Chum XXII: scatter chum of grade 22 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic23	Chum XXIII							Chum XXIII: scatter chum of grade 23 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic24	Chum XXIV							Chum XXIV: scatter chum of grade 24 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.
+abfic25	Chum XXV							Chum XXV: scatter chum of grade 25 at the spot; while it works, bites come stronger and landed fish gain catch quality. Needs chum in the left hand.

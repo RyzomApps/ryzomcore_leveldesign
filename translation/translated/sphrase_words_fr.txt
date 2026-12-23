@@ -4059,183 +4059,183 @@ _BC44A3884092BD8F	abctmea42_tts_3	Plan de bâton d'apprivoisement tryker/Qlt Hau
 _CDC5F2EA815D9F27	abczmea40_zts	Plan de bâton d'apprivoisement zoraï		un	le				Plan pour bâton d'apprivoisement zoraï.
 _A14AC9BD889A5245	abczmea41_zts_2	Plan de bâton d'apprivoisement zoraï/Qlt Moyenne		un	le				Plan pour bâton d'apprivoisement zoraï de qualité moyenne.
 _4064DEBC27D956EF	abczmea42_zts_3	Plan de bâton d'apprivoisement zoraï/Qlt Haute		un	le				Plan pour bâton d'apprivoisement zoraï de qualité haute.
-_601F290DA244A330	abfia01	Pêche au flotteur I							Pêche au flotteur I.
+_D4396EC051D78E2C	abfia01	Pêche au flotteur I							Pêche au flotteur I : pêcher au flotteur en eau calme ; poissons de qualité 1-10 ; nécessite une canne de qualité 10 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
 _407EEDA97AB17430	abcctea01	Plan de Canne à Pêche		un	le	Plans de Canne à Pêche	des	les	Plan de création pour Canne à Pêche
-_465E4D09DA773CE1	abfia02	Pêche au flotteur II							Pêche au flotteur II.
-_43EE3D376B55FE7C	abfia03	Pêche au flotteur III							Pêche au flotteur III.
-_465E4D09DA393CE1	abfia04	Pêche au flotteur IV							Pêche au flotteur IV.
-_601F290DA284D73D	abfia05	Pêche au flotteur V							Pêche au flotteur V.
-_46206D25D403C00A	abfib01	Pêche au fond I							Pêche au fond I.
-_471085371F1F1213	abfib02	Pêche au fond II							Pêche au fond II.
-_0704CE1B4C773613	abfib03	Pêche au fond III							Pêche au fond III.
-_47108544623F1213	abfib04	Pêche au fond IV							Pêche au fond IV.
-_46206D25D4E5C00A	abfib05	Pêche au fond V							Pêche au fond V.
-_C42A0B0B6437376E	abfil01	Pêche au leurre I							Pêche au leurre I.
-_4D363D1FE4A457AD	abfil02	Pêche au leurre II							Pêche au leurre II.
-_7AFE8D1D5AC9548A	abfil03	Pêche au leurre III							Pêche au leurre III.
-_4D363D1FE4C48BBA	abfil04	Pêche au leurre IV							Pêche au leurre IV.
-_C4FB0B0B6477377B	abfil05	Pêche au leurre V							Pêche au leurre V.
-_EA28B4AB1D70846D	abfis01	Ferrage I							Ferrage I.
-_2749A87104BCA2AC	abfis02	Ferrage II							Ferrage II.
-_28D7C4670AB386A3	abfis03	Ferrage III							Ferrage III.
-_16A838613AFE6744	abfir01	Moulinage I							Moulinage I.
-_13168C2F1D4F9289	abfir02	Moulinage II							Moulinage II.
-_0DE5C37DD15DAF69	abfir03	Moulinage III							Moulinage III.
-_13E78C3C1D6F9289	abfir04	Moulinage IV							Moulinage IV.
-_16A8386E7E3E6744	abfir05	Moulinage V							Moulinage V.
-_1316C02F608F9289	abfir06	Moulinage VI							Moulinage VI.
-_0DB6C37D149DAF69	abfir07	Moulinage VII							Moulinage VII.
-_8BC2FC5889DF3369	abfir08	Moulinage VIII							Moulinage VIII.
-_13078C3E1DBF9289	abfir09	Moulinage IX							Moulinage IX.
-_16A83870BEFE6B44	abfir10	Moulinage X							Moulinage X.
-_C4864053D6217F72	abfig01	Don de fil I							Don de fil I.
-_8C362C368AF3633C	abfig02	Don de fil II							Don de fil II.
-_4FE6B853D5148A5F	abfig03	Don de fil III							Don de fil III.
-_8C072C368AE4633C	abfig04	Don de fil IV							Don de fil IV.
-_C4867453D6617F7F	abfig05	Don de fil V							Don de fil V.
-_8C3660368A33973C	abfig06	Don de fil VI							Don de fil VI.
-_4FE6EC53D5258A5F	abfig07	Don de fil VII							Don de fil VII.
-_0EA860985C01176A	abfig08	Don de fil VIII							Don de fil VIII.
-_8C272C368A54633C	abfig09	Don de fil IX							Don de fil IX.
-_C4867C53D6118381	abfig10	Don de fil X							Don de fil X.
-_D404A26657311B83	abfic01	Amorçage I							Amorçage I.
-_4041A0A7DED40B38	abfic02	Amorçage II							Amorçage II.
-_42A8CC93128FD625	abfic03	Amorçage III							Amorçage III.
-_C141A0A7DEF43F45	abfic04	Amorçage IV							Amorçage IV.
-_D4D5B2669A711B90	abfic05	Amorçage V							Amorçage V.
+_43F29E9C8281BACE	abfia02	Pêche au flotteur II							Pêche au flotteur II : pêcher au flotteur en eau calme ; poissons de qualité 1-20 ; nécessite une canne de qualité 20 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_F2813033DF8F432F	abfia03	Pêche au flotteur III							Pêche au flotteur III : pêcher au flotteur en eau calme ; poissons de qualité 1-30 ; nécessite une canne de qualité 30 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_43F29E9C0343BAD0	abfia04	Pêche au flotteur IV							Pêche au flotteur IV : pêcher au flotteur en eau calme ; poissons de qualité 1-40 ; nécessite une canne de qualité 40 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_D4796EC05117D239	abfia05	Pêche au flotteur V							Pêche au flotteur V : pêcher au flotteur en eau calme ; poissons de qualité 1-50 ; nécessite une canne de qualité 50 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_733ED45199E835D0	abfib01	Pêche au fond I							Pêche au fond I : pêcher au fond ; poissons de qualité 1-10 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 10 ou meilleure.
+_B93D63EF4104586D	abfib02	Pêche au fond II							Pêche au fond II : pêcher au fond ; poissons de qualité 1-20 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 20 ou meilleure.
+_CCE943E37995A53F	abfib03	Pêche au fond III							Pêche au fond III : pêcher au fond ; poissons de qualité 1-30 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 30 ou meilleure.
+_3A3D63FC8444586D	abfib04	Pêche au fond IV							Pêche au fond IV : pêcher au fond ; poissons de qualité 1-40 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 40 ou meilleure.
+_733EE45199CA35D4	abfib05	Pêche au fond V							Pêche au fond V : pêcher au fond ; poissons de qualité 1-50 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 50 ou meilleure.
+_5EE47318ECE107C2	abfil01	Pêche au leurre I							Pêche au leurre I : pêcher au leurre ; poissons de qualité 1-10 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 10 ou meilleure.
+_7E612E159B3475B3	abfil02	Pêche au leurre II							Pêche au leurre II : pêcher au leurre ; poissons de qualité 1-20 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 20 ou meilleure.
+_82C85D71F483BC97	abfil03	Pêche au leurre III							Pêche au leurre III : pêcher au leurre ; poissons de qualité 1-30 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 30 ou meilleure.
+_7E6136179B54A9C0	abfil04	Pêche au leurre IV							Pêche au leurre IV : pêcher au leurre ; poissons de qualité 1-40 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 40 ou meilleure.
+_5EB57318ED6107CF	abfil05	Pêche au leurre V							Pêche au leurre V : pêcher au leurre ; poissons de qualité 1-50 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 50 ou meilleure.
+_52467E687198370D	abfis01	Ferrage I							Ferrage I : ferrer sur un aboiement ; fenêtre x1.5, bonus de qualité de capture 0.
+_9AC9B164B192D65F	abfis02	Ferrage II							Ferrage II : ferrer sur un aboiement ; fenêtre x1.46, bonus de qualité de capture 1.
+_163382329A2BE8B9	abfis03	Ferrage III							Ferrage III : ferrer sur un aboiement ; fenêtre x1.42, bonus de qualité de capture 3.
+_600E7E4E3D7CC646	abfir01	Moulinage I							Moulinage I : un clic lance une courte barre puis augmente la tension de 1 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_6340F6B1AECA9C4A	abfir02	Moulinage II							Moulinage II : un clic lance une courte barre puis augmente la tension de 2 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_5C66EBE81BC3FD56	abfir03	Moulinage III							Moulinage III : un clic lance une courte barre puis augmente la tension de 3 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_E411F6BEAEEA9C4A	abfir04	Moulinage IV							Moulinage IV : un clic lance une courte barre puis augmente la tension de 4 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_600E8E5B80BCC646	abfir05	Moulinage V							Moulinage V : un clic lance une courte barre puis augmente la tension de 5 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_64402AB1F10A9C4A	abfir06	Moulinage VI							Moulinage VI : un clic lance une courte barre puis augmente la tension de 6 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_5C37EBE85E030D56	abfir07	Moulinage VII							Moulinage VII : un clic lance une courte barre puis augmente la tension de 7 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_B8D39F7B5B099DEB	abfir08	Moulinage VIII							Moulinage VIII : un clic lance une courte barre puis augmente la tension de 8 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_2531F6C0AE3A9C4A	abfir09	Moulinage IX							Moulinage IX : un clic lance une courte barre puis augmente la tension de 9 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_0044196C7697AAA2	abfir10	Moulinage X							Moulinage X : un clic lance une courte barre puis augmente la tension de 10 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_DFAE8A6756014242	abfig01	Don de fil I							Don de fil I : un clic lance une courte barre puis rend du fil, la tension baisse de 1 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_EBDF31F172688828	abfig02	Don de fil II							Don de fil II : un clic lance une courte barre puis rend du fil, la tension baisse de 2 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_680C0023F03CD473	abfig03	Don de fil III							Don de fil III : un clic lance une courte barre puis rend du fil, la tension baisse de 3 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_EBB031F372598828	abfig04	Don de fil IV							Don de fil IV : un clic lance une courte barre puis rend du fil, la tension baisse de 4 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_DFAEBE675681424F	abfig05	Don de fil V							Don de fil V : un clic lance une courte barre puis rend du fil, la tension baisse de 5 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_EBDF65F572A8BC28	abfig06	Don de fil VI							Don de fil VI : un clic lance une courte barre puis rend du fil, la tension baisse de 6 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_684C3423F04DD473	abfig07	Don de fil VII							Don de fil VII : un clic lance une courte barre puis rend du fil, la tension baisse de 7 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_4E1D8584BBAA1C2B	abfig08	Don de fil VIII							Don de fil VIII : un clic lance une courte barre puis rend du fil, la tension baisse de 8 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_EBD031F872C98828	abfig09	Don de fil IX							Don de fil IX : un clic lance une courte barre puis rend du fil, la tension baisse de 9 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_B0A227C960C5045B	abfig10	Don de fil X							Don de fil X : un clic lance une courte barre puis rend du fil, la tension baisse de 10 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_37BBA6C398257075	abfic01	Amorçage I							Amorçage I : amorcer la zone de pêche avec une amorce de rang 1 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_DD60FF60CE3EAB0E	abfic02	Amorçage II							Amorçage II : amorcer la zone de pêche avec une amorce de rang 2 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_D59ED6FAF546D282	abfic03	Amorçage III							Amorçage III : amorcer la zone de pêche avec une amorce de rang 3 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_DD60FF60CE5EE71B	abfic04	Amorçage IV							Amorçage IV : amorcer la zone de pêche avec une amorce de rang 4 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_388CA6C398657082	abfic05	Amorçage V							Amorçage V : amorcer la zone de pêche avec une amorce de rang 5 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
 _8B36043170541AD1	abcctfa01	Plan de Plat de Poisson du Lac		un	le	Plans de Plat de Poisson du Lac	des	les	Plan de création pour Plat de Poisson du Lac
 _54A9FA972DDD7663	abcctfa02	Plan de Plat Fin de Poisson du Lac		un	le	Plans de Plat Fin de Poisson du Lac	des	les	Plan de création pour Plat Fin de Poisson du Lac
 _2D98D4B008EC63D4	abcctfa03	Plan de Plat de Poisson du Désert		un	le	Plans de Plat de Poisson du Désert	des	les	Plan de création pour Plat de Poisson du Désert
 _80724639B2F22F20	abcctfa04	Plan de Plat Fin de Poisson du Désert		un	le	Plans de Plat Fin de Poisson du Désert	des	les	Plan de création pour Plat Fin de Poisson du Désert
-_465E4D09DAB7A4E1	abfia06	Pêche au flotteur VI							Pêche au flotteur VI.
-_43EE3D376B66327C	abfia07	Pêche au flotteur VII							Pêche au flotteur VII.
-_8542F630E5B1A070	abfia08	Pêche au flotteur VIII							Pêche au flotteur VIII.
-_465E4D09DAC93CE1	abfia09	Pêche au flotteur IX							Pêche au flotteur IX.
-_601F290DA234E33F	abfia10	Pêche au flotteur X							Pêche au flotteur X.
-_465E4D09DA67B8E1	abfia11	Pêche au flotteur XI							Pêche au flotteur XI.
-_43EE3D376B363E7C	abfia12	Pêche au flotteur XII							Pêche au flotteur XII.
-_8542F6306661AC70	abfia13	Pêche au flotteur XIII							Pêche au flotteur XIII.
-_43EE3D44AE563E7C	abfia14	Pêche au flotteur XIV							Pêche au flotteur XIV.
-_465E4D09DA49B8E1	abfia15	Pêche au flotteur XV							Pêche au flotteur XV.
-_43EE3D37AE473E7C	abfia16	Pêche au flotteur XVI							Pêche au flotteur XVI.
-_8542F63D6672AC70	abfia17	Pêche au flotteur XVII							Pêche au flotteur XVII.
-_D7910E1CCF3B7CC2	abfia18	Pêche au flotteur XVIII							Pêche au flotteur XVIII.
-_43EE3D462FA63E7C	abfia19	Pêche au flotteur XIX							Pêche au flotteur XIX.
-_465E4D09DA39BCE1	abfia20	Pêche au flotteur XX							Pêche au flotteur XX.
-_43EE3D372F17427C	abfia21	Pêche au flotteur XXI							Pêche au flotteur XXI.
-_8542F63F6642B070	abfia22	Pêche au flotteur XXII							Pêche au flotteur XXII.
-_D791161CCF0B80C2	abfia23	Pêche au flotteur XXIII							Pêche au flotteur XXIII.
-_8513F64C6662B070	abfia24	Pêche au flotteur XXIV							Pêche au flotteur XXIV.
-_43EE3D447257427C	abfia25	Pêche au flotteur XXV							Pêche au flotteur XXV.
-_4710853762301213	abfib06	Pêche au fond VI							Pêche au fond VI.
-_0704CE284C883613	abfib07	Pêche au fond VII							Pêche au fond VII.
-_D99192CC7028365B	abfib08	Pêche au fond VIII							Pêche au fond VIII.
-_47108546E38F1213	abfib09	Pêche au fond IX							Pêche au fond IX.
-_46206D25D4D5C40A	abfib10	Pêche au fond X							Pêche au fond X.
-_47108537E3001613	abfib11	Pêche au fond XI							Pêche au fond XI.
-_0704CE2A4C583A13	abfib12	Pêche au fond XII							Pêche au fond XII.
-_D9919ACC70F83A5B	abfib13	Pêche au fond XIII							Pêche au fond XIII.
-_07D5CE374C783A13	abfib14	Pêche au fond XIV							Pêche au fond XIV.
-_4710854426401613	abfib15	Pêche au fond XV							Pêche au fond XV.
-_0704022A8F983A13	abfib16	Pêche au fond XVI							Pêche au fond XVI.
-_D9629ACCB3383A5B	abfib17	Pêche au fond XVII							Pêche au fond XVII.
-_4FC02060F5DD5B61	abfib18	Pêche au fond XVIII							Pêche au fond XVIII.
-_07F5CE394CC83A13	abfib19	Pêche au fond XIX							Pêche au fond XIX.
-_47108546A7F01A13	abfib20	Pêche au fond XX							Pêche au fond XX.
-_07040A2A10483E13	abfib21	Pêche au fond XXI							Pêche au fond XXI.
-_D9829ACC34E83E5B	abfib22	Pêche au fond XXII							Pêche au fond XXII.
-_D0C02060768D5F61	abfib23	Pêche au fond XXIII							Pêche au fond XXIII.
-_D982CECC34083E68	abfib24	Pêche au fond XXIV							Pêche au fond XXIV.
-_07D50A3710883E13	abfib25	Pêche au fond XXV							Pêche au fond XXV.
-_90363D1FE4E457BA	abfil06	Pêche au leurre VI							Pêche au leurre VI.
-_7AFE8D1D5A0954A4	abfil07	Pêche au leurre VII							Pêche au leurre VII.
-_9C3F853CAD78FC48	abfil08	Pêche au leurre VIII							Pêche au leurre VIII.
-_4D363D1FE41493BC	abfil09	Pêche au leurre IX							Pêche au leurre IX.
-_C41B0B0B64273B7D	abfil10	Pêche au leurre X							Pêche au leurre X.
-_11363D1FE4945BBC	abfil11	Pêche au leurre XI							Pêche au leurre XI.
-_7AFE8D1D5AB958A8	abfil12	Pêche au leurre XII							Pêche au leurre XII.
-_9C3F853CAD28084A	abfil13	Pêche au leurre XIII							Pêche au leurre XIII.
-_7AFE8D1D5A7B58A8	abfil14	Pêche au leurre XIV							Pêche au leurre XIV.
-_11363D1FE4D48FC9	abfil15	Pêche au leurre XV							Pêche au leurre XV.
-_7AFE8D1D5AF9C0A8	abfil16	Pêche au leurre XVI							Pêche au leurre XVI.
-_9C3F853CAD393C4A	abfil17	Pêche au leurre XVII							Pêche au leurre XVII.
-_A1B302446E37C2D6	abfil18	Pêche au leurre XVIII							Pêche au leurre XVIII.
-_7AFE8D1D5A0B58A8	abfil19	Pêche au leurre XIX							Pêche au leurre XIX.
-_11363D1FE4849BCB	abfil20	Pêche au leurre XX							Pêche au leurre XX.
-_7AFE8D1D5AA9D4A8	abfil21	Pêche au leurre XXI							Pêche au leurre XXI.
-_9C3F853CAD09484A	abfil22	Pêche au leurre XXII							Pêche au leurre XXII.
-_A1B30244EFE7CED6	abfil23	Pêche au leurre XXIII							Pêche au leurre XXIII.
-_9C3F8549F029484A	abfil24	Pêche au leurre XXIV							Pêche au leurre XXIV.
-_7AFE8D1D5A8BD4A8	abfil25	Pêche au leurre XXV							Pêche au leurre XXV.
-_2749A87EC8DCA2AC	abfis04	Ferrage IV							Ferrage IV.
-_EA28B4AB1D52946D	abfis05	Ferrage V							Ferrage V.
-_2749A87148CDA2AC	abfis06	Ferrage VI							Ferrage VI.
-_28D7C4740AC486A3	abfis07	Ferrage VII							Ferrage VII.
-_A3C5D03E18C46A93	abfis08	Ferrage VIII							Ferrage VIII.
-_2749A8808A2CA2AC	abfis09	Ferrage IX							Ferrage IX.
-_EA28B4AB1D42846E	abfis10	Ferrage X							Ferrage X.
-_2749A87188ADA6AC	abfis11	Ferrage XI							Ferrage XI.
-_28D7C4760A948AA3	abfis12	Ferrage XII							Ferrage XII.
-_A3C5D83E18946E93	abfis13	Ferrage XIII							Ferrage XIII.
-_28A8C4830AB48AA3	abfis14	Ferrage XIV							Ferrage XIV.
-_2749A87ECCEDA6AC	abfis15	Ferrage XV							Ferrage XV.
-_28D7F8764DD48AA3	abfis16	Ferrage XVI							Ferrage XVI.
-_A396D83E5BD46E93	abfis17	Ferrage XVII							Ferrage XVII.
-_9D15F7839B323295	abfis18	Ferrage XVIII							Ferrage XVIII.
-_28C8C4850A048AA3	abfis19	Ferrage XIX							Ferrage XIX.
-_2749A8800CADAAAC	abfis20	Ferrage XX							Ferrage XX.
-_28D70076CE848EA3	abfis21	Ferrage XXI							Ferrage XXI.
-_A3B6D83EDC847293	abfis22	Ferrage XXII							Ferrage XXII.
-_1E15F7831CE23695	abfis23	Ferrage XXIII							Ferrage XXIII.
-_A3B60C3EDCA472A0	abfis24	Ferrage XXIV							Ferrage XXIV.
-_28A80083CEC48EA3	abfis25	Ferrage XXV							Ferrage XXV.
-_1316C82FE13F9689	abfir11	Moulinage XI							Moulinage XI.
-_0DD6C37D954DB369	abfir12	Moulinage XII							Moulinage XII.
-_0CC2FC580A8F3769	abfir13	Moulinage XIII							Moulinage XIII.
-_0DD6F77D956DB376	abfir14	Moulinage XIV							Moulinage XIV.
-_13E7C83CE17F9689	abfir15	Moulinage XV							Moulinage XV.
-_50D6C38A958DB369	abfir16	Moulinage XVI							Moulinage XVI.
-_0CC2FC650ACF3776	abfir17	Moulinage XVII							Moulinage XVII.
-_BCA66885176F6B65	abfir18	Moulinage XVIII							Moulinage XVIII.
-_0DD6FF7D95BDB378	abfir19	Moulinage XIX							Moulinage XIX.
-_1307C83EE12F9A89	abfir20	Moulinage XX							Moulinage XX.
-_D1D6C38C953DB769	abfir21	Moulinage XXI							Moulinage XXI.
-_0CC2FC670A7F3B78	abfir22	Moulinage XXII							Moulinage XXII.
-_BCA66887171F7765	abfir23	Moulinage XXIII							Moulinage XXIII.
-_0C93FC670A703B78	abfir24	Moulinage XXIV							Moulinage XXIV.
-_D1D6F78C957DB776	abfir25	Moulinage XXV							Moulinage XXV.
-_8C3668368AE3A33C	abfig11	Don de fil XI							Don de fil XI.
-_4FE6F453D5F58E5F	abfig12	Don de fil XII							Don de fil XII.
-_0EA86898DDB11B6A	abfig13	Don de fil XIII							Don de fil XIII.
-_92E6F460D5158E5F	abfig14	Don de fil XIV							Don de fil XIV.
-_8C0768368AF4A33C	abfig15	Don de fil XV							Don de fil XV.
-_4FB7F45318358E5F	abfig16	Don de fil XVI							Don de fil XVI.
-_0E7968A5DDF11B6A	abfig17	Don de fil XVII							Don de fil XVII.
-_19B7B1B88C3347AE	abfig18	Don de fil XVIII							Don de fil XVIII.
-_13E6F462D5658E5F	abfig19	Don de fil XIX							Don de fil XIX.
-_8C2768368AC4A73C	abfig20	Don de fil XX							Don de fil XX.
-_4FD7F45399E5925F	abfig21	Don de fil XXI							Don de fil XXI.
-_0E9968A7DDA11F6A	abfig22	Don de fil XXII							Don de fil XXII.
-_19D7B9B88CE34BAE	abfig23	Don de fil XXIII							Don de fil XXIII.
-_0E6A68A7DDC11F77	abfig24	Don de fil XXIV							Don de fil XXIV.
-_92D7F4609925925F	abfig25	Don de fil XXV							Don de fil XXV.
-_8441A0A7DE140B45	abfic06	Amorçage VI							Amorçage VI.
-_42A8CC9312CFE63F	abfic07	Amorçage VII							Amorçage VII.
-_56B9845582AECB42	abfic08	Amorçage VIII							Amorçage VIII.
-_0241A0A7DE444747	abfic09	Amorçage IX							Amorçage IX.
-_D4F59E671B211F92	abfic10	Amorçage X							Amorçage X.
-_C451A0A7DEC40F47	abfic11	Amorçage XI							Amorçage XI.
-_42A8CC93127FD644	abfic12	Amorçage XII							Amorçage XII.
-_56B98455406ED744	abfic13	Amorçage XIII							Amorçage XIII.
-_42A8CC931241DE44	abfic14	Amorçage XIV							Amorçage XIV.
-_C551A0A7DE044354	abfic15	Amorçage XV							Amorçage XV.
-_42A8CC9312BF4E44	abfic16	Amorçage XVI							Amorçage XVI.
-_56B98455417F0B44	abfic17	Amorçage XVII							Amorçage XVII.
-_1756905B8F32368A	abfic18	Amorçage XVIII							Amorçage XVIII.
-_42A8CC9312D1F244	abfic19	Amorçage XIX							Amorçage XIX.
-_8461A0A7DEB44F56	abfic20	Amorçage XX							Amorçage XX.
-_42A8CC93126F4E45	abfic21	Amorçage XXI							Amorçage XXI.
-_56B98455005F1744	abfic22	Amorçage XXII							Amorçage XXII.
-_1756905B10E2428A	abfic23	Amorçage XXIII							Amorçage XXIII.
-_56B98462C47F1744	abfic24	Amorçage XXIV							Amorçage XXIV.
-_42A8CC9312515E45	abfic25	Amorçage XXV							Amorçage XXV.
+_7CDD994E1838B504	abfia06	Pêche au flotteur VI							Pêche au flotteur VI : pêcher au flotteur en eau calme ; poissons de qualité 51-60 ; nécessite une canne de qualité 60 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_B2AE869A68F20ABE	abfia07	Pêche au flotteur VII							Pêche au flotteur VII : pêcher au flotteur en eau calme ; poissons de qualité 51-70 ; nécessite une canne de qualité 70 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_C3C30F531B30ECB7	abfia08	Pêche au flotteur VIII							Pêche au flotteur VIII : pêcher au flotteur en eau calme ; poissons de qualité 51-80 ; nécessite une canne de qualité 80 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_7CDD9951184A5904	abfia09	Pêche au flotteur IX							Pêche au flotteur IX : pêcher au flotteur en eau calme ; poissons de qualité 51-90 ; nécessite une canne de qualité 90 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_D063A79E944AE865	abfia10	Pêche au flotteur X							Pêche au flotteur X : pêcher au flotteur en eau calme ; poissons de qualité 51-100 ; nécessite une canne de qualité 100 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_F22EFBD021254052	abfia11	Pêche au flotteur XI							Pêche au flotteur XI : pêcher au flotteur en eau calme ; poissons de qualité 101-110 ; nécessite une canne de qualité 110 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_B8B5398D90A881C4	abfia12	Pêche au flotteur XII							Pêche au flotteur XII : pêcher au flotteur en eau calme ; poissons de qualité 101-120 ; nécessite une canne de qualité 120 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_4C007EA192315A37	abfia13	Pêche au flotteur XIII							Pêche au flotteur XIII : pêcher au flotteur en eau calme ; poissons de qualité 101-130 ; nécessite une canne de qualité 130 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_B8B5419AD3C889C4	abfia14	Pêche au flotteur XIV							Pêche au flotteur XIV : pêcher au flotteur en eau calme ; poissons de qualité 101-140 ; nécessite une canne de qualité 140 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_F32EFBD022074052	abfia15	Pêche au flotteur XV							Pêche au flotteur XV : pêcher au flotteur en eau calme ; poissons de qualité 101-150 ; nécessite une canne de qualité 150 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_B8B5498DD3B9A5C4	abfia16	Pêche au flotteur XVI							Pêche au flotteur XVI : pêcher au flotteur en eau calme ; poissons de qualité 151-160 ; nécessite une canne de qualité 160 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_4D007EAED4425A37	abfia17	Pêche au flotteur XVII							Pêche au flotteur XVII : pêcher au flotteur en eau calme ; poissons de qualité 151-170 ; nécessite une canne de qualité 170 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_FC037D6444029018	abfia18	Pêche au flotteur XVIII							Pêche au flotteur XVIII : pêcher au flotteur en eau calme ; poissons de qualité 151-180 ; nécessite une canne de qualité 180 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_B8B5559C5418B1C4	abfia19	Pêche au flotteur XIX							Pêche au flotteur XIX : pêcher au flotteur en eau calme ; poissons de qualité 151-190 ; nécessite une canne de qualité 190 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_F33EFBD0E1074452	abfia20	Pêche au flotteur XX							Pêche au flotteur XX : pêcher au flotteur en eau calme ; poissons de qualité 151-200 ; nécessite une canne de qualité 200 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_B8B5358E548981C6	abfia21	Pêche au flotteur XXI							Pêche au flotteur XXI : pêcher au flotteur en eau calme ; poissons de qualité 201-210 ; nécessite une canne de qualité 210 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_0C107EB052325E37	abfia22	Pêche au flotteur XXII							Pêche au flotteur XXII : pêcher au flotteur en eau calme ; poissons de qualité 201-220 ; nécessite une canne de qualité 220 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_FC035D6644D28019	abfia23	Pêche au flotteur XXIII							Pêche au flotteur XXIII : pêcher au flotteur en eau calme ; poissons de qualité 201-230 ; nécessite une canne de qualité 230 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_8DE17EBDD3525E37	abfia24	Pêche au flotteur XXIV							Pêche au flotteur XXIV : pêcher au flotteur en eau calme ; poissons de qualité 201-240 ; nécessite une canne de qualité 240 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_B8B5459B97C991C6	abfia25	Pêche au flotteur XXV							Pêche au flotteur XXV : pêcher au flotteur en eau calme ; poissons de qualité 201-250 ; nécessite une canne de qualité 250 ou meilleure. Faible coût de concentration, fenêtre de ferrage large.
+_D2DCB820EC14DCE0	abfib06	Pêche au fond VI							Pêche au fond VI : pêcher au fond ; poissons de qualité 51-60 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 60 ou meilleure.
+_12FDDDDFE1D13228	abfib07	Pêche au fond VII							Pêche au fond VII : pêcher au fond ; poissons de qualité 51-70 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 70 ou meilleure.
+_E4755C9BFBF46944	abfib08	Pêche au fond VIII							Pêche au fond VIII : pêcher au fond ; poissons de qualité 51-80 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 80 ou meilleure.
+_D2DCB82F2E73DCE3	abfib09	Pêche au fond IX							Pêche au fond IX : pêcher au fond ; poissons de qualité 51-90 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 90 ou meilleure.
+_332D07D07C010C5E	abfib10	Pêche au fond X							Pêche au fond X : pêcher au fond ; poissons de qualité 51-100 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 100 ou meilleure.
+_AF548DD4109809E3	abfib11	Pêche au fond XI							Pêche au fond XI : pêcher au fond ; poissons de qualité 101-110 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 110 ou meilleure.
+_B04706DD55D033B0	abfib12	Pêche au fond XII							Pêche au fond XII : pêcher au fond ; poissons de qualité 101-120 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 120 ou meilleure.
+_86298D9CD83C4AF8	abfib13	Pêche au fond XIII							Pêche au fond XIII : pêcher au fond ; poissons de qualité 101-130 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 130 ou meilleure.
+_31180EEA55F033B0	abfib14	Pêche au fond XIV							Pêche au fond XIV : pêcher au fond ; poissons de qualité 101-140 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 140 ou meilleure.
+_AF549DE154D809E3	abfib15	Pêche au fond XV							Pêche au fond XV : pêcher au fond ; poissons de qualité 101-150 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 150 ou meilleure.
+_B1474ADDD91033B0	abfib16	Pêche au fond XVI							Pêche au fond XVI : pêcher au fond ; poissons de qualité 151-160 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 160 ou meilleure.
+_87FAA19C1B7C5AF8	abfib17	Pêche au fond XVII							Pêche au fond XVII : pêcher au fond ; poissons de qualité 151-170 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 170 ou meilleure.
+_993819FD2020AB14	abfib18	Pêche au fond XVIII							Pêche au fond XVIII : pêcher au fond ; poissons de qualité 151-180 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 180 ou meilleure.
+_723822EC964033B0	abfib19	Pêche au fond XIX							Pêche au fond XIX : pêcher au fond ; poissons de qualité 151-190 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 190 ou meilleure.
+_AF5489E4949821E3	abfib20	Pêche au fond XX							Pêche au fond XX : pêcher au fond ; poissons de qualité 151-200 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 200 ou meilleure.
+_70573EDE19D037B0	abfib21	Pêche au fond XXI							Pêche au fond XXI : pêcher au fond ; poissons de qualité 201-210 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 210 ou meilleure.
+_462A8D9D9C2C4AF9	abfib22	Pêche au fond XXII							Pêche au fond XXII : pêcher au fond ; poissons de qualité 201-220 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 220 ou meilleure.
+_D94819FD5FE09B15	abfib23	Pêche au fond XXIII							Pêche au fond XXIII : pêcher au fond ; poissons de qualité 201-230 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 230 ou meilleure.
+_C72AC19D9C4C5206	abfib24	Pêche au fond XXIV							Pêche au fond XXIV : pêcher au fond ; poissons de qualité 201-240 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 240 ou meilleure.
+_71284EEB191037B0	abfib25	Pêche au fond XXV							Pêche au fond XXV : pêcher au fond ; poissons de qualité 201-250 ; aboiements plus lents et plus chers, mais son biais de qualité améliore la qualité de capture ; nécessite une canne de qualité 250 ou meilleure.
+_3AA0E10C758A5B35	abfil06	Pêche au leurre VI							Pêche au leurre VI : pêcher au leurre ; poissons de qualité 51-60 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 60 ou meilleure.
+_AF281BE254195496	abfil07	Pêche au leurre VII							Pêche au leurre VII : pêcher au leurre ; poissons de qualité 51-70 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 70 ou meilleure.
+_2DE589B75702A835	abfil08	Pêche au leurre VIII							Pêche au leurre VIII : pêcher au leurre ; poissons de qualité 51-80 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 80 ou meilleure.
+_F7D0ED0C75BA9737	abfil09	Pêche au leurre IX							Pêche au leurre IX : pêcher au leurre ; poissons de qualité 51-90 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 90 ou meilleure.
+_057D829553E28FFD	abfil10	Pêche au leurre X							Pêche au leurre X : pêcher au leurre ; poissons de qualité 51-100 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 100 ou meilleure.
+_DCE95267806448FD	abfil11	Pêche au leurre XI							Pêche au leurre XI : pêcher au leurre ; poissons de qualité 101-110 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 110 ou meilleure.
+_74EABB75F2484A2E	abfil12	Pêche au leurre XII							Pêche au leurre XII : pêcher au leurre ; poissons de qualité 101-120 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 120 ou meilleure.
+_380F728178DB1D92	abfil13	Pêche au leurre XIII							Pêche au leurre XIII : pêcher au leurre ; poissons de qualité 101-130 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 130 ou meilleure.
+_74EABB75F24A4A2E	abfil14	Pêche au leurre XIV							Pêche au leurre XIV : pêcher au leurre ; poissons de qualité 101-140 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 140 ou meilleure.
+_DCE9526780A47C12	abfil15	Pêche au leurre XV							Pêche au leurre XV : pêcher au leurre ; poissons de qualité 101-150 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 150 ou meilleure.
+_743ABB75F208B22E	abfil16	Pêche au leurre XVI							Pêche au leurre XVI : pêcher au leurre ; poissons de qualité 151-160 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 160 ou meilleure.
+_380F728978EC5197	abfil17	Pêche au leurre XVII							Pêche au leurre XVII : pêcher au leurre ; poissons de qualité 151-170 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 170 ou meilleure.
+_3902F4CA6873F02E	abfil18	Pêche au leurre XVIII							Pêche au leurre XVIII : pêcher au leurre ; poissons de qualité 151-180 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 180 ou meilleure.
+_743ABB75F27A4A2E	abfil19	Pêche au leurre XIX							Pêche au leurre XIX : pêcher au leurre ; poissons de qualité 151-190 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 190 ou meilleure.
+_5CE9526C8054880A	abfil20	Pêche au leurre XX							Pêche au leurre XX : pêcher au leurre ; poissons de qualité 151-200 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 200 ou meilleure.
+_74EABF75F218CE2E	abfil21	Pêche au leurre XXI							Pêche au leurre XXI : pêcher au leurre ; poissons de qualité 201-210 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 210 ou meilleure.
+_780F727FF8BC5D92	abfil22	Pêche au leurre XXII							Pêche au leurre XXII : pêcher au leurre ; poissons de qualité 201-220 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 220 ou meilleure.
+_3962FCCAE9D3002E	abfil23	Pêche au leurre XXIII							Pêche au leurre XXIII : pêcher au leurre ; poissons de qualité 201-230 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 230 ou meilleure.
+_780F72903BDC5D92	abfil24	Pêche au leurre XXIV							Pêche au leurre XXIV : pêcher au leurre ; poissons de qualité 201-240 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 240 ou meilleure.
+_74EABF75F27ACE2E	abfil25	Pêche au leurre XXV							Pêche au leurre XXV : pêcher au leurre ; poissons de qualité 201-250 ; aboiements les plus rapides, coût de concentration le plus élevé, fenêtre la plus étroite ; nécessite une canne de qualité 250 ou meilleure.
+_9AC9B171F4B2E261	abfis04	Ferrage IV							Ferrage IV : ferrer sur un aboiement ; fenêtre x1.39, bonus de qualité de capture 4.
+_3BB016C1EE797E08	abfis05	Ferrage V							Ferrage V : ferrer sur un aboiement ; fenêtre x1.35, bonus de qualité de capture 5.
+_9AC9B164F4A3C663	abfis06	Ferrage VI							Ferrage VI : ferrer sur un aboiement ; fenêtre x1.32, bonus de qualité de capture 6.
+_1633823F1C6CE8B9	abfis07	Ferrage VII							Ferrage VII : ferrer sur un aboiement ; fenêtre x1.28, bonus de qualité de capture 8.
+_DC9ECD608B447386	abfis08	Ferrage VIII							Ferrage VIII : ferrer sur un aboiement ; fenêtre x1.25, bonus de qualité de capture 9.
+_9AC9B17375E4CA5D	abfis09	Ferrage IX							Ferrage IX : ferrer sur un aboiement ; fenêtre x1.21, bonus de qualité de capture 10.
+_BD5016C1EE698236	abfis10	Ferrage X							Ferrage X : ferrer sur un aboiement ; fenêtre x1.18, bonus de qualité de capture 11.
+_9AC9B1647555E65C	abfis11	Ferrage XI							Ferrage XI : ferrer sur un aboiement ; fenêtre x1.14, bonus de qualité de capture 13.
+_1633826FDCBCECB9	abfis12	Ferrage XII							Ferrage XII : ferrer sur un aboiement ; fenêtre x1.11, bonus de qualité de capture 14.
+_DC80F9568B147786	abfis13	Ferrage XIII							Ferrage XIII : ferrer sur un aboiement ; fenêtre x1.07, bonus de qualité de capture 15.
+_1604827CDCCCECB9	abfis14	Ferrage XIV							Ferrage XIV : ferrer sur un aboiement ; fenêtre x1.03, bonus de qualité de capture 16.
+_6134E981430300C1	abfis15	Ferrage XV							Ferrage XV : ferrer sur un aboiement ; fenêtre x1.0, bonus de qualité de capture 18.
+_1633B66FA17CECB8	abfis16	Ferrage XVI							Ferrage XVI : ferrer sur un aboiement ; fenêtre x0.96, bonus de qualité de capture 19.
+_DC51D560CE447786	abfis17	Ferrage XVII							Ferrage XVII : ferrer sur un aboiement ; fenêtre x0.93, bonus de qualité de capture 20.
+_8C53F2FA898EF08E	abfis18	Ferrage XVIII							Ferrage XVIII : ferrer sur un aboiement ; fenêtre x0.89, bonus de qualité de capture 21.
+_1624827EDCACECB8	abfis19	Ferrage XIX							Ferrage XIX : ferrer sur un aboiement ; fenêtre x0.86, bonus de qualité de capture 23.
+_9AB9B1733945E664	abfis20	Ferrage XX							Ferrage XX : ferrer sur un aboiement ; fenêtre x0.82, bonus de qualité de capture 24.
+_1633BE6FE21CF0B8	abfis21	Ferrage XXI							Ferrage XXI : ferrer sur un aboiement ; fenêtre x0.79, bonus de qualité de capture 25.
+_DC71F55E4FF47B86	abfis22	Ferrage XXII							Ferrage XXII : ferrer sur un aboiement ; fenêtre x0.75, bonus de qualité de capture 26.
+_0D43F2FA0A3EF48E	abfis23	Ferrage XXIII							Ferrage XXIII : ferrer sur un aboiement ; fenêtre x0.72, bonus de qualité de capture 28.
+_DC71415D4F147B93	abfis24	Ferrage XXIV							Ferrage XXIV : ferrer sur un aboiement ; fenêtre x0.68, bonus de qualité de capture 29.
+_1604BE7CA05CF0B8	abfis25	Ferrage XXV							Ferrage XXV : ferrer sur un aboiement ; fenêtre x0.65, bonus de qualité de capture 30.
+_CD317944717F9A8E	abfir11	Moulinage XI							Moulinage XI : un clic lance une courte barre puis augmente la tension de 11 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_D182CB447F099465	abfir12	Moulinage XII							Moulinage XII : un clic lance une courte barre puis augmente la tension de 12 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_389899C1C4AAE87E	abfir13	Moulinage XIII							Moulinage XIII : un clic lance une courte barre puis augmente la tension de 13 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_D182FF447F499472	abfir14	Moulinage XIV							Moulinage XIV : un clic lance une courte barre puis augmente la tension de 14 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_CD02795171BF9A92	abfir15	Moulinage XV							Moulinage XV : un clic lance une courte barre puis augmente la tension de 15 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_1482CB517F899465	abfir16	Moulinage XVI							Moulinage XVI : un clic lance une courte barre puis augmente la tension de 16 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_389899D2C4EAE88B	abfir17	Moulinage XVII							Moulinage XVII : un clic lance une courte barre puis augmente la tension de 17 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_3FE8CE81DB1B732C	abfir18	Moulinage XVIII							Moulinage XVIII : un clic lance une courte barre puis augmente la tension de 18 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_D18207447FE99474	abfir19	Moulinage XIX							Moulinage XIX : un clic lance une courte barre puis augmente la tension de 19 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_0D227953716F9E8D	abfir20	Moulinage XX							Moulinage XX : un clic lance une courte barre puis augmente la tension de 20 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_9582CB537FE99C65	abfir21	Moulinage XXI							Moulinage XXI : un clic lance une courte barre puis augmente la tension de 21 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_389899CF049AEC8D	abfir22	Moulinage XXII							Moulinage XXII : un clic lance une courte barre puis augmente la tension de 22 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_3F98D283DBCB7F2C	abfir23	Moulinage XXIII							Moulinage XXIII : un clic lance une courte barre puis augmente la tension de 23 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_386999D1048BEC8D	abfir24	Moulinage XXIV							Moulinage XXIV : un clic lance une courte barre puis augmente la tension de 24 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_9582FF537F699C72	abfir25	Moulinage XXV							Moulinage XXV : un clic lance une courte barre puis augmente la tension de 25 points ; à utiliser quand le poisson est à droite de la zone verte. Un poisson fatigué sort par ce clic.
+_0004021D5CF8F548	abfig11	Don de fil XI							Don de fil XI : un clic lance une courte barre puis rend du fil, la tension baisse de 11 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_F2C0FA2DC11139D5	abfig12	Don de fil XII							Don de fil XII : un clic lance une courte barre puis rend du fil, la tension baisse de 12 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_38BDBAA4517FBD51	abfig13	Don de fil XIII							Don de fil XIII : un clic lance une courte barre puis rend du fil, la tension baisse de 13 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_B6C0FA3AC13139D5	abfig14	Don de fil XIV							Don de fil XIV : un clic lance une courte barre puis rend du fil, la tension baisse de 14 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_00D5121D5C09F548	abfig15	Don de fil XV							Don de fil XV : un clic lance une courte barre puis rend du fil, la tension baisse de 15 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_F391FA2D045139D5	abfig16	Don de fil XVI							Don de fil XVI : un clic lance une courte barre puis rend du fil, la tension baisse de 16 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_388EBAB151BFCD51	abfig17	Don de fil XVII							Don de fil XVII : un clic lance une courte barre puis rend du fil, la tension baisse de 17 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_05D35C2EB10D4D88	abfig18	Don de fil XVIII							Don de fil XVIII : un clic lance une courte barre puis rend du fil, la tension baisse de 18 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_78C0FA3CC18139D5	abfig19	Don de fil XIX							Don de fil XIX : un clic lance une courte barre puis rend du fil, la tension baisse de 19 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_00F5FE1E5CD9F948	abfig20	Don de fil XX							Don de fil XX : un clic lance une courte barre puis rend du fil, la tension baisse de 20 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_B2C1FA2D85013DD5	abfig21	Don de fil XXI							Don de fil XXI : un clic lance une courte barre puis rend du fil, la tension baisse de 21 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_38AEBAB3516FBD52	abfig22	Don de fil XXII							Don de fil XXII : un clic lance une courte barre puis rend du fil, la tension baisse de 22 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_05F3642E6FCD5188	abfig23	Don de fil XXIII							Don de fil XXIII : un clic lance une courte barre puis rend du fil, la tension baisse de 23 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_387FBAB3518FC55F	abfig24	Don de fil XXIV							Don de fil XXIV : un clic lance une courte barre puis rend du fil, la tension baisse de 24 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_F6C1FA3A85413DD5	abfig25	Don de fil XXV							Don de fil XXV : un clic lance une courte barre puis rend du fil, la tension baisse de 25 points ; à utiliser quand le poisson est à gauche de la zone verte, sans laisser la ligne se détendre.
+_2060FF60CE7EBB1B	abfic06	Amorçage VI							Amorçage VI : amorcer la zone de pêche avec une amorce de rang 6 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_D59ED6FAF686D29C	abfic07	Amorçage VII							Amorçage VII : amorcer la zone de pêche avec une amorce de rang 7 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_A17ADD6E9DCD2AFB	abfic08	Amorçage VIII							Amorçage VIII : amorcer la zone de pêche avec une amorce de rang 8 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_DD60FF60CEAE031D	abfic09	Amorçage IX							Amorçage IX : amorcer la zone de pêche avec une amorce de rang 9 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_F6B5ECFCED3E7875	abfic10	Amorçage X							Amorçage X : amorcer la zone de pêche avec une amorce de rang 10 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_04F694E30E4E97AE	abfic11	Amorçage XI							Amorçage XI : amorcer la zone de pêche avec une amorce de rang 11 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_2AC7DAED343F1CD9	abfic12	Amorçage XII							Amorçage XII : amorcer la zone de pêche avec une amorce de rang 12 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_E1BAADFF0013CB80	abfic13	Amorçage XIII							Amorçage XIII : amorcer la zone de pêche avec une amorce de rang 13 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_2AC7DAEF34011CD9	abfic14	Amorçage XIV							Amorçage XIV : amorcer la zone de pêche avec une amorce de rang 14 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_04F694E30ECECBBB	abfic15	Amorçage XV							Amorçage XV : amorcer la zone de pêche avec une amorce de rang 15 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_2AC7DAF1347F84D9	abfic16	Amorçage XVI							Amorçage XVI : amorcer la zone de pêche avec une amorce de rang 16 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_E1FAADFF0024FF80	abfic17	Amorçage XVII							Amorçage XVII : amorcer la zone de pêche avec une amorce de rang 17 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_534A9E21775144EA	abfic18	Amorçage XVIII							Amorçage XVIII : amorcer la zone de pêche avec une amorce de rang 18 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_2AC7DAF434911CD9	abfic19	Amorçage XIX							Amorçage XIX : amorcer la zone de pêche avec une amorce de rang 19 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_04F694E30E2EDBBD	abfic20	Amorçage XX							Amorçage XX : amorcer la zone de pêche avec une amorce de rang 20 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_2AC7DAEC742F98D9	abfic21	Amorçage XXI							Amorçage XXI : amorcer la zone de pêche avec une amorce de rang 21 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_E1AAB1FF00F40B80	abfic22	Amorçage XXII							Amorçage XXII : amorcer la zone de pêche avec une amorce de rang 22 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_934A9E21F80150E5	abfic23	Amorçage XXIII							Amorçage XXIII : amorcer la zone de pêche avec une amorce de rang 23 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_E1CAB10C43140B80	abfic24	Amorçage XXIV							Amorçage XXIV : amorcer la zone de pêche avec une amorce de rang 24 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.
+_2AC7DAF0741198D9	abfic25	Amorçage XXV							Amorçage XXV : amorcer la zone de pêche avec une amorce de rang 25 ; tant qu'elle agit, les aboiements sont plus forts et les poissons gagnent en qualité de capture ; nécessite de l'amorce dans la main gauche.

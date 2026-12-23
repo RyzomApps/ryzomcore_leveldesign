@@ -4523,23 +4523,23 @@ _E83BFE56A08A57E3	bctmea42_tts_3	Zähmstab - Hohe Qualität	Zähmstab - Hohe Qua
 _3BF318A0786146B8	bczmea40_zts	Zähmstab - Basisqualität	Zähmstab - Basisqualität	Zähmstab - Basisqualität	Zähmstab - Basisqualität	ein	der		die	Handwerksplan für Zoraï-Zähmstäbe.	
 _2678367DAD04F093	bczmea41_zts_2	Zähmstab - Mittlere Qualität	Zähmstab - Mittlere Qualität	Zähmstab - Mittlere Qualität	Zähmstab - Mittlere Qualität	ein	der		die	Handwerksplan für Zoraï-Zähmstäbe in mittlere Qualität.	
 _867BC036795537AC	bczmea42_zts_3	Zähmstab - Hohe Qualität	Zähmstab - Hohe Qualität	Zähmstab - Hohe Qualität	Zähmstab - Hohe Qualität	ein	der		die	Handwerksplan für Zoraï-Zähmstäbe in hohe Qualität.	
-_AE4FE671FCAEAC2A	bfia01	Posenangeln	Posenangeln	Posenangeln	Posenangeln	ein	das		 	Stanza zum Posenangeln	
+_0EC0A98DBA6EB921	bfia01	Posenangeln	Posenangeln	Posenangeln	Posenangeln	ein	das		 	Posenangeln: Angelmethode für ruhiges Wasser mit einer Pose an der Schnur. Sie kostet die wenigsten Fokuspunkte und hat das größte Zeitfenster zum Anschlagen.	
 _B0C8C65A844CCFB2	bcctea01	Handwerksplan: Angel	Handwerksplan: Angel	Handwerksplan: Angeln	Handwerksplan: Angeln	ein	der		die	Angel	Angel
-_DD753E5B3944048E	bfia02	Grundangeln	Grundangeln	Grundangeln	Grundangeln	ein	das		 	Stanza zum Grundangeln	
-_2FB2FD2248CAA0DC	bfia03	Spinnangeln	Spinnangeln	Spinnangeln	Spinnangeln	ein	das		 	Stanza zum Spinnangeln	
+_E25EABA30A1A484C	bfia02	Grundangeln	Grundangeln	Grundangeln	Grundangeln	ein	das		 	Grundangeln: Angelmethode für den Grund des Gewässers. Bisse kommen langsamer und kosten mehr Fokuspunkte, dafür hebt die Qualitätsneigung dieser Methode die Fangqualität.	
+_C38E221132C7353F	bfia03	Spinnangeln	Spinnangeln	Spinnangeln	Spinnangeln	ein	das		 	Spinnangeln: Angelmethode, bei der ein Köder durchs Wasser geführt wird. Bisse kommen am schnellsten, kosten aber die meisten Fokuspunkte, und das Zeitfenster zum Anschlagen ist das kleinste.	
 _69A9B499EA53C35E	bfis01	Anschlagen	Anschlagen	Anschlagen	Anschlagen	ein	das		 	Stanza zum Anschlagen	
 _ED44948EE5A5C23A	bfir01	Einholen	Einholen	Einholen	Einholen	ein	das		 	Stanza zum Einholen	
 _67445CB0E892C23A	bfig01	Schnurgeben	Schnurgeben	Schnurgeben	Schnurgeben	ein	das		 	Stanza zum Schnurgeben	
-_65449CAE28D2C23A	bfic01	Futterwolke	Futterwolke	Futterwolke	Futterwolke	eine	die		 	Stanza zur Futterwolke	
-_68EA3377B02B4487	bfiaq01	Einfacher Wurf I	Einfacher Wurf I	Einfacher Wurf I	Einfacher Wurf I	ein	der		 	Stanza zum Einfacher Wurf I	
+_CD02DD5917B8C225	bfic01	Futterwolke	Futterwolke	Futterwolke	Futterwolke	eine	die		 	Futterwolke: Aktion, um Futter am Angelplatz zu verteilen. Solange das Futter wirkt, beißen Fische kräftiger an und gefangene Fische erhalten mehr Fangqualität. Du brauchst Futter in der linken Hand.	
+_96A799F2189AC48B	bfiaq01	Einfacher Wurf I	Einfacher Wurf I	Einfacher Wurf I	Einfacher Wurf I	ein	der		 	Einfacher Wurf I: fischt Fische der Qualität 1-10; braucht eine Rute der Qualität 10 oder besser.	
 _C84C3375326BA4C5	bfiac01	Wurf-Fokus I	Wurf-Fokus I	Wurf-Fokus I	Wurf-Fokus I	ein	der		 	Stanza zum Wurf-Fokus I	
-_2EAFC955B9199E9E	bfiaq02	Einfacher Wurf II	Einfacher Wurf II	Einfacher Wurf II	Einfacher Wurf II	ein	der		 	Stanza zum Einfacher Wurf II	
+_E2956A79FF86AF88	bfiaq02	Einfacher Wurf II	Einfacher Wurf II	Einfacher Wurf II	Einfacher Wurf II	ein	der		 	Einfacher Wurf II: fischt Fische der Qualität 1-20; braucht eine Rute der Qualität 20 oder besser.	
 _2160C557FAFBE773	bfiac02	Wurf-Fokus II	Wurf-Fokus II	Wurf-Fokus II	Wurf-Fokus II	ein	der		 	Stanza zum Wurf-Fokus II	
-_3EB3855F5E2604F7	bfiaq03	Einfacher Wurf III	Einfacher Wurf III	Einfacher Wurf III	Einfacher Wurf III	ein	der		 	Stanza zum Einfacher Wurf III	
+_A62205630CE36A74	bfiaq03	Einfacher Wurf III	Einfacher Wurf III	Einfacher Wurf III	Einfacher Wurf III	ein	der		 	Einfacher Wurf III: fischt Fische der Qualität 1-30; braucht eine Rute der Qualität 30 oder besser.	
 _6E5491602AA8A71A	bfiac03	Wurf-Fokus III	Wurf-Fokus III	Wurf-Fokus III	Wurf-Fokus III	ein	der		 	Stanza zum Wurf-Fokus III	
-_71AFC955B9399EAB	bfiaq04	Einfacher Wurf IV	Einfacher Wurf IV	Einfacher Wurf IV	Einfacher Wurf IV	ein	der		 	Stanza zum Einfacher Wurf IV	
+_25B56A79FFA6B795	bfiaq04	Einfacher Wurf IV	Einfacher Wurf IV	Einfacher Wurf IV	Einfacher Wurf IV	ein	der		 	Einfacher Wurf IV: fischt Fische der Qualität 1-40; braucht eine Rute der Qualität 40 oder besser.	
 _6460C557FA1BE780	bfiac04	Wurf-Fokus IV	Wurf-Fokus IV	Wurf-Fokus IV	Wurf-Fokus IV	ein	der		 	Stanza zum Wurf-Fokus IV	
-_688C3377B06B4487	bfiaq05	Einfacher Wurf V	Einfacher Wurf V	Einfacher Wurf V	Einfacher Wurf V	ein	der		 	Stanza zum Einfacher Wurf V	
+_974999F618DAC48B	bfiaq05	Einfacher Wurf V	Einfacher Wurf V	Einfacher Wurf V	Einfacher Wurf V	ein	der		 	Einfacher Wurf V: fischt Fische der Qualität 1-50; braucht eine Rute der Qualität 50 oder besser.	
 _C8EE337532ABA4C5	bfiac05	Wurf-Fokus V	Wurf-Fokus V	Wurf-Fokus V	Wurf-Fokus V	ein	der		 	Stanza zum Wurf-Fokus V	
 _9216831ADED3D2AE	bfiss01	Anschlagen I	Anschlagen I	Anschlagen I	Anschlagen I	ein	das		 	Stanza zum Anschlagen I	
 _4AE1B8DC969E0760	bfisc01	Anschlag-Ausdauer I	Anschlag-Ausdauer I	Anschlag-Ausdauer I	Anschlag-Ausdauer I	eine	die		 	Stanza zur Anschlag-Ausdauer I	
@@ -4587,135 +4587,135 @@ _D786878BD861439C	bfigt09	Schnurgeben IX	Schnurgeben IX	Schnurgeben IX	Schnurgeb
 _3972C5686F79994C	bfigc09	Schnurgeben-Ausdauer IX	Schnurgeben-Ausdauer IX	Schnurgeben-Ausdauer IX	Schnurgeben-Ausdauer IX	eine	die		 	Stanza zur Schnurgeben-Ausdauer IX	
 _561858924D35529C	bfigt10	Schnurgeben X	Schnurgeben X	Schnurgeben X	Schnurgeben X	ein	das		 	Stanza zum Schnurgeben X	
 _F9C4C65C6B1A1A3F	bfigc10	Schnurgeben-Ausdauer X	Schnurgeben-Ausdauer X	Schnurgeben-Ausdauer X	Schnurgeben-Ausdauer X	eine	die		 	Stanza zur Schnurgeben-Ausdauer X	
-_158844914C544E92	bficq01	Futterwolke I	Futterwolke I	Futterwolke I	Futterwolke I	eine	die		 	Stanza zur Futterwolke I	
+_5DAFB8B67554ED83	bficq01	Futterwolke I	Futterwolke I	Futterwolke I	Futterwolke I	eine	die		 	Futterwolke I: Futter der Stufe 1; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
 _486A4383326BA4C5	bficc01	Futterwolken-Fokus I	Futterwolken-Fokus I	Futterwolken-Fokus I	Futterwolken-Fokus I	ein	der		 	Stanza zum Futterwolken-Fokus I	
-_96C6837BD7F12798	bficq02	Futterwolke II	Futterwolke II	Futterwolke II	Futterwolke II	eine	die		 	Stanza zur Futterwolke II	
+_3946E92E2D3DE537	bficq02	Futterwolke II	Futterwolke II	Futterwolke II	Futterwolke II	eine	die		 	Futterwolke II: Futter der Stufe 2; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
 _DF0FE95EFAFBE773	bficc02	Futterwolken-Fokus II	Futterwolken-Fokus II	Futterwolken-Fokus II	Futterwolken-Fokus II	ein	der		 	Stanza zum Futterwolken-Fokus II	
-_B85634F208338384	bficq03	Futterwolke III	Futterwolke III	Futterwolke III	Futterwolke III	eine	die		 	Stanza zur Futterwolke III	
+_BBBC5CE3505AF7A9	bficq03	Futterwolke III	Futterwolke III	Futterwolke III	Futterwolke III	eine	die		 	Futterwolke III: Futter der Stufe 3; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
 _6F5399672AA8A713	bficc03	Futterwolken-Fokus III	Futterwolken-Fokus III	Futterwolken-Fokus III	Futterwolken-Fokus III	ein	der		 	Stanza zum Futterwolken-Fokus III	
-_96C68388D7115B98	bficq04	Futterwolke IV	Futterwolke IV	Futterwolke IV	Futterwolke IV	eine	die		 	Stanza zur Futterwolke IV	
+_3946F13B2D5D1937	bficq04	Futterwolke IV	Futterwolke IV	Futterwolke IV	Futterwolke IV	eine	die		 	Futterwolke IV: Futter der Stufe 4; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
 _220FE95EFA1BE780	bficc04	Futterwolken-Fokus IV	Futterwolken-Fokus IV	Futterwolken-Fokus IV	Futterwolken-Fokus IV	ein	der		 	Stanza zum Futterwolken-Fokus IV	
-_158844914C654E9F	bficq05	Futterwolke V	Futterwolke V	Futterwolke V	Futterwolke V	eine	die		 	Stanza zur Futterwolke V	
+_5DAFB8B67665ED90	bficq05	Futterwolke V	Futterwolke V	Futterwolke V	Futterwolke V	eine	die		 	Futterwolke V: Futter der Stufe 5; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
 _480C438332ABA4C5	bficc05	Futterwolken-Fokus V	Futterwolken-Fokus V	Futterwolken-Fokus V	Futterwolken-Fokus V	ein	der		 	Stanza zum Futterwolken-Fokus V	
 _C126EEFCFF648D23	bcctfa01	Handwerksplan: Seefischgericht	Handwerksplan: Seefischgericht	Handwerksplan: Seefischgerichte	Handwerksplan: Seefischgerichte	ein	der		die	Seefischgericht	Seefischgericht
 _EE19AE77CF0B589A	bcctfa02	Handwerksplan: Feines Seefischgericht	Handwerksplan: Feines Seefischgericht	Handwerksplan: Feine Seefischgerichte	Handwerksplan: Feine Seefischgerichte	ein	der		die	Feines Seefischgericht	Feines Seefischgericht
 _9FF32EE5630D233D	bcctfa03	Handwerksplan: Wüstenfischgericht	Handwerksplan: Wüstenfischgericht	Handwerksplan: Wüstenfischgerichte	Handwerksplan: Wüstenfischgerichte	ein	der		die	Wüstenfischgericht	Wüstenfischgericht
 _76E974165DA78FBA	bcctfa04	Handwerksplan: Feines Wüstenfischgericht	Handwerksplan: Feines Wüstenfischgericht	Handwerksplan: Feine Wüstenfischgerichte	Handwerksplan: Feine Wüstenfischgerichte	ein	der		die	Feines Wüstenfischgericht	Feines Wüstenfischgericht
-_ABA9B4992C53C35E	bfix01	Anschlagen	Anschlagen	Anschlagen	Anschlagen	ein	das		 	Stanza zum Anschlagen	
-_23151C4CA7267A6D	bfix02	Einholen	Einholen	Einholen	Einholen	ein	das		 	Stanza zum Einholen	
-_5BD421FB1447E722	bfix03	Schnurgeben	Schnurgeben	Schnurgeben	Schnurgeben	ein	das		 	Stanza zum Schnurgeben	
-_E92A8CA210FB34E6	bfiaq06	Feiner Wurf I	Feiner Wurf I	Feiner Wurf I	Feiner Wurf I	ein	der		 	Stanza zum Feiner Wurf I	
-_C86A55DF34CD34CD	bfiaq07	Feiner Wurf II	Feiner Wurf II	Feiner Wurf II	Feiner Wurf II	ein	der		 	Stanza zum Feiner Wurf II	
-_5DB0290E7F7CA37E	bfiaq08	Feiner Wurf III	Feiner Wurf III	Feiner Wurf III	Feiner Wurf III	ein	der		 	Stanza zum Feiner Wurf III	
-_C80C55DF34ED34CD	bfiaq09	Feiner Wurf IV	Feiner Wurf IV	Feiner Wurf IV	Feiner Wurf IV	ein	der		 	Stanza zum Feiner Wurf IV	
-_E92AC0AF109B38E6	bfiaq10	Feiner Wurf V	Feiner Wurf V	Feiner Wurf V	Feiner Wurf V	ein	der		 	Stanza zum Feiner Wurf V	
-_E421224AEDF52AE3	bfiaq11	Erlesener Wurf I	Erlesener Wurf I	Erlesener Wurf I	Erlesener Wurf I	ein	der		 	Stanza zum Erlesener Wurf I	
-_5281824752887B13	bfiaq12	Erlesener Wurf II	Erlesener Wurf II	Erlesener Wurf II	Erlesener Wurf II	ein	der		 	Stanza zum Erlesener Wurf II	
-_149E490EF0FD1B6B	bfiaq13	Erlesener Wurf III	Erlesener Wurf III	Erlesener Wurf III	Erlesener Wurf III	ein	der		 	Stanza zum Erlesener Wurf III	
-_5281824752797B20	bfiaq14	Erlesener Wurf IV	Erlesener Wurf IV	Erlesener Wurf IV	Erlesener Wurf IV	ein	der		 	Stanza zum Erlesener Wurf IV	
-_2721224AED352AF0	bfiaq15	Erlesener Wurf V	Erlesener Wurf V	Erlesener Wurf V	Erlesener Wurf V	ein	der		 	Stanza zum Erlesener Wurf V	
-_403431C010418452	bfiaq16	Vortrefflicher Wurf I	Vortrefflicher Wurf I	Vortrefflicher Wurf I	Vortrefflicher Wurf I	ein	der		 	Stanza zum Vortrefflicher Wurf I	
-_56D767A04DBFCA4B	bfiaq17	Vortrefflicher Wurf II	Vortrefflicher Wurf II	Vortrefflicher Wurf II	Vortrefflicher Wurf II	ein	der		 	Stanza zum Vortrefflicher Wurf II	
-_E25E2B7B307BB8E5	bfiaq18	Vortrefflicher Wurf III	Vortrefflicher Wurf III	Vortrefflicher Wurf III	Vortrefflicher Wurf III	ein	der		 	Stanza zum Vortrefflicher Wurf III	
-_56D767A090DFCA58	bfiaq19	Vortrefflicher Wurf IV	Vortrefflicher Wurf IV	Vortrefflicher Wurf IV	Vortrefflicher Wurf IV	ein	der		 	Stanza zum Vortrefflicher Wurf IV	
-_400531C010B28852	bfiaq20	Vortrefflicher Wurf V	Vortrefflicher Wurf V	Vortrefflicher Wurf V	Vortrefflicher Wurf V	ein	der		 	Stanza zum Vortrefflicher Wurf V	
-_89074A1F1FC6F778	bfiaq21	Vollkommener Wurf I	Vollkommener Wurf I	Vollkommener Wurf I	Vollkommener Wurf I	ein	der		 	Stanza zum Vollkommener Wurf I	
-_0A93BC4E6E49A973	bfiaq22	Vollkommener Wurf II	Vollkommener Wurf II	Vollkommener Wurf II	Vollkommener Wurf II	ein	der		 	Stanza zum Vollkommener Wurf II	
-_65F082CD35CDD95F	bfiaq23	Vollkommener Wurf III	Vollkommener Wurf III	Vollkommener Wurf III	Vollkommener Wurf III	ein	der		 	Stanza zum Vollkommener Wurf III	
-_0A93BC5B6E69DD73	bfiaq24	Vollkommener Wurf IV	Vollkommener Wurf IV	Vollkommener Wurf IV	Vollkommener Wurf IV	ein	der		 	Stanza zum Vollkommener Wurf IV	
-_89074A1F1FD7F785	bfiaq25	Vollkommener Wurf V	Vollkommener Wurf V	Vollkommener Wurf V	Vollkommener Wurf V	ein	der		 	Stanza zum Vollkommener Wurf V	
-_9216831ADED3D2AC	bfisq01	Anschlagen I	Anschlagen I	Anschlagen I	Anschlagen I	ein	das		 	Stanza zum Anschlagen I	
-_616A550B1C049172	bfisq02	Anschlagen II	Anschlagen II	Anschlagen II	Anschlagen II	ein	das		 	Stanza zum Anschlagen II	
-_B05F5DEACAA2B2EF	bfisq03	Anschlagen III	Anschlagen III	Anschlagen III	Anschlagen III	ein	das		 	Stanza zum Anschlagen III	
-_616A550B5F24917F	bfisq04	Anschlagen IV	Anschlagen IV	Anschlagen IV	Anschlagen IV	ein	das		 	Stanza zum Anschlagen IV	
-_92E7831ADEE4D2AC	bfisq05	Anschlagen V	Anschlagen V	Anschlagen V	Anschlagen V	ein	das		 	Stanza zum Anschlagen V	
-_A46A550B1C159172	bfisq06	Anschlagen VI	Anschlagen VI	Anschlagen VI	Anschlagen VI	ein	das		 	Stanza zum Anschlagen VI	
-_B05F5DEACAB3B2FC	bfisq07	Anschlagen VII	Anschlagen VII	Anschlagen VII	Anschlagen VII	ein	das		 	Stanza zum Anschlagen VII	
-_C81EACDA9567BBC7	bfisq08	Anschlagen VIII	Anschlagen VIII	Anschlagen VIII	Anschlagen VIII	ein	das		 	Stanza zum Anschlagen VIII	
-_616A550BE0749181	bfisq09	Anschlagen IX	Anschlagen IX	Anschlagen IX	Anschlagen IX	ein	das		 	Stanza zum Anschlagen IX	
-_9207831ADEB4D6AC	bfisq10	Anschlagen X	Anschlagen X	Anschlagen X	Anschlagen X	ein	das		 	Stanza zum Anschlagen X	
-_256A550B1CE59572	bfisq11	Anschlagen XI	Anschlagen XI	Anschlagen XI	Anschlagen XI	ein	das		 	Stanza zum Anschlagen XI	
-_B05F5DEACA83B6FE	bfisq12	Anschlagen XII	Anschlagen XII	Anschlagen XII	Anschlagen XII	ein	das		 	Stanza zum Anschlagen XII	
-_C81EACDA9537C7C7	bfisq13	Anschlagen XIII	Anschlagen XIII	Anschlagen XIII	Anschlagen XIII	ein	das		 	Stanza zum Anschlagen XIII	
-_B05F5DF7CA74B6FE	bfisq14	Anschlagen XIV	Anschlagen XIV	Anschlagen XIV	Anschlagen XIV	ein	das		 	Stanza zum Anschlagen XIV	
-_256A550B5F25957F	bfisq15	Anschlagen XV	Anschlagen XV	Anschlagen XV	Anschlagen XV	ein	das		 	Stanza zum Anschlagen XV	
-_B05F5DEA0DC3EAFE	bfisq16	Anschlagen XVI	Anschlagen XVI	Anschlagen XVI	Anschlagen XVI	ein	das		 	Stanza zum Anschlagen XVI	
-_C81EACDAD848C7C7	bfisq17	Anschlagen XVII	Anschlagen XVII	Anschlagen XVII	Anschlagen XVII	ein	das		 	Stanza zum Anschlagen XVII	
-_F0EA7547AA792E11	bfisq18	Anschlagen XVIII	Anschlagen XVIII	Anschlagen XVIII	Anschlagen XVIII	ein	das		 	Stanza zum Anschlagen XVIII	
-_B05F5DF9CAE4B6FE	bfisq19	Anschlagen XIX	Anschlagen XIX	Anschlagen XIX	Anschlagen XIX	ein	das		 	Stanza zum Anschlagen XIX	
-_256A550BE0D59981	bfisq20	Anschlagen XX	Anschlagen XX	Anschlagen XX	Anschlagen XX	ein	das		 	Stanza zum Anschlagen XX	
-_B05F5DEA8E73F6FE	bfisq21	Anschlagen XXI	Anschlagen XXI	Anschlagen XXI	Anschlagen XXI	ein	das		 	Stanza zum Anschlagen XXI	
-_C81EACDA5918CBC7	bfisq22	Anschlagen XXII	Anschlagen XXII	Anschlagen XXII	Anschlagen XXII	ein	das		 	Stanza zum Anschlagen XXII	
-_F0EA7547AC293211	bfisq23	Anschlagen XXIII	Anschlagen XXIII	Anschlagen XXIII	Anschlagen XXIII	ein	das		 	Stanza zum Anschlagen XXIII	
-_C81EE0E75938CBC7	bfisq24	Anschlagen XXIV	Anschlagen XXIV	Anschlagen XXIV	Anschlagen XXIV	ein	das		 	Stanza zum Anschlagen XXIV	
-_B05F5DF78E84F6FE	bfisq25	Anschlagen XXV	Anschlagen XXV	Anschlagen XXV	Anschlagen XXV	ein	das		 	Stanza zum Anschlagen XXV	
-_057EB1B19D918E55	bfirq01	Einholen I	Einholen I	Einholen I	Einholen I	ein	das		 	Stanza zum Einholen I	
-_31CDFCDE470FE7AA	bfirq02	Einholen II	Einholen II	Einholen II	Einholen II	ein	das		 	Stanza zum Einholen II	
-_AF9A84BE91A41BF9	bfirq03	Einholen III	Einholen III	Einholen III	Einholen III	ein	das		 	Stanza zum Einholen III	
-_31CDFCEB4700E7AA	bfirq04	Einholen IV	Einholen IV	Einholen IV	Einholen IV	ein	das		 	Stanza zum Einholen IV	
-_057EB1B1E0D18E62	bfirq05	Einholen V	Einholen V	Einholen V	Einholen V	ein	das		 	Stanza zum Einholen V	
-_31CDFCDE8A4F1BAA	bfirq06	Einholen VI	Einholen VI	Einholen VI	Einholen VI	ein	das		 	Stanza zum Einholen VI	
-_AF9A84BED4B51BF9	bfirq07	Einholen VII	Einholen VII	Einholen VII	Einholen VII	ein	das		 	Stanza zum Einholen VII	
-_0C4A0D292A739CD9	bfirq08	Einholen VIII	Einholen VIII	Einholen VIII	Einholen VIII	ein	das		 	Stanza zum Einholen VIII	
-_31CDFCED4770E7AA	bfirq09	Einholen IX	Einholen IX	Einholen IX	Einholen IX	ein	das		 	Stanza zum Einholen IX	
-_057EB1B161819264	bfirq10	Einholen X	Einholen X	Einholen X	Einholen X	ein	das		 	Stanza zum Einholen X	
-_31CDFCDE0BFF27AA	bfirq11	Einholen XI	Einholen XI	Einholen XI	Einholen XI	ein	das		 	Stanza zum Einholen XI	
-_AF9A84BE55851FF9	bfirq12	Einholen XII	Einholen XII	Einholen XII	Einholen XII	ein	das		 	Stanza zum Einholen XII	
-_0C4A0D292C23A0D9	bfirq13	Einholen XIII	Einholen XIII	Einholen XIII	Einholen XIII	ein	das		 	Stanza zum Einholen XIII	
-_AF9AB8CB55A51FF9	bfirq14	Einholen XIV	Einholen XIV	Einholen XIV	Einholen XIV	ein	das		 	Stanza zum Einholen XIV	
-_31CDFCEB0B1027AA	bfirq15	Einholen XV	Einholen XV	Einholen XV	Einholen XV	ein	das		 	Stanza zum Einholen XV	
-_AF9A84CB98C51FF9	bfirq16	Einholen XVI	Einholen XVI	Einholen XVI	Einholen XVI	ein	das		 	Stanza zum Einholen XVI	
-_0C4A0D432C63A0D9	bfirq17	Einholen XVII	Einholen XVII	Einholen XVII	Einholen XVII	ein	das		 	Stanza zum Einholen XVII	
-_6390CE30A717F384	bfirq18	Einholen XVIII	Einholen XVIII	Einholen XVIII	Einholen XVIII	ein	das		 	Stanza zum Einholen XVIII	
-_AF9AC0CD55F51FF9	bfirq19	Einholen XIX	Einholen XIX	Einholen XIX	Einholen XIX	ein	das		 	Stanza zum Einholen XIX	
-_31CDFCED0BE02BAA	bfirq20	Einholen XX	Einholen XX	Einholen XX	Einholen XX	ein	das		 	Stanza zum Einholen XX	
-_AF9A84CD197523F9	bfirq21	Einholen XXI	Einholen XXI	Einholen XXI	Einholen XXI	ein	das		 	Stanza zum Einholen XXI	
-_0C4A0D472C13A4D9	bfirq22	Einholen XXII	Einholen XXII	Einholen XXII	Einholen XXII	ein	das		 	Stanza zum Einholen XXII	
-_6390D632A7C7F784	bfirq23	Einholen XXIII	Einholen XXIII	Einholen XXIII	Einholen XXIII	ein	das		 	Stanza zum Einholen XXIII	
-_0CEC0D472C33A4D9	bfirq24	Einholen XXIV	Einholen XXIV	Einholen XXIV	Einholen XXIV	ein	das		 	Stanza zum Einholen XXIV	
-_AF9AB8DA19B523F9	bfirq25	Einholen XXV	Einholen XXV	Einholen XXV	Einholen XXV	ein	das		 	Stanza zum Einholen XXV	
-_AD2AACAA8C7940F7	bfigq01	Schnurgeben I	Schnurgeben I	Schnurgeben I	Schnurgeben I	ein	das		 	Stanza zum Schnurgeben I	
-_496A95DF2CDB74DF	bfigq02	Schnurgeben II	Schnurgeben II	Schnurgeben II	Schnurgeben II	ein	das		 	Stanza zum Schnurgeben II	
-_DE314900BA5BE787	bfigq03	Schnurgeben III	Schnurgeben III	Schnurgeben III	Schnurgeben III	ein	das		 	Stanza zum Schnurgeben III	
-_490C95DF2CFB74DF	bfigq04	Schnurgeben IV	Schnurgeben IV	Schnurgeben IV	Schnurgeben IV	ein	das		 	Stanza zum Schnurgeben IV	
-_AD2AE0B78CB940F7	bfigq05	Schnurgeben V	Schnurgeben V	Schnurgeben V	Schnurgeben V	ein	das		 	Stanza zum Schnurgeben V	
-_496AFDDF2C1B74DF	bfigq06	Schnurgeben VI	Schnurgeben VI	Schnurgeben VI	Schnurgeben VI	ein	das		 	Stanza zum Schnurgeben VI	
-_DE027D00BA9BE787	bfigq07	Schnurgeben VII	Schnurgeben VII	Schnurgeben VII	Schnurgeben VII	ein	das		 	Stanza zum Schnurgeben VII	
-_3DAE4620A6088F1F	bfigq08	Schnurgeben VIII	Schnurgeben VIII	Schnurgeben VIII	Schnurgeben VIII	ein	das		 	Stanza zum Schnurgeben VIII	
-_494C95DF2C4B74DF	bfigq09	Schnurgeben IX	Schnurgeben IX	Schnurgeben IX	Schnurgeben IX	ein	das		 	Stanza zum Schnurgeben IX	
-_AD2AE8B98C6944F7	bfigq10	Schnurgeben X	Schnurgeben X	Schnurgeben X	Schnurgeben X	ein	das		 	Stanza zum Schnurgeben X	
-_496A0DDF2CCB78DF	bfigq11	Schnurgeben XI	Schnurgeben XI	Schnurgeben XI	Schnurgeben XI	ein	das		 	Stanza zum Schnurgeben XI	
-_DE228500BA4BEB87	bfigq12	Schnurgeben XII	Schnurgeben XII	Schnurgeben XII	Schnurgeben XII	ein	das		 	Stanza zum Schnurgeben XII	
-_BEAE4E20A6B8931F	bfigq13	Schnurgeben XIII	Schnurgeben XIII	Schnurgeben XIII	Schnurgeben XIII	ein	das		 	Stanza zum Schnurgeben XIII	
-_21228500BA6BEB94	bfigq14	Schnurgeben XIV	Schnurgeben XIV	Schnurgeben XIV	Schnurgeben XIV	ein	das		 	Stanza zum Schnurgeben XIV	
-_490C0DDF2C0B78DF	bfigq15	Schnurgeben XV	Schnurgeben XV	Schnurgeben XV	Schnurgeben XV	ein	das		 	Stanza zum Schnurgeben XV	
-_21F38500BA8BEB87	bfigq16	Schnurgeben XVI	Schnurgeben XVI	Schnurgeben XVI	Schnurgeben XVI	ein	das		 	Stanza zum Schnurgeben XVI	
-_BE7F4E20A6F8932C	bfigq17	Schnurgeben XVII	Schnurgeben XVII	Schnurgeben XVII	Schnurgeben XVII	ein	das		 	Stanza zum Schnurgeben XVII	
-_3141A105ACCB093D	bfigq18	Schnurgeben XVIII	Schnurgeben XVIII	Schnurgeben XVIII	Schnurgeben XVIII	ein	das		 	Stanza zum Schnurgeben XVIII	
-_A2228500BABBEB96	bfigq19	Schnurgeben XIX	Schnurgeben XIX	Schnurgeben XIX	Schnurgeben XIX	ein	das		 	Stanza zum Schnurgeben XIX	
-_494C0DDF2CBB7CDF	bfigq20	Schnurgeben XX	Schnurgeben XX	Schnurgeben XX	Schnurgeben XX	ein	das		 	Stanza zum Schnurgeben XX	
-_A2138500BA3BEF87	bfigq21	Schnurgeben XXI	Schnurgeben XXI	Schnurgeben XXI	Schnurgeben XXI	ein	das		 	Stanza zum Schnurgeben XXI	
-_BE9F4E20A6A8972E	bfigq22	Schnurgeben XXII	Schnurgeben XXII	Schnurgeben XXII	Schnurgeben XXII	ein	das		 	Stanza zum Schnurgeben XXII	
-_3161A105AC7B153D	bfigq23	Schnurgeben XXIII	Schnurgeben XXIII	Schnurgeben XXIII	Schnurgeben XXIII	ein	das		 	Stanza zum Schnurgeben XXIII	
-_BE9F4E20A699973B	bfigq24	Schnurgeben XXIV	Schnurgeben XXIV	Schnurgeben XXIV	Schnurgeben XXIV	ein	das		 	Stanza zum Schnurgeben XXIV	
-_E5138500BA7BEF94	bfigq25	Schnurgeben XXV	Schnurgeben XXV	Schnurgeben XXV	Schnurgeben XXV	ein	das		 	Stanza zum Schnurgeben XXV	
-_96C6837B1A3127A5	bficq06	Futterwolke VI	Futterwolke VI	Futterwolke VI	Futterwolke VI	eine	die		 	Stanza zur Futterwolke VI	
-_B85634FF08738391	bficq07	Futterwolke VII	Futterwolke VII	Futterwolke VII	Futterwolke VII	eine	die		 	Stanza zur Futterwolke VII	
-_8B3C25B419940653	bficq08	Futterwolke VIII	Futterwolke VIII	Futterwolke VIII	Futterwolke VIII	eine	die		 	Stanza zur Futterwolke VIII	
-_96C6838AD7616398	bficq09	Futterwolke IX	Futterwolke IX	Futterwolke IX	Futterwolke IX	eine	die		 	Stanza zur Futterwolke IX	
-_158844914C3552A1	bficq10	Futterwolke X	Futterwolke X	Futterwolke X	Futterwolke X	eine	die		 	Stanza zur Futterwolke X	
-_96C6837B9BE12BA7	bficq11	Futterwolke XI	Futterwolke XI	Futterwolke XI	Futterwolke XI	eine	die		 	Stanza zur Futterwolke XI	
-_B856340108238793	bficq12	Futterwolke XII	Futterwolke XII	Futterwolke XII	Futterwolke XII	eine	die		 	Stanza zur Futterwolke XII	
-_8B3C2DB419440A55	bficq13	Futterwolke XIII	Futterwolke XIII	Futterwolke XIII	Futterwolke XIII	eine	die		 	Stanza zur Futterwolke XIII	
-_B827340108148793	bficq14	Futterwolke XIV	Futterwolke XIV	Futterwolke XIV	Futterwolke XIV	eine	die		 	Stanza zur Futterwolke XIV	
-_96C683889B215FA7	bficq15	Futterwolke XV	Futterwolke XV	Futterwolke XV	Futterwolke XV	eine	die		 	Stanza zur Futterwolke XV	
-_B85668010863BB93	bficq16	Futterwolke XVI	Futterwolke XVI	Futterwolke XVI	Futterwolke XVI	eine	die		 	Stanza zur Futterwolke XVI	
-_8B0D2DB419843E55	bficq17	Futterwolke XVII	Futterwolke XVII	Futterwolke XVII	Futterwolke XVII	eine	die		 	Stanza zur Futterwolke XVII	
-_67CE3CE287314FE2	bficq18	Futterwolke XVIII	Futterwolke XVIII	Futterwolke XVIII	Futterwolke XVIII	eine	die		 	Stanza zur Futterwolke XVIII	
-_B847340108848793	bficq19	Futterwolke XIX	Futterwolke XIX	Futterwolke XIX	Futterwolke XIX	eine	die		 	Stanza zur Futterwolke XIX	
-_96C6838A9BD16BA7	bficq20	Futterwolke XX	Futterwolke XX	Futterwolke XX	Futterwolke XX	eine	die		 	Stanza zur Futterwolke XX	
-_B85670010813C793	bficq21	Futterwolke XXI	Futterwolke XXI	Futterwolke XXI	Futterwolke XXI	eine	die		 	Stanza zur Futterwolke XXI	
-_8B2D2DB419344A55	bficq22	Futterwolke XXII	Futterwolke XXII	Futterwolke XXII	Futterwolke XXII	eine	die		 	Stanza zur Futterwolke XXII	
-_E8CE3CE287E15BE2	bficq23	Futterwolke XXIII	Futterwolke XXIII	Futterwolke XXIII	Futterwolke XXIII	eine	die		 	Stanza zur Futterwolke XXIII	
-_8B2D2DB45C544A62	bficq24	Futterwolke XXIV	Futterwolke XXIV	Futterwolke XXIV	Futterwolke XXIV	eine	die		 	Stanza zur Futterwolke XXIV	
-_B82770010824C793	bficq25	Futterwolke XXV	Futterwolke XXV	Futterwolke XXV	Futterwolke XXV	eine	die		 	Stanza zur Futterwolke XXV	
+_218288AA27FCC199	bfix01	Anschlagen	Anschlagen	Anschlagen	Anschlagen	ein	das		 	Anschlagen: Aktion, um den Haken zu setzen, wenn ein Fisch beißt. Eine höhere Anschlagen-Stufe verkleinert das Zeitfenster zum Anschlagen und erhöht die Fangqualität.	
+_74A36F9BAC3075A1	bfix02	Einholen	Einholen	Einholen	Einholen	ein	das		 	Einholen: Aktion im Kampf. Jeder Klick läuft eine kurze Leiste und erhöht dann die Schnurspannung, wodurch der Fisch zum Ufer gezogen wird; anwenden, wenn der Fisch rechts vom grünen Bereich steht. Einen Fisch im grünen Bereich hält man ohne Klick. Ein müder Fisch wird mit dem nächsten Einholen an Land gehoben; der Kampf hat ein Zeitlimit.	
+_2D24C3F5555B2C0D	bfix03	Schnurgeben	Schnurgeben	Schnurgeben	Schnurgeben	ein	das		 	Schnurgeben: Aktion im Kampf. Jeder Klick läuft eine kurze Leiste und lässt dann Schnur nach, wodurch die Spannung sinkt und der Fisch sich nach außen bewegt; anwenden, wenn der Fisch links vom grünen Bereich steht. Die roten Enden der Spannungsskala meiden: zu viel Spannung reißt die Schnur, zu wenig lässt sie durchhängen.	
+_FFAE45DC8A010BB2	bfiaq06	Feiner Wurf I	Feiner Wurf I	Feiner Wurf I	Feiner Wurf I	ein	der		 	Feiner Wurf I: fischt Fische der Qualität 51-60; braucht eine Rute der Qualität 60 oder besser.	
+_B02C2B6DFFB7B034	bfiaq07	Feiner Wurf II	Feiner Wurf II	Feiner Wurf II	Feiner Wurf II	ein	der		 	Feiner Wurf II: fischt Fische der Qualität 51-70; braucht eine Rute der Qualität 70 oder besser.	
+_58B600DA95205CB8	bfiaq08	Feiner Wurf III	Feiner Wurf III	Feiner Wurf III	Feiner Wurf III	ein	der		 	Feiner Wurf III: fischt Fische der Qualität 51-80; braucht eine Rute der Qualität 80 oder besser.	
+_B0CE336DFFD7B036	bfiaq09	Feiner Wurf IV	Feiner Wurf IV	Feiner Wurf IV	Feiner Wurf IV	ein	der		 	Feiner Wurf IV: fischt Fische der Qualität 51-90; braucht eine Rute der Qualität 90 oder besser.	
+_53DCB17E5F741AF1	bfiaq10	Feiner Wurf V	Feiner Wurf V	Feiner Wurf V	Feiner Wurf V	ein	der		 	Feiner Wurf V: fischt Fische der Qualität 51-100; braucht eine Rute der Qualität 100 oder besser.	
+_2E2D849F14B87D8B	bfiaq11	Erlesener Wurf I	Erlesener Wurf I	Erlesener Wurf I	Erlesener Wurf I	ein	der		 	Erlesener Wurf I: fischt Fische der Qualität 101-110; braucht eine Rute der Qualität 110 oder besser.	
+_16F510A132303AF1	bfiaq12	Erlesener Wurf II	Erlesener Wurf II	Erlesener Wurf II	Erlesener Wurf II	ein	der		 	Erlesener Wurf II: fischt Fische der Qualität 101-120; braucht eine Rute der Qualität 120 oder besser.	
+_3B61A4B63A0985C0	bfiaq13	Erlesener Wurf III	Erlesener Wurf III	Erlesener Wurf III	Erlesener Wurf III	ein	der		 	Erlesener Wurf III: fischt Fische der Qualität 101-130; braucht eine Rute der Qualität 130 oder besser.	
+_97F510A1B3213AFE	bfiaq14	Erlesener Wurf IV	Erlesener Wurf IV	Erlesener Wurf IV	Erlesener Wurf IV	ein	der		 	Erlesener Wurf IV: fischt Fische der Qualität 101-140; braucht eine Rute der Qualität 140 oder besser.	
+_712D949F14F88D98	bfiaq15	Erlesener Wurf V	Erlesener Wurf V	Erlesener Wurf V	Erlesener Wurf V	ein	der		 	Erlesener Wurf V: fischt Fische der Qualität 101-150; braucht eine Rute der Qualität 150 oder besser.	
+_21DCF09E16B512AC	bfiaq16	Vortrefflicher Wurf I	Vortrefflicher Wurf I	Vortrefflicher Wurf I	Vortrefflicher Wurf I	ein	der		 	Vortrefflicher Wurf I: fischt Fische der Qualität 151-160; braucht eine Rute der Qualität 160 oder besser.	
+_A0E3F5F5748235F3	bfiaq17	Vortrefflicher Wurf II	Vortrefflicher Wurf II	Vortrefflicher Wurf II	Vortrefflicher Wurf II	ein	der		 	Vortrefflicher Wurf II: fischt Fische der Qualität 151-170; braucht eine Rute der Qualität 170 oder besser.	
+_69D2B9D5922377C3	bfiaq18	Vortrefflicher Wurf III	Vortrefflicher Wurf III	Vortrefflicher Wurf III	Vortrefflicher Wurf III	ein	der		 	Vortrefflicher Wurf III: fischt Fische der Qualität 151-180; braucht eine Rute der Qualität 180 oder besser.	
+_A0E3FDF5B7A23D00	bfiaq19	Vortrefflicher Wurf IV	Vortrefflicher Wurf IV	Vortrefflicher Wurf IV	Vortrefflicher Wurf IV	ein	der		 	Vortrefflicher Wurf IV: fischt Fische der Qualität 151-190; braucht eine Rute der Qualität 190 oder besser.	
+_A0BDF09E953616AC	bfiaq20	Vortrefflicher Wurf V	Vortrefflicher Wurf V	Vortrefflicher Wurf V	Vortrefflicher Wurf V	ein	der		 	Vortrefflicher Wurf V: fischt Fische der Qualität 151-200; braucht eine Rute der Qualität 200 oder besser.	
+_0D9BD879BF7EB656	bfiaq21	Vollkommener Wurf I	Vollkommener Wurf I	Vollkommener Wurf I	Vollkommener Wurf I	ein	der		 	Vollkommener Wurf I: fischt Fische der Qualität 201-210; braucht eine Rute der Qualität 210 oder besser.	
+_315613F7B8550FCA	bfiaq22	Vollkommener Wurf II	Vollkommener Wurf II	Vollkommener Wurf II	Vollkommener Wurf II	ein	der		 	Vollkommener Wurf II: fischt Fische der Qualität 201-220; braucht eine Rute der Qualität 220 oder besser.	
+_85A841AB396167B9	bfiaq23	Vollkommener Wurf III	Vollkommener Wurf III	Vollkommener Wurf III	Vollkommener Wurf III	ein	der		 	Vollkommener Wurf III: fischt Fische der Qualität 201-230; braucht eine Rute der Qualität 230 oder besser.	
+_31561B04B8754BCA	bfiaq24	Vollkommener Wurf IV	Vollkommener Wurf IV	Vollkommener Wurf IV	Vollkommener Wurf IV	ein	der		 	Vollkommener Wurf IV: fischt Fische der Qualität 201-240; braucht eine Rute der Qualität 240 oder besser.	
+_0E9BD879C08FB663	bfiaq25	Vollkommener Wurf V	Vollkommener Wurf V	Vollkommener Wurf V	Vollkommener Wurf V	ein	der		 	Vollkommener Wurf V: fischt Fische der Qualität 201-250; braucht eine Rute der Qualität 250 oder besser.	
+_7B3DDC61D583CFF2	bfisq01	Anschlagen I	Anschlagen I	Anschlagen I	Anschlagen I	ein	das		 	Anschlagen I: das Zeitfenster zum Anschlagen ist x1.5 des Grundfensters; Bonus Fangqualität 0.	
+_4627186A806470A6	bfisq02	Anschlagen II	Anschlagen II	Anschlagen II	Anschlagen II	ein	das		 	Anschlagen II: das Zeitfenster zum Anschlagen ist x1.46 des Grundfensters; Bonus Fangqualität 1.	
+_3B33CD3D24324AE8	bfisq03	Anschlagen III	Anschlagen III	Anschlagen III	Anschlagen III	ein	das		 	Anschlagen III: das Zeitfenster zum Anschlagen ist x1.42 des Grundfensters; Bonus Fangqualität 3.	
+_4627186D828470B6	bfisq04	Anschlagen IV	Anschlagen IV	Anschlagen IV	Anschlagen IV	ein	das		 	Anschlagen IV: das Zeitfenster zum Anschlagen ist x1.39 des Grundfensters; Bonus Fangqualität 4.	
+_EC971B1369E83EFF	bfisq05	Anschlagen V	Anschlagen V	Anschlagen V	Anschlagen V	ein	das		 	Anschlagen V: das Zeitfenster zum Anschlagen ist x1.35 des Grundfensters; Bonus Fangqualität 5.	
+_892718663F7570AB	bfisq06	Anschlagen VI	Anschlagen VI	Anschlagen VI	Anschlagen VI	ein	das		 	Anschlagen VI: das Zeitfenster zum Anschlagen ist x1.32 des Grundfensters; Bonus Fangqualität 6.	
+_3B93C53D24934AF5	bfisq07	Anschlagen VII	Anschlagen VII	Anschlagen VII	Anschlagen VII	ein	das		 	Anschlagen VII: das Zeitfenster zum Anschlagen ist x1.28 des Grundfensters; Bonus Fangqualität 8.	
+_AB7E8B167A247E25	bfisq08	Anschlagen VIII	Anschlagen VIII	Anschlagen VIII	Anschlagen VIII	ein	das		 	Anschlagen VIII: das Zeitfenster zum Anschlagen ist x1.25 des Grundfensters; Bonus Fangqualität 9.	
+_46271865C3B678B5	bfisq09	Anschlagen IX	Anschlagen IX	Anschlagen IX	Anschlagen IX	ein	das		 	Anschlagen IX: das Zeitfenster zum Anschlagen ist x1.21 des Grundfensters; Bonus Fangqualität 10.	
+_AD771B1369E83A2D	bfisq10	Anschlagen X	Anschlagen X	Anschlagen X	Anschlagen X	ein	das		 	Anschlagen X: das Zeitfenster zum Anschlagen ist x1.18 des Grundfensters; Bonus Fangqualität 11.	
+_0A271868BF2788A6	bfisq11	Anschlagen XI	Anschlagen XI	Anschlagen XI	Anschlagen XI	ein	das		 	Anschlagen XI: das Zeitfenster zum Anschlagen ist x1.14 des Grundfensters; Bonus Fangqualität 13.	
+_3B23C16BA6F34EF7	bfisq12	Anschlagen XII	Anschlagen XII	Anschlagen XII	Anschlagen XII	ein	das		 	Anschlagen XII: das Zeitfenster zum Anschlagen ist x1.11 des Grundfensters; Bonus Fangqualität 14.	
+_2B60A70E7AF48A27	bfisq13	Anschlagen XIII	Anschlagen XIII	Anschlagen XIII	Anschlagen XIII	ein	das		 	Anschlagen XIII: das Zeitfenster zum Anschlagen ist x1.07 des Grundfensters; Bonus Fangqualität 15.	
+_3B43BD7826E44EF7	bfisq14	Anschlagen XIV	Anschlagen XIV	Anschlagen XIV	Anschlagen XIV	ein	das		 	Anschlagen XIV: das Zeitfenster zum Anschlagen ist x1.03 des Grundfensters; Bonus Fangqualität 16.	
+_580DEF334BB51538	bfisq15	Anschlagen XV	Anschlagen XV	Anschlagen XV	Anschlagen XV	ein	das		 	Anschlagen XV: das Zeitfenster zum Anschlagen ist x1.0 des Grundfensters; Bonus Fangqualität 18.	
+_3B73E16BEA3382F7	bfisq16	Anschlagen XVI	Anschlagen XVI	Anschlagen XVI	Anschlagen XVI	ein	das		 	Anschlagen XVI: das Zeitfenster zum Anschlagen ist x0.96 des Grundfensters; Bonus Fangqualität 19.	
+_6D608F0FBD058A23	bfisq17	Anschlagen XVII	Anschlagen XVII	Anschlagen XVII	Anschlagen XVII	ein	das		 	Anschlagen XVII: das Zeitfenster zum Anschlagen ist x0.93 des Grundfensters; Bonus Fangqualität 20.	
+_CB6A0D4035BDAE92	bfisq18	Anschlagen XVIII	Anschlagen XVIII	Anschlagen XVIII	Anschlagen XVIII	ein	das		 	Anschlagen XVIII: das Zeitfenster zum Anschlagen ist x0.89 des Grundfensters; Bonus Fangqualität 21.	
+_3B73DD7A25644EF7	bfisq19	Anschlagen XIX	Anschlagen XIX	Anschlagen XIX	Anschlagen XIX	ein	das		 	Anschlagen XIX: das Zeitfenster zum Anschlagen ist x0.86 des Grundfensters; Bonus Fangqualität 23.	
+_0A27186645178CB6	bfisq20	Anschlagen XX	Anschlagen XX	Anschlagen XX	Anschlagen XX	ein	das		 	Anschlagen XX: das Zeitfenster zum Anschlagen ist x0.82 des Grundfensters; Bonus Fangqualität 24.	
+_3BA3D96B6AF38EF7	bfisq21	Anschlagen XXI	Anschlagen XXI	Anschlagen XXI	Anschlagen XXI	ein	das		 	Anschlagen XXI: das Zeitfenster zum Anschlagen ist x0.79 des Grundfensters; Bonus Fangqualität 25.	
+_EC60A70F3ED58E25	bfisq22	Anschlagen XXII	Anschlagen XXII	Anschlagen XXII	Anschlagen XXII	ein	das		 	Anschlagen XXII: das Zeitfenster zum Anschlagen ist x0.75 des Grundfensters; Bonus Fangqualität 26.	
+_8D6A0D4037FDAE92	bfisq23	Anschlagen XXIII	Anschlagen XXIII	Anschlagen XXIII	Anschlagen XXIII	ein	das		 	Anschlagen XXIII: das Zeitfenster zum Anschlagen ist x0.72 des Grundfensters; Bonus Fangqualität 28.	
+_AC60E71C3EF58E28	bfisq24	Anschlagen XXIV	Anschlagen XXIV	Anschlagen XXIV	Anschlagen XXIV	ein	das		 	Anschlagen XXIV: das Zeitfenster zum Anschlagen ist x0.68 des Grundfensters; Bonus Fangqualität 29.	
+_3B63D57829148EF7	bfisq25	Anschlagen XXV	Anschlagen XXV	Anschlagen XXV	Anschlagen XXV	ein	das		 	Anschlagen XXV: das Zeitfenster zum Anschlagen ist x0.65 des Grundfensters; Bonus Fangqualität 30.	
+_8A3F15713E610E4A	bfirq01	Einholen I	Einholen I	Einholen I	Einholen I	ein	das		 	Einholen I: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 1.	
+_B6F732E98D8B7AD5	bfirq02	Einholen II	Einholen II	Einholen II	Einholen II	ein	das		 	Einholen II: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 2.	
+_506A04B316857FB9	bfirq03	Einholen III	Einholen III	Einholen III	Einholen III	ein	das		 	Einholen III: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 3.	
+_B6F732F68D7C7AD7	bfirq04	Einholen IV	Einholen IV	Einholen IV	Einholen IV	ein	das		 	Einholen IV: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 4.	
+_8A7F157181A10E57	bfirq05	Einholen V	Einholen V	Einholen V	Einholen V	ein	das		 	Einholen V: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 5.	
+_B6F732E9D0CBAED9	bfirq06	Einholen VI	Einholen VI	Einholen VI	Einholen VI	ein	das		 	Einholen VI: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 6.	
+_506A04B359D67FB9	bfirq07	Einholen VII	Einholen VII	Einholen VII	Einholen VII	ein	das		 	Einholen VII: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 7.	
+_52C6A05AAF9DD2E4	bfirq08	Einholen VIII	Einholen VIII	Einholen VIII	Einholen VIII	ein	das		 	Einholen VIII: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 8.	
+_B6F732F88DEC7ADC	bfirq09	Einholen IX	Einholen IX	Einholen IX	Einholen IX	ein	das		 	Einholen IX: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 9.	
+_0B3F157102511287	bfirq10	Einholen X	Einholen X	Einholen X	Einholen X	ein	das		 	Einholen X: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 10.	
+_B6F732E9515DC6D4	bfirq11	Einholen XI	Einholen XI	Einholen XI	Einholen XI	ein	das		 	Einholen XI: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 11.	
+_506A04E1DB4683B9	bfirq12	Einholen XII	Einholen XII	Einholen XII	Einholen XII	ein	das		 	Einholen XII: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 12.	
+_52A8B453B14DD6E4	bfirq13	Einholen XIII	Einholen XIII	Einholen XIII	Einholen XIII	ein	das		 	Einholen XIII: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 13.	
+_506A38EE5C6683B9	bfirq14	Einholen XIV	Einholen XIV	Einholen XIV	Einholen XIV	ein	das		 	Einholen XIV: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 14.	
+_B6F732F6516ED6D4	bfirq15	Einholen XV	Einholen XV	Einholen XV	Einholen XV	ein	das		 	Einholen XV: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 15.	
+_506A04EE1F8683B9	bfirq16	Einholen XVI	Einholen XVI	Einholen XVI	Einholen XVI	ein	das		 	Einholen XVI: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 16.	
+_52A8C46DB18DD6E4	bfirq17	Einholen XVII	Einholen XVII	Einholen XVII	Einholen XVII	ein	das		 	Einholen XVII: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 17.	
+_6B5132F048E773A7	bfirq18	Einholen XVIII	Einholen XVIII	Einholen XVIII	Einholen XVIII	ein	das		 	Einholen XVIII: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 18.	
+_506A40F09DB683B9	bfirq19	Einholen XIX	Einholen XIX	Einholen XIX	Einholen XIX	ein	das		 	Einholen XIX: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 19.	
+_B6F732F8513EC6D5	bfirq20	Einholen XX	Einholen XX	Einholen XX	Einholen XX	ein	das		 	Einholen XX: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 20.	
+_506A04F05F4687B9	bfirq21	Einholen XXI	Einholen XXI	Einholen XXI	Einholen XXI	ein	das		 	Einholen XXI: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 21.	
+_52A8B072B13DDAE4	bfirq22	Einholen XXII	Einholen XXII	Einholen XXII	Einholen XXII	ein	das		 	Einholen XXII: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 22.	
+_29613AF2489777A7	bfirq23	Einholen XXIII	Einholen XXIII	Einholen XXIII	Einholen XXIII	ein	das		 	Einholen XXIII: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 23.	
+_524AB872B15DDAE4	bfirq24	Einholen XXIV	Einholen XXIV	Einholen XXIV	Einholen XXIV	ein	das		 	Einholen XXIV: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 24.	
+_506A38FD608687B9	bfirq25	Einholen XXV	Einholen XXV	Einholen XXV	Einholen XXV	ein	das		 	Einholen XXV: ein Klick läuft eine kurze Leiste und erhöht die Schnurspannung um 25.	
+_F6D9BA2803648BF5	bfigq01	Schnurgeben I	Schnurgeben I	Schnurgeben I	Schnurgeben I	ein	das		 	Schnurgeben I: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 1.	
+_887F37BB2EE84707	bfigq02	Schnurgeben II	Schnurgeben II	Schnurgeben II	Schnurgeben II	ein	das		 	Schnurgeben II: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 2.	
+_551C94FE830AF505	bfigq03	Schnurgeben III	Schnurgeben III	Schnurgeben III	Schnurgeben III	ein	das		 	Schnurgeben III: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 3.	
+_882137BB2E084F07	bfigq04	Schnurgeben IV	Schnurgeben IV	Schnurgeben IV	Schnurgeben IV	ein	das		 	Schnurgeben IV: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 4.	
+_F7D9EE3503A48BF5	bfigq05	Schnurgeben V	Schnurgeben V	Schnurgeben V	Schnurgeben V	ein	das		 	Schnurgeben V: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 5.	
+_887F9FBB2E285707	bfigq06	Schnurgeben VI	Schnurgeben VI	Schnurgeben VI	Schnurgeben VI	ein	das		 	Schnurgeben VI: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 6.	
+_55EDC8FE844AF505	bfigq07	Schnurgeben VII	Schnurgeben VII	Schnurgeben VII	Schnurgeben VII	ein	das		 	Schnurgeben VII: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 7.	
+_3FBB3148E51D31FB	bfigq08	Schnurgeben VIII	Schnurgeben VIII	Schnurgeben VIII	Schnurgeben VIII	ein	das		 	Schnurgeben VIII: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 8.	
+_886137BB2E586307	bfigq09	Schnurgeben IX	Schnurgeben IX	Schnurgeben IX	Schnurgeben IX	ein	das		 	Schnurgeben IX: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 9.	
+_F6D9F637035447F7	bfigq10	Schnurgeben X	Schnurgeben X	Schnurgeben X	Schnurgeben X	ein	das		 	Schnurgeben X: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 10.	
+_887FAFBBB9094707	bfigq11	Schnurgeben XI	Schnurgeben XI	Schnurgeben XI	Schnurgeben XI	ein	das		 	Schnurgeben XI: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 11.	
+_550D880203FAF905	bfigq12	Schnurgeben XII	Schnurgeben XII	Schnurgeben XII	Schnurgeben XII	ein	das		 	Schnurgeben XII: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 12.	
+_4B0C1D48E5CD35FB	bfigq13	Schnurgeben XIII	Schnurgeben XIII	Schnurgeben XIII	Schnurgeben XIII	ein	das		 	Schnurgeben XIII: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 13.	
+_980D8804031AF912	bfigq14	Schnurgeben XIV	Schnurgeben XIV	Schnurgeben XIV	Schnurgeben XIV	ein	das		 	Schnurgeben XIV: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 14.	
+_8821AFBBB9894707	bfigq15	Schnurgeben XV	Schnurgeben XV	Schnurgeben XV	Schnurgeben XV	ein	das		 	Schnurgeben XV: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 15.	
+_98DE8806033AF905	bfigq16	Schnurgeben XVI	Schnurgeben XVI	Schnurgeben XVI	Schnurgeben XVI	ein	das		 	Schnurgeben XVI: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 16.	
+_4B1D1D48E50D3508	bfigq17	Schnurgeben XVII	Schnurgeben XVII	Schnurgeben XVII	Schnurgeben XVII	ein	das		 	Schnurgeben XVII: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 17.	
+_7AF0AF8323B60C45	bfigq18	Schnurgeben XVIII	Schnurgeben XVIII	Schnurgeben XVIII	Schnurgeben XVIII	ein	das		 	Schnurgeben XVIII: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 18.	
+_190D8809036AF914	bfigq19	Schnurgeben XIX	Schnurgeben XIX	Schnurgeben XIX	Schnurgeben XIX	ein	das		 	Schnurgeben XIX: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 19.	
+_8861AFBBB9E94F07	bfigq20	Schnurgeben XX	Schnurgeben XX	Schnurgeben XX	Schnurgeben XX	ein	das		 	Schnurgeben XX: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 20.	
+_19FE880143EAFD05	bfigq21	Schnurgeben XXI	Schnurgeben XXI	Schnurgeben XXI	Schnurgeben XXI	ein	das		 	Schnurgeben XXI: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 21.	
+_4BED2148E5BD390A	bfigq22	Schnurgeben XXII	Schnurgeben XXII	Schnurgeben XXII	Schnurgeben XXII	ein	das		 	Schnurgeben XXII: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 22.	
+_BA10AF8323661840	bfigq23	Schnurgeben XXIII	Schnurgeben XXIII	Schnurgeben XXIII	Schnurgeben XXIII	ein	das		 	Schnurgeben XXIII: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 23.	
+_4B0D2148E5AE3917	bfigq24	Schnurgeben XXIV	Schnurgeben XXIV	Schnurgeben XXIV	Schnurgeben XXIV	ein	das		 	Schnurgeben XXIV: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 24.	
+_5CFE8805432AFD12	bfigq25	Schnurgeben XXV	Schnurgeben XXV	Schnurgeben XXV	Schnurgeben XXV	ein	das		 	Schnurgeben XXV: ein Klick läuft eine kurze Leiste, lässt Schnur nach und senkt die Spannung um 25.	
+_3946F92E707DE544	bficq06	Futterwolke VI	Futterwolke VI	Futterwolke VI	Futterwolke VI	eine	die		 	Futterwolke VI: Futter der Stufe 6; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_BCBC5CF0509AF7B6	bficq07	Futterwolke VII	Futterwolke VII	Futterwolke VII	Futterwolke VII	eine	die		 	Futterwolke VII: Futter der Stufe 7; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_7988E353BC148406	bficq08	Futterwolke VIII	Futterwolke VIII	Futterwolke VIII	Futterwolke VIII	eine	die		 	Futterwolke VIII: Futter der Stufe 8; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_3946053D2DAD2137	bficq09	Futterwolke IX	Futterwolke IX	Futterwolke IX	Futterwolke IX	eine	die		 	Futterwolke IX: Futter der Stufe 9; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_3A00C805232812C1	bficq10	Futterwolke X	Futterwolke X	Futterwolke X	Futterwolke X	eine	die		 	Futterwolke X: Futter der Stufe 10; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_393CDF4D0420B75B	bficq11	Futterwolke XI	Futterwolke XI	Futterwolke XI	Futterwolke XI	eine	die		 	Futterwolke XI: Futter der Stufe 11; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_E9AF7D212D9B0B09	bficq12	Futterwolke XII	Futterwolke XII	Futterwolke XII	Futterwolke XII	eine	die		 	Futterwolke XII: Futter der Stufe 12; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_8C7BB968BCDA6627	bficq13	Futterwolke XIII	Futterwolke XIII	Futterwolke XIII	Futterwolke XIII	eine	die		 	Futterwolke XIII: Futter der Stufe 13; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_E9807D212D8C0B0B	bficq14	Futterwolke XIV	Futterwolke XIV	Futterwolke XIV	Futterwolke XIV	eine	die		 	Futterwolke XIV: Futter der Stufe 14; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_397CDF5A0460EB5B	bficq15	Futterwolke XV	Futterwolke XV	Futterwolke XV	Futterwolke XV	eine	die		 	Futterwolke XV: Futter der Stufe 15; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_E9AFB1212DDB3F0D	bficq16	Futterwolke XVI	Futterwolke XVI	Futterwolke XVI	Futterwolke XVI	eine	die		 	Futterwolke XVI: Futter der Stufe 16; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_8C4CB968BC5A9A27	bficq17	Futterwolke XVII	Futterwolke XVII	Futterwolke XVII	Futterwolke XVII	eine	die		 	Futterwolke XVII: Futter der Stufe 17; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_8C46C05EB88A9802	bficq18	Futterwolke XVIII	Futterwolke XVIII	Futterwolke XVIII	Futterwolke XVIII	eine	die		 	Futterwolke XVIII: Futter der Stufe 18; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_E9A07D212DFC0B10	bficq19	Futterwolke XIX	Futterwolke XIX	Futterwolke XIX	Futterwolke XIX	eine	die		 	Futterwolke XIX: Futter der Stufe 19; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_392CE35C0410F75B	bficq20	Futterwolke XX	Futterwolke XX	Futterwolke XX	Futterwolke XX	eine	die		 	Futterwolke XX: Futter der Stufe 20; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_29AFB9212D8B4B08	bficq21	Futterwolke XXI	Futterwolke XXI	Futterwolke XXI	Futterwolke XXI	eine	die		 	Futterwolke XXI: Futter der Stufe 21; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_8C6CB968BCBAAA27	bficq22	Futterwolke XXII	Futterwolke XXII	Futterwolke XXII	Futterwolke XXII	eine	die		 	Futterwolke XXII: Futter der Stufe 22; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_0D46C059F83AA402	bficq23	Futterwolke XXIII	Futterwolke XXIII	Futterwolke XXIII	Futterwolke XXIII	eine	die		 	Futterwolke XXIII: Futter der Stufe 23; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_8C6CB968FFFAAA34	bficq24	Futterwolke XXIV	Futterwolke XXIV	Futterwolke XXIV	Futterwolke XXIV	eine	die		 	Futterwolke XXIV: Futter der Stufe 24; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
+_2980B9212D9C4B0C	bficq25	Futterwolke XXV	Futterwolke XXV	Futterwolke XXV	Futterwolke XXV	eine	die		 	Futterwolke XXV: Futter der Stufe 25; stärkeres Futter bewirkt kräftigere Bisse und einen höheren Bonus Fangqualität.	
