@@ -82268,10 +82268,10 @@ FISHING_FIGHT_LINE ()
 
 }
 
-// HASH_VALUE AA2D7F7F68E887C0
+// HASH_VALUE AA2D7F7F68E88799
 FISHING_FIGHT_LOST ()
 {
-			[&CHK&La ligne casse — le poisson s'est échappé.]
+			[&CHK&La ligne casse - le poisson s'est échappé.]
 
 }
 
