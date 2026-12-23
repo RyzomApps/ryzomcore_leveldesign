@@ -1174,7 +1174,7 @@ FISHING_FIGHT_LINE ()
 
 FISHING_FIGHT_LOST ()
 {
-	[&CHK&The line snaps — the fish is gone.]
+	[&CHK&The line snaps - the fish is gone.]
 }
 
 FISHING_FIGHT_WEAK ()

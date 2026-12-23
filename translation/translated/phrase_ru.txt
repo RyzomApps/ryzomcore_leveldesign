@@ -78890,10 +78890,10 @@ FISHING_FIGHT_LINE ()
 
 }
 
-// HASH_VALUE AA2D7F7F68E887C0
+// HASH_VALUE AA2D7F7F68E88799
 FISHING_FIGHT_LOST ()
 {
-			[&CHK&Леса обрывается — рыба ушла.]
+			[&CHK&Леса обрывается - рыба ушла.]
 
 }
 
