@@ -80945,3 +80945,10 @@ FISHING_FIGHT_TIMEOUT_FREE ()
 
 }
 
+// HASH_VALUE 4910CCF58C5593E6
+FISHING_FIGHT_HOLD ()
+{
+			[&CHK&El pez aguanta. ¡Mantén la línea en el verde!]
+
+}
+

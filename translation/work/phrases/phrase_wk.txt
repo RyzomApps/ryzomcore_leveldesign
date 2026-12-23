@@ -1237,3 +1237,8 @@ FISHING_FIGHT_TIMEOUT_FREE ()
 	[&CHK&The fish thrashes free at the last moment!]
 }
 
+FISHING_FIGHT_HOLD ()
+{
+	[&CHK&The fish holds. Keep the line in the green.]
+}
+
