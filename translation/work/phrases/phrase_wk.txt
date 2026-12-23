@@ -1164,7 +1164,7 @@ FISHING_BAG_FULL ()
 
 FISHING_FIGHT_PULL ()
 {
-	[&CHK&The fish pulls! Strike again!]
+	[&CHK&The fish is fighting! Watch the tension bar!]
 }
 
 FISHING_FIGHT_LINE ()
@@ -1179,7 +1179,7 @@ FISHING_FIGHT_LOST ()
 
 FISHING_FIGHT_WEAK ()
 {
-	[&CHK&The fish is tiring. Strike now!]
+	[&CHK&The fish is tiring! Reel it in!]
 }
 
 FISHING_FIGHT_RUN ()
@@ -1194,7 +1194,7 @@ FISHING_FIGHT_TIRE ()
 
 FISHING_WRONG_ACTION ()
 {
-	[&CHK&Wrong action! The fish reacts badly!]
+	[&CHK&Wrong action for this moment!]
 }
 
 FISHING_NO_STAMINA ()
@@ -1220,5 +1220,20 @@ FISHING_ROD_QUALITY_LOW ()
 FISHING_NEED_CHUM ()
 {
 	[&CHK&You need chum in your left hand to chum the water.]
+}
+
+FISHING_FIGHT_TIMEOUT_HOOK ()
+{
+	[&CHK&The hook bends straight - the fish shakes free!]
+}
+
+FISHING_FIGHT_TIMEOUT_KNOT ()
+{
+	[&CHK&The knot slips - the fish is gone!]
+}
+
+FISHING_FIGHT_TIMEOUT_FREE ()
+{
+	[&CHK&The fish thrashes free at the last moment!]
 }
 

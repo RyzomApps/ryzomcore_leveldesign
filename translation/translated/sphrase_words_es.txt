@@ -3985,183 +3985,183 @@ _0000000000000000	abckamsea03	Grade 3 Kamist Shield Pattern		a	the				Plan For G
 _0000000000000000	abckarsea01	Grade 1 Karavaneer Shield Pattern		a	the				Plan For Grade 1 Karavaneer Shield
 _0000000000000000	abckarsea02	Grade 2 Karavaneer Shield Pattern		a	the				Plan For Grade 2 Karavaneer Shield
 _0000000000000000	abckarsea03	Grade 3 Karavaneer Shield Pattern		a	the				Plan For Grade 3 Karavaneer Shield
-_601F290DA244A330	abfia01	Pesca con flotador I							Pesca con flotador I.
+_D4396EC051D78E2C	abfia01	Pesca con flotador I							Pesca con flotador I: pesca con flotador en aguas tranquilas; peces de calidad 1-10; necesita una caña de calidad 10 o superior. Poca concentración, ventana de enganche amplia.
 _407EEDA97AB17430	abcctea01	Plan de Caña de Pescar		un	el	Planes de Caña de Pescar		los	Plan de fabricación de Cañas de Pescar.
-_465E4D09DA773CE1	abfia02	Pesca con flotador II							Pesca con flotador II.
-_43EE3D376B55FE7C	abfia03	Pesca con flotador III							Pesca con flotador III.
-_465E4D09DA393CE1	abfia04	Pesca con flotador IV							Pesca con flotador IV.
-_601F290DA284D73D	abfia05	Pesca con flotador V							Pesca con flotador V.
-_46206D25D403C00A	abfib01	Pesca al fondo I							Pesca al fondo I.
-_471085371F1F1213	abfib02	Pesca al fondo II							Pesca al fondo II.
-_0704CE1B4C773613	abfib03	Pesca al fondo III							Pesca al fondo III.
-_47108544623F1213	abfib04	Pesca al fondo IV							Pesca al fondo IV.
-_46206D25D4E5C00A	abfib05	Pesca al fondo V							Pesca al fondo V.
-_C42A0B0B6437376E	abfil01	Pesca con señuelo I							Pesca con señuelo I.
-_4D363D1FE4A457AD	abfil02	Pesca con señuelo II							Pesca con señuelo II.
-_7AFE8D1D5AC9548A	abfil03	Pesca con señuelo III							Pesca con señuelo III.
-_4D363D1FE4C48BBA	abfil04	Pesca con señuelo IV							Pesca con señuelo IV.
-_C4FB0B0B6477377B	abfil05	Pesca con señuelo V							Pesca con señuelo V.
-_EA28B4AB1D70846D	abfis01	Enganche I							Enganche I.
-_2749A87104BCA2AC	abfis02	Enganche II							Enganche II.
-_28D7C4670AB386A3	abfis03	Enganche III							Enganche III.
-_16A838613AFE6744	abfir01	Recogida I							Recogida I.
-_13168C2F1D4F9289	abfir02	Recogida II							Recogida II.
-_0DE5C37DD15DAF69	abfir03	Recogida III							Recogida III.
-_13E78C3C1D6F9289	abfir04	Recogida IV							Recogida IV.
-_16A8386E7E3E6744	abfir05	Recogida V							Recogida V.
-_1316C02F608F9289	abfir06	Recogida VI							Recogida VI.
-_0DB6C37D149DAF69	abfir07	Recogida VII							Recogida VII.
-_8BC2FC5889DF3369	abfir08	Recogida VIII							Recogida VIII.
-_13078C3E1DBF9289	abfir09	Recogida IX							Recogida IX.
-_16A83870BEFE6B44	abfir10	Recogida X							Recogida X.
-_C4864053D6217F72	abfig01	Dar cuerda I							Dar cuerda I.
-_8C362C368AF3633C	abfig02	Dar cuerda II							Dar cuerda II.
-_4FE6B853D5148A5F	abfig03	Dar cuerda III							Dar cuerda III.
-_8C072C368AE4633C	abfig04	Dar cuerda IV							Dar cuerda IV.
-_C4867453D6617F7F	abfig05	Dar cuerda V							Dar cuerda V.
-_8C3660368A33973C	abfig06	Dar cuerda VI							Dar cuerda VI.
-_4FE6EC53D5258A5F	abfig07	Dar cuerda VII							Dar cuerda VII.
-_0EA860985C01176A	abfig08	Dar cuerda VIII							Dar cuerda VIII.
-_8C272C368A54633C	abfig09	Dar cuerda IX							Dar cuerda IX.
-_C4867C53D6118381	abfig10	Dar cuerda X							Dar cuerda X.
-_D404A26657311B83	abfic01	Cebado I							Cebado I.
-_4041A0A7DED40B38	abfic02	Cebado II							Cebado II.
-_42A8CC93128FD625	abfic03	Cebado III							Cebado III.
-_C141A0A7DEF43F45	abfic04	Cebado IV							Cebado IV.
-_D4D5B2669A711B90	abfic05	Cebado V							Cebado V.
+_43F29E9C8281BACE	abfia02	Pesca con flotador II							Pesca con flotador II: pesca con flotador en aguas tranquilas; peces de calidad 1-20; necesita una caña de calidad 20 o superior. Poca concentración, ventana de enganche amplia.
+_F2813033DF8F432F	abfia03	Pesca con flotador III							Pesca con flotador III: pesca con flotador en aguas tranquilas; peces de calidad 1-30; necesita una caña de calidad 30 o superior. Poca concentración, ventana de enganche amplia.
+_43F29E9C0343BAD0	abfia04	Pesca con flotador IV							Pesca con flotador IV: pesca con flotador en aguas tranquilas; peces de calidad 1-40; necesita una caña de calidad 40 o superior. Poca concentración, ventana de enganche amplia.
+_D4796EC05117D239	abfia05	Pesca con flotador V							Pesca con flotador V: pesca con flotador en aguas tranquilas; peces de calidad 1-50; necesita una caña de calidad 50 o superior. Poca concentración, ventana de enganche amplia.
+_733ED45199E835D0	abfib01	Pesca al fondo I							Pesca al fondo I: pesca al fondo; peces de calidad 1-10; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 10 o superior.
+_B93D63EF4104586D	abfib02	Pesca al fondo II							Pesca al fondo II: pesca al fondo; peces de calidad 1-20; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 20 o superior.
+_CCE943E37995A53F	abfib03	Pesca al fondo III							Pesca al fondo III: pesca al fondo; peces de calidad 1-30; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 30 o superior.
+_3A3D63FC8444586D	abfib04	Pesca al fondo IV							Pesca al fondo IV: pesca al fondo; peces de calidad 1-40; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 40 o superior.
+_733EE45199CA35D4	abfib05	Pesca al fondo V							Pesca al fondo V: pesca al fondo; peces de calidad 1-50; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 50 o superior.
+_5EE47318ECE107C2	abfil01	Pesca con señuelo I							Pesca con señuelo I: pesca con señuelo; peces de calidad 1-10; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 10 o superior.
+_7E612E159B3475B3	abfil02	Pesca con señuelo II							Pesca con señuelo II: pesca con señuelo; peces de calidad 1-20; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 20 o superior.
+_82C85D71F483BC97	abfil03	Pesca con señuelo III							Pesca con señuelo III: pesca con señuelo; peces de calidad 1-30; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 30 o superior.
+_7E6136179B54A9C0	abfil04	Pesca con señuelo IV							Pesca con señuelo IV: pesca con señuelo; peces de calidad 1-40; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 40 o superior.
+_5EB57318ED6107CF	abfil05	Pesca con señuelo V							Pesca con señuelo V: pesca con señuelo; peces de calidad 1-50; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 50 o superior.
+_52467E687198370D	abfis01	Enganche I							Enganche I: clavar el anzuelo al picar; ventana x1.5, bonus de calidad de captura 0.
+_9AC9B164B192D65F	abfis02	Enganche II							Enganche II: clavar el anzuelo al picar; ventana x1.46, bonus de calidad de captura 1.
+_163382329A2BE8B9	abfis03	Enganche III							Enganche III: clavar el anzuelo al picar; ventana x1.42, bonus de calidad de captura 3.
+_600E7E4E3D7CC646	abfir01	Recogida I							Recogida I: una pulsación ejecuta una barra corta y sube la tensión 1 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_6340F6B1AECA9C4A	abfir02	Recogida II							Recogida II: una pulsación ejecuta una barra corta y sube la tensión 2 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_5C66EBE81BC3FD56	abfir03	Recogida III							Recogida III: una pulsación ejecuta una barra corta y sube la tensión 3 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_E411F6BEAEEA9C4A	abfir04	Recogida IV							Recogida IV: una pulsación ejecuta una barra corta y sube la tensión 4 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_600E8E5B80BCC646	abfir05	Recogida V							Recogida V: una pulsación ejecuta una barra corta y sube la tensión 5 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_64402AB1F10A9C4A	abfir06	Recogida VI							Recogida VI: una pulsación ejecuta una barra corta y sube la tensión 6 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_5C37EBE85E030D56	abfir07	Recogida VII							Recogida VII: una pulsación ejecuta una barra corta y sube la tensión 7 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_B8D39F7B5B099DEB	abfir08	Recogida VIII							Recogida VIII: una pulsación ejecuta una barra corta y sube la tensión 8 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_2531F6C0AE3A9C4A	abfir09	Recogida IX							Recogida IX: una pulsación ejecuta una barra corta y sube la tensión 9 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_0044196C7697AAA2	abfir10	Recogida X							Recogida X: una pulsación ejecuta una barra corta y sube la tensión 10 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_DFAE8A6756014242	abfig01	Dar cuerda I							Dar cuerda I: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 1 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_EBDF31F172688828	abfig02	Dar cuerda II							Dar cuerda II: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 2 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_680C0023F03CD473	abfig03	Dar cuerda III							Dar cuerda III: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 3 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_EBB031F372598828	abfig04	Dar cuerda IV							Dar cuerda IV: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 4 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_DFAEBE675681424F	abfig05	Dar cuerda V							Dar cuerda V: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 5 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_EBDF65F572A8BC28	abfig06	Dar cuerda VI							Dar cuerda VI: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 6 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_684C3423F04DD473	abfig07	Dar cuerda VII							Dar cuerda VII: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 7 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_4E1D8584BBAA1C2B	abfig08	Dar cuerda VIII							Dar cuerda VIII: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 8 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_EBD031F872C98828	abfig09	Dar cuerda IX							Dar cuerda IX: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 9 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_B0A227C960C5045B	abfig10	Dar cuerda X							Dar cuerda X: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 10 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_37BBA6C398257075	abfic01	Cebado I							Cebado I: esparcir carnada de nivel 1 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_DD60FF60CE3EAB0E	abfic02	Cebado II							Cebado II: esparcir carnada de nivel 2 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_D59ED6FAF546D282	abfic03	Cebado III							Cebado III: esparcir carnada de nivel 3 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_DD60FF60CE5EE71B	abfic04	Cebado IV							Cebado IV: esparcir carnada de nivel 4 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_388CA6C398657082	abfic05	Cebado V							Cebado V: esparcir carnada de nivel 5 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
 _8B36043170541AD1	abcctfa01	Plan de Plato de Pescado del Lago		un	el	Planes de Planes de Pescado de Pescado del Lago		los	Plan de fabricación de Platos de Pescado del Lago.
 _54A9FA972DDD7663	abcctfa02	Plan de Plato Fino de Pescado del Lago		un	el	Planes de Planes Finos de Pescado de Pescado del Lago		los	Plan de fabricación de Platos Finos de Pescado del Lago.
 _2D98D4B008EC63D4	abcctfa03	Plan de Plato de Pescado del Desierto		un	el	Planes de Planes de Pescado de Pescado del Desierto		los	Plan de fabricación de Platos de Pescado del Desierto.
 _80724639B2F22F20	abcctfa04	Plan de Plato Fino de Pescado del Desierto		un	el	Planes de Planes Finos de Pescado de Pescado del Desierto		los	Plan de fabricación de Platos Finos de Pescado del Desierto.
-_465E4D09DAB7A4E1	abfia06	Pesca con flotador VI							Pesca con flotador VI.
-_43EE3D376B66327C	abfia07	Pesca con flotador VII							Pesca con flotador VII.
-_8542F630E5B1A070	abfia08	Pesca con flotador VIII							Pesca con flotador VIII.
-_465E4D09DAC93CE1	abfia09	Pesca con flotador IX							Pesca con flotador IX.
-_601F290DA234E33F	abfia10	Pesca con flotador X							Pesca con flotador X.
-_465E4D09DA67B8E1	abfia11	Pesca con flotador XI							Pesca con flotador XI.
-_43EE3D376B363E7C	abfia12	Pesca con flotador XII							Pesca con flotador XII.
-_8542F6306661AC70	abfia13	Pesca con flotador XIII							Pesca con flotador XIII.
-_43EE3D44AE563E7C	abfia14	Pesca con flotador XIV							Pesca con flotador XIV.
-_465E4D09DA49B8E1	abfia15	Pesca con flotador XV							Pesca con flotador XV.
-_43EE3D37AE473E7C	abfia16	Pesca con flotador XVI							Pesca con flotador XVI.
-_8542F63D6672AC70	abfia17	Pesca con flotador XVII							Pesca con flotador XVII.
-_D7910E1CCF3B7CC2	abfia18	Pesca con flotador XVIII							Pesca con flotador XVIII.
-_43EE3D462FA63E7C	abfia19	Pesca con flotador XIX							Pesca con flotador XIX.
-_465E4D09DA39BCE1	abfia20	Pesca con flotador XX							Pesca con flotador XX.
-_43EE3D372F17427C	abfia21	Pesca con flotador XXI							Pesca con flotador XXI.
-_8542F63F6642B070	abfia22	Pesca con flotador XXII							Pesca con flotador XXII.
-_D791161CCF0B80C2	abfia23	Pesca con flotador XXIII							Pesca con flotador XXIII.
-_8513F64C6662B070	abfia24	Pesca con flotador XXIV							Pesca con flotador XXIV.
-_43EE3D447257427C	abfia25	Pesca con flotador XXV							Pesca con flotador XXV.
-_4710853762301213	abfib06	Pesca al fondo VI							Pesca al fondo VI.
-_0704CE284C883613	abfib07	Pesca al fondo VII							Pesca al fondo VII.
-_D99192CC7028365B	abfib08	Pesca al fondo VIII							Pesca al fondo VIII.
-_47108546E38F1213	abfib09	Pesca al fondo IX							Pesca al fondo IX.
-_46206D25D4D5C40A	abfib10	Pesca al fondo X							Pesca al fondo X.
-_47108537E3001613	abfib11	Pesca al fondo XI							Pesca al fondo XI.
-_0704CE2A4C583A13	abfib12	Pesca al fondo XII							Pesca al fondo XII.
-_D9919ACC70F83A5B	abfib13	Pesca al fondo XIII							Pesca al fondo XIII.
-_07D5CE374C783A13	abfib14	Pesca al fondo XIV							Pesca al fondo XIV.
-_4710854426401613	abfib15	Pesca al fondo XV							Pesca al fondo XV.
-_0704022A8F983A13	abfib16	Pesca al fondo XVI							Pesca al fondo XVI.
-_D9629ACCB3383A5B	abfib17	Pesca al fondo XVII							Pesca al fondo XVII.
-_4FC02060F5DD5B61	abfib18	Pesca al fondo XVIII							Pesca al fondo XVIII.
-_07F5CE394CC83A13	abfib19	Pesca al fondo XIX							Pesca al fondo XIX.
-_47108546A7F01A13	abfib20	Pesca al fondo XX							Pesca al fondo XX.
-_07040A2A10483E13	abfib21	Pesca al fondo XXI							Pesca al fondo XXI.
-_D9829ACC34E83E5B	abfib22	Pesca al fondo XXII							Pesca al fondo XXII.
-_D0C02060768D5F61	abfib23	Pesca al fondo XXIII							Pesca al fondo XXIII.
-_D982CECC34083E68	abfib24	Pesca al fondo XXIV							Pesca al fondo XXIV.
-_07D50A3710883E13	abfib25	Pesca al fondo XXV							Pesca al fondo XXV.
-_90363D1FE4E457BA	abfil06	Pesca con señuelo VI							Pesca con señuelo VI.
-_7AFE8D1D5A0954A4	abfil07	Pesca con señuelo VII							Pesca con señuelo VII.
-_9C3F853CAD78FC48	abfil08	Pesca con señuelo VIII							Pesca con señuelo VIII.
-_4D363D1FE41493BC	abfil09	Pesca con señuelo IX							Pesca con señuelo IX.
-_C41B0B0B64273B7D	abfil10	Pesca con señuelo X							Pesca con señuelo X.
-_11363D1FE4945BBC	abfil11	Pesca con señuelo XI							Pesca con señuelo XI.
-_7AFE8D1D5AB958A8	abfil12	Pesca con señuelo XII							Pesca con señuelo XII.
-_9C3F853CAD28084A	abfil13	Pesca con señuelo XIII							Pesca con señuelo XIII.
-_7AFE8D1D5A7B58A8	abfil14	Pesca con señuelo XIV							Pesca con señuelo XIV.
-_11363D1FE4D48FC9	abfil15	Pesca con señuelo XV							Pesca con señuelo XV.
-_7AFE8D1D5AF9C0A8	abfil16	Pesca con señuelo XVI							Pesca con señuelo XVI.
-_9C3F853CAD393C4A	abfil17	Pesca con señuelo XVII							Pesca con señuelo XVII.
-_A1B302446E37C2D6	abfil18	Pesca con señuelo XVIII							Pesca con señuelo XVIII.
-_7AFE8D1D5A0B58A8	abfil19	Pesca con señuelo XIX							Pesca con señuelo XIX.
-_11363D1FE4849BCB	abfil20	Pesca con señuelo XX							Pesca con señuelo XX.
-_7AFE8D1D5AA9D4A8	abfil21	Pesca con señuelo XXI							Pesca con señuelo XXI.
-_9C3F853CAD09484A	abfil22	Pesca con señuelo XXII							Pesca con señuelo XXII.
-_A1B30244EFE7CED6	abfil23	Pesca con señuelo XXIII							Pesca con señuelo XXIII.
-_9C3F8549F029484A	abfil24	Pesca con señuelo XXIV							Pesca con señuelo XXIV.
-_7AFE8D1D5A8BD4A8	abfil25	Pesca con señuelo XXV							Pesca con señuelo XXV.
-_2749A87EC8DCA2AC	abfis04	Enganche IV							Enganche IV.
-_EA28B4AB1D52946D	abfis05	Enganche V							Enganche V.
-_2749A87148CDA2AC	abfis06	Enganche VI							Enganche VI.
-_28D7C4740AC486A3	abfis07	Enganche VII							Enganche VII.
-_A3C5D03E18C46A93	abfis08	Enganche VIII							Enganche VIII.
-_2749A8808A2CA2AC	abfis09	Enganche IX							Enganche IX.
-_EA28B4AB1D42846E	abfis10	Enganche X							Enganche X.
-_2749A87188ADA6AC	abfis11	Enganche XI							Enganche XI.
-_28D7C4760A948AA3	abfis12	Enganche XII							Enganche XII.
-_A3C5D83E18946E93	abfis13	Enganche XIII							Enganche XIII.
-_28A8C4830AB48AA3	abfis14	Enganche XIV							Enganche XIV.
-_2749A87ECCEDA6AC	abfis15	Enganche XV							Enganche XV.
-_28D7F8764DD48AA3	abfis16	Enganche XVI							Enganche XVI.
-_A396D83E5BD46E93	abfis17	Enganche XVII							Enganche XVII.
-_9D15F7839B323295	abfis18	Enganche XVIII							Enganche XVIII.
-_28C8C4850A048AA3	abfis19	Enganche XIX							Enganche XIX.
-_2749A8800CADAAAC	abfis20	Enganche XX							Enganche XX.
-_28D70076CE848EA3	abfis21	Enganche XXI							Enganche XXI.
-_A3B6D83EDC847293	abfis22	Enganche XXII							Enganche XXII.
-_1E15F7831CE23695	abfis23	Enganche XXIII							Enganche XXIII.
-_A3B60C3EDCA472A0	abfis24	Enganche XXIV							Enganche XXIV.
-_28A80083CEC48EA3	abfis25	Enganche XXV							Enganche XXV.
-_1316C82FE13F9689	abfir11	Recogida XI							Recogida XI.
-_0DD6C37D954DB369	abfir12	Recogida XII							Recogida XII.
-_0CC2FC580A8F3769	abfir13	Recogida XIII							Recogida XIII.
-_0DD6F77D956DB376	abfir14	Recogida XIV							Recogida XIV.
-_13E7C83CE17F9689	abfir15	Recogida XV							Recogida XV.
-_50D6C38A958DB369	abfir16	Recogida XVI							Recogida XVI.
-_0CC2FC650ACF3776	abfir17	Recogida XVII							Recogida XVII.
-_BCA66885176F6B65	abfir18	Recogida XVIII							Recogida XVIII.
-_0DD6FF7D95BDB378	abfir19	Recogida XIX							Recogida XIX.
-_1307C83EE12F9A89	abfir20	Recogida XX							Recogida XX.
-_D1D6C38C953DB769	abfir21	Recogida XXI							Recogida XXI.
-_0CC2FC670A7F3B78	abfir22	Recogida XXII							Recogida XXII.
-_BCA66887171F7765	abfir23	Recogida XXIII							Recogida XXIII.
-_0C93FC670A703B78	abfir24	Recogida XXIV							Recogida XXIV.
-_D1D6F78C957DB776	abfir25	Recogida XXV							Recogida XXV.
-_8C3668368AE3A33C	abfig11	Dar cuerda XI							Dar cuerda XI.
-_4FE6F453D5F58E5F	abfig12	Dar cuerda XII							Dar cuerda XII.
-_0EA86898DDB11B6A	abfig13	Dar cuerda XIII							Dar cuerda XIII.
-_92E6F460D5158E5F	abfig14	Dar cuerda XIV							Dar cuerda XIV.
-_8C0768368AF4A33C	abfig15	Dar cuerda XV							Dar cuerda XV.
-_4FB7F45318358E5F	abfig16	Dar cuerda XVI							Dar cuerda XVI.
-_0E7968A5DDF11B6A	abfig17	Dar cuerda XVII							Dar cuerda XVII.
-_19B7B1B88C3347AE	abfig18	Dar cuerda XVIII							Dar cuerda XVIII.
-_13E6F462D5658E5F	abfig19	Dar cuerda XIX							Dar cuerda XIX.
-_8C2768368AC4A73C	abfig20	Dar cuerda XX							Dar cuerda XX.
-_4FD7F45399E5925F	abfig21	Dar cuerda XXI							Dar cuerda XXI.
-_0E9968A7DDA11F6A	abfig22	Dar cuerda XXII							Dar cuerda XXII.
-_19D7B9B88CE34BAE	abfig23	Dar cuerda XXIII							Dar cuerda XXIII.
-_0E6A68A7DDC11F77	abfig24	Dar cuerda XXIV							Dar cuerda XXIV.
-_92D7F4609925925F	abfig25	Dar cuerda XXV							Dar cuerda XXV.
-_8441A0A7DE140B45	abfic06	Cebado VI							Cebado VI.
-_42A8CC9312CFE63F	abfic07	Cebado VII							Cebado VII.
-_56B9845582AECB42	abfic08	Cebado VIII							Cebado VIII.
-_0241A0A7DE444747	abfic09	Cebado IX							Cebado IX.
-_D4F59E671B211F92	abfic10	Cebado X							Cebado X.
-_C451A0A7DEC40F47	abfic11	Cebado XI							Cebado XI.
-_42A8CC93127FD644	abfic12	Cebado XII							Cebado XII.
-_56B98455406ED744	abfic13	Cebado XIII							Cebado XIII.
-_42A8CC931241DE44	abfic14	Cebado XIV							Cebado XIV.
-_C551A0A7DE044354	abfic15	Cebado XV							Cebado XV.
-_42A8CC9312BF4E44	abfic16	Cebado XVI							Cebado XVI.
-_56B98455417F0B44	abfic17	Cebado XVII							Cebado XVII.
-_1756905B8F32368A	abfic18	Cebado XVIII							Cebado XVIII.
-_42A8CC9312D1F244	abfic19	Cebado XIX							Cebado XIX.
-_8461A0A7DEB44F56	abfic20	Cebado XX							Cebado XX.
-_42A8CC93126F4E45	abfic21	Cebado XXI							Cebado XXI.
-_56B98455005F1744	abfic22	Cebado XXII							Cebado XXII.
-_1756905B10E2428A	abfic23	Cebado XXIII							Cebado XXIII.
-_56B98462C47F1744	abfic24	Cebado XXIV							Cebado XXIV.
-_42A8CC9312515E45	abfic25	Cebado XXV							Cebado XXV.
+_7CDD994E1838B504	abfia06	Pesca con flotador VI							Pesca con flotador VI: pesca con flotador en aguas tranquilas; peces de calidad 51-60; necesita una caña de calidad 60 o superior. Poca concentración, ventana de enganche amplia.
+_B2AE869A68F20ABE	abfia07	Pesca con flotador VII							Pesca con flotador VII: pesca con flotador en aguas tranquilas; peces de calidad 51-70; necesita una caña de calidad 70 o superior. Poca concentración, ventana de enganche amplia.
+_C3C30F531B30ECB7	abfia08	Pesca con flotador VIII							Pesca con flotador VIII: pesca con flotador en aguas tranquilas; peces de calidad 51-80; necesita una caña de calidad 80 o superior. Poca concentración, ventana de enganche amplia.
+_7CDD9951184A5904	abfia09	Pesca con flotador IX							Pesca con flotador IX: pesca con flotador en aguas tranquilas; peces de calidad 51-90; necesita una caña de calidad 90 o superior. Poca concentración, ventana de enganche amplia.
+_D063A79E944AE865	abfia10	Pesca con flotador X							Pesca con flotador X: pesca con flotador en aguas tranquilas; peces de calidad 51-100; necesita una caña de calidad 100 o superior. Poca concentración, ventana de enganche amplia.
+_F22EFBD021254052	abfia11	Pesca con flotador XI							Pesca con flotador XI: pesca con flotador en aguas tranquilas; peces de calidad 101-110; necesita una caña de calidad 110 o superior. Poca concentración, ventana de enganche amplia.
+_B8B5398D90A881C4	abfia12	Pesca con flotador XII							Pesca con flotador XII: pesca con flotador en aguas tranquilas; peces de calidad 101-120; necesita una caña de calidad 120 o superior. Poca concentración, ventana de enganche amplia.
+_4C007EA192315A37	abfia13	Pesca con flotador XIII							Pesca con flotador XIII: pesca con flotador en aguas tranquilas; peces de calidad 101-130; necesita una caña de calidad 130 o superior. Poca concentración, ventana de enganche amplia.
+_B8B5419AD3C889C4	abfia14	Pesca con flotador XIV							Pesca con flotador XIV: pesca con flotador en aguas tranquilas; peces de calidad 101-140; necesita una caña de calidad 140 o superior. Poca concentración, ventana de enganche amplia.
+_F32EFBD022074052	abfia15	Pesca con flotador XV							Pesca con flotador XV: pesca con flotador en aguas tranquilas; peces de calidad 101-150; necesita una caña de calidad 150 o superior. Poca concentración, ventana de enganche amplia.
+_B8B5498DD3B9A5C4	abfia16	Pesca con flotador XVI							Pesca con flotador XVI: pesca con flotador en aguas tranquilas; peces de calidad 151-160; necesita una caña de calidad 160 o superior. Poca concentración, ventana de enganche amplia.
+_4D007EAED4425A37	abfia17	Pesca con flotador XVII							Pesca con flotador XVII: pesca con flotador en aguas tranquilas; peces de calidad 151-170; necesita una caña de calidad 170 o superior. Poca concentración, ventana de enganche amplia.
+_FC037D6444029018	abfia18	Pesca con flotador XVIII							Pesca con flotador XVIII: pesca con flotador en aguas tranquilas; peces de calidad 151-180; necesita una caña de calidad 180 o superior. Poca concentración, ventana de enganche amplia.
+_B8B5559C5418B1C4	abfia19	Pesca con flotador XIX							Pesca con flotador XIX: pesca con flotador en aguas tranquilas; peces de calidad 151-190; necesita una caña de calidad 190 o superior. Poca concentración, ventana de enganche amplia.
+_F33EFBD0E1074452	abfia20	Pesca con flotador XX							Pesca con flotador XX: pesca con flotador en aguas tranquilas; peces de calidad 151-200; necesita una caña de calidad 200 o superior. Poca concentración, ventana de enganche amplia.
+_B8B5358E548981C6	abfia21	Pesca con flotador XXI							Pesca con flotador XXI: pesca con flotador en aguas tranquilas; peces de calidad 201-210; necesita una caña de calidad 210 o superior. Poca concentración, ventana de enganche amplia.
+_0C107EB052325E37	abfia22	Pesca con flotador XXII							Pesca con flotador XXII: pesca con flotador en aguas tranquilas; peces de calidad 201-220; necesita una caña de calidad 220 o superior. Poca concentración, ventana de enganche amplia.
+_FC035D6644D28019	abfia23	Pesca con flotador XXIII							Pesca con flotador XXIII: pesca con flotador en aguas tranquilas; peces de calidad 201-230; necesita una caña de calidad 230 o superior. Poca concentración, ventana de enganche amplia.
+_8DE17EBDD3525E37	abfia24	Pesca con flotador XXIV							Pesca con flotador XXIV: pesca con flotador en aguas tranquilas; peces de calidad 201-240; necesita una caña de calidad 240 o superior. Poca concentración, ventana de enganche amplia.
+_B8B5459B97C991C6	abfia25	Pesca con flotador XXV							Pesca con flotador XXV: pesca con flotador en aguas tranquilas; peces de calidad 201-250; necesita una caña de calidad 250 o superior. Poca concentración, ventana de enganche amplia.
+_D2DCB820EC14DCE0	abfib06	Pesca al fondo VI							Pesca al fondo VI: pesca al fondo; peces de calidad 51-60; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 60 o superior.
+_12FDDDDFE1D13228	abfib07	Pesca al fondo VII							Pesca al fondo VII: pesca al fondo; peces de calidad 51-70; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 70 o superior.
+_E4755C9BFBF46944	abfib08	Pesca al fondo VIII							Pesca al fondo VIII: pesca al fondo; peces de calidad 51-80; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 80 o superior.
+_D2DCB82F2E73DCE3	abfib09	Pesca al fondo IX							Pesca al fondo IX: pesca al fondo; peces de calidad 51-90; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 90 o superior.
+_332D07D07C010C5E	abfib10	Pesca al fondo X							Pesca al fondo X: pesca al fondo; peces de calidad 51-100; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 100 o superior.
+_AF548DD4109809E3	abfib11	Pesca al fondo XI							Pesca al fondo XI: pesca al fondo; peces de calidad 101-110; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 110 o superior.
+_B04706DD55D033B0	abfib12	Pesca al fondo XII							Pesca al fondo XII: pesca al fondo; peces de calidad 101-120; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 120 o superior.
+_86298D9CD83C4AF8	abfib13	Pesca al fondo XIII							Pesca al fondo XIII: pesca al fondo; peces de calidad 101-130; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 130 o superior.
+_31180EEA55F033B0	abfib14	Pesca al fondo XIV							Pesca al fondo XIV: pesca al fondo; peces de calidad 101-140; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 140 o superior.
+_AF549DE154D809E3	abfib15	Pesca al fondo XV							Pesca al fondo XV: pesca al fondo; peces de calidad 101-150; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 150 o superior.
+_B1474ADDD91033B0	abfib16	Pesca al fondo XVI							Pesca al fondo XVI: pesca al fondo; peces de calidad 151-160; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 160 o superior.
+_87FAA19C1B7C5AF8	abfib17	Pesca al fondo XVII							Pesca al fondo XVII: pesca al fondo; peces de calidad 151-170; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 170 o superior.
+_993819FD2020AB14	abfib18	Pesca al fondo XVIII							Pesca al fondo XVIII: pesca al fondo; peces de calidad 151-180; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 180 o superior.
+_723822EC964033B0	abfib19	Pesca al fondo XIX							Pesca al fondo XIX: pesca al fondo; peces de calidad 151-190; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 190 o superior.
+_AF5489E4949821E3	abfib20	Pesca al fondo XX							Pesca al fondo XX: pesca al fondo; peces de calidad 151-200; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 200 o superior.
+_70573EDE19D037B0	abfib21	Pesca al fondo XXI							Pesca al fondo XXI: pesca al fondo; peces de calidad 201-210; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 210 o superior.
+_462A8D9D9C2C4AF9	abfib22	Pesca al fondo XXII							Pesca al fondo XXII: pesca al fondo; peces de calidad 201-220; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 220 o superior.
+_D94819FD5FE09B15	abfib23	Pesca al fondo XXIII							Pesca al fondo XXIII: pesca al fondo; peces de calidad 201-230; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 230 o superior.
+_C72AC19D9C4C5206	abfib24	Pesca al fondo XXIV							Pesca al fondo XXIV: pesca al fondo; peces de calidad 201-240; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 240 o superior.
+_71284EEB191037B0	abfib25	Pesca al fondo XXV							Pesca al fondo XXV: pesca al fondo; peces de calidad 201-250; picadas más lentas y caras, pero su sesgo de calidad sube la calidad de la captura; necesita una caña de calidad 250 o superior.
+_3AA0E10C758A5B35	abfil06	Pesca con señuelo VI							Pesca con señuelo VI: pesca con señuelo; peces de calidad 51-60; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 60 o superior.
+_AF281BE254195496	abfil07	Pesca con señuelo VII							Pesca con señuelo VII: pesca con señuelo; peces de calidad 51-70; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 70 o superior.
+_2DE589B75702A835	abfil08	Pesca con señuelo VIII							Pesca con señuelo VIII: pesca con señuelo; peces de calidad 51-80; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 80 o superior.
+_F7D0ED0C75BA9737	abfil09	Pesca con señuelo IX							Pesca con señuelo IX: pesca con señuelo; peces de calidad 51-90; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 90 o superior.
+_057D829553E28FFD	abfil10	Pesca con señuelo X							Pesca con señuelo X: pesca con señuelo; peces de calidad 51-100; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 100 o superior.
+_DCE95267806448FD	abfil11	Pesca con señuelo XI							Pesca con señuelo XI: pesca con señuelo; peces de calidad 101-110; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 110 o superior.
+_74EABB75F2484A2E	abfil12	Pesca con señuelo XII							Pesca con señuelo XII: pesca con señuelo; peces de calidad 101-120; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 120 o superior.
+_380F728178DB1D92	abfil13	Pesca con señuelo XIII							Pesca con señuelo XIII: pesca con señuelo; peces de calidad 101-130; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 130 o superior.
+_74EABB75F24A4A2E	abfil14	Pesca con señuelo XIV							Pesca con señuelo XIV: pesca con señuelo; peces de calidad 101-140; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 140 o superior.
+_DCE9526780A47C12	abfil15	Pesca con señuelo XV							Pesca con señuelo XV: pesca con señuelo; peces de calidad 101-150; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 150 o superior.
+_743ABB75F208B22E	abfil16	Pesca con señuelo XVI							Pesca con señuelo XVI: pesca con señuelo; peces de calidad 151-160; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 160 o superior.
+_380F728978EC5197	abfil17	Pesca con señuelo XVII							Pesca con señuelo XVII: pesca con señuelo; peces de calidad 151-170; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 170 o superior.
+_3902F4CA6873F02E	abfil18	Pesca con señuelo XVIII							Pesca con señuelo XVIII: pesca con señuelo; peces de calidad 151-180; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 180 o superior.
+_743ABB75F27A4A2E	abfil19	Pesca con señuelo XIX							Pesca con señuelo XIX: pesca con señuelo; peces de calidad 151-190; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 190 o superior.
+_5CE9526C8054880A	abfil20	Pesca con señuelo XX							Pesca con señuelo XX: pesca con señuelo; peces de calidad 151-200; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 200 o superior.
+_74EABF75F218CE2E	abfil21	Pesca con señuelo XXI							Pesca con señuelo XXI: pesca con señuelo; peces de calidad 201-210; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 210 o superior.
+_780F727FF8BC5D92	abfil22	Pesca con señuelo XXII							Pesca con señuelo XXII: pesca con señuelo; peces de calidad 201-220; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 220 o superior.
+_3962FCCAE9D3002E	abfil23	Pesca con señuelo XXIII							Pesca con señuelo XXIII: pesca con señuelo; peces de calidad 201-230; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 230 o superior.
+_780F72903BDC5D92	abfil24	Pesca con señuelo XXIV							Pesca con señuelo XXIV: pesca con señuelo; peces de calidad 201-240; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 240 o superior.
+_74EABF75F27ACE2E	abfil25	Pesca con señuelo XXV							Pesca con señuelo XXV: pesca con señuelo; peces de calidad 201-250; picadas más rápidas, más concentración y ventana más estrecha; necesita una caña de calidad 250 o superior.
+_9AC9B171F4B2E261	abfis04	Enganche IV							Enganche IV: clavar el anzuelo al picar; ventana x1.39, bonus de calidad de captura 4.
+_3BB016C1EE797E08	abfis05	Enganche V							Enganche V: clavar el anzuelo al picar; ventana x1.35, bonus de calidad de captura 5.
+_9AC9B164F4A3C663	abfis06	Enganche VI							Enganche VI: clavar el anzuelo al picar; ventana x1.32, bonus de calidad de captura 6.
+_1633823F1C6CE8B9	abfis07	Enganche VII							Enganche VII: clavar el anzuelo al picar; ventana x1.28, bonus de calidad de captura 8.
+_DC9ECD608B447386	abfis08	Enganche VIII							Enganche VIII: clavar el anzuelo al picar; ventana x1.25, bonus de calidad de captura 9.
+_9AC9B17375E4CA5D	abfis09	Enganche IX							Enganche IX: clavar el anzuelo al picar; ventana x1.21, bonus de calidad de captura 10.
+_BD5016C1EE698236	abfis10	Enganche X							Enganche X: clavar el anzuelo al picar; ventana x1.18, bonus de calidad de captura 11.
+_9AC9B1647555E65C	abfis11	Enganche XI							Enganche XI: clavar el anzuelo al picar; ventana x1.14, bonus de calidad de captura 13.
+_1633826FDCBCECB9	abfis12	Enganche XII							Enganche XII: clavar el anzuelo al picar; ventana x1.11, bonus de calidad de captura 14.
+_DC80F9568B147786	abfis13	Enganche XIII							Enganche XIII: clavar el anzuelo al picar; ventana x1.07, bonus de calidad de captura 15.
+_1604827CDCCCECB9	abfis14	Enganche XIV							Enganche XIV: clavar el anzuelo al picar; ventana x1.03, bonus de calidad de captura 16.
+_6134E981430300C1	abfis15	Enganche XV							Enganche XV: clavar el anzuelo al picar; ventana x1.0, bonus de calidad de captura 18.
+_1633B66FA17CECB8	abfis16	Enganche XVI							Enganche XVI: clavar el anzuelo al picar; ventana x0.96, bonus de calidad de captura 19.
+_DC51D560CE447786	abfis17	Enganche XVII							Enganche XVII: clavar el anzuelo al picar; ventana x0.93, bonus de calidad de captura 20.
+_8C53F2FA898EF08E	abfis18	Enganche XVIII							Enganche XVIII: clavar el anzuelo al picar; ventana x0.89, bonus de calidad de captura 21.
+_1624827EDCACECB8	abfis19	Enganche XIX							Enganche XIX: clavar el anzuelo al picar; ventana x0.86, bonus de calidad de captura 23.
+_9AB9B1733945E664	abfis20	Enganche XX							Enganche XX: clavar el anzuelo al picar; ventana x0.82, bonus de calidad de captura 24.
+_1633BE6FE21CF0B8	abfis21	Enganche XXI							Enganche XXI: clavar el anzuelo al picar; ventana x0.79, bonus de calidad de captura 25.
+_DC71F55E4FF47B86	abfis22	Enganche XXII							Enganche XXII: clavar el anzuelo al picar; ventana x0.75, bonus de calidad de captura 26.
+_0D43F2FA0A3EF48E	abfis23	Enganche XXIII							Enganche XXIII: clavar el anzuelo al picar; ventana x0.72, bonus de calidad de captura 28.
+_DC71415D4F147B93	abfis24	Enganche XXIV							Enganche XXIV: clavar el anzuelo al picar; ventana x0.68, bonus de calidad de captura 29.
+_1604BE7CA05CF0B8	abfis25	Enganche XXV							Enganche XXV: clavar el anzuelo al picar; ventana x0.65, bonus de calidad de captura 30.
+_CD317944717F9A8E	abfir11	Recogida XI							Recogida XI: una pulsación ejecuta una barra corta y sube la tensión 11 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_D182CB447F099465	abfir12	Recogida XII							Recogida XII: una pulsación ejecuta una barra corta y sube la tensión 12 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_389899C1C4AAE87E	abfir13	Recogida XIII							Recogida XIII: una pulsación ejecuta una barra corta y sube la tensión 13 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_D182FF447F499472	abfir14	Recogida XIV							Recogida XIV: una pulsación ejecuta una barra corta y sube la tensión 14 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_CD02795171BF9A92	abfir15	Recogida XV							Recogida XV: una pulsación ejecuta una barra corta y sube la tensión 15 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_1482CB517F899465	abfir16	Recogida XVI							Recogida XVI: una pulsación ejecuta una barra corta y sube la tensión 16 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_389899D2C4EAE88B	abfir17	Recogida XVII							Recogida XVII: una pulsación ejecuta una barra corta y sube la tensión 17 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_3FE8CE81DB1B732C	abfir18	Recogida XVIII							Recogida XVIII: una pulsación ejecuta una barra corta y sube la tensión 18 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_D18207447FE99474	abfir19	Recogida XIX							Recogida XIX: una pulsación ejecuta una barra corta y sube la tensión 19 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_0D227953716F9E8D	abfir20	Recogida XX							Recogida XX: una pulsación ejecuta una barra corta y sube la tensión 20 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_9582CB537FE99C65	abfir21	Recogida XXI							Recogida XXI: una pulsación ejecuta una barra corta y sube la tensión 21 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_389899CF049AEC8D	abfir22	Recogida XXII							Recogida XXII: una pulsación ejecuta una barra corta y sube la tensión 22 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_3F98D283DBCB7F2C	abfir23	Recogida XXIII							Recogida XXIII: una pulsación ejecuta una barra corta y sube la tensión 23 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_386999D1048BEC8D	abfir24	Recogida XXIV							Recogida XXIV: una pulsación ejecuta una barra corta y sube la tensión 24 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_9582FF537F699C72	abfir25	Recogida XXV							Recogida XXV: una pulsación ejecuta una barra corta y sube la tensión 25 puntos; úsala mientras el pez está a la derecha de la zona verde. Un pez agotado sube con esta pulsación.
+_0004021D5CF8F548	abfig11	Dar cuerda XI							Dar cuerda XI: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 11 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_F2C0FA2DC11139D5	abfig12	Dar cuerda XII							Dar cuerda XII: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 12 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_38BDBAA4517FBD51	abfig13	Dar cuerda XIII							Dar cuerda XIII: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 13 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_B6C0FA3AC13139D5	abfig14	Dar cuerda XIV							Dar cuerda XIV: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 14 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_00D5121D5C09F548	abfig15	Dar cuerda XV							Dar cuerda XV: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 15 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_F391FA2D045139D5	abfig16	Dar cuerda XVI							Dar cuerda XVI: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 16 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_388EBAB151BFCD51	abfig17	Dar cuerda XVII							Dar cuerda XVII: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 17 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_05D35C2EB10D4D88	abfig18	Dar cuerda XVIII							Dar cuerda XVIII: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 18 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_78C0FA3CC18139D5	abfig19	Dar cuerda XIX							Dar cuerda XIX: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 19 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_00F5FE1E5CD9F948	abfig20	Dar cuerda XX							Dar cuerda XX: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 20 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_B2C1FA2D85013DD5	abfig21	Dar cuerda XXI							Dar cuerda XXI: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 21 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_38AEBAB3516FBD52	abfig22	Dar cuerda XXII							Dar cuerda XXII: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 22 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_05F3642E6FCD5188	abfig23	Dar cuerda XXIII							Dar cuerda XXIII: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 23 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_387FBAB3518FC55F	abfig24	Dar cuerda XXIV							Dar cuerda XXIV: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 24 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_F6C1FA3A85413DD5	abfig25	Dar cuerda XXV							Dar cuerda XXV: una pulsación ejecuta una barra corta y afloja la línea, bajando la tensión 25 puntos; úsala mientras el pez está a la izquierda de la zona verde sin dejar que la línea quede floja.
+_2060FF60CE7EBB1B	abfic06	Cebado VI							Cebado VI: esparcir carnada de nivel 6 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_D59ED6FAF686D29C	abfic07	Cebado VII							Cebado VII: esparcir carnada de nivel 7 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_A17ADD6E9DCD2AFB	abfic08	Cebado VIII							Cebado VIII: esparcir carnada de nivel 8 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_DD60FF60CEAE031D	abfic09	Cebado IX							Cebado IX: esparcir carnada de nivel 9 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_F6B5ECFCED3E7875	abfic10	Cebado X							Cebado X: esparcir carnada de nivel 10 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_04F694E30E4E97AE	abfic11	Cebado XI							Cebado XI: esparcir carnada de nivel 11 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_2AC7DAED343F1CD9	abfic12	Cebado XII							Cebado XII: esparcir carnada de nivel 12 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_E1BAADFF0013CB80	abfic13	Cebado XIII							Cebado XIII: esparcir carnada de nivel 13 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_2AC7DAEF34011CD9	abfic14	Cebado XIV							Cebado XIV: esparcir carnada de nivel 14 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_04F694E30ECECBBB	abfic15	Cebado XV							Cebado XV: esparcir carnada de nivel 15 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_2AC7DAF1347F84D9	abfic16	Cebado XVI							Cebado XVI: esparcir carnada de nivel 16 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_E1FAADFF0024FF80	abfic17	Cebado XVII							Cebado XVII: esparcir carnada de nivel 17 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_534A9E21775144EA	abfic18	Cebado XVIII							Cebado XVIII: esparcir carnada de nivel 18 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_2AC7DAF434911CD9	abfic19	Cebado XIX							Cebado XIX: esparcir carnada de nivel 19 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_04F694E30E2EDBBD	abfic20	Cebado XX							Cebado XX: esparcir carnada de nivel 20 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_2AC7DAEC742F98D9	abfic21	Cebado XXI							Cebado XXI: esparcir carnada de nivel 21 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_E1AAB1FF00F40B80	abfic22	Cebado XXII							Cebado XXII: esparcir carnada de nivel 22 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_934A9E21F80150E5	abfic23	Cebado XXIII							Cebado XXIII: esparcir carnada de nivel 23 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_E1CAB10C43140B80	abfic24	Cebado XXIV							Cebado XXIV: esparcir carnada de nivel 24 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.
+_2AC7DAF0741198D9	abfic25	Cebado XXV							Cebado XXV: esparcir carnada de nivel 25 en el punto de pesca; mientras actúa, las picadas son más fuertes y los peces ganan calidad de captura; necesita carnada en la mano izquierda.

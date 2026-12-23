@@ -74961,10 +74961,10 @@ FISHING_BAG_FULL ()
 
 }
 
-// HASH_VALUE FEA78889ACEABB0F
+// HASH_VALUE 502E39812154CD97
 FISHING_FIGHT_PULL ()
 {
-			[&CHK&The fish pulls! Strike again!]
+			[&CHK&The fish is fighting! Watch the tension bar!]
 
 }
 
@@ -74982,10 +74982,10 @@ FISHING_FIGHT_LOST ()
 
 }
 
-// HASH_VALUE 2E6E81F4C8E83760
+// HASH_VALUE EBEC65A69A280A63
 FISHING_FIGHT_WEAK ()
 {
-			[&CHK&The fish is tiring. Strike now!]
+			[&CHK&The fish is tiring! Reel it in!]
 
 }
 
@@ -75003,10 +75003,10 @@ FISHING_FIGHT_TIRE ()
 
 }
 
-// HASH_VALUE DF10C800859BE9C4
+// HASH_VALUE 60EE7BDF6B5A636A
 FISHING_WRONG_ACTION ()
 {
-			[&CHK&Wrong action! The fish reacts badly!]
+			[&CHK&Wrong action for this moment!]
 
 }
 
@@ -75042,6 +75042,27 @@ FISHING_ROD_QUALITY_LOW ()
 FISHING_NEED_CHUM ()
 {
 			[&CHK&You need chum in your left hand to chum the water.]
+
+}
+
+// HASH_VALUE 8DA5A76AC85DF0F2
+FISHING_FIGHT_TIMEOUT_HOOK ()
+{
+			[&CHK&The hook bends straight - the fish shakes free!]
+
+}
+
+// HASH_VALUE EA7D7B87E81887A8
+FISHING_FIGHT_TIMEOUT_KNOT ()
+{
+			[&CHK&The knot slips - the fish is gone!]
+
+}
+
+// HASH_VALUE 447F12FF312A0D23
+FISHING_FIGHT_TIMEOUT_FREE ()
+{
+			[&CHK&The fish thrashes free at the last moment!]
 
 }
 

@@ -4445,23 +4445,23 @@ _E4531481F8196B89	bcbmea44_hbm2sa_3	Crafting Plan / High Quality Long Axe of the
 _B97A5E9C8BDC4B53	bcbmea45_hbm1ps_2	Crafting Plan / Medium Quality Spear of the High Tribes	a	the				Crafting Plan / Medium Quality Spear of the High Tribes.	
 _33762E7BBC3E6EED	bcbmea46_hbm1ps_3	Crafting Plan / High Quality Spear of the High Tribes	a	the				Crafting Plan / High Quality Spear of the High Tribes.	
 _FD1A7A9C88ED7F4C	bcbmea47_hbm1ss_2	Crafting Plan / Medium Quality Sword of the High Tribes	a	the				Crafting Plan / Medium Quality Sword of the High Tribes.	
-_AE4FE671FCAEAC2A	bfia01	Float Fishing	a	the				Float Fishing stanza.	
+_0EC0A98DBA6EB921	bfia01	Float Fishing	a	the				Float Fishing method: fish calm water with a float on the line. It costs the least focus and has the most forgiving strike window.	
 _B0C8C65A844CCFB2	bcctea01	Fishing Rod	a	the				Crafting plan Fishing Rods.	
-_DD753E5B3944048E	bfia02	Bottom Fishing	a	the				Bottom Fishing stanza.	
-_2FB2FD2248CAA0DC	bfia03	Lure Fishing	a	the				Lure Fishing stanza.	
+_E25EABA30A1A484C	bfia02	Bottom Fishing	a	the				Bottom Fishing method: fish at the bed of the water. Bites come slower and cost more focus, but this method's quality bias raises catch quality.	
+_C38E221132C7353F	bfia03	Lure Fishing	a	the				Lure Fishing method: work a lure through the water. Bites come fastest, but it costs the most focus and its strike window is the narrowest.	
 _69A9B499EA53C35E	bfis01	Strike	a	the				Strike stanza.	
 _ED44948EE5A5C23A	bfir01	Reel	a	the				Reel stanza.	
 _67445CB0E892C23A	bfig01	Give	a	the				Give stanza.	
-_65449CAE28D2C23A	bfic01	Chum	a	the				Chum stanza.	
-_68EA3377B02B4487	bfiaq01	Basic Cast I	a	the				Basic Cast I stanza.	
+_CD02DD5917B8C225	bfic01	Chum	a	the				Chum action: scatter chum at the fishing spot. While the chum works, bites come stronger and landed fish gain catch quality. You need chum in your left hand.	
+_96A799F2189AC48B	bfiaq01	Basic Cast I	a	the				Basic Cast I: works on fish of quality 1-10; needs a rod of quality 10 or better.	
 _C84C3375326BA4C5	bfiac01	Cast Focus I	a	the				Cast Focus I stanza.	
-_2EAFC955B9199E9E	bfiaq02	Basic Cast II	a	the				Basic Cast II stanza.	
+_E2956A79FF86AF88	bfiaq02	Basic Cast II	a	the				Basic Cast II: works on fish of quality 1-20; needs a rod of quality 20 or better.	
 _2160C557FAFBE773	bfiac02	Cast Focus II	a	the				Cast Focus II stanza.	
-_3EB3855F5E2604F7	bfiaq03	Basic Cast III	a	the				Basic Cast III stanza.	
+_A62205630CE36A74	bfiaq03	Basic Cast III	a	the				Basic Cast III: works on fish of quality 1-30; needs a rod of quality 30 or better.	
 _6E5491602AA8A71A	bfiac03	Cast Focus III	a	the				Cast Focus III stanza.	
-_71AFC955B9399EAB	bfiaq04	Basic Cast IV	a	the				Basic Cast IV stanza.	
+_25B56A79FFA6B795	bfiaq04	Basic Cast IV	a	the				Basic Cast IV: works on fish of quality 1-40; needs a rod of quality 40 or better.	
 _6460C557FA1BE780	bfiac04	Cast Focus IV	a	the				Cast Focus IV stanza.	
-_688C3377B06B4487	bfiaq05	Basic Cast V	a	the				Basic Cast V stanza.	
+_974999F618DAC48B	bfiaq05	Basic Cast V	a	the				Basic Cast V: works on fish of quality 1-50; needs a rod of quality 50 or better.	
 _C8EE337532ABA4C5	bfiac05	Cast Focus V	a	the				Cast Focus V stanza.	
 _9216831ADED3D2AE	bfiss01	Strike I	a	the				Strike I stanza.	
 _4AE1B8DC969E0760	bfisc01	Strike Stamina I	a	the				Strike Stamina I stanza.	
@@ -4509,135 +4509,135 @@ _D786878BD861439C	bfigt09	Give IX	a	the				Give IX stanza.
 _3972C5686F79994C	bfigc09	Give Stamina IX	a	the				Give Stamina IX stanza.	
 _561858924D35529C	bfigt10	Give X	a	the				Give X stanza.	
 _F9C4C65C6B1A1A3F	bfigc10	Give Stamina X	a	the				Give Stamina X stanza.	
-_158844914C544E92	bficq01	Chum I	a	the				Chum I stanza.	
+_5DAFB8B67554ED83	bficq01	Chum I	a	the				Chum I: chum of grade 1; stronger chum gives stronger bites and a bigger catch quality bonus.	
 _486A4383326BA4C5	bficc01	Chum Focus I	a	the				Chum Focus I stanza.	
-_96C6837BD7F12798	bficq02	Chum II	a	the				Chum II stanza.	
+_3946E92E2D3DE537	bficq02	Chum II	a	the				Chum II: chum of grade 2; stronger chum gives stronger bites and a bigger catch quality bonus.	
 _DF0FE95EFAFBE773	bficc02	Chum Focus II	a	the				Chum Focus II stanza.	
-_B85634F208338384	bficq03	Chum III	a	the				Chum III stanza.	
+_BBBC5CE3505AF7A9	bficq03	Chum III	a	the				Chum III: chum of grade 3; stronger chum gives stronger bites and a bigger catch quality bonus.	
 _6F5399672AA8A713	bficc03	Chum Focus III	a	the				Chum Focus III stanza.	
-_96C68388D7115B98	bficq04	Chum IV	a	the				Chum IV stanza.	
+_3946F13B2D5D1937	bficq04	Chum IV	a	the				Chum IV: chum of grade 4; stronger chum gives stronger bites and a bigger catch quality bonus.	
 _220FE95EFA1BE780	bficc04	Chum Focus IV	a	the				Chum Focus IV stanza.	
-_158844914C654E9F	bficq05	Chum V	a	the				Chum V stanza.	
+_5DAFB8B67665ED90	bficq05	Chum V	a	the				Chum V: chum of grade 5; stronger chum gives stronger bites and a bigger catch quality bonus.	
 _480C438332ABA4C5	bficc05	Chum Focus V	a	the				Chum Focus V stanza.	
 _C126EEFCFF648D23	bcctfa01	Lake Fish Dish	a	the				Crafting plan Lake Fish Dishes.	
 _EE19AE77CF0B589A	bcctfa02	Fine Lake Fish Dish	a	the				Crafting plan Fine Lake Fish Dishes.	
 _9FF32EE5630D233D	bcctfa03	Desert Fish Dish	a	the				Crafting plan Desert Fish Dishes.	
 _76E974165DA78FBA	bcctfa04	Fine Desert Fish Dish	a	the				Crafting plan Fine Desert Fish Dishes.	
-_ABA9B4992C53C35E	bfix01	Strike	a	the				Strike stanza.	
-_23151C4CA7267A6D	bfix02	Reel In	a	the				Reel In stanza.	
-_5BD421FB1447E722	bfix03	Give Line	a	the				Give Line stanza.	
-_E92A8CA210FB34E6	bfiaq06	Fine Cast I	a	the				Fine Cast I stanza.	
-_C86A55DF34CD34CD	bfiaq07	Fine Cast II	a	the				Fine Cast II stanza.	
-_5DB0290E7F7CA37E	bfiaq08	Fine Cast III	a	the				Fine Cast III stanza.	
-_C80C55DF34ED34CD	bfiaq09	Fine Cast IV	a	the				Fine Cast IV stanza.	
-_E92AC0AF109B38E6	bfiaq10	Fine Cast V	a	the				Fine Cast V stanza.	
-_E421224AEDF52AE3	bfiaq11	Choice Cast I	a	the				Choice Cast I stanza.	
-_5281824752887B13	bfiaq12	Choice Cast II	a	the				Choice Cast II stanza.	
-_149E490EF0FD1B6B	bfiaq13	Choice Cast III	a	the				Choice Cast III stanza.	
-_5281824752797B20	bfiaq14	Choice Cast IV	a	the				Choice Cast IV stanza.	
-_2721224AED352AF0	bfiaq15	Choice Cast V	a	the				Choice Cast V stanza.	
-_403431C010418452	bfiaq16	Exquisite Cast I	a	the				Exquisite Cast I stanza.	
-_56D767A04DBFCA4B	bfiaq17	Exquisite Cast II	a	the				Exquisite Cast II stanza.	
-_E25E2B7B307BB8E5	bfiaq18	Exquisite Cast III	a	the				Exquisite Cast III stanza.	
-_56D767A090DFCA58	bfiaq19	Exquisite Cast IV	a	the				Exquisite Cast IV stanza.	
-_400531C010B28852	bfiaq20	Exquisite Cast V	a	the				Exquisite Cast V stanza.	
-_89074A1F1FC6F778	bfiaq21	Supreme Cast I	a	the				Supreme Cast I stanza.	
-_0A93BC4E6E49A973	bfiaq22	Supreme Cast II	a	the				Supreme Cast II stanza.	
-_65F082CD35CDD95F	bfiaq23	Supreme Cast III	a	the				Supreme Cast III stanza.	
-_0A93BC5B6E69DD73	bfiaq24	Supreme Cast IV	a	the				Supreme Cast IV stanza.	
-_89074A1F1FD7F785	bfiaq25	Supreme Cast V	a	the				Supreme Cast V stanza.	
-_9216831ADED3D2AC	bfisq01	Strike I	a	the				Strike I stanza.	
-_616A550B1C049172	bfisq02	Strike II	a	the				Strike II stanza.	
-_B05F5DEACAA2B2EF	bfisq03	Strike III	a	the				Strike III stanza.	
-_616A550B5F24917F	bfisq04	Strike IV	a	the				Strike IV stanza.	
-_92E7831ADEE4D2AC	bfisq05	Strike V	a	the				Strike V stanza.	
-_A46A550B1C159172	bfisq06	Strike VI	a	the				Strike VI stanza.	
-_B05F5DEACAB3B2FC	bfisq07	Strike VII	a	the				Strike VII stanza.	
-_C81EACDA9567BBC7	bfisq08	Strike VIII	a	the				Strike VIII stanza.	
-_616A550BE0749181	bfisq09	Strike IX	a	the				Strike IX stanza.	
-_9207831ADEB4D6AC	bfisq10	Strike X	a	the				Strike X stanza.	
-_256A550B1CE59572	bfisq11	Strike XI	a	the				Strike XI stanza.	
-_B05F5DEACA83B6FE	bfisq12	Strike XII	a	the				Strike XII stanza.	
-_C81EACDA9537C7C7	bfisq13	Strike XIII	a	the				Strike XIII stanza.	
-_B05F5DF7CA74B6FE	bfisq14	Strike XIV	a	the				Strike XIV stanza.	
-_256A550B5F25957F	bfisq15	Strike XV	a	the				Strike XV stanza.	
-_B05F5DEA0DC3EAFE	bfisq16	Strike XVI	a	the				Strike XVI stanza.	
-_C81EACDAD848C7C7	bfisq17	Strike XVII	a	the				Strike XVII stanza.	
-_F0EA7547AA792E11	bfisq18	Strike XVIII	a	the				Strike XVIII stanza.	
-_B05F5DF9CAE4B6FE	bfisq19	Strike XIX	a	the				Strike XIX stanza.	
-_256A550BE0D59981	bfisq20	Strike XX	a	the				Strike XX stanza.	
-_B05F5DEA8E73F6FE	bfisq21	Strike XXI	a	the				Strike XXI stanza.	
-_C81EACDA5918CBC7	bfisq22	Strike XXII	a	the				Strike XXII stanza.	
-_F0EA7547AC293211	bfisq23	Strike XXIII	a	the				Strike XXIII stanza.	
-_C81EE0E75938CBC7	bfisq24	Strike XXIV	a	the				Strike XXIV stanza.	
-_B05F5DF78E84F6FE	bfisq25	Strike XXV	a	the				Strike XXV stanza.	
-_057EB1B19D918E55	bfirq01	Reel In I	a	the				Reel In I stanza.	
-_31CDFCDE470FE7AA	bfirq02	Reel In II	a	the				Reel In II stanza.	
-_AF9A84BE91A41BF9	bfirq03	Reel In III	a	the				Reel In III stanza.	
-_31CDFCEB4700E7AA	bfirq04	Reel In IV	a	the				Reel In IV stanza.	
-_057EB1B1E0D18E62	bfirq05	Reel In V	a	the				Reel In V stanza.	
-_31CDFCDE8A4F1BAA	bfirq06	Reel In VI	a	the				Reel In VI stanza.	
-_AF9A84BED4B51BF9	bfirq07	Reel In VII	a	the				Reel In VII stanza.	
-_0C4A0D292A739CD9	bfirq08	Reel In VIII	a	the				Reel In VIII stanza.	
-_31CDFCED4770E7AA	bfirq09	Reel In IX	a	the				Reel In IX stanza.	
-_057EB1B161819264	bfirq10	Reel In X	a	the				Reel In X stanza.	
-_31CDFCDE0BFF27AA	bfirq11	Reel In XI	a	the				Reel In XI stanza.	
-_AF9A84BE55851FF9	bfirq12	Reel In XII	a	the				Reel In XII stanza.	
-_0C4A0D292C23A0D9	bfirq13	Reel In XIII	a	the				Reel In XIII stanza.	
-_AF9AB8CB55A51FF9	bfirq14	Reel In XIV	a	the				Reel In XIV stanza.	
-_31CDFCEB0B1027AA	bfirq15	Reel In XV	a	the				Reel In XV stanza.	
-_AF9A84CB98C51FF9	bfirq16	Reel In XVI	a	the				Reel In XVI stanza.	
-_0C4A0D432C63A0D9	bfirq17	Reel In XVII	a	the				Reel In XVII stanza.	
-_6390CE30A717F384	bfirq18	Reel In XVIII	a	the				Reel In XVIII stanza.	
-_AF9AC0CD55F51FF9	bfirq19	Reel In XIX	a	the				Reel In XIX stanza.	
-_31CDFCED0BE02BAA	bfirq20	Reel In XX	a	the				Reel In XX stanza.	
-_AF9A84CD197523F9	bfirq21	Reel In XXI	a	the				Reel In XXI stanza.	
-_0C4A0D472C13A4D9	bfirq22	Reel In XXII	a	the				Reel In XXII stanza.	
-_6390D632A7C7F784	bfirq23	Reel In XXIII	a	the				Reel In XXIII stanza.	
-_0CEC0D472C33A4D9	bfirq24	Reel In XXIV	a	the				Reel In XXIV stanza.	
-_AF9AB8DA19B523F9	bfirq25	Reel In XXV	a	the				Reel In XXV stanza.	
-_AD2AACAA8C7940F7	bfigq01	Give Line I	a	the				Give Line I stanza.	
-_496A95DF2CDB74DF	bfigq02	Give Line II	a	the				Give Line II stanza.	
-_DE314900BA5BE787	bfigq03	Give Line III	a	the				Give Line III stanza.	
-_490C95DF2CFB74DF	bfigq04	Give Line IV	a	the				Give Line IV stanza.	
-_AD2AE0B78CB940F7	bfigq05	Give Line V	a	the				Give Line V stanza.	
-_496AFDDF2C1B74DF	bfigq06	Give Line VI	a	the				Give Line VI stanza.	
-_DE027D00BA9BE787	bfigq07	Give Line VII	a	the				Give Line VII stanza.	
-_3DAE4620A6088F1F	bfigq08	Give Line VIII	a	the				Give Line VIII stanza.	
-_494C95DF2C4B74DF	bfigq09	Give Line IX	a	the				Give Line IX stanza.	
-_AD2AE8B98C6944F7	bfigq10	Give Line X	a	the				Give Line X stanza.	
-_496A0DDF2CCB78DF	bfigq11	Give Line XI	a	the				Give Line XI stanza.	
-_DE228500BA4BEB87	bfigq12	Give Line XII	a	the				Give Line XII stanza.	
-_BEAE4E20A6B8931F	bfigq13	Give Line XIII	a	the				Give Line XIII stanza.	
-_21228500BA6BEB94	bfigq14	Give Line XIV	a	the				Give Line XIV stanza.	
-_490C0DDF2C0B78DF	bfigq15	Give Line XV	a	the				Give Line XV stanza.	
-_21F38500BA8BEB87	bfigq16	Give Line XVI	a	the				Give Line XVI stanza.	
-_BE7F4E20A6F8932C	bfigq17	Give Line XVII	a	the				Give Line XVII stanza.	
-_3141A105ACCB093D	bfigq18	Give Line XVIII	a	the				Give Line XVIII stanza.	
-_A2228500BABBEB96	bfigq19	Give Line XIX	a	the				Give Line XIX stanza.	
-_494C0DDF2CBB7CDF	bfigq20	Give Line XX	a	the				Give Line XX stanza.	
-_A2138500BA3BEF87	bfigq21	Give Line XXI	a	the				Give Line XXI stanza.	
-_BE9F4E20A6A8972E	bfigq22	Give Line XXII	a	the				Give Line XXII stanza.	
-_3161A105AC7B153D	bfigq23	Give Line XXIII	a	the				Give Line XXIII stanza.	
-_BE9F4E20A699973B	bfigq24	Give Line XXIV	a	the				Give Line XXIV stanza.	
-_E5138500BA7BEF94	bfigq25	Give Line XXV	a	the				Give Line XXV stanza.	
-_96C6837B1A3127A5	bficq06	Chum VI	a	the				Chum VI stanza.	
-_B85634FF08738391	bficq07	Chum VII	a	the				Chum VII stanza.	
-_8B3C25B419940653	bficq08	Chum VIII	a	the				Chum VIII stanza.	
-_96C6838AD7616398	bficq09	Chum IX	a	the				Chum IX stanza.	
-_158844914C3552A1	bficq10	Chum X	a	the				Chum X stanza.	
-_96C6837B9BE12BA7	bficq11	Chum XI	a	the				Chum XI stanza.	
-_B856340108238793	bficq12	Chum XII	a	the				Chum XII stanza.	
-_8B3C2DB419440A55	bficq13	Chum XIII	a	the				Chum XIII stanza.	
-_B827340108148793	bficq14	Chum XIV	a	the				Chum XIV stanza.	
-_96C683889B215FA7	bficq15	Chum XV	a	the				Chum XV stanza.	
-_B85668010863BB93	bficq16	Chum XVI	a	the				Chum XVI stanza.	
-_8B0D2DB419843E55	bficq17	Chum XVII	a	the				Chum XVII stanza.	
-_67CE3CE287314FE2	bficq18	Chum XVIII	a	the				Chum XVIII stanza.	
-_B847340108848793	bficq19	Chum XIX	a	the				Chum XIX stanza.	
-_96C6838A9BD16BA7	bficq20	Chum XX	a	the				Chum XX stanza.	
-_B85670010813C793	bficq21	Chum XXI	a	the				Chum XXI stanza.	
-_8B2D2DB419344A55	bficq22	Chum XXII	a	the				Chum XXII stanza.	
-_E8CE3CE287E15BE2	bficq23	Chum XXIII	a	the				Chum XXIII stanza.	
-_8B2D2DB45C544A62	bficq24	Chum XXIV	a	the				Chum XXIV stanza.	
-_B82770010824C793	bficq25	Chum XXV	a	the				Chum XXV stanza.	
+_218288AA27FCC199	bfix01	Strike	a	the				Strike action: set the hook when a fish bites. A higher Strike stage tightens the strike window and adds catch quality.	
+_74A36F9BAC3075A1	bfix02	Reel In	a	the				Reel In action: during a fight each click runs a short bar and then raises line tension, pulling the fish shore-side; use it while the fish sits right of the green band. Holding the fish inside the green needs no click. A tired fish lands on the next Reel In click, and the fight has a time limit.	
+_2D24C3F5555B2C0D	bfix03	Give Line	a	the				Give Line action: during a fight each click runs a short bar and then releases line and lowers tension, letting the fish move sea-side; use it while the fish sits left of the green band. Avoid the red ends of the tension bar: too much tension snaps the line, too little lets it go slack.	
+_FFAE45DC8A010BB2	bfiaq06	Fine Cast I	a	the				Fine Cast I: works on fish of quality 51-60; needs a rod of quality 60 or better.	
+_B02C2B6DFFB7B034	bfiaq07	Fine Cast II	a	the				Fine Cast II: works on fish of quality 51-70; needs a rod of quality 70 or better.	
+_58B600DA95205CB8	bfiaq08	Fine Cast III	a	the				Fine Cast III: works on fish of quality 51-80; needs a rod of quality 80 or better.	
+_B0CE336DFFD7B036	bfiaq09	Fine Cast IV	a	the				Fine Cast IV: works on fish of quality 51-90; needs a rod of quality 90 or better.	
+_53DCB17E5F741AF1	bfiaq10	Fine Cast V	a	the				Fine Cast V: works on fish of quality 51-100; needs a rod of quality 100 or better.	
+_2E2D849F14B87D8B	bfiaq11	Choice Cast I	a	the				Choice Cast I: works on fish of quality 101-110; needs a rod of quality 110 or better.	
+_16F510A132303AF1	bfiaq12	Choice Cast II	a	the				Choice Cast II: works on fish of quality 101-120; needs a rod of quality 120 or better.	
+_3B61A4B63A0985C0	bfiaq13	Choice Cast III	a	the				Choice Cast III: works on fish of quality 101-130; needs a rod of quality 130 or better.	
+_97F510A1B3213AFE	bfiaq14	Choice Cast IV	a	the				Choice Cast IV: works on fish of quality 101-140; needs a rod of quality 140 or better.	
+_712D949F14F88D98	bfiaq15	Choice Cast V	a	the				Choice Cast V: works on fish of quality 101-150; needs a rod of quality 150 or better.	
+_21DCF09E16B512AC	bfiaq16	Exquisite Cast I	a	the				Exquisite Cast I: works on fish of quality 151-160; needs a rod of quality 160 or better.	
+_A0E3F5F5748235F3	bfiaq17	Exquisite Cast II	a	the				Exquisite Cast II: works on fish of quality 151-170; needs a rod of quality 170 or better.	
+_69D2B9D5922377C3	bfiaq18	Exquisite Cast III	a	the				Exquisite Cast III: works on fish of quality 151-180; needs a rod of quality 180 or better.	
+_A0E3FDF5B7A23D00	bfiaq19	Exquisite Cast IV	a	the				Exquisite Cast IV: works on fish of quality 151-190; needs a rod of quality 190 or better.	
+_A0BDF09E953616AC	bfiaq20	Exquisite Cast V	a	the				Exquisite Cast V: works on fish of quality 151-200; needs a rod of quality 200 or better.	
+_0D9BD879BF7EB656	bfiaq21	Supreme Cast I	a	the				Supreme Cast I: works on fish of quality 201-210; needs a rod of quality 210 or better.	
+_315613F7B8550FCA	bfiaq22	Supreme Cast II	a	the				Supreme Cast II: works on fish of quality 201-220; needs a rod of quality 220 or better.	
+_85A841AB396167B9	bfiaq23	Supreme Cast III	a	the				Supreme Cast III: works on fish of quality 201-230; needs a rod of quality 230 or better.	
+_31561B04B8754BCA	bfiaq24	Supreme Cast IV	a	the				Supreme Cast IV: works on fish of quality 201-240; needs a rod of quality 240 or better.	
+_0E9BD879C08FB663	bfiaq25	Supreme Cast V	a	the				Supreme Cast V: works on fish of quality 201-250; needs a rod of quality 250 or better.	
+_7B3DDC61D583CFF2	bfisq01	Strike I	a	the				Strike I: the strike window is x1.5 of the base window and the catch quality bonus is 0.	
+_4627186A806470A6	bfisq02	Strike II	a	the				Strike II: the strike window is x1.46 of the base window and the catch quality bonus is 1.	
+_3B33CD3D24324AE8	bfisq03	Strike III	a	the				Strike III: the strike window is x1.42 of the base window and the catch quality bonus is 3.	
+_4627186D828470B6	bfisq04	Strike IV	a	the				Strike IV: the strike window is x1.39 of the base window and the catch quality bonus is 4.	
+_EC971B1369E83EFF	bfisq05	Strike V	a	the				Strike V: the strike window is x1.35 of the base window and the catch quality bonus is 5.	
+_892718663F7570AB	bfisq06	Strike VI	a	the				Strike VI: the strike window is x1.32 of the base window and the catch quality bonus is 6.	
+_3B93C53D24934AF5	bfisq07	Strike VII	a	the				Strike VII: the strike window is x1.28 of the base window and the catch quality bonus is 8.	
+_AB7E8B167A247E25	bfisq08	Strike VIII	a	the				Strike VIII: the strike window is x1.25 of the base window and the catch quality bonus is 9.	
+_46271865C3B678B5	bfisq09	Strike IX	a	the				Strike IX: the strike window is x1.21 of the base window and the catch quality bonus is 10.	
+_AD771B1369E83A2D	bfisq10	Strike X	a	the				Strike X: the strike window is x1.18 of the base window and the catch quality bonus is 11.	
+_0A271868BF2788A6	bfisq11	Strike XI	a	the				Strike XI: the strike window is x1.14 of the base window and the catch quality bonus is 13.	
+_3B23C16BA6F34EF7	bfisq12	Strike XII	a	the				Strike XII: the strike window is x1.11 of the base window and the catch quality bonus is 14.	
+_2B60A70E7AF48A27	bfisq13	Strike XIII	a	the				Strike XIII: the strike window is x1.07 of the base window and the catch quality bonus is 15.	
+_3B43BD7826E44EF7	bfisq14	Strike XIV	a	the				Strike XIV: the strike window is x1.03 of the base window and the catch quality bonus is 16.	
+_580DEF334BB51538	bfisq15	Strike XV	a	the				Strike XV: the strike window is x1.0 of the base window and the catch quality bonus is 18.	
+_3B73E16BEA3382F7	bfisq16	Strike XVI	a	the				Strike XVI: the strike window is x0.96 of the base window and the catch quality bonus is 19.	
+_6D608F0FBD058A23	bfisq17	Strike XVII	a	the				Strike XVII: the strike window is x0.93 of the base window and the catch quality bonus is 20.	
+_CB6A0D4035BDAE92	bfisq18	Strike XVIII	a	the				Strike XVIII: the strike window is x0.89 of the base window and the catch quality bonus is 21.	
+_3B73DD7A25644EF7	bfisq19	Strike XIX	a	the				Strike XIX: the strike window is x0.86 of the base window and the catch quality bonus is 23.	
+_0A27186645178CB6	bfisq20	Strike XX	a	the				Strike XX: the strike window is x0.82 of the base window and the catch quality bonus is 24.	
+_3BA3D96B6AF38EF7	bfisq21	Strike XXI	a	the				Strike XXI: the strike window is x0.79 of the base window and the catch quality bonus is 25.	
+_EC60A70F3ED58E25	bfisq22	Strike XXII	a	the				Strike XXII: the strike window is x0.75 of the base window and the catch quality bonus is 26.	
+_8D6A0D4037FDAE92	bfisq23	Strike XXIII	a	the				Strike XXIII: the strike window is x0.72 of the base window and the catch quality bonus is 28.	
+_AC60E71C3EF58E28	bfisq24	Strike XXIV	a	the				Strike XXIV: the strike window is x0.68 of the base window and the catch quality bonus is 29.	
+_3B63D57829148EF7	bfisq25	Strike XXV	a	the				Strike XXV: the strike window is x0.65 of the base window and the catch quality bonus is 30.	
+_8A3F15713E610E4A	bfirq01	Reel In I	a	the				Reel In I: one click runs a short bar and then raises line tension by 1.	
+_B6F732E98D8B7AD5	bfirq02	Reel In II	a	the				Reel In II: one click runs a short bar and then raises line tension by 2.	
+_506A04B316857FB9	bfirq03	Reel In III	a	the				Reel In III: one click runs a short bar and then raises line tension by 3.	
+_B6F732F68D7C7AD7	bfirq04	Reel In IV	a	the				Reel In IV: one click runs a short bar and then raises line tension by 4.	
+_8A7F157181A10E57	bfirq05	Reel In V	a	the				Reel In V: one click runs a short bar and then raises line tension by 5.	
+_B6F732E9D0CBAED9	bfirq06	Reel In VI	a	the				Reel In VI: one click runs a short bar and then raises line tension by 6.	
+_506A04B359D67FB9	bfirq07	Reel In VII	a	the				Reel In VII: one click runs a short bar and then raises line tension by 7.	
+_52C6A05AAF9DD2E4	bfirq08	Reel In VIII	a	the				Reel In VIII: one click runs a short bar and then raises line tension by 8.	
+_B6F732F88DEC7ADC	bfirq09	Reel In IX	a	the				Reel In IX: one click runs a short bar and then raises line tension by 9.	
+_0B3F157102511287	bfirq10	Reel In X	a	the				Reel In X: one click runs a short bar and then raises line tension by 10.	
+_B6F732E9515DC6D4	bfirq11	Reel In XI	a	the				Reel In XI: one click runs a short bar and then raises line tension by 11.	
+_506A04E1DB4683B9	bfirq12	Reel In XII	a	the				Reel In XII: one click runs a short bar and then raises line tension by 12.	
+_52A8B453B14DD6E4	bfirq13	Reel In XIII	a	the				Reel In XIII: one click runs a short bar and then raises line tension by 13.	
+_506A38EE5C6683B9	bfirq14	Reel In XIV	a	the				Reel In XIV: one click runs a short bar and then raises line tension by 14.	
+_B6F732F6516ED6D4	bfirq15	Reel In XV	a	the				Reel In XV: one click runs a short bar and then raises line tension by 15.	
+_506A04EE1F8683B9	bfirq16	Reel In XVI	a	the				Reel In XVI: one click runs a short bar and then raises line tension by 16.	
+_52A8C46DB18DD6E4	bfirq17	Reel In XVII	a	the				Reel In XVII: one click runs a short bar and then raises line tension by 17.	
+_6B5132F048E773A7	bfirq18	Reel In XVIII	a	the				Reel In XVIII: one click runs a short bar and then raises line tension by 18.	
+_506A40F09DB683B9	bfirq19	Reel In XIX	a	the				Reel In XIX: one click runs a short bar and then raises line tension by 19.	
+_B6F732F8513EC6D5	bfirq20	Reel In XX	a	the				Reel In XX: one click runs a short bar and then raises line tension by 20.	
+_506A04F05F4687B9	bfirq21	Reel In XXI	a	the				Reel In XXI: one click runs a short bar and then raises line tension by 21.	
+_52A8B072B13DDAE4	bfirq22	Reel In XXII	a	the				Reel In XXII: one click runs a short bar and then raises line tension by 22.	
+_29613AF2489777A7	bfirq23	Reel In XXIII	a	the				Reel In XXIII: one click runs a short bar and then raises line tension by 23.	
+_524AB872B15DDAE4	bfirq24	Reel In XXIV	a	the				Reel In XXIV: one click runs a short bar and then raises line tension by 24.	
+_506A38FD608687B9	bfirq25	Reel In XXV	a	the				Reel In XXV: one click runs a short bar and then raises line tension by 25.	
+_F6D9BA2803648BF5	bfigq01	Give Line I	a	the				Give Line I: one click runs a short bar and then releases line and lowers tension by 1.	
+_887F37BB2EE84707	bfigq02	Give Line II	a	the				Give Line II: one click runs a short bar and then releases line and lowers tension by 2.	
+_551C94FE830AF505	bfigq03	Give Line III	a	the				Give Line III: one click runs a short bar and then releases line and lowers tension by 3.	
+_882137BB2E084F07	bfigq04	Give Line IV	a	the				Give Line IV: one click runs a short bar and then releases line and lowers tension by 4.	
+_F7D9EE3503A48BF5	bfigq05	Give Line V	a	the				Give Line V: one click runs a short bar and then releases line and lowers tension by 5.	
+_887F9FBB2E285707	bfigq06	Give Line VI	a	the				Give Line VI: one click runs a short bar and then releases line and lowers tension by 6.	
+_55EDC8FE844AF505	bfigq07	Give Line VII	a	the				Give Line VII: one click runs a short bar and then releases line and lowers tension by 7.	
+_3FBB3148E51D31FB	bfigq08	Give Line VIII	a	the				Give Line VIII: one click runs a short bar and then releases line and lowers tension by 8.	
+_886137BB2E586307	bfigq09	Give Line IX	a	the				Give Line IX: one click runs a short bar and then releases line and lowers tension by 9.	
+_F6D9F637035447F7	bfigq10	Give Line X	a	the				Give Line X: one click runs a short bar and then releases line and lowers tension by 10.	
+_887FAFBBB9094707	bfigq11	Give Line XI	a	the				Give Line XI: one click runs a short bar and then releases line and lowers tension by 11.	
+_550D880203FAF905	bfigq12	Give Line XII	a	the				Give Line XII: one click runs a short bar and then releases line and lowers tension by 12.	
+_4B0C1D48E5CD35FB	bfigq13	Give Line XIII	a	the				Give Line XIII: one click runs a short bar and then releases line and lowers tension by 13.	
+_980D8804031AF912	bfigq14	Give Line XIV	a	the				Give Line XIV: one click runs a short bar and then releases line and lowers tension by 14.	
+_8821AFBBB9894707	bfigq15	Give Line XV	a	the				Give Line XV: one click runs a short bar and then releases line and lowers tension by 15.	
+_98DE8806033AF905	bfigq16	Give Line XVI	a	the				Give Line XVI: one click runs a short bar and then releases line and lowers tension by 16.	
+_4B1D1D48E50D3508	bfigq17	Give Line XVII	a	the				Give Line XVII: one click runs a short bar and then releases line and lowers tension by 17.	
+_7AF0AF8323B60C45	bfigq18	Give Line XVIII	a	the				Give Line XVIII: one click runs a short bar and then releases line and lowers tension by 18.	
+_190D8809036AF914	bfigq19	Give Line XIX	a	the				Give Line XIX: one click runs a short bar and then releases line and lowers tension by 19.	
+_8861AFBBB9E94F07	bfigq20	Give Line XX	a	the				Give Line XX: one click runs a short bar and then releases line and lowers tension by 20.	
+_19FE880143EAFD05	bfigq21	Give Line XXI	a	the				Give Line XXI: one click runs a short bar and then releases line and lowers tension by 21.	
+_4BED2148E5BD390A	bfigq22	Give Line XXII	a	the				Give Line XXII: one click runs a short bar and then releases line and lowers tension by 22.	
+_BA10AF8323661840	bfigq23	Give Line XXIII	a	the				Give Line XXIII: one click runs a short bar and then releases line and lowers tension by 23.	
+_4B0D2148E5AE3917	bfigq24	Give Line XXIV	a	the				Give Line XXIV: one click runs a short bar and then releases line and lowers tension by 24.	
+_5CFE8805432AFD12	bfigq25	Give Line XXV	a	the				Give Line XXV: one click runs a short bar and then releases line and lowers tension by 25.	
+_3946F92E707DE544	bficq06	Chum VI	a	the				Chum VI: chum of grade 6; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_BCBC5CF0509AF7B6	bficq07	Chum VII	a	the				Chum VII: chum of grade 7; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_7988E353BC148406	bficq08	Chum VIII	a	the				Chum VIII: chum of grade 8; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_3946053D2DAD2137	bficq09	Chum IX	a	the				Chum IX: chum of grade 9; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_3A00C805232812C1	bficq10	Chum X	a	the				Chum X: chum of grade 10; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_393CDF4D0420B75B	bficq11	Chum XI	a	the				Chum XI: chum of grade 11; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_E9AF7D212D9B0B09	bficq12	Chum XII	a	the				Chum XII: chum of grade 12; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_8C7BB968BCDA6627	bficq13	Chum XIII	a	the				Chum XIII: chum of grade 13; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_E9807D212D8C0B0B	bficq14	Chum XIV	a	the				Chum XIV: chum of grade 14; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_397CDF5A0460EB5B	bficq15	Chum XV	a	the				Chum XV: chum of grade 15; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_E9AFB1212DDB3F0D	bficq16	Chum XVI	a	the				Chum XVI: chum of grade 16; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_8C4CB968BC5A9A27	bficq17	Chum XVII	a	the				Chum XVII: chum of grade 17; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_8C46C05EB88A9802	bficq18	Chum XVIII	a	the				Chum XVIII: chum of grade 18; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_E9A07D212DFC0B10	bficq19	Chum XIX	a	the				Chum XIX: chum of grade 19; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_392CE35C0410F75B	bficq20	Chum XX	a	the				Chum XX: chum of grade 20; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_29AFB9212D8B4B08	bficq21	Chum XXI	a	the				Chum XXI: chum of grade 21; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_8C6CB968BCBAAA27	bficq22	Chum XXII	a	the				Chum XXII: chum of grade 22; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_0D46C059F83AA402	bficq23	Chum XXIII	a	the				Chum XXIII: chum of grade 23; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_8C6CB968FFFAAA34	bficq24	Chum XXIV	a	the				Chum XXIV: chum of grade 24; stronger chum gives stronger bites and a bigger catch quality bonus.	
+_2980B9212D9C4B0C	bficq25	Chum XXV	a	the				Chum XXV: chum of grade 25; stronger chum gives stronger bites and a bigger catch quality bonus.	
