@@ -28456,3 +28456,42 @@ uiAchCat_occupations	[Tätigkeiten]
 uiAchCat_fame	[Ruf]
 uiAchCat_hunting	[Jagd]
 uiAchCat_death	[Tod und Leben]
+
+uiFishingFightSmallSluggish	[Fischkampf: kleiner traeger Fisch]
+
+uiFishingFightSmallNormal	[Fischkampf: kleiner normaler Fisch]
+
+uiFishingFightSmallAgile	[Fischkampf: kleiner flinker Fisch]
+
+uiFishingFightMediumSluggish	[Fischkampf: mittlerer traeger Fisch]
+
+uiFishingFightMediumNormal	[Fischkampf: mittlerer normaler Fisch]
+
+uiFishingFightMediumAgile	[Fischkampf: mittlerer flinker Fisch]
+
+uiFishingFightBigSluggish	[Fischkampf: grosser traeger Fisch]
+
+uiFishingFightBigNormal	[Fischkampf: grosser normaler Fisch]
+
+uiFishingFightBigAgile	[Fischkampf: grosser flinker Fisch]
+
+uiFishingCueTired	[Der Fisch ist muede: jetzt einholen und landen]
+
+uiFishingCueSnap	[Die Schnur reisst gleich - gib Schnur!]
+
+uiFishingCueGive	[Der Fisch zieht nach links: gib Schnur]
+
+uiFishingCueReel	[Einholen]
+
+uiFishingCueHold	[Halte den Fisch im gruenen Bereich]
+
+uiFishingLabelTension	[Schnurspannung]
+
+uiFishingLabelTiredness	[Muedigkeit des Fisches]
+
+uiFishingLabelShore	[UFER]
+
+uiFishingLabelSea	[SEE]
+
+uiFishingLandedQuality	[Fisch gelandet - Qualitaet]
+

@@ -28462,3 +28462,42 @@ uiAchCat_occupations	[Métiers]
 uiAchCat_fame	[Renommée]
 uiAchCat_hunting	[Chasse]
 uiAchCat_death	[Mort et vie]
+
+uiFishingFightSmallSluggish	[Combat de peche : petit poisson lent]
+
+uiFishingFightSmallNormal	[Combat de peche : petit poisson normal]
+
+uiFishingFightSmallAgile	[Combat de peche : petit poisson agile]
+
+uiFishingFightMediumSluggish	[Combat de peche : poisson moyen lent]
+
+uiFishingFightMediumNormal	[Combat de peche : poisson moyen normal]
+
+uiFishingFightMediumAgile	[Combat de peche : poisson moyen agile]
+
+uiFishingFightBigSluggish	[Combat de peche : gros poisson lent]
+
+uiFishingFightBigNormal	[Combat de peche : gros poisson normal]
+
+uiFishingFightBigAgile	[Combat de peche : gros poisson agile]
+
+uiFishingCueTired	[Le poisson est fatigue : moulinez pour le sortir de l'eau]
+
+uiFishingCueSnap	[La ligne va casser - donnez du fil !]
+
+uiFishingCueGive	[Le poisson tire a gauche : donnez du fil]
+
+uiFishingCueReel	[Moulinez]
+
+uiFishingCueHold	[Gardez le poisson dans le vert]
+
+uiFishingLabelTension	[Tension de la ligne]
+
+uiFishingLabelTiredness	[Fatigue du poisson]
+
+uiFishingLabelShore	[RIVE]
+
+uiFishingLabelSea	[MER]
+
+uiFishingLandedQuality	[Poisson capture - qualite]
+
