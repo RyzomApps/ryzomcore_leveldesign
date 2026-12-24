@@ -29430,3 +29430,41 @@ uittCompanionCatchUp	[Aprende rápido]
 // INDEX 6766
 msgNoCastWhileSwimming	[&CHK&No puedes pescar mientras nadas.]
 
+uiFishingFightSmallSluggish	[Combate de pesca: pez pequeno lento]
+
+uiFishingFightSmallNormal	[Combate de pesca: pez pequeno normal]
+
+uiFishingFightSmallAgile	[Combate de pesca: pez pequeno agil]
+
+uiFishingFightMediumSluggish	[Combate de pesca: pez mediano lento]
+
+uiFishingFightMediumNormal	[Combate de pesca: pez mediano normal]
+
+uiFishingFightMediumAgile	[Combate de pesca: pez mediano agil]
+
+uiFishingFightBigSluggish	[Combate de pesca: pez grande lento]
+
+uiFishingFightBigNormal	[Combate de pesca: pez grande normal]
+
+uiFishingFightBigAgile	[Combate de pesca: pez grande agil]
+
+uiFishingCueTired	[El pez esta agotado: recoge para pescarlo]
+
+uiFishingCueSnap	[La linea esta a punto de romperse - da cuerda!]
+
+uiFishingCueGive	[El pez tira a la izquierda: da cuerda]
+
+uiFishingCueReel	[Recoge]
+
+uiFishingCueHold	[Manten el pez en el verde]
+
+uiFishingLabelTension	[Tension de la linea]
+
+uiFishingLabelTiredness	[Agotamiento del pez]
+
+uiFishingLabelShore	[ORILLA]
+
+uiFishingLabelSea	[MAR]
+
+uiFishingLandedQuality	[Pez pescado - calidad]
+

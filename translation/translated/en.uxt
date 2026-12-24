@@ -29428,3 +29428,41 @@ uittCompanionCatchUp	[Learns quickly]
 // INDEX 6766
 msgNoCastWhileSwimming	[&CHK&You cannot fish while swimming.]
 
+uiFishingFightSmallSluggish	[Fishing fight: small sluggish fish]
+
+uiFishingFightSmallNormal	[Fishing fight: small normal fish]
+
+uiFishingFightSmallAgile	[Fishing fight: small agile fish]
+
+uiFishingFightMediumSluggish	[Fishing fight: medium sluggish fish]
+
+uiFishingFightMediumNormal	[Fishing fight: medium normal fish]
+
+uiFishingFightMediumAgile	[Fishing fight: medium agile fish]
+
+uiFishingFightBigSluggish	[Fishing fight: big sluggish fish]
+
+uiFishingFightBigNormal	[Fishing fight: big normal fish]
+
+uiFishingFightBigAgile	[Fishing fight: big agile fish]
+
+uiFishingCueTired	[The fish is tired: reel in to land]
+
+uiFishingCueSnap	[The line is about to snap - give line!]
+
+uiFishingCueGive	[The fish pulls left: give line]
+
+uiFishingCueReel	[Reel in]
+
+uiFishingCueHold	[Hold the fish in the green]
+
+uiFishingLabelTension	[Line tension]
+
+uiFishingLabelTiredness	[Fish tiredness]
+
+uiFishingLabelShore	[SHORE]
+
+uiFishingLabelSea	[SEA]
+
+uiFishingLandedQuality	[Fish landed - quality]
+
