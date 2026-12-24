@@ -51407,13 +51407,13 @@ PROGRESS_MISSION_GAIN (skill s)
 //	progress_little_gain [&RG&?? ???????? ????????? ?????????? ????? ? ?????? '$s$'.]
 //}
 // HASH_VALUE EEDB9E5A854AE43C
-PROGRESS_NORMAL_GAIN (skill s, int i)
+PROGRESS_NORMAL_GAIN (skill s, int i, literal p)
 {
 	(i > 1)
-		progress_normal_gain_p	[&XP&Вы получили $i$ очков опыта в навыке '$s$'.]
+		progress_normal_gain_p	[&XP&Вы получили $i$ очков опыта в навыке '$s$' (прирост $p$%).]
 
 	(i = 1)
-		progress_normal_gain_1	[&XP&Вы получилди 1 очко опыта в навыке '$s$'.]
+		progress_normal_gain_1	[&XP&Вы получилди 1 очко опыта в навыке '$s$' (прирост $p$%).]
 
 		progress_normal_gain_0	[&XP&Вы не получили опыта в навыке '$s$'.]
 
@@ -71290,9 +71290,9 @@ XP_CATALYSER_NO_MORE_ACTIVE ()
 }
 
 // HASH_VALUE 0D6172AD9A19985E
-XP_CATALYSER_PROGRESS_NORMAL_GAIN (skill s, int i, int j)
+XP_CATALYSER_PROGRESS_NORMAL_GAIN (skill s, int i, int j, literal p)
 {
-			[&XP&Вы получили $i$ ($j$) очков опыта в навыке '$s$'.]
+			[&XP&Вы получили $i$ очков опыта в навыке '$s$' (прирост $p$%).]
 
 }
 
@@ -78985,6 +78985,30 @@ FISHING_FIGHT_TIMEOUT_FREE ()
 FISHING_FIGHT_HOLD ()
 {
 			[&CHK&Рыба стоит. Держите леску в зелёной зоне!]
+
+}
+
+CLASSICPLUS_NEW_MAIL ()
+{
+			[&SYS&У вас новое письмо. Откройте почтовый ящик, чтобы прочитать его.]
+
+}
+
+CLASSICPLUS_PROGRESS_SKILL_SP (skill s, int i, int p)
+{
+			[&XP&Ваш навык '$s$' достиг уровня $i$. У вас $p$ очков навыков, которые можно потратить.]
+
+}
+
+CLASSICPLUS_SKILL_MILESTONE (player p, skill s, int i)
+{
+			[&XP&Игрок $p$ достиг уровня $i$ в навыке «$s$».]
+
+}
+
+CLASSICPLUS_SKILL_MASTERED (player p, skill s, int i)
+{
+			[&XP&Игрок $p$ в совершенстве овладел навыком «$s$» (уровень $i$)!]
 
 }
 

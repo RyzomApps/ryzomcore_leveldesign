@@ -48849,13 +48849,13 @@ PROGRESS_MISSION_GAIN (skill s)
 // Clause 1 : text changed.
 // Clause 2 : text changed.
 // HASH_VALUE EEDB9E5A854AE43C
-PROGRESS_NORMAL_GAIN (skill s, int i)
+PROGRESS_NORMAL_GAIN (skill s, int i, literal p)
 {
 	(i > 1)
-		progress_normal_gain_p	[&XP&Du erhältst $i$ Erfahrungspunkte in der Fähigkeit '$s$'.]
+		progress_normal_gain_p	[&XP&Du erhältst $i$ Erfahrungspunkte in der Fähigkeit '$s$' ($p$ % Gewinn).]
 
 	(i = 1)
-		progress_normal_gain_1	[&XP&Du erhältst 1 Erfahrungspunkt in der Fähigkeit '$s$'.]
+		progress_normal_gain_1	[&XP&Du erhältst 1 Erfahrungspunkt in der Fähigkeit '$s$' ($p$ % Gewinn).]
 
 		progress_normal_gain_0	[&XP&Du erhältst keine Erfahrung in der Fähigkeit '$s$'.]
 
@@ -67946,9 +67946,9 @@ XP_CATALYSER_NO_MORE_ACTIVE ()
 }
 
 // HASH_VALUE 0D6172AD9A19985E
-XP_CATALYSER_PROGRESS_NORMAL_GAIN (skill s, int i, int j)
+XP_CATALYSER_PROGRESS_NORMAL_GAIN (skill s, int i, int j, literal p)
 {
-			[&XP&Du gewinnst $i$($j$) Erfahrungspunkte in der Fähigkeit '$s$'.]
+			[&XP&Du gewinnst $i$ Erfahrungspunkte in der Fähigkeit '$s$' ($p$ % Gewinn).]
 
 }
 
@@ -75587,6 +75587,30 @@ FISHING_FIGHT_TIMEOUT_FREE ()
 FISHING_FIGHT_HOLD ()
 {
 			[&CHK&Der Fisch hält still. Halte die Leine im grünen Bereich!]
+
+}
+
+CLASSICPLUS_NEW_MAIL ()
+{
+			[&SYS&Du hast neue Post. Öffne deinen Briefkasten, um sie zu lesen.]
+
+}
+
+CLASSICPLUS_PROGRESS_SKILL_SP (skill s, int i, int p)
+{
+			[&XP&Deine Fähigkeit '$s$' steigt auf die Stufe $i$. Du hast $p$ Fertigkeitspunkte zum Ausgeben.]
+
+}
+
+CLASSICPLUS_SKILL_MILESTONE (player p, skill s, int i)
+{
+			[&XP&$p$ hat Stufe $i$ in $s$ erreicht.]
+
+}
+
+CLASSICPLUS_SKILL_MASTERED (player p, skill s, int i)
+{
+			[&XP&$p$ hat $s$ gemeistert (Stufe $i$)!]
 
 }
 

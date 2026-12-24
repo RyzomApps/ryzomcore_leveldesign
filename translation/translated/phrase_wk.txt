@@ -48157,13 +48157,13 @@ PROGRESS_MISSION_GAIN (skill s)
 //	progress_little_gain [&RG&You gain a little experience in '$s$'.]
 //}
 // HASH_VALUE EEDB9E5A854AE43C
-PROGRESS_NORMAL_GAIN (skill s, int i)
+PROGRESS_NORMAL_GAIN (skill s, int i, literal p)
 {
 	(i > 1)
-		progress_normal_gain_p	[&XP&You gain $i$ experience points in '$s$'.]
+		progress_normal_gain_p	[&XP&You gain $i$ experience points in '$s$' ($p$% gain).]
 
 	(i = 1)
-		progress_normal_gain_1	[&XP&You gain 1 experience point in '$s$'.]
+		progress_normal_gain_1	[&XP&You gain 1 experience point in '$s$' ($p$% gain).]
 
 		progress_normal_gain_0	[&XP&You gain no experience in '$s$'.]
 
@@ -67253,9 +67253,9 @@ XP_CATALYSER_NO_MORE_ACTIVE ()
 }
 
 // HASH_VALUE 0D6172AD9A19985E
-XP_CATALYSER_PROGRESS_NORMAL_GAIN (skill s, int i, int j)
+XP_CATALYSER_PROGRESS_NORMAL_GAIN (skill s, int i, int j, literal p)
 {
-			[&XP&You gain $i$($j$) experience points in '$s$'.]
+			[&XP&You gain $i$ experience points in '$s$' ($p$% gain).]
 
 }
 
@@ -74867,6 +74867,30 @@ FISHING_FIGHT_TIMEOUT_FREE ()
 FISHING_FIGHT_HOLD ()
 {
 			[&CHK&The fish holds. Keep the line in the green.]
+
+}
+
+CLASSICPLUS_NEW_MAIL ()
+{
+			[&SYS&You have new mail. Open your mailbox to read it.]
+
+}
+
+CLASSICPLUS_PROGRESS_SKILL_SP (skill s, int i, int p)
+{
+			[&XP&Your '$s$' skill is now at level $i$. You have $p$ skill points available to spend.]
+
+}
+
+CLASSICPLUS_SKILL_MILESTONE (player p, skill s, int i)
+{
+			[&XP&$p$ has reached level $i$ in $s$.]
+
+}
+
+CLASSICPLUS_SKILL_MASTERED (player p, skill s, int i)
+{
+			[&XP&$p$ has mastered $s$ (level $i$)!]
 
 }
 
