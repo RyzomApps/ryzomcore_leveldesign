@@ -4,7 +4,7 @@ LanguageName	[Русский]
 
 // HASH_VALUE 3259CCA76B39A0A8
 // INDEX 1
-TheSagaOfRyzom	[Ризом Core 4]
+TheSagaOfRyzom	[The Saga of Ryzom Classic]
 
 // HASH_VALUE E0CF29F71C52F868
 // INDEX 2
@@ -1379,6 +1379,9 @@ uiFreeTrial	[СОЗДАТЬ БЕСПЛАТНУЮ ПРОБНУЮ ЗАПИСЬ]
 // HASH_VALUE 9023144851D43C48
 // INDEX 343
 uiLoginSupport	[ПОДДЕРЖКА]
+uiLoginReleaseNotes	[ПРИМЕЧАНИЯ К ВЫПУСКУ]
+uiRememberPassword	[Запомнить пароль]
+uiNoReleaseNotes	[Примечания к выпуску недоступны.]
 
 // HASH_VALUE 46E1C43A831ECFEA
 // INDEX 344
@@ -4308,6 +4311,52 @@ uimGcmDisengage	[ПРЕРВАТЬ БОЙ]
 // INDEX 1074
 uimGcmQuitTeam	[ВЫЙТИ ИЗ ГРУППЫ]
 
+uimGcmEmotes	[Эмоции]
+
+uimGcmEmoteFavAdded	[%s добавлено в избранные эмоции.]
+
+uimGcmEmoteFavRemoved	[%s удалено из избранных эмоций.]
+uiRepeatEmotes	[Повторять эмоции]
+uiRepeatEmotesOn	[Эмоции повторяются. Движение или другое действие останавливает их.]
+uiRepeatEmotesOff	[Эмоции больше не повторяются.]
+uiMissionNextStep	[Затем:]
+uiMissionReward	[Награда:]
+uiMissionRewardXp	[Опыт]
+uiMissionRewardFame	[%amount славы: %faction]
+uiMissionType_Craft	[Создание]
+uiMissionType_Hunt	[Охота]
+uiMissionType_Forage	[Сбор]
+uiMissionType_Fight	[Бой]
+uiMissionType_Escort	[Сопровождение]
+uiMissionType_Explore	[Разведка]
+uiMissionType_Trade	[Торговля]
+uiMissionType_Training	[Обучение]
+uiMissionType_Delivery	[Доставка]
+uiMissionType_Tasks	[Задания]
+uiMissionType_Talk	[Разговор]
+uiMissionRewardItem	[+%count предмет]
+uiMissionRewardItems	[+%count предм.]
+uiMissionAreas	[ЗОНЫ]
+uittMissionAreas	[Показать на карте, где обитают существа, с которых выпадают предметы задания]
+uiMapMissionZone	[Задание: %s]
+uiMapForageQuality	[сбор до качества %q]
+uiMapForageWeather	[только при определённой погоде]
+uiMapForageDay	[только днём]
+uiMapForageNight	[только ночью]
+uiMissionItemInBag	[(%n в сумке)]
+uiMissionStepsComplete	[Шагов выполнено]
+uiMissionItemQualityTip	[Качество %q или выше]
+uittMissionNextCompass	[Показать на компасе]
+uittMissionNextMap	[Показать на карте]
+uihelpItemMissionHeader	[@{FD4F}Предмет для задания@{FFFF}\n
+	]
+uihelpItemNeededFor	[@{FD4F}Нужен для задания: %title@{FFFF}\n
+	]
+uiOpenMissionInJournal	[Открыть задание]
+uiItemUsedInHeader	[Нужно для заданий, которые вы можете взять (щелчок покажет заказчика):]
+uittItemUsedIn	[Показать заказчика этого задания на компасе и карте]
+
+
 // HASH_VALUE CDC2A8128D00D406
 // INDEX 1075
 uimGcmQuitGuild	[ПОКИНУТЬ ГИЛЬДИЮ]
@@ -4327,6 +4376,9 @@ uimGcmStop	[Остановиться]
 // HASH_VALUE 6458241864582418
 // INDEX 1079
 uimGcmFree	[Взгляд вокруг]
+uimGcmRest	[ОТДЫХ]
+uimGcmStroke	[ПОГЛАДИТЬ]
+uiStrokeCompanionEmote	[нежно гладит %name.]
 
 // HASH_VALUE 28897B5DEC77428A
 // INDEX 1080
@@ -4435,6 +4487,7 @@ uiGuildMemberRank	[Ранг]
 // HASH_VALUE A866AC78E9948897
 // INDEX 1106
 uiGuildMemberOnline	[Онлайн]
+uiGuildMemberLocation	[Место]
 
 // HASH_VALUE 7670DC0684E11A41
 // INDEX 1107
@@ -5206,6 +5259,10 @@ uiRespawn	[ВОЗРОДИТЬСЯ]
 // HASH_VALUE AB69A8A01B48A868
 // INDEX 1277
 uiRespawnPoint	[Точка возрождения]
+uiTeleporterMap	[ТЕЛЕПОРТЫ]
+uiTeleporterGo	[ТЕЛЕПОРТ]
+uiTeleporterPrice	[Цена: %s]
+uiTeleporterHere	[Вы здесь]
 
 // HASH_VALUE 56949C48ED9B87BF
 // INDEX 1278
@@ -7004,6 +7061,7 @@ uimRemovePartyChat	[УДАЛИТЬ ГРУППОВОЙ ЧАТ]
 // HASH_VALUE 88A3AC3CC9D28847
 // INDEX 1685
 uimInvite	[ПРИГЛАСИТЬ]
+uimAddToTeam	[ДОБАВИТЬ В ГРУППУ]
 
 // HASH_VALUE C2F074F5BC31D3F8
 // INDEX 1686
@@ -8598,6 +8656,7 @@ uimStop	[ОСТАНОВИТЬ]
 // HASH_VALUE 4450241844502418
 // INDEX 2082
 uimFree	[ОСВОБОДИТЬ]
+uimRest	[ОТДЫХ]
 
 // HASH_VALUE 4C10140C4C10140C
 // INDEX 2083
@@ -8638,6 +8697,7 @@ uittLegs	[Поножи]
 // HASH_VALUE AF57509863476498
 // INDEX 2092
 uittFeet	[Обувь]
+uittTamingStick	[Жезл приручения]
 
 // HASH_VALUE DC275093EA09708E
 // INDEX 2093
@@ -9941,6 +10001,12 @@ uiFriendList	[СПИСОК ДРУЗЕЙ]
 // HASH_VALUE C81227254C1ED00C
 // INDEX 2408
 uiIgnoreList	[ИГНОРИРОВАТЬ]
+uiOnlinePlayers	[В СЕТИ]
+uiRoomDesert	[Пайр]
+uiRoomForest	[Ирканис]
+uiRoomLakes	[Фэрхевен]
+uiRoomJungle	[Зора]
+uiRoomRoots	[Изначальные Корни]
 
 // HASH_VALUE CF114F418A60E404
 // INDEX 2409
@@ -10218,7 +10284,7 @@ uihelpItemDefaultFormat	[@{FFF9}@{HuittInfoWeight}Вес:@{H}@{T12}@{FFFF}%weigh
 
 // HASH_VALUE 33BBBD4A8EBCBED9
 // INDEX 2467
-uihelpItemCantSell	[@{F80B}Продать этот предмет торговцу - невозможно@{FFFF}\n
+uihelpItemCantSell	[@{F80B}Продать торговцу - невозможно@{FFFF}\n
 	]
 
 // HASH_VALUE A203D9DB12EA02AC
@@ -10354,7 +10420,7 @@ uihelpItemMPCraft	[@{FFF9}Используется для изготовлени
 
 // HASH_VALUE 14FEA68DBA9776FB
 // INDEX 2480
-uihelpItemMPNoCraft	[@{FFF9}Предмет, необходимый для завершения задания. Его нельзя использовать для изготовления другого предмета.@{FFFF}\n
+uihelpItemMPNoCraft	[@{FFF9}Нельзя использовать для изготовления.@{FFFF}\n
 	]
 
 // HASH_VALUE 3BFD23539F5DEDFE
@@ -10459,9 +10525,8 @@ uihelpItemTamingToolFormat	[@{FFF9}@{HuittInfoOrigin}Происхождение:
 	@{FFF9}@{HuittInfoBulk}Объем:@{H}@{T10}@{FFFF}%bulk\n
 	@{FFF9}@{HuittInfoHP}Прочность:@{H}@{T10}@{FFFF}%hp / %hpmax\n
 	@{FFF9}@{HuittInfoItemSkill}Умение:@{H}@{T10}@{FFFF}%skill\n
+	%taming
 	%cansell\n
-	@{FFF9}Расстояние:@{T12}@{FFFF}%cmdrange\n
-	@{FFF9}Макс. вьючных:@{T12}@{FFFF}%maxpacker\n
 	\n
 	@{FFFF}%desc%custom_text]
 
@@ -10741,6 +10806,8 @@ uihelpPhraseRequirementLine	[@{T4}@{FFF9}Навык @{FFFF}%s@{FFF9} уровн�
 // INDEX 2530
 uihelpPhraseRequirementNotMetLine	[@{T4}@{F80B}Навык @{F80F}%s@{F80B} уровня @{F80F}%d\n
 	]
+uittPhraseLearnFirst	[Сначала изучите: %s.]
+uittPhraseRequiredLevel	[Требуемый уровень: %s]
 
 // HASH_VALUE C4646B55D3A3471E
 // INDEX 2531
@@ -11820,6 +11887,7 @@ fct_c_trainer	[ (Наставник ремесленников)]
 // HASH_VALUE 8628A3749617D75A
 // INDEX 2789
 fct_h_trainer	[ (Наставник добытчиков ресурсов)]
+fct_t_trainer	[ (Наставник по приручению)]
 
 // HASH_VALUE 6B52890604FB88A5
 // INDEX 2790
@@ -13886,6 +13954,10 @@ uiTextHelpSelectFaberPlanSlot	[<- выберите чертеж.]
 // HASH_VALUE B32B683C21D844A2
 // INDEX 3301
 uiPhraseFaberSuccessRate	[@{FFF9}Вероятность успеха:@{T16}@{FFFF}%success%]
+uiPhraseFaberXpLabel	[Опыт:]
+uiPhraseFaberXpGain	[%xp XP (%skill)]
+uiPhraseFaberXpLevel	[около %pct% уровня]
+uiPhraseFaberXpNone	[Нет опыта: слишком просто для вас]
 
 // HASH_VALUE 6448649464486494
 // INDEX 3302
@@ -14514,6 +14586,7 @@ uiSkillPoints2	[Для развития ремесла ]
 // HASH_VALUE 749C1420201C3494
 // INDEX 3455
 uiSkillPoints3	[Для развития добычи сырья ]
+uiSkillPoints4	[Для развития приручения ]
 
 // HASH_VALUE 7A6F23377F011333
 // INDEX 3456
@@ -14530,6 +14603,7 @@ uiSkillPointsBold2	[ОЧКИ НАВЫКОВ РЕМЕСЛА :]
 // HASH_VALUE 5052C436FD033505
 // INDEX 3459
 uiSkillPointsBold3	[ОЧКИ НАВЫКОВ ДОБЫЧИ РЕСУРСОВ :]
+uiSkillPointsBold4	[ОЧКИ НАВЫКОВ ПРИРУЧЕНИЯ :]
 
 // HASH_VALUE 0B8188367CE31F2C
 // INDEX 3460
@@ -14586,6 +14660,7 @@ uiTargetTwoPoint	[Цель:]
 // HASH_VALUE 1DB76F86E0E26861
 // INDEX 3473
 uittActionIcon	[Иконка действия]
+uittActionIconChange	[Иконка действия (щёлкните, чтобы выбрать другую иконку)]
 
 // HASH_VALUE 9D776784A1C2585F
 // INDEX 3474
@@ -14906,6 +14981,11 @@ uiHands	[Действия]
 // HASH_VALUE 20196F9226A2C061
 // INDEX 3553
 uiPhraseBook	[Книга действий]
+uiPhraseBookSkillPoints0	[Очки навыков боя для траты]
+uiPhraseBookSkillPoints1	[Очки навыков магии для траты]
+uiPhraseBookSkillPoints2	[Очки навыков ремесла для траты]
+uiPhraseBookSkillPoints3	[Очки навыков добычи для траты]
+uiPhraseBookSkillPoints4	[Очки навыков приручения для траты]
 
 // HASH_VALUE 6C58143478D82480
 // INDEX 3554
@@ -15943,6 +16023,52 @@ Master_Lacustre_Forager	[Выдающийся добытчик ресурсов 
 // HASH_VALUE 5FE3C0986464AC67
 // INDEX 3812
 Master_Prime_Roots_Forager	[Выдающийся добытчик ресурсов Изначальных Корней]
+
+Novice_Tamer	[Начинающий приручитель]
+
+Tamer_Apprentice	[Подмастерье приручителя]
+
+Tamer	[Приручитель]
+
+Desert_Tamer	[Приручитель пустыни]
+
+Forest_Tamer	[Приручитель леса]
+
+Jungle_Tamer	[Приручитель джунглей]
+
+Lacustre_Tamer	[Приручитель озер]
+
+Prime_Roots_Tamer	[Приручитель Изначальных Корней]
+
+Advanced_Desert_Tamer	[Опытный приручитель пустыни]
+
+Advanced_Forest_Tamer	[Опытный приручитель леса]
+
+Advanced_Jungle_Tamer	[Опытный приручитель джунглей]
+
+Advanced_Lacustre_Tamer	[Опытный приручитель озер]
+
+Advanced_Prime_Roots_Tamer	[Опытный приручитель Изначальных Корней]
+
+Expert_Desert_Tamer	[Превосходный приручитель пустыни]
+
+Expert_Forest_Tamer	[Превосходный приручитель леса]
+
+Expert_Jungle_Tamer	[Превосходный приручитель джунглей]
+
+Expert_Lacustre_Tamer	[Превосходный приручитель озер]
+
+Expert_Prime_Roots_Tamer	[Превосходный приручитель Изначальных Корней]
+
+Master_Desert_Tamer	[Выдающийся приручитель пустыни]
+
+Master_Forest_Tamer	[Выдающийся приручитель леса]
+
+Master_Jungle_Tamer	[Выдающийся приручитель джунглей]
+
+Master_Lacustre_Tamer	[Выдающийся приручитель озер]
+
+Master_Prime_Roots_Tamer	[Выдающийся приручитель Изначальных Корней]
 
 // HASH_VALUE 33681C99F1A8509A
 // INDEX 3813
@@ -19546,6 +19672,8 @@ uiPATitleDemon3	[Демон 3]
 // HASH_VALUE 8BB4C085A0B3F606
 // INDEX 4711
 uiPATitleDemon4	[Демон 4]
+uiPATitleDemon5	[Спутник]
+uiPATitlePacker5	[Спутник]
 
 // HASH_VALUE 48D0144030082414
 // INDEX 4712
@@ -21329,55 +21457,27 @@ uiEulaDecline	[НЕ ПРИНИМАЮ]
 
 // HASH_VALUE 4027930BDE0CCDA3
 // INDEX 5076
-uiEulaContent	[RYZOM LICENSE\n
+uiEulaContent	[RYZOM CLASSIC+ - УСЛОВИЯ ИСПОЛЬЗОВАНИЯ\n
 	\n
-	A NOTICE TO THE USER: THIS DOCUMENT IS A CONTRACT. BEFORE CLICKING ON THE "I ACCEPT" BUTTON BELOW AND COMPLETING THE INSTALLATION OR REGISTRATION PROCEDURE, PLEASE READ IT CAREFULLY. WHEN YOU CLICK ON "I ACCEPT", YOU ARE ACCEPTING THE TERMS OF THIS CONTRACT AND THE OBLIGATIONS CONTAINED IN IT. IF YOU DO NOT WANT TO BE A PARTY TO THIS CONTRACT OR TO BE BOUND BY ALL OF ITS TERMS, THEN CLICK "CANCEL" AND DO NOT INSTALL THE SOFTWARE (OR UNINSTALL IT IF INSTALLED), AND DO NOT USE IT.\n
-	ACCEPTING THE TERMS OF THIS AGREEMENT, YOU ALSO AGREE TO ABIDE BY THE CODE OF CONDUCT THAT YOU WILL FIND HERE: https://ryzom.com/terms-of-service\n
-	If you have any difficulty in relation to this License, please contact Ryzom Customer Service at support@ryzom.com.\n
+	Classic+ - бесплатный некоммерческий фанатский сервер по адресу ryzom.mepham.uk. Он не связан с компанией Winch Gate Property Limited, владельцем Ryzom, не одобрен ею и не управляется ею. Нажимая "ПРИНИМАЮ", вы соглашаетесь с этими условиями.\n
 	\n
-	1. OBJECT OF THE CONTRACT. This Ryzom License (from here on referred to as "the Contract") is a contract between you and Winch Gate Property Limited ("Winch Gate" or "We/us"). Its purpose is to establish the terms on which Winch Gate provides (as defined in Article 2 below) the following services to an authorized user in relation to the massively multiplayer on-line game Ryzom ("Ryzom" or "the Game" or "Ryzom Arkitect"). The services comprise the opening and maintenance of an account enabling the user to play the Game over the Internet and to use our ingame tool, Ryzom Arkitect, to create inside content for the game.\n
+	1. ТОЛЬКО ПО ПРИГЛАШЕНИЮ. Ваша учётная запись личная. Не передавайте её никому, как и пароль для загрузки.\n
 	\n
-	2. AUTHORIZED USERS. Only natural persons who have reached their majority may open an account, either for their own use or for that of their underage children, enabling them to play Ryzom. If you are underage, then your parents must subscribe  create an account and accept the terms of this Contract. For the purposes of this Contract, an "underage" person is one who has not attained the age of legal majority in his/her country of residence. In addition, the only users authorized to play Ryzom are users who have a current free or subscribed access account. Authorized users are referred to below as "Users".\n
+	2. ЧЕСТНАЯ ИГРА. Никакого жульничества, использования ошибок и преследования других игроков. Пожалуйста, сообщайте о найденных ошибках.\n
 	\n
-	3. REGISTERING AND OPENING AN ACCOUNT. This Contract allows you to use the procedure offered for registering your details to set up one (1) account enabling you to play Ryzom and/or Ryzom Arkitect over the Internet. The Internet connection is not provided by Winch Gate, and the User is solely responsible for payment of all charges enabling him/her to obtain, maintain and use the connection. Registration requires you to send information to Winch Gate, including information on your identity and the means of payment used. You guarantee that all the information you provide in the course of the registration procedure is true and correct, and you undertake to inform Winch Gate of any change in this information by using the update facility provided as part of your account.\n
+	3. ТЕСТОВЫЙ СЕРВЕР. Сервер может в любой момент отключиться или быть сброшен, а персонажи и предметы - удалены, с предупреждением или без него.\n
 	\n
-	4. PERSONAL NATURE OF THE ACCOUNT. Use of the account is strictly personal. The account must not, even temporarily, be shared with or otherwise extended to another person (whether free of charge or not), nor may it be used in any way (whether free of charge or not) that is extraneous to the proper normal use of the Game. The User is fully responsible for the use of his/her access account, and for the use made of his/her account by his/her underage child or by any other person who has access to it.\n
+	4. ВАШИ ДАННЫЕ. Мы храним имя учётной записи, адрес электронной почты, хеш пароля, IP-адреса входов и игровые данные - только для работы сервера. По вашей просьбе мы удалим учётную запись.\n
 	\n
-	5. LOGIN AND PASSWORD. To get an account, you must choose a login to connect, and a password; these will enable you to access the account. This login and password are strictly personal and may not be used by anyone else; nor may you use the login and password of any other player. You are fully responsible for your choice of your login and password, for keeping them confidential, and for any use made of them by another person. Winch Gate declines all responsibility for any harm caused to your account by the unauthorized use of your login or password.\n
+	5. ПРОГРАММЫ. Исходный код клиента и сервера - свободное программное обеспечение под лицензией GNU Affero General Public License v3.\n
 	\n
-	6. SUBSCRIPTION AND BILLING. The current subscription fees are displayed on the website at http://ryzom.com/?page=page_why_pay and again during the registration procedure. These fees may be changed by Winch Gate at any time, provided it notifies the User beforehand, either on the page http://ryzom.com/?page=page_why_pay or when the User logs on to his/her account, or by means of an email message to the User's address. Changes in the applicable fee will only come into effect from the next renewal of the subscription. The subscription fees are expressed in Euros in the Euro zone countries, in Pounds Sterling in the United Kingdom and in US dollars for the United States. The fee is for an exact subscription period (1 month, 3 months, 6 months, 1 year). Subscriptions are, depending on the payment used, either automatically renewed for the same period unless the User gives Winch Gate notice as described in Article 18 below or have to be renewed manually by the User. If the payment has to be renewed manually by the User, the User is responsible for renewing his/her subscription period before it expires, otherwise Winch Gate reserves all rights to immediately close the User's account. Payment of the subscription fee enables the User to access Ryzom without limit during the subscription period and any continuation by renewal. This payment does not cover the costs associated with the Internet connection needed to take out the subscription and to play Ryzom. The subscription fee and any renewals are paid in advance and are not refundable. The subscription can be paid by credit card or debit card or by any other means accepted by Winch Gate, according to the procedures displayed on the Winch Gate website. The subscription fee will be taken from your credit card or debit card automatically at the time of the initial subscription and on the date of each renewal. Winch Gate reserves the right to immediately close a User's account if it proves impossible to secure funds from his/her credit or debit card or other agreed means of payment on any renewal date.\n
+	6. САНКЦИИ. Учётные записи, нарушающие эти правила, могут быть заблокированы или удалены.\n
 	\n
-	7. SECURITY OF PAYMENTS. Secure payment by credit card or debit card is ensured by the use of different outsourced payment system companies such as WorldPay ( www.worldpay.com ) and PayPal ( www.paypal.com ), both specialist providers of secure on-line payment transactions, as well as through the Steam portal payment system ( http://store.steampowered.com/ ). Your credit or debit card details (name, type of card, card number and expiry date) are sent encrypted using the SSL protocol directly by the different payment system servers. The banking details provided by the subscriber will be used only for processing and invoicing your payment through.\n
+	7. БЕЗ ГАРАНТИЙ. Сервер и программы предоставляются как есть, без каких-либо гарантий.\n
 	\n
-	8. PRIVACY AND DATA PROTECTION. With accepting this contract, you confirm that you have read and understood Winch Gates' Privacy Policy (http://ryzom.com/?page=privacy_policy). With using Winch Gate's products ("Ryzom“ and "www.ryzom.com“), you are accepting its Privacy Policy. Winch Gate respects the privacy of its online visitors and recognize the importance of providing a secure environment for the information it collects. Winch Gate  may collect data about your ingame behaviour, such as your played time, for statistical analysis. Those statistics will be completely anonymous and will not contain any personal data. However, if Winch Gate collects  personal data for statistics, Winch Gate will inform the user appropriately and will request consent.\n
+	Контакт: команда Classic+.\n
 	\n
-	9. LICENSE TO USE RYZOM. This Contract gives you, the User, a limited, non-exclusive and revocable right of access, via a valid account, to the Game server, to use the Game as designed and in accordance with the terms of this Contract, to the exclusion of any other entitlement. This Contract authorizes you to install and use a free copy of the Software. Subject to the restrictions agreed in this Contract, Winch Gate gives you, the User, a non-exclusive and revocable license to use the Game for the sole purpose of playing Ryzom and/or using Ryzom Arkitect tools under legitimate conditions via an authorized, free or fully-paid account. All other uses of  the account or of the Game are forbidden. In particular, you may under no circumstances reverse engineer, decompile or disassemble the software program(s) of which the Game consists. You may not transfer all or part of the Game to another person. You may not hire out, lend or sell the Game or any elements, object, design or any content created using the Ryzom Arkitect tools or any other tools. All rights not expressly granted to the User by this Contract are reserved to Winch Gate.\n
-	\n
-	10. GNU AGPL LICENSE. The source code of the Ryzom client software (part of the software on the User's computer) has been published by Winch Gate under a specific "GNU Affero General Public License", the text of which is accessible at the following URL: https://www.gnu.org/licenses/agpl-3.0.en.html. Its use is subject to the terms of that license. It can be downloaded at https://bitbucket.org/ryzom/ryzomcore/.\n
-	\n
-	11. LATER VERSIONS' IMPROVEMENTS. Neither this Contract nor your account entitles you to any later version or extension of Ryzom and/or Ryzom Arkitect tools. Winch Gate may update or improve the Game, but is under no obligation to provide you with this update or improvement. Provision by Winch Gate of an update or improvement free of charge gives you no entitlement to later updates or improvements.\n
-	\n
-	12. OWNERSHIP OF THE GAME AND ITS ELEMENTS. Winch Gate is the sole owner of Ryzom and Ryzom Arkitect tools, of all the proprietary elements designed to make it work, and of all the intellectual property rights concerning these elements. You acknowledge that Ryzom and its contents are protected by copyright and by other intellectual property rights held by Winch Gate or its suppliers, and that you have no entitlement beyond the limited license rights expressly granted to you under the terms of Article 7 of this Contract. Winch Gate is also the sole owner of the User's account and of any elements, object, design or content created or used by the User through that account, including but not limited to the characters, their appearance, characteristics, stories, created or manufactured objects, guilds, groups and titles, and of any element, object, design or any content created using the Ryzom Arkitect tools. The User also grants Winch Gate the full property right to use the information sent to the server via the account and of any elements, object, design or any content created using the Ryzom Arkitect tools (with the exception of the personal data and messages addressed to other Users) as it thinks fit, including commercial exploitation.\n
-	\n
-	13. INFORMATION AND DATA SENT BY THE USER. The information and data communicated or sent by the User in the course of his/her use of Ryzom must not (a) infringe the rights of any other party, including their intellectual property rights, their rights to their image and their right to privacy; (b) breach any law or regulation whatsoever; (c) contain any statement which is defamatory, indecent, obscene or otherwise harmful to minors; or (d) contain any virus, trojan, malicious code, worm, logic bomb, or other computer instruction, program or subprogram which is intended to damage or does damage data or make unauthorized changes to the Ryzom software or the Ryzom servers or the Ryzom Arkitect tools. We reserve the right to take any emergency measures on your account (including suspension or cancellation) which we think fit, if we believe that your use is contravening the above prohibitions.\n
-	\n
-	14. RULES OF BEHAVIOR. You acknowledge that the proper functioning and success of an On-line Role-playing Game such as Ryzom and/or Ryzom Arkitect depends on a delicate balance which Winch Gate has to maintain. The User is therefore strictly forbidden: (a) to use any program or method to change the content or functionalities of the Game; (b) to cause the server to be overloaded; (c) to use any procedure to make it easier to obtain any instruction faster than through the ordinary course of play; (d) to modify the user interface or any other component in order to obtain objects, experience points, currency, characters' attributes, ranks, etc., other than as the result of proper normal use of the Game; (e) to buy, sell or transfer Game characters or their attributes or any elements, object, design or any content created using the Ryzom Arkitect tools. Furthermore, the User must at all times observe the Code of Conduct, the Courtesy Policies and the Ryzom Naming Charter displayed on the Game's forum page http://app.ryzom.com/app_forum/index.php?page=topic/view/21885/, whose contents are hereby declared an integral part of this Contract. We reserve the right to take any emergency measures on your account (including suspension or cancellation) which we think fit, if we believe that your use is contravening the above prohibitions.\n
-	\n
-	15. PERSONAL/ USER INFORMATION. Winch Gate' undertakings concerning personal data are contained in the Personal Data Protection Policy displayed on the Ryzom website at www.ryzom.com, which is hereby declared an integral part of this Contract. Winch Gate is not capable of ensuring that personal information communicated by the User to another User in the course of play will not be revealed to another person. In order to enable updates / patches for the Game, you authorize Winch Gate (a) to extract details of your personal profile from your computer equipment; (b) to extract information from your computer about the location of the Game within your file system, and your access rights; and (c) to download Game components, and components required for its installation, to your computer using your account.\n
-	\n
-	16. GUARANTEE / LIMITATION OF LIABILITY. The Game and the associated services are supplied by Winch Gate "as is", with no other guarantee than the legally-required minimum public order guarantees applicable to this Contract. Any other guarantee, legal or contractual, is expressly excluded. Winch Gate will do its best to make the User's account constantly accessible, but reserves the right to interrupt service due to technical and maintenance activities. Winch Gate can in no way guarantee constant and error-free functioning, however, either of its services or of the Game, nor Users' uninterrupted access to their accounts. In no circumstances shall Winch Gate be held liable in the event of damage to the User's hardware or software when using the Game. Users are reminded in this connection of the need to maintain a proper hardware configuration which meets Winch Gate's recommendations, to update their software regularly and to save their important files on a regular basis. Winch Gate cannot be held liable either for the content of exchanges between players or for players' behavior. Should Winch Gate be held liable for damages on any grounds whatsoever, such liability shall not be greater than the total amount of subscription fees paid by the User.\n
-	\n
-	17. CESSATION OF OPERATION OF THE GAME BY WINCH GATE. Winch Gate gives no guarantee to the User concerning the duration of its running of the Game. Winch Gate reserves the right to stop providing the Game or maintaining its services, at its sole discretion, if the number of Users becomes or remains too low or in any other circumstances, but shall give the User notice of this by means of a message displayed on accessing the Game, on its website at www.ryzom.com or by email. User accounts will in that case be definitively closed.\n
-	\n
-	18. CANCELLATION BY WINCH GATE. Winch Gate may cancel this Contract and close the User's account without notice, instantly and without warning or advance notice, if the User breaches any one of his/her obligations under this Contract or any of the conditions imposed by any of the documents that have been declared part of this Contract. If Winch Gate closes the User's account due to a breech of the contract, Winch Gate reserves the right to ban the User's computer, credit card and/or to disable the software from future access to the game. If the computer is banned or the software disabled any other player using the same computer and/or software will be unable to connect. If the credit card on the account is banned, all other accounts that have been opened using the same credit card may also be banned. In that situation no refund shall be due to the User for the portion of the subscription fee corresponding to the days remaining until the normal expiry of the current subscription period.\n
-	\n
-	19. CANCELLATION BY THE USER. The User can end this Contract and close his/her account at any time by giving Winch Gate notice by email at support@ryzom.com or by other means offered on access to the account. Cancellation shall take effect from the expiry of the current subscription period. Money paid for current subscription fees shall not be refunded, even if the User makes no use of his/her account until the cancellation date.\n
-	\n
-	20. AMENDMENTS TO THE LICENCE. Winch Gate reserves the right to amend the terms of this Contract at any time. The User will be informed of any amendments to the Contract on the first occasion of accessing his/her account after the change. Accessing the Game will then imply acceptance of the amended terms of the Contract, which will apply immediately.\n
-	\n
-	21. PRECAUTIONS TO BE TAKEN / EPILEPSY. Winch Gate reminds you that you should not play if you are tired or lacking sleep. Make sure you play in a well-lit room and do not have your screen too bright. When using a video game that can be connected to a screen, play at a reasonable distance from the TV screen, as far as the connection cable allows. Take breaks of ten to fifteen minutes in every hour's play. We also draw your attention to the fact that some people are liable to epileptic attacks which may involve loss of visual awareness, and which may be triggered by certain types of powerful light stimulus: a rapid succession of images or the repetition of simple geometric patterns, or simulation of lightning or explosions. These people expose themselves to the risk of such attacks when they play certain video games containing such stimuli, even where they have no previous medical history or have never been subject to epileptic attacks before. If you yourself or any member of your family has already had any symptoms related to epilepsy (fits or loss of consciousness) in the presence of light stimuli, you should consult your doctor before playing at all. Parents should also pay particular attention to their children when the children are playing video games. If you yourself or your child has any of the following symptoms: vertigo, impaired vision, eye or muscle contractions, impaired sense of direction, involuntary movements or convulsions, or momentary loss of consciousness, you must immediately stop playing and consult a doctor.\n
-	\n
-	22. APPLICABLE LAW / OTHER PROVISIONS. This Contract is governed by Cyprus law. The United Nations Convention on international contracts for the sale of goods is hereby declared not to apply. Any dispute concerning this Contract shall be subject to the exclusive jurisdiction of the Cyprus court. If any clause of this Contract should be found null or ineffective with regard to the User, such nullity or lack of effect shall not affect the validity or effectiveness of the Contract's other clauses. This Contract may not be assigned or transferred by the User.]
+	Это перевод. В случае расхождений преимущество имеет английская версия.]
 
 // HASH_VALUE AC59689FA8799CBD
 // INDEX 5077
@@ -22332,6 +22432,7 @@ uiMoveToNoMoreSlot	[В вашем инвентаре не осталось св�
 // HASH_VALUE 918272974F939B3F
 // INDEX 5314
 uiItemMpCanCraft	[Можно изготовить: ]
+uiItemPartUsedIn	[Используется в: ]
 
 // HASH_VALUE EE573E78DE717BA9
 // INDEX 5315
@@ -22385,7 +22486,7 @@ uiBCFilterClass	[Класс:]
 
 // HASH_VALUE 4621C87908F5289B
 // INDEX 5327
-uiBCMPItemPart	[Элемент изделия:]
+uiBCMPItemPart	[Фильтр по детали]
 
 // HASH_VALUE 22D7CB47A983BF33
 // INDEX 5328
@@ -23802,6 +23903,7 @@ uiMk_window3	[Действия]
 // HASH_VALUE 70DC94347098F4A4
 // INDEX 5664
 uiMk_window4	[Задания]
+uiMk_rites	[Обряды]
 
 // HASH_VALUE 6AB8F07DE1C7F88E
 // INDEX 5665
@@ -24155,6 +24257,7 @@ uittIdentitySkillCraft	[Очки, которые можно использова
 // HASH_VALUE FB2D95494A554AA9
 // INDEX 5746
 uittIdentitySkillHarvest	[Очки, которые можно использовать для приобретения новых способностей и технологий у @{6F6F}Наставника по добыче ресурсов @{FFFF}(NPC). Вы получаете эти очки путем развития навыков группы @{6F6F}Добыча@{FFFF} tree.]
+uittIdentitySkillTaming	[Очки, которые можно использовать для приобретения новых способностей у @{6F6F}Наставника по приручению @{FFFF}(NPC). Вы получаете эти очки путем развития навыков группы @{6F6F}Приручение@{FFFF}.]
 
 // HASH_VALUE 28E872070328510A
 // INDEX 5747
@@ -26920,6 +27023,12 @@ uiShowReticle	[Показать прицел]
 // HASH_VALUE DEF8FF70C06E611F
 // INDEX 6393
 uittShowReticle	[Поставьте галочку для отображения прицела при наведении курсора мыши на цель.]
+uiShowStanzaUnlock	[Показывать уведомление о станзах при повышении уровня]
+uittShowStanzaUnlock	[Поставьте галочку, чтобы небольшое уведомление вверху экрана показывало станзы, открытые повышением уровня навыка. Список всегда пишется в чат системной информации.]
+uiShowCompanionXp	[Показывать опыт спутника в окне навыка]
+uittShowCompanionXp	[Показывает под вашей полосой опыта полосу опыта экипированного спутника]
+uiAutoMemorizeBought	[Добавлять купленные действия на панель действий]
+uittAutoMemorizeBought	[Поставьте галочку, чтобы действие, купленное у тренера, помещалось в первую свободную ячейку панелей действий.]
 
 // HASH_VALUE 200EB441EC195B51
 // INDEX 6394
@@ -27493,6 +27602,840 @@ uiMapSearch	[Поиск по карте]
 // HASH_VALUE 1627848455283B93
 // INDEX 6536
 uittMapSearch	[Поиск по карте]
+uittMapReal	[Настоящая карта или нарисованная карта]
+uittMapGivers	[Показать или скрыть выдающих задания]
+uiCursorSize	[Размер курсора]
+uiFriendRequestTitle	[ЗАПРОС В ДРУЗЬЯ]
+uiFriendRequest	[%s хочет добавить вас в друзья.]
+uiFriendRequestSent	[Запрос в друзья отправлен игроку %s.]
+uiFriendRequestOffline	[%s не в сети. Попробуйте снова, когда игрок будет в сети.]
+uiFriendRequestDeclined	[%s отклонил(а) ваш запрос в друзья.]
+uiFriendRequestAccepted	[Теперь вы друзья с %s.]
+uiFriendRequestBusy	[У игрока %s уже есть ожидающий запрос в друзья. Попробуйте через минуту.]
+uiFriendRequestAlready	[%s уже у вас в друзьях.]
+uiMapApartment	[Квартира]
+uiMapGuildHall	[Зал гильдии]
+uiMapMissionGiver	[%name: доступно заданий: %count]
+uiMapRite	[Обряд: %title — %name]
+uiMapRiteLocked	[Обряд (пока недоступен): %title — %name]
+uiSkillTracker	[ПРОГРЕСС НАВЫКА]
+uiSkillTrackerLevel	[Уровень %d · %p%]
+uiSkillTrackerHint	[Получите опыт в навыке, чтобы отслеживать его.]
+uiSkillTrackerDeathPenalty	[Посмертный штраф]
+uiSkillXpTooltip	[%x / %y опыта]
+uimClearBar	[Очистить панель]
+uimCopyBar	[Копировать панель]
+uimPasteBar	[Вставить панель]
+uiTargetWeakness	[СЛАБОСТИ ЦЕЛИ]
+uiStanzaUnlockTitle	[Вы открыли новые станзы]
+uiStanzaUnlockMore	[и ещё %d]
+uiStanzaUnlockChat	[Вы открыли новых станз: %d. %s]
+uiStanzaUnlockChat1	[Вы открыли новую станзу: %s]
+uiAchievements	[Достижения]
+uiAchWindowTitle	[ДОСТИЖЕНИЯ]
+uittAchievements	[Достижения]
+uiAchOverall	[Всего]
+uiAchUnlocked	[Получено]
+uiAchCount	[Получено: %1 из %2]
+uiAchAnnounce	[Достижение выполнено: %1]
+uiAchUnlockedBy	[Открыто: %1]
+uiAchTitleAnnounce	[Титул получен: %1]
+uiAchCompletedPopup	[Вы выполнили достижение «%1»]
+uiAchCatchUp	[Достижений за прошлые приключения: %1.]
+uiAchCat_general	[Общее]
+uiAchCat_exploration	[Исследование]
+uiAchCat_skills	[Навыки]
+uiAchCat_occupations	[Занятия]
+uiAchCat_fame	[Репутация]
+uiAchCat_hunting	[Охота]
+uiAchCat_death	[Смерть и жизнь]
+uiAch_wealth_1m	[Богатство: 1 000 000 даппер]
+uiAchDesc_wealth_1m	[Накопите 1 000 000 даппер.]
+uiAch_wealth_10m	[Богатство: 10 000 000 даппер]
+uiAchDesc_wealth_10m	[Накопите 10 000 000 даппер.]
+uiAch_wealth_50m	[Богатство: 50 000 000 даппер]
+uiAchDesc_wealth_50m	[Накопите 50 000 000 даппер.]
+uiAch_wealth_100m	[Богатство: 100 000 000 даппер]
+uiAchDesc_wealth_100m	[Накопите 100 000 000 даппер.]
+uiAch_wealth_500m	[Богатство: 500 000 000 даппер]
+uiAchDesc_wealth_500m	[Накопите 500 000 000 даппер.]
+uiAch_wealth_1b	[Богатство: 1 000 000 000 даппер]
+uiAchDesc_wealth_1b	[Накопите 1 000 000 000 даппер.]
+uiAch_played_24h	[Время в игре: 24 ч]
+uiAchDesc_played_24h	[Проведите в игре 24 ч.]
+uiAch_played_100h	[Время в игре: 100 ч]
+uiAchDesc_played_100h	[Проведите в игре 100 ч.]
+uiAch_played_500h	[Время в игре: 500 ч]
+uiAchDesc_played_500h	[Проведите в игре 500 ч.]
+uiAch_played_1000h	[Время в игре: 1 000 ч]
+uiAchDesc_played_1000h	[Проведите в игре 1 000 ч.]
+uiAch_played_3000h	[Время в игре: 3 000 ч]
+uiAchDesc_played_3000h	[Проведите в игре 3 000 ч.]
+uiAch_homeowner_2	[Домовладелец (2)]
+uiAchDesc_homeowner_2	[Владейте двумя апартаментами.]
+uiAch_missions_100	[Задания: 100]
+uiAchDesc_missions_100	[Выполните заданий: 100.]
+uiAch_missions_500	[Задания: 500]
+uiAchDesc_missions_500	[Выполните заданий: 500.]
+uiAch_missions_1000	[Задания: 1 000]
+uiAchDesc_missions_1000	[Выполните заданий: 1 000.]
+uiAch_missions_2000	[Задания: 2 000]
+uiAchDesc_missions_2000	[Выполните заданий: 2 000.]
+uiAch_explore_imperialdunes	[Имперские дюны]
+uiAchDesc_explore_imperialdunes	[Посетите регион «Имперские дюны».]
+uiAch_explore_oflovaksoasis	[Оазис Офловака]
+uiAchDesc_explore_oflovaksoasis	[Посетите регион «Оазис Офловака».]
+uiAch_explore_frahartowers	[Башни фрахаров]
+uiAchDesc_explore_frahartowers	[Посетите регион «Башни фрахаров».]
+uiAch_explore_sawdustmines	[Древесная шахта]
+uiAchDesc_explore_sawdustmines	[Посетите регион «Древесная шахта».]
+uiAch_explore_dunesofexil	[Дюны Изгнания]
+uiAchDesc_explore_dunesofexil	[Посетите регион «Дюны Изгнания».]
+uiAch_explore_thesavagedunes	[Дикие дюны]
+uiAchDesc_explore_thesavagedunes	[Посетите регион «Дикие дюны».]
+uiAch_explore_outlawcanyon	[Каньон Беззакония]
+uiAchDesc_explore_outlawcanyon	[Посетите регион «Каньон Беззакония».]
+uiAch_explore_thescorchedcorridor	[Выжженный коридор]
+uiAchDesc_explore_thescorchedcorridor	[Посетите регион «Выжженный коридор».]
+uiAch_explore_continent_burning_desert	[Исследователь: Пылающая Пустыня]
+uiAchDesc_explore_continent_burning_desert	[Посетите все регионы Пылающей Пустыни.]
+uiAch_explore_groveofconfusion	[Роща Смятения]
+uiAchDesc_explore_groveofconfusion	[Посетите регион «Роща Смятения».]
+uiAch_explore_hiddensource	[Потаенный источник]
+uiAchDesc_explore_hiddensource	[Посетите регион «Потаенный источник».]
+uiAch_explore_hereticshovel	[Логово Еретика]
+uiAchDesc_explore_hereticshovel	[Посетите регион «Логово Еретика».]
+uiAch_explore_upperbog	[Верхняя Топь]
+uiAchDesc_explore_upperbog	[Посетите регион «Верхняя Топь».]
+uiAch_explore_knollofdissent	[Холмы раскола]
+uiAchDesc_explore_knollofdissent	[Посетите регион «Холмы раскола».]
+uiAch_explore_majesticgarden	[Сады Величия]
+uiAchDesc_explore_majesticgarden	[Посетите регион «Сады Величия».]
+uiAch_explore_fleetinggarden	[Ускользающий сад]
+uiAchDesc_explore_fleetinggarden	[Посетите регион «Ускользающий сад».]
+uiAch_explore_continent_verdant_heights	[Исследователь: Цветущие выси]
+uiAchDesc_explore_continent_verdant_heights	[Посетите все регионы Цветущих высей.]
+uiAch_explore_matis_nland	[Леса матисов]
+uiAchDesc_explore_matis_nland	[Посетите регион «Леса матисов».]
+uiAch_explore_continent_matis_island	[Исследователь: Земли Матисов]
+uiAchDesc_explore_continent_matis_island	[Посетите все регионы Земель Матисов.]
+uiAch_explore_lagoonsofloria	[Лагуны Лории]
+uiAchDesc_explore_lagoonsofloria	[Посетите регион «Лагуны Лории».]
+uiAch_explore_windsofmuse	[Ветра Муз]
+uiAchDesc_explore_windsofmuse	[Посетите регион «Ветра Муз».]
+uiAch_explore_bountybeaches	[Отмели Изобилия]
+uiAchDesc_explore_bountybeaches	[Посетите регион «Отмели Изобилия».]
+uiAch_explore_thefount	[Родник]
+uiAchDesc_explore_thefount	[Посетите регион «Родник».]
+uiAch_explore_enchantedisle	[Зачарованный Остров]
+uiAchDesc_explore_enchantedisle	[Посетите регион «Зачарованный Остров».]
+uiAch_explore_libertylake	[Озеро Свободы]
+uiAchDesc_explore_libertylake	[Посетите регион «Озеро Свободы».]
+uiAch_explore_dewdrops	[Капли Росы]
+uiAchDesc_explore_dewdrops	[Посетите регион «Капли Росы».]
+uiAch_explore_restingwater	[Воды Покоя]
+uiAchDesc_explore_restingwater	[Посетите регион «Воды Покоя».]
+uiAch_explore_continent_aeden_aqueous	[Исследователь: Эден Аквеос]
+uiAchDesc_explore_continent_aeden_aqueous	[Посетите все регионы Эден Аквеоса.]
+uiAch_explore_groveofumbra	[Роща Мрака]
+uiAchDesc_explore_groveofumbra	[Посетите регион «Роща Мрака».]
+uiAch_explore_citiesofintuition	[Города Провидцев]
+uiAchDesc_explore_citiesofintuition	[Посетите регион «Города Провидцев».]
+uiAch_explore_maidengrove	[Роща Дев]
+uiAchDesc_explore_maidengrove	[Посетите регион «Роща Дев».]
+uiAch_explore_thevoid	[Великая Пустота]
+uiAchDesc_explore_thevoid	[Посетите регион «Великая Пустота».]
+uiAch_explore_havenofpurity	[Прибежище Благочестия]
+uiAchDesc_explore_havenofpurity	[Посетите регион «Прибежище Благочестия».]
+uiAch_explore_knotofdementia	[Узел Безумия]
+uiAchDesc_explore_knotofdementia	[Посетите регион «Узел Безумия».]
+uiAch_explore_continent_witherings	[Исследователь: Земли Увядания]
+uiAchDesc_explore_continent_witherings	[Посетите все регионы Земель Увядания.]
+uiAch_explore_the_windy_gate	[Врата Ветров]
+uiAchDesc_explore_the_windy_gate	[Посетите регион «Врата Ветров».]
+uiAch_explore_the_elusive_forest	[Эфемерный лес]
+uiAchDesc_explore_the_elusive_forest	[Посетите регион «Эфемерный лес».]
+uiAch_explore_gate_of_obscurity	[Врата Туманности]
+uiAchDesc_explore_gate_of_obscurity	[Посетите регион «Врата Туманности».]
+uiAch_explore_the_trench_of_trials	[Ров Испытаний]
+uiAchDesc_explore_the_trench_of_trials	[Посетите регион «Ров Испытаний».]
+uiAch_explore_continent_lands_of_umbra	[Исследователь: Земля Теней]
+uiAchDesc_explore_continent_lands_of_umbra	[Посетите все регионы Земли Теней.]
+uiAch_explore_the_land_of_continuty	[Земли непрерывности]
+uiAchDesc_explore_the_land_of_continuty	[Посетите регион «Земли непрерывности».]
+uiAch_explore_the_sunken_city	[Погребенный город]
+uiAchDesc_explore_the_sunken_city	[Посетите регион «Погребенный город».]
+uiAch_explore_forbidden_depths	[Запретные Глубины]
+uiAchDesc_explore_forbidden_depths	[Посетите регион «Запретные Глубины».]
+uiAch_explore_continent_wastelands	[Исследователь: Пустоземье]
+uiAchDesc_explore_continent_wastelands	[Посетите все регионы Пустоземья.]
+uiAch_explore_the_abyss_of_ichor	[Кровоточащая бездна]
+uiAchDesc_explore_the_abyss_of_ichor	[Посетите регион «Кровоточащая бездна».]
+uiAch_explore_continent_abyss_of_ichor	[Исследователь: Кровоточащая бездна]
+uiAchDesc_explore_continent_abyss_of_ichor	[Посетите все регионы Кровоточащей бездны.]
+uiAch_explore_the_under_spring	[Подземный источник]
+uiAchDesc_explore_the_under_spring	[Посетите регион «Подземный источник».]
+uiAch_explore_continent_under_spring	[Исследователь: Подземный источник]
+uiAchDesc_explore_continent_under_spring	[Посетите все регионы Подземного источника.]
+uiAch_explore_nexus	[Нексус]
+uiAchDesc_explore_nexus	[Посетите регион «Нексус».]
+uiAch_explore_continent_nexus_minor	[Исследователь: Плато Нексус]
+uiAchDesc_explore_continent_nexus_minor	[Посетите все регионы Плато Нексус.]
+uiAch_explore_karavanexclusionzone	[Изрезанные Равнины]
+uiAchDesc_explore_karavanexclusionzone	[Посетите регион «Изрезанные Равнины».]
+uiAch_explore_hopeforest	[Лес Сновидений]
+uiAchDesc_explore_hopeforest	[Посетите регион «Лес Сновидений».]
+uiAch_explore_northspire	[Северные Пики]
+uiAchDesc_explore_northspire	[Посетите регион «Северные Пики».]
+uiAch_explore_fyreruins	[Старый город Файросов]
+uiAchDesc_explore_fyreruins	[Посетите регион «Старый город Файросов».]
+uiAch_explore_mistvalley	[Долина Туманов]
+uiAchDesc_explore_mistvalley	[Посетите регион «Долина Туманов».]
+uiAch_explore_continent_corrupted_moors	[Исследователь: Трясины Тления]
+uiAchDesc_explore_continent_corrupted_moors	[Посетите все регионы Трясин Тления.]
+uiAch_explore_fyros_island3	[Дюны Аэлиуса]
+uiAchDesc_explore_fyros_island3	[Посетите регион «Дюны Аэлиуса».]
+uiAch_explore_tryker_island4	[Озеро Олкерн]
+uiAchDesc_explore_tryker_island4	[Посетите регион «Озеро Олкерн».]
+uiAch_explore_matis_island1	[Леса Алмати]
+uiAchDesc_explore_matis_island1	[Посетите регион «Леса Алмати».]
+uiAch_explore_matis_island2	[Лагерь Данте]
+uiAchDesc_explore_matis_island2	[Посетите регион «Лагерь Данте».]
+uiAch_explore_continent_old_lands	[Исследователь: Старые земли]
+uiAchDesc_explore_continent_old_lands	[Посетите все регионы Старых земель.]
+uiAch_explorer_of_atys	[Исследователь Атиса]
+uiAchDesc_explorer_of_atys	[Посетите все регионы каждого континента.]
+uiAch_skill_max_fight	[Бой: всё освоено]
+uiAchDesc_skill_max_fight	[Достигните максимального уровня во всех навыках: Бой.]
+uiAch_skill_max_magic	[Магия: всё освоено]
+uiAchDesc_skill_max_magic	[Достигните максимального уровня во всех навыках: Магия.]
+uiAch_skill_max_harvest	[Добыча ресурсов: всё освоено]
+uiAchDesc_skill_max_harvest	[Достигните максимального уровня во всех навыках: Добыча ресурсов.]
+uiAch_skill_max_craft	[Ремесло: всё освоено]
+uiAchDesc_skill_max_craft	[Достигните максимального уровня во всех навыках: Ремесло.]
+uiAch_skill_max_all	[Мастер всех навыков]
+uiAchDesc_skill_max_all	[Достигните максимального уровня во всех навыках одним персонажем.]
+uiAch_supreme_nodes	[Высшие залежи]
+uiAchDesc_supreme_nodes	[Соберите каждый ресурс из каждой высшей залежи.]
+uiAch_crafts_500	[Создано предметов: 500]
+uiAchDesc_crafts_500	[Создайте предметов: 500.]
+uiAch_crafts_1000	[Создано предметов: 1 000]
+uiAchDesc_crafts_1000	[Создайте предметов: 1 000.]
+uiAch_crafts_5000	[Создано предметов: 5 000]
+uiAchDesc_crafts_5000	[Создайте предметов: 5 000.]
+uiAch_crafts_10000	[Создано предметов: 10 000]
+uiAchDesc_crafts_10000	[Создайте предметов: 10 000.]
+uiAch_digs_1000	[Добыч: 1 000]
+uiAchDesc_digs_1000	[Добывайте ресурсы: 1 000 раз.]
+uiAch_digs_5000	[Добыч: 5 000]
+uiAchDesc_digs_5000	[Добывайте ресурсы: 5 000 раз.]
+uiAch_digs_10000	[Добыч: 10 000]
+uiAchDesc_digs_10000	[Добывайте ресурсы: 10 000 раз.]
+uiAch_fish_kavor	[Кавор]
+uiAchDesc_fish_kavor	[Поймайте кавора.]
+uiAch_fish_drux	[Дракс]
+uiAchDesc_fish_drux	[Поймайте дракса.]
+uiAch_fish_skirr	[Скирр]
+uiAchDesc_fish_skirr	[Поймайте скирра.]
+uiAch_fish_trik	[Трик]
+uiAchDesc_fish_trik	[Поймайте трика.]
+uiAch_fish_vornek	[Ворнек]
+uiAchDesc_fish_vornek	[Поймайте ворнека.]
+uiAch_fish_zurex	[Зюрекс]
+uiAchDesc_fish_zurex	[Поймайте зюрекса.]
+uiAch_fish_kaldr	[Калдр]
+uiAchDesc_fish_kaldr	[Поймайте калдра.]
+uiAch_fish_skorvax	[Скорвакс]
+uiAchDesc_fish_skorvax	[Поймайте скорвакса.]
+uiAch_fish_catch_1	[Поймано рыб: 1]
+uiAchDesc_fish_catch_1	[Поймайте 1 рыбу.]
+uiAch_fish_catch_25	[Поймано рыб: 25]
+uiAchDesc_fish_catch_25	[Поймайте 25 рыб.]
+uiAch_fish_catch_100	[Поймано рыб: 100]
+uiAchDesc_fish_catch_100	[Поймайте 100 рыб.]
+uiAch_fish_catch_500	[Поймано рыб: 500]
+uiAchDesc_fish_catch_500	[Поймайте 500 рыб.]
+uiAch_fish_quality_100	[Качество рыбы: 100]
+uiAchDesc_fish_quality_100	[Поймайте рыбу качества 100.]
+uiAch_fish_quality_150	[Качество рыбы: 150]
+uiAchDesc_fish_quality_150	[Поймайте рыбу качества 150.]
+uiAch_fish_quality_200	[Качество рыбы: 200]
+uiAchDesc_fish_quality_200	[Поймайте рыбу качества 200.]
+uiAch_fish_quality_250	[Качество рыбы: 250]
+uiAchDesc_fish_quality_250	[Поймайте рыбу качества 250.]
+uiAch_fish_arrowfish	[Рыба-стрела]
+uiAchDesc_fish_arrowfish	[Поймайте рыбу-стрелу.]
+uiAch_fish_stingfish	[Рыба-жало]
+uiAchDesc_fish_stingfish	[Поймайте рыбу-жало.]
+uiAch_all_fish	[Все рыбы Айтиса]
+uiAchDesc_all_fish	[Поймайте все виды рыб Айтиса.]
+uiAch_fame_fyros_100	[Файросы: репутация 100]
+uiAchDesc_fame_fyros_100	[Достигните репутации 100 у Файросов.]
+uiAch_fame_matis_100	[Матисы: репутация 100]
+uiAchDesc_fame_matis_100	[Достигните репутации 100 у Матисов.]
+uiAch_fame_tryker_100	[Трайкеры: репутация 100]
+uiAchDesc_fame_tryker_100	[Достигните репутации 100 у Трайкеров.]
+uiAch_fame_zorai_100	[Зораи: репутация 100]
+uiAchDesc_fame_zorai_100	[Достигните репутации 100 у Зораев.]
+uiAch_fame_kami_100	[Ками: репутация 100]
+uiAchDesc_fame_kami_100	[Достигните репутации 100 у Ками.]
+uiAch_fame_karavan_100	[Караван: репутация 100]
+uiAchDesc_fame_karavan_100	[Достигните репутации 100 у Каравана.]
+uiAch_fame_nations_100	[Союзник народов]
+uiAchDesc_fame_nations_100	[Достигните репутации 100 у Файросов, Матисов, Трайкеров и Зораев.]
+uiAch_fame_all_100	[Союзник Атиса]
+uiAchDesc_fame_all_100	[Достигните репутации 100 у четырёх народов, Ками и Каравана.]
+uiAch_tribes_burning_desert	[Племена: Пылающая Пустыня]
+uiAchDesc_tribes_burning_desert	[Достигните максимальной допустимой репутации у каждого племени Пылающей Пустыни.]
+uiAch_tribes_verdant_heights	[Племена: Цветущие выси]
+uiAchDesc_tribes_verdant_heights	[Достигните максимальной допустимой репутации у каждого племени Цветущих высей.]
+uiAch_tribes_aeden_aqueous	[Племена: Эден Аквеос]
+uiAchDesc_tribes_aeden_aqueous	[Достигните максимальной допустимой репутации у каждого племени Эден Аквеоса.]
+uiAch_tribes_witherings	[Племена: Земли Увядания]
+uiAchDesc_tribes_witherings	[Достигните максимальной допустимой репутации у каждого племени Земель Увядания.]
+uiAch_tribes_prime_roots	[Племена: Изначальные Корни]
+uiAchDesc_tribes_prime_roots	[Достигните максимальной допустимой репутации у каждого племени Изначальных Корней.]
+uiAch_tribes_nexus	[Племена: Нексус]
+uiAchDesc_tribes_nexus	[Достигните максимальной допустимой репутации у каждого племени Нексуса.]
+uiAch_tribes_all	[Друг всех племён]
+uiAchDesc_tribes_all	[Достигните максимальной допустимой репутации у каждого племени Атиса.]
+uiAch_npcboss_aen	[Победа над Аэном]
+uiAchDesc_npcboss_aen	[Победите Аэна, босса файросов.]
+uiAch_npcboss_sirgio	[Победа над Сирджио]
+uiAchDesc_npcboss_sirgio	[Победите Сирджио, босса матисов.]
+uiAch_npcboss_lixie	[Победа над Ликси]
+uiAchDesc_npcboss_lixie	[Победите Ликси, босса трайкеров.]
+uiAch_npcboss_pei	[Победа над Пэй-Цзяо]
+uiAchDesc_npcboss_pei	[Победите Пэй-Цзяо, босса зораев.]
+uiAch_named_burning_desert	[Именные существа: Пылающая Пустыня]
+uiAchDesc_named_burning_desert	[Победите всех именных существ Пылающей Пустыни.]
+uiAch_named_verdant_heights	[Именные существа: Цветущие выси]
+uiAchDesc_named_verdant_heights	[Победите всех именных существ Цветущих высей.]
+uiAch_named_aeden_aqueous	[Именные существа: Эден Аквеос]
+uiAchDesc_named_aeden_aqueous	[Победите всех именных существ Эден Аквеоса.]
+uiAch_named_witherings	[Именные существа: Земли Увядания]
+uiAchDesc_named_witherings	[Победите всех именных существ Земель Увядания.]
+uiAch_named_prime_roots	[Именные существа: Изначальные Корни]
+uiAchDesc_named_prime_roots	[Победите всех именных существ Изначальных Корней.]
+uiAch_named_all	[Все именные существа]
+uiAchDesc_named_all	[Победите всех именных существ Атиса.]
+uiAch_bosses_burning_desert	[Боссы: Пылающая Пустыня]
+uiAchDesc_bosses_burning_desert	[Победите всех боссов Пылающей Пустыни.]
+uiAch_bosses_verdant_heights	[Боссы: Цветущие выси]
+uiAchDesc_bosses_verdant_heights	[Победите всех боссов Цветущих высей.]
+uiAch_bosses_aeden_aqueous	[Боссы: Эден Аквеос]
+uiAchDesc_bosses_aeden_aqueous	[Победите всех боссов Эден Аквеоса.]
+uiAch_bosses_witherings	[Боссы: Земли Увядания]
+uiAchDesc_bosses_witherings	[Победите всех боссов Земель Увядания.]
+uiAch_bosses_prime_roots	[Боссы: Изначальные Корни]
+uiAchDesc_bosses_prime_roots	[Победите всех боссов Изначальных Корней.]
+uiAch_bosses_all	[Все боссы]
+uiAchDesc_bosses_all	[Победите всех боссов Атиса.]
+uiAch_kills_100	[Побеждено существ: 100]
+uiAchDesc_kills_100	[Победите существ: 100.]
+uiAch_kills_1000	[Побеждено существ: 1 000]
+uiAchDesc_kills_1000	[Победите существ: 1 000.]
+uiAch_kills_5000	[Побеждено существ: 5 000]
+uiAchDesc_kills_5000	[Победите существ: 5 000.]
+uiAch_kills_10000	[Побеждено существ: 10 000]
+uiAchDesc_kills_10000	[Победите существ: 10 000.]
+uiAch_kills_20000	[Побеждено существ: 20 000]
+uiAchDesc_kills_20000	[Победите существ: 20 000.]
+uiAch_goo_fodder	[Корм для слизи]
+uiAchDesc_goo_fodder	[Погибните от слизи 100 раз.]
+uiAch_node_fodder	[Корм для залежей]
+uiAchDesc_node_fodder	[Погибните 100 раз от источника, который вы добывали.]
+uiAch_back_too_soon	[Слишком рано вернулся]
+uiAchDesc_back_too_soon	[Погибните в течение 10 секунд после воскрешения или возрождения.]
+uiAch_deaths_bane	[Бич смерти]
+uiAchDesc_deaths_bane	[Достигните максимального штрафа за смерть.]
+uiAch_frequent_flyer	[Завсегдатай небес]
+uiAchDesc_frequent_flyer	[Будьте воскрешены другими хоминами 100 раз.]
+uiAch_lifegiver	[Дарующий жизнь]
+uiAchDesc_lifegiver	[Воскресите 100 хоминов.]
+uiAch_lifegiver_of_atys	[Дарующий жизнь Атиса]
+uiAchDesc_lifegiver_of_atys	[Исцелите других хоминов в сумме на 25 000 000 очков здоровья.]
+uiAch_kitin_snack	[Закуска китинов]
+uiAchDesc_kitin_snack	[Погибните от китина, не держа в руках оружия.]
+uiAch_humbled	[Униженный]
+uiAchDesc_humbled	[Погибните от существа, чей уровень как минимум на 200 ниже уровня вашего лучшего навыка.]
+uiAch_bare_brawler	[Боец без доспехов]
+uiAchDesc_bare_brawler	[Победите босса, не надевая доспехов.]
+uiAch_duellist	[Дуэлянт]
+uiAchDesc_duellist	[Победите другого хомина в PvP фракций.]
+uiAch_warmonger	[Поджигатель войны]
+uiAchDesc_warmonger	[Победите 100 хоминов в PvP фракций.]
+uiAch_kamis_displeasure	[Гнев Ками]
+uiAchDesc_kamis_displeasure	[Разгневайте Ками залежи так, чтобы они вас наказали.]
+uiAch_packers_bane	[Бич паковщиков]
+uiAchDesc_packers_bane	[Потеряйте вьючное животное из-за взрыва источника или его токсичного облака.]
+uiAch_clumsy_hands	[Неловкие руки]
+uiAchDesc_clumsy_hands	[Провалите создание предмета 100 раз.]
+uiAch_supreme_gatherer	[Высший сборщик]
+uiAchDesc_supreme_gatherer	[Соберите каждый ресурс из каждой высшей залежи качеством 250.]
+uiAch_teleporter	[Телепортёр]
+uiAchDesc_teleporter	[Телепортируйтесь 1 000 раз.]
+uiAch_daydreamer	[Мечтатель]
+uiAchDesc_daydreamer	[Проведите 100 часов вдали от клавиатуры (AFK).]
+uiAch_stable_master	[Мастер конюшни]
+uiAchDesc_stable_master	[Купите мектуба на каждом континенте, где есть конюшня.]
+uiAch_seasoned_homin	[Закалённый хомин]
+uiAchDesc_seasoned_homin	[Побывайте на Атисе во все четыре времени года.]
+uiAch_battle_scholar	[Знаток боя]
+uiAchDesc_battle_scholar	[Изучите все боевые действия, которым может обучить наставник.]
+uiAch_sap_scholar	[Знаток сока]
+uiAchDesc_sap_scholar	[Изучите все магические действия, которым может обучить наставник.]
+uiAch_forge_scholar	[Знаток кузни]
+uiAchDesc_forge_scholar	[Изучите все действия ремесла, которым может обучить наставник.]
+uiAch_root_scholar	[Знаток корней]
+uiAchDesc_root_scholar	[Изучите все действия добычи ресурсов, которым может обучить наставник.]
+uiAch_sage_of_atys	[Мудрец Атиса]
+uiAchDesc_sage_of_atys	[Изучите все действия, которым обучают наставники Атиса: бой, магия, ремесло и добыча ресурсов.]
+uiAch_ironclad	[Закованный в железо]
+uiAchDesc_ironclad	[Наденьте полный комплект тяжёлой брони: каждый предмет качества 250, высшего класса, изготовленный по чертежу высокого качества.]
+uiAch_swiftguard	[Быстрый страж]
+uiAchDesc_swiftguard	[Наденьте полный комплект средней брони: каждый предмет качества 250, высшего класса, изготовленный по чертежу высокого качества.]
+uiAch_swiftstep	[Лёгкая поступь]
+uiAchDesc_swiftstep	[Наденьте полный комплект лёгкой брони: каждый предмет качества 250, высшего класса, изготовленный по чертежу высокого качества.]
+uiAch_bejewelled	[Украшенный самоцветами]
+uiAchDesc_bejewelled	[Наденьте полный комплект украшений: каждое украшение качества 250 и высшего класса, изготовленное по чертежу высокого качества.]
+uiAch_masters_touch	[Рука мастера]
+uiAchDesc_masters_touch	[Изготовьте предмет качества 250.]
+uiAch_rite_00_01	[Обряд: Сосуд мудрости: Янтарные кубы]
+uiAchDesc_rite_00_01	[Завершите обряд в энциклопедии: Сосуд мудрости: Янтарные кубы.]
+uiAch_rite_01_06	[Обряд: География Атиса: Сады Величия]
+uiAchDesc_rite_01_06	[Завершите обряд в энциклопедии: География Атиса: Сады Величия.]
+uiAch_rite_01_07	[Обряд: География Атиса: Ускользающий Сад]
+uiAchDesc_rite_01_07	[Завершите обряд в энциклопедии: География Атиса: Ускользающий Сад.]
+uiAch_rite_01_13	[Обряд: География Атиса: Города Провидцев]
+uiAchDesc_rite_01_13	[Завершите обряд в энциклопедии: География Атиса: Города Провидцев.]
+uiAch_rite_01_19	[Обряд: География Атиса: Имперские дюны]
+uiAchDesc_rite_01_19	[Завершите обряд в энциклопедии: География Атиса: Имперские дюны.]
+uiAch_rite_01_27	[Обряд: География Атиса: Озеро Свободы]
+uiAchDesc_rite_01_27	[Завершите обряд в энциклопедии: География Атиса: Озеро Свободы.]
+uiAch_rite_01_28	[Обряд: География Атиса: Капли Росы]
+uiAchDesc_rite_01_28	[Завершите обряд в энциклопедии: География Атиса: Капли Росы.]
+uiAch_rite_02_01	[Обряд: Ремесла хоминов: Оружие ближнего боя]
+uiAchDesc_rite_02_01	[Завершите обряд в энциклопедии: Ремесла хоминов: Оружие ближнего боя.]
+uiAch_rite_02_02	[Обряд: Ремесла хоминов: Дальнобойное оружие и заряды]
+uiAchDesc_rite_02_02	[Завершите обряд в энциклопедии: Ремесла хоминов: Дальнобойное оружие и заряды.]
+uiAch_rite_02_03	[Обряд: Ремесла хоминов: доспехи и щиты]
+uiAchDesc_rite_02_03	[Завершите обряд в энциклопедии: Ремесла хоминов: доспехи и щиты.]
+uiAch_rite_02_04	[Обряд: Ремесла хоминов: Украшения]
+uiAchDesc_rite_02_04	[Завершите обряд в энциклопедии: Ремесла хоминов: Украшения.]
+uiAch_rite_02_05	[Обряд: Ремесла хоминов: Кинжалы]
+uiAchDesc_rite_02_05	[Завершите обряд в энциклопедии: Ремесла хоминов: Кинжалы.]
+uiAch_rite_02_08	[Обряд: Ремесла хоминов: Палицы]
+uiAchDesc_rite_02_08	[Завершите обряд в энциклопедии: Ремесла хоминов: Палицы.]
+uiAch_rite_02_12	[Обряд: Ремесла хоминов: Двуручные топоры]
+uiAchDesc_rite_02_12	[Завершите обряд в энциклопедии: Ремесла хоминов: Двуручные топоры.]
+uiAch_rite_03_02	[Обряд: Племена Атиса: Антиками]
+uiAchDesc_rite_03_02	[Завершите обряд в энциклопедии: Племена Атиса: Антиками.]
+uiAch_rite_03_03	[Обряд: Племена Атиса: Короеды]
+uiAchDesc_rite_03_03	[Завершите обряд в энциклопедии: Племена Атиса: Короеды.]
+uiAch_rite_03_09	[Обряд: Племена Атиса: Корсары]
+uiAchDesc_rite_03_09	[Завершите обряд в энциклопедии: Племена Атиса: Корсары.]
+uiAch_rite_03_38	[Обряд: Племена Атиса: Бегущие Тени]
+uiAchDesc_rite_03_38	[Завершите обряд в энциклопедии: Племена Атиса: Бегущие Тени.]
+uiAch_rite_04_02	[Обряд: Природные ископаемые Атиса: Узлы дерева]
+uiAchDesc_rite_04_02	[Завершите обряд в энциклопедии: Природные ископаемые Атиса: Узлы дерева.]
+uiAch_rite_04_06	[Обряд: Природные ископаемые Атиса: Смола]
+uiAchDesc_rite_04_06	[Завершите обряд в энциклопедии: Природные ископаемые Атиса: Смола.]
+uiAch_rite_04_10	[Обряд: Природные ископаемые Атиса: Кора]
+uiAchDesc_rite_04_10	[Завершите обряд в энциклопедии: Природные ископаемые Атиса: Кора.]
+uiAch_rite_04_12	[Обряд: Природные ископаемые Атиса: Пища]
+uiAchDesc_rite_04_12	[Завершите обряд в энциклопедии: Природные ископаемые Атиса: Пища.]
+uiAch_rite_04_20	[Обряд: Природные ископаемые Атиса: Зораи и ископаемые джунглей]
+uiAchDesc_rite_04_20	[Завершите обряд в энциклопедии: Природные ископаемые Атиса: Зораи и ископаемые джунглей.]
+uiAch_rite_04_22	[Обряд: Природные ископаемые Атиса: Трайкеры и ископаемые озер]
+uiAchDesc_rite_04_22	[Завершите обряд в энциклопедии: Природные ископаемые Атиса: Трайкеры и ископаемые озер.]
+uiAch_rite_05_01	[Обряд: Фауна Атиса: Арма]
+uiAchDesc_rite_05_01	[Завершите обряд в энциклопедии: Фауна Атиса: Арма.]
+uiAch_rite_05_02	[Обряд: Фауна Атиса: Бодок]
+uiAchDesc_rite_05_02	[Завершите обряд в энциклопедии: Фауна Атиса: Бодок.]
+uiAch_rite_05_12	[Обряд: Фауна Атиса: Бавааб]
+uiAchDesc_rite_05_12	[Завершите обряд в энциклопедии: Фауна Атиса: Бавааб.]
+uiAch_rite_05_21	[Обряд: Фауна Атиса: Арана]
+uiAchDesc_rite_05_21	[Завершите обряд в энциклопедии: Фауна Атиса: Арана.]
+uiAch_rite_05_24	[Обряд: Фауна Атиса: Изам]
+uiAchDesc_rite_05_24	[Завершите обряд в энциклопедии: Фауна Атиса: Изам.]
+uiAch_rite_05_29	[Обряд: Фауна Атиса: Славини]
+uiAchDesc_rite_05_29	[Завершите обряд в энциклопедии: Фауна Атиса: Славини.]
+uiAch_rite_05_33	[Обряд: Фауна Атиса: Клоппер]
+uiAchDesc_rite_05_33	[Завершите обряд в энциклопедии: Фауна Атиса: Клоппер.]
+uiAch_rite_05_34	[Обряд: Фауна Атиса: Гоари]
+uiAchDesc_rite_05_34	[Завершите обряд в энциклопедии: Фауна Атиса: Гоари.]
+uiAch_rite_05_36	[Обряд: Фауна Атиса: Рагус]
+uiAchDesc_rite_05_36	[Завершите обряд в энциклопедии: Фауна Атиса: Рагус.]
+uiAch_rite_05_39	[Обряд: Фауна Атиса: Варинкс]
+uiAchDesc_rite_05_39	[Завершите обряд в энциклопедии: Фауна Атиса: Варинкс.]
+uiAch_rite_05_41	[Обряд: Фауна Атиса: Джавинг]
+uiAchDesc_rite_05_41	[Завершите обряд в энциклопедии: Фауна Атиса: Джавинг.]
+uiAch_rite_05_44	[Обряд: Фауна Атиса: Джагула]
+uiAchDesc_rite_05_44	[Завершите обряд в энциклопедии: Фауна Атиса: Джагула.]
+uiAch_rite_06_06	[Обряд: Китины: Кибан]
+uiAchDesc_rite_06_06	[Завершите обряд в энциклопедии: Китины: Кибан.]
+uiAch_rite_06_08	[Обряд: Китины: Кинчер]
+uiAchDesc_rite_06_08	[Завершите обряд в энциклопедии: Китины: Кинчер.]
+uiAch_rite_06_09	[Обряд: Китины: Кизоар]
+uiAchDesc_rite_06_09	[Завершите обряд в энциклопедии: Китины: Кизоар.]
+uiAch_rite_06_13	[Обряд: Китины: Китины на континенте файросов]
+uiAchDesc_rite_06_13	[Завершите обряд в энциклопедии: Китины: Китины на континенте файросов.]
+uiAch_rite_06_14	[Обряд: Китины: Китины на континенте трайкеров]
+uiAchDesc_rite_06_14	[Завершите обряд в энциклопедии: Китины: Китины на континенте трайкеров.]
+uiAch_rite_06_18	[Обряд: Китины: Вторжение китинов]
+uiAchDesc_rite_06_18	[Завершите обряд в энциклопедии: Китины: Вторжение китинов.]
+uiAch_rite_07_04	[Обряд: Ками: Ками и файросы]
+uiAchDesc_rite_07_04	[Завершите обряд в энциклопедии: Ками: Ками и файросы.]
+uiAch_rite_07_05	[Обряд: Ками: Ками и трайкеры]
+uiAchDesc_rite_07_05	[Завершите обряд в энциклопедии: Ками: Ками и трайкеры.]
+uiAch_rite_08_04	[Обряд: Караван: Караван и файросы]
+uiAchDesc_rite_08_04	[Завершите обряд в энциклопедии: Караван: Караван и файросы.]
+uiAch_rite_08_11	[Обряд: Караван: Караван и племена]
+uiAchDesc_rite_08_11	[Завершите обряд в энциклопедии: Караван: Караван и племена.]
+uiAch_rite_08_16	[Обряд: Караван: Рассказ о Караване 1]
+uiAchDesc_rite_08_16	[Завершите обряд в энциклопедии: Караван: Рассказ о Караване 1.]
+uiAch_rite_09_01	[Обряд: Матисы: Матисы и Зораи]
+uiAchDesc_rite_09_01	[Завершите обряд в энциклопедии: Матисы: Матисы и Зораи.]
+uiAch_rite_09_09	[Обряд: Матисы: История матисов: Изгнание в Изначальные Корни]
+uiAchDesc_rite_09_09	[Завершите обряд в энциклопедии: Матисы: История матисов: Изгнание в Изначальные Корни.]
+uiAch_rite_09_19	[Обряд: Матисы: Рассказ о матисах 4]
+uiAchDesc_rite_09_19	[Завершите обряд в энциклопедии: Матисы: Рассказ о матисах 4.]
+uiAch_rite_10_10	[Обряд: Зораи: История Зораи: Возрождение]
+uiAchDesc_rite_10_10	[Завершите обряд в энциклопедии: Зораи: История Зораи: Возрождение.]
+uiAch_rite_10_11	[Обряд: Зораи: Культура Зораи: Религия]
+uiAchDesc_rite_10_11	[Завершите обряд в энциклопедии: Зораи: Культура Зораи: Религия.]
+uiAch_rite_11_10	[Обряд: Файросы: История файросов: Возрождение]
+uiAchDesc_rite_11_10	[Завершите обряд в энциклопедии: Файросы: История файросов: Возрождение.]
+uiAch_rite_11_17	[Обряд: Файросы: Рассказ о файросах 2]
+uiAchDesc_rite_11_17	[Завершите обряд в энциклопедии: Файросы: Рассказ о файросах 2.]
+uiAch_rite_12_04	[Обряд: Трайкеры: Трайкеры и Зораи]
+uiAchDesc_rite_12_04	[Завершите обряд в энциклопедии: Трайкеры: Трайкеры и Зораи.]
+uiAch_rite_12_10	[Обряд: Трайкеры: История трайкеров: Возрождение]
+uiAchDesc_rite_12_10	[Завершите обряд в энциклопедии: Трайкеры: История трайкеров: Возрождение.]
+uiAch_ritualist_of_atys	[Ритуалист Атиса]
+uiAchDesc_ritualist_of_atys	[Завершите все обряды энциклопедии.]
+uiAch_peak_fyros	[Вершина: Пылающая Пустыня]
+uiAchDesc_peak_fyros	[Достигните самой высокой доступной точки: Пылающая Пустыня.]
+uiAch_peak_matis	[Вершина: Цветущие выси]
+uiAchDesc_peak_matis	[Достигните самой высокой доступной точки: Цветущие выси.]
+uiAch_peak_tryker	[Вершина: Эден Аквеос]
+uiAchDesc_peak_tryker	[Достигните самой высокой доступной точки: Эден Аквеос.]
+uiAch_peak_zorai	[Вершина: Земли Увядания]
+uiAchDesc_peak_zorai	[Достигните самой высокой доступной точки: Земли Увядания.]
+uiAch_peak_route_gouffre	[Вершина: Земля Теней]
+uiAchDesc_peak_route_gouffre	[Достигните самой высокой доступной точки: Земля Теней.]
+uiAch_peak_terre	[Вершина: Пустоземье]
+uiAchDesc_peak_terre	[Достигните самой высокой доступной точки: Пустоземье.]
+uiAch_peak_bagne	[Вершина: Кровоточащая бездна]
+uiAchDesc_peak_bagne	[Достигните самой высокой доступной точки: Кровоточащая бездна.]
+uiAch_peak_sources	[Вершина: Подземный источник]
+uiAchDesc_peak_sources	[Достигните самой высокой доступной точки: Подземный источник.]
+uiAch_peak_nexus	[Вершина: Плато Нексус]
+uiAchDesc_peak_nexus	[Достигните самой высокой доступной точки: Плато Нексус.]
+uiAch_peak_corrupted_moor	[Вершина: Трясины Тления]
+uiAchDesc_peak_corrupted_moor	[Достигните самой высокой доступной точки: Трясины Тления.]
+uiAch_peak_old_lands	[Вершина: Старые земли]
+uiAchDesc_peak_old_lands	[Достигните самой высокой доступной точки: Старые земли.]
+uiAch_peaker	[Покоритель вершин]
+uiAchDesc_peaker	[Достигните самой высокой точки каждого континента и ликуйте там (/cheer).]
+uiAch_hovel_end_01	[Логово Еретика: тупик 1]
+uiAchDesc_hovel_end_01	[Дойдите до тупика 1: Логово Еретика.]
+uiAch_hovel_end_02	[Логово Еретика: тупик 2]
+uiAchDesc_hovel_end_02	[Дойдите до тупика 2: Логово Еретика.]
+uiAch_hovel_end_03	[Логово Еретика: тупик 3]
+uiAchDesc_hovel_end_03	[Дойдите до тупика 3: Логово Еретика.]
+uiAch_hovel_end_04	[Логово Еретика: тупик 4]
+uiAchDesc_hovel_end_04	[Дойдите до тупика 4: Логово Еретика.]
+uiAch_hovel_end_05	[Логово Еретика: тупик 5]
+uiAchDesc_hovel_end_05	[Дойдите до тупика 5: Логово Еретика.]
+uiAch_hovel_end_06	[Логово Еретика: тупик 6]
+uiAchDesc_hovel_end_06	[Дойдите до тупика 6: Логово Еретика.]
+uiAch_hovel_end_07	[Логово Еретика: тупик 7]
+uiAchDesc_hovel_end_07	[Дойдите до тупика 7: Логово Еретика.]
+uiAch_hovel_end_08	[Логово Еретика: тупик 8]
+uiAchDesc_hovel_end_08	[Дойдите до тупика 8: Логово Еретика.]
+uiAch_hovel_end_09	[Логово Еретика: тупик 9]
+uiAchDesc_hovel_end_09	[Дойдите до тупика 9: Логово Еретика.]
+uiAch_hovel_end_10	[Логово Еретика: тупик 10]
+uiAchDesc_hovel_end_10	[Дойдите до тупика 10: Логово Еретика.]
+uiAch_hovel_end_11	[Логово Еретика: тупик 11]
+uiAchDesc_hovel_end_11	[Дойдите до тупика 11: Логово Еретика.]
+uiAch_hovel_end_12	[Логово Еретика: тупик 12]
+uiAchDesc_hovel_end_12	[Дойдите до тупика 12: Логово Еретика.]
+uiAch_hovel_end_13	[Логово Еретика: тупик 13]
+uiAchDesc_hovel_end_13	[Дойдите до тупика 13: Логово Еретика.]
+uiAch_hovel_end_14	[Логово Еретика: тупик 14]
+uiAchDesc_hovel_end_14	[Дойдите до тупика 14: Логово Еретика.]
+uiAch_hovel_end_15	[Логово Еретика: тупик 15]
+uiAchDesc_hovel_end_15	[Дойдите до тупика 15: Логово Еретика.]
+uiAch_hovel_end_16	[Логово Еретика: тупик 16]
+uiAchDesc_hovel_end_16	[Дойдите до тупика 16: Логово Еретика.]
+uiAch_hovel_end_17	[Логово Еретика: тупик 17]
+uiAchDesc_hovel_end_17	[Дойдите до тупика 17: Логово Еретика.]
+uiAch_hovel_end_18	[Логово Еретика: тупик 18]
+uiAchDesc_hovel_end_18	[Дойдите до тупика 18: Логово Еретика.]
+uiAch_hovel_end_19	[Логово Еретика: тупик 19]
+uiAchDesc_hovel_end_19	[Дойдите до тупика 19: Логово Еретика.]
+uiAch_hovel_end_20	[Логово Еретика: тупик 20]
+uiAchDesc_hovel_end_20	[Дойдите до тупика 20: Логово Еретика.]
+uiAch_heretics_cartographer	[Картограф Логова Еретика]
+uiAchDesc_heretics_cartographer	[Дойдите до каждого тупика Логова Еретика.]
+uiAch_lair_walker	[Бродящий по логову]
+uiAchDesc_lair_walker	[Пробудьте 20 минут в логове китинов, не покидая его и не умирая.]
+uiAch_long_hauler	[Дальнобойщик]
+uiAchDesc_long_hauler	[Проскачите верхом от Фэрхевена до Пайра, не спешиваясь, не умирая и не телепортируясь.]
+uiAch_pilgrim_pyr	[Паломник: Пайр]
+uiAchDesc_pilgrim_pyr	[Посетите Пайр, пока ни один ваш навык не выше 1 уровня.]
+uiAch_pilgrim_yrkanis	[Паломник: Ирканис]
+uiAchDesc_pilgrim_yrkanis	[Посетите Ирканис, пока ни один ваш навык не выше 1 уровня.]
+uiAch_pilgrim_fairhaven	[Паломник: Фэрхевен]
+uiAchDesc_pilgrim_fairhaven	[Посетите Фэрхевен, пока ни один ваш навык не выше 1 уровня.]
+uiAch_pilgrim_zora	[Паломник: Зора]
+uiAchDesc_pilgrim_zora	[Посетите Зору, пока ни один ваш навык не выше 1 уровня.]
+uiAch_nimble_pilgrim	[Ловкий паломник]
+uiAchDesc_nimble_pilgrim	[Посетите Пайр, Ирканис, Фэрхевен и Зору, пока ни один ваш навык не выше 1 уровня.]
+uiBuilderTitle	[Строитель]
+uiBuilderTabNpc	[NPC]
+uiBuilderTabItems	[Предметы]
+uiBuilderTabShop	[Магазин и опции]
+uiBuilderNearby	[NPC поблизости]
+uiBuilderRefresh	[Обновить]
+uiBuilderSelected	[Выбранный NPC]
+uiBuilderName	[Имя]
+uiBuilderRename	[Переименовать]
+uiBuilderSheet	[Шаблон]
+uiBuilderChange	[Изменить]
+uiBuilderMove	[Переместить]
+uiBuilderDelete	[Удалить]
+uiBuilderConfirmDelete	[Подтвердить удаление]
+uiBuilderInfo	[Инфо]
+uiBuilderPlaceNew	[Разместить нового NPC]
+uiBuilderPlace	[Разместить]
+uiBuilderItems	[Товары на продажу]
+uiBuilderColSheet	[Шаблон]
+uiBuilderColQuality	[Качество]
+uiBuilderColPrice	[Цена]
+uiBuilderColFaction	[Фракция]
+uiBuilderColPoints	[Очки]
+uiBuilderSet	[Применить]
+uiBuilderRemove	[X]
+uiBuilderAddItem	[Добавить предмет]
+uiBuilderAdd	[Добавить]
+uiBuilderAltar	[Алтарь телепортации]
+uiBuilderNone	[нет]
+uiBuilderNoSelection	[NPC не выбран]
+uiBuilderEmptyField	[Обязательное поле пусто]
+uiBuilderBadNumber	[Нужно число]
+uiBuilderConfirmDeleteMsg	[Нажмите «Подтвердить удаление», чтобы удалить %s]
+uiBuilderMoreHidden	[(ещё %d не показано)]
+uiBuilderSelectTarget	[Выбрать цель]
+uiBuilderTabLook	[Внешность]
+uiBuilderLookFyros	[Фирос]
+uiBuilderLookMatis	[Мати]
+uiBuilderLookTryker	[Трикер]
+uiBuilderLookZorai	[Зорай]
+uiBuilderLookMale	[Мужской]
+uiBuilderLookFemale	[Женский]
+uiBuilderLookRandom	[Случайно]
+uiBuilderLookBody	[Тело]
+uiBuilderLookFaceView	[Лицо]
+uiBuilderLookHeading	[Курс]
+uiBuilderLookSetHeading	[Задать курс]
+uiBuilderLookPlaceNew	[Разместить нового NPC]
+uiBuilderLookApply	[Применить к выбранному NPC]
+uiBuilderLookLoad	[Перезагрузить из NPC]
+uiBuilderLookPosture	[Поза]
+uiBuilderLookStand	[Стоя]
+uiBuilderLookSit	[Сидя]
+uiBuilderLookRest	[Отдых]
+uiBuilderLookSlot_hair	[Волосы]
+uiBuilderLookSlot_hat	[Шлем]
+uiBuilderLookSlot_chest	[Грудь]
+uiBuilderLookSlot_arms	[Руки]
+uiBuilderLookSlot_hands	[Кисти]
+uiBuilderLookSlot_legs	[Ноги]
+uiBuilderLookSlot_feet	[Ступни]
+uiBuilderLookSlot_right	[Правая рука]
+uiBuilderLookSlot_left	[Левая рука]
+uiBuilderLookAllRaces	[Все расы]
+uiBuilderLookFyros	[Фирос]
+uiBuilderLookMatis	[Матис]
+uiBuilderLookTryker	[Трайкер]
+uiBuilderLookZorai	[Зораи]
+uiBuilderLookCommon	[Общие / другие]
+uiBuilderLookAllTypes	[Все типы]
+uiBuilderLookLight	[Лёгкая]
+uiBuilderLookMedium	[Средняя]
+uiBuilderLookHeavy	[Тяжёлая]
+uiBuilderLookAllQualities	[Любое качество]
+uiBuilderLookLow	[Низкое качество]
+uiBuilderLookMediumQ	[Среднее качество]
+uiBuilderLookHigh	[Высокое качество]
+uiBuilderDragRotate	[Поворот (перетащите, чтобы повернуть)]
+uiBuilderDragMove	[Перемещение (перетащите, чтобы переместить)]
+uiBuilderDragRotateOn	[Режим перетаскивания: поворот. Перетащите NPC, чтобы повернуть его (Shift: перемещение).]
+uiBuilderDragMoveOn	[Режим перетаскивания: перемещение. Перетащите NPC, чтобы переместить его (Shift: поворот).]
+uiBuilderEdit	[Изменить]
+uiBuilderFormItem	[Предмет]
+uiBuilderFormPaidWith	[Оплата]
+uiBuilderFormAmount	[Сумма]
+uiBuilderSaveChanges	[Сохранить]
+uiBuilderFormNew	[Новый предмет]
+uiBuilderChangeItem	[Изменить предмет]
+uiBuilderItemHint	[Выберите предмет справа (или введите его лист), качество и способ оплаты, затем «Добавить». «Изменить» в строке загружает предмет сюда. Предмет стоит дапперы или очки фракции.]
+uiBuilderPayStandard	[Дапперы, стандартная цена]
+uiBuilderPayDappers	[Дапперы, заданная цена]
+uiBuilderPayKami	[Очки фракции Ками]
+uiBuilderPayKaravan	[Очки фракции Караван]
+uiBuilderPayFyros	[Очки фракции Фирос]
+uiBuilderPayMatis	[Очки фракции Матис]
+uiBuilderPayTryker	[Очки фракции Трайкер]
+uiBuilderPayZorai	[Очки фракции Зораи]
+uiBuilderPayStandardShort	[стандартная цена]
+uiBuilderPriceDappers	[%s дапперов]
+uiBuilderPricePoints	[%s %s]
+uiBuilderNeedItem	[Сначала выберите предмет]
+uiBuilderNeedQuality	[Укажите качество (число)]
+uiBuilderNeedAmount	[Укажите сумму (число)]
+uiBuilderNotMerchant	[Не торговец: добавьте предмет ниже, и он будет его продавать]
+uiBuilderMerchant	[Торговец: продаёт %d предметов («Торговать» в его меню)]
+uiBuilderFactionMerchant	[Торговец фракции: продаёт %d предметов за очки фракции]
+uiBuilderMerchantMixed	[Предметы за очки фракции скрывают остальные: один вид цены на NPC]
+uiBuilderDoes	[Что делает этот NPC]
+uiBuilderNothingYet	[Пока ничего: добавьте услугу ниже]
+uiBuilderAddService	[Добавить услугу]
+uiBuilderSells	[Продаёт стандартный ассортимент]
+uiBuilderGuildCreator	[Игроки могут создать гильдию]
+uiBuilderMinFame	[Мин. слава %]
+uiBuilderPriceFactor	[Коэффициент цен]
+uiBuilderBuys	[Покупает у игроков]
+uiBuilderBuyFactor	[Коэфф.]
+uiBuilderAdvanced	[Дополнительно]
+uiBuilderAdvancedHint	[Параметр чата, как в World Editor, например welcome:...]
+uiBuilderShopHint	[Услуги появляются в меню NPC после добавления. Отдельные продаваемые предметы находятся на вкладке Предметы. Алтарю телепортации также нужен ровно один билет телепортации среди продаваемых предметов (вкладка Предметы).]
+uiBuilderRaceAny	[Любая раса]
+uiBuilderGoods_larmor	[Лёгкая броня]
+uiBuilderGoods_marmor	[Средняя броня]
+uiBuilderGoods_harmor	[Тяжёлая броня]
+uiBuilderGoods_shields	[Щиты]
+uiBuilderGoods_melee1h	[Одноручное оружие ближнего боя]
+uiBuilderGoods_melee2h	[Двуручное оружие ближнего боя]
+uiBuilderGoods_melee	[Всё оружие ближнего боя]
+uiBuilderGoods_bow	[Луки]
+uiBuilderGoods_pistol	[Пистолеты и винтовки]
+uiBuilderGoods_range	[Всё дальнобойное оружие]
+uiBuilderGoods_ammo	[Боеприпасы]
+uiBuilderGoods_jewel	[Украшения]
+uiBuilderGoods_tool	[Инструменты]
+uiBuilderGoods_ctool	[Инструменты ремесла]
+uiBuilderGoods_htool	[Инструменты сбора]
+uiBuilderGoods_hairm	[Парикмахер (муж.)]
+uiBuilderGoods_hairf	[Парикмахер (жен.)]
+uiBuilderGoods_tattm	[Татуировки (муж.)]
+uiBuilderGoods_tattf	[Татуировки (жен.)]
+uiBuilderGoods_stable	[Скакуны и вьючные животные (конюшня)]
+uiBuilderGoods_fight	[Боевые действия]
+uiBuilderGoods_magic	[Магические действия]
+uiBuilderGoods_craft	[Ремесленные действия]
+uiBuilderGoods_harvest	[Действия сбора]
+uiBuilderLevel50	[До уровня 50]
+uiBuilderLevel100	[До уровня 100]
+uiBuilderLevel150	[До уровня 150]
+uiBuilderLevel200	[До уровня 200]
+uiBuilderLevel300	[До уровня 300]
+uiBuilderLevel1	[Только уровень 1]
+uiBuilderLevelNone	[Без ограничений]
+uiBuilderLineGuild	[Игроки могут создать гильдию]
+uiBuilderLineSells	[Продаёт: %s]
+uiBuilderLineAltar	[Алтарь телепортации: %s]
+uiBuilderLineFame	[, слава %s%% или выше]
+uiBuilderLinePrice	[Цены x %s]
+uiBuilderLineBuys	[Покупает %s по x %s]
+uiBuilderLineAdvanced	[Дополнительно: %s]
+uiBuilderWho_kami	[Последователи Ками]
+uiBuilderWho_karavan	[Последователи Каравана]
+uiBuilderWho_kamiN	[Последователи Ками и нейтралы]
+uiBuilderWho_karavanN	[Последователи Каравана и нейтралы]
+uiBuilderWho_neutral	[нейтралы]
+uiBuilderFactionKami	[Ками]
+uiBuilderFactionKaravan	[Караван]
+uiBuilderNeutralsNo	[И нейтралам: нет]
+uiBuilderNeutralsYes	[И нейтралам: да]
+uiBuilderShopNeedRace	[Выберите расу для этого ассортимента (у «Любой расы» такого магазина нет)]
+uiBuilderShopAnyRaceOnly	[Этот ассортимент не продаётся по расам: выберите Любая раса]
+uiBuilderAlreadyThere	[Этот NPC уже это делает]
+uiBuilderBadFame	[Минимальная слава — число от 0 до 100]
+uiBuilderLookNoItem	[Нет]
+uiBuilderLookColour	[Цвет]
+uiBuilderLookModel	[Модель %d]
+uiBuilderLookPage	[Стр. %d/%d]
+uiBuilderLookFace	[Черта лица %d]
+uiBuilderLookHeight	[Рост]
+uiBuilderLookTorso	[Торс]
+uiBuilderLookArmsW	[Руки]
+uiBuilderLookLegsW	[Ноги]
+uiBuilderLookBreast	[Грудь]
+uiBuilderLookEyes	[Цвет глаз]
+uiBuilderLookTattoo	[Татуировка]
+uiBuilderLookNoNames	[Нет списка имён для этой расы]
+uiBuilderLookNoLook	[Внешность запрошена у сервера, нажмите ещё раз]
+uiBuilderLookLoadedSheet	[Загружена внешность листа %s; «Применить» сделает её своей внешностью]
+uiBuilderLookLoadedSheetNote	[Загружена внешность листа %s (нет модели для:%s); «Применить» сделает её своей внешностью]
+uiBuilderLookSheetUnknown	[Лист %s не является листом существа клиента: предпросмотр показывает внешность по умолчанию]
+uiBuilderLookFaceS	[Лицо %d]
+uiBuilderLookTorsoS	[Торс]
+uiBuilderLookArmsWS	[Руки]
+uiBuilderLookLegsWS	[Ноги]
+uiBuilderLookBreastS	[Грудь]
+uiBuilderLookEyesS	[Глаза]
+uiBuilderTabSaved	[Сохранённые образы]
+uiBuilderLookSave	[Сохранить образ]
+uiBuilderSavedUse	[Использовать во вкладке Look]
+uiBuilderSavedSaved	[Образ '%s' сохранён]
+uiBuilderSavedReplaced	[Образ '%s' сохранён (заменил образ с таким именем)]
+uiBuilderSavedFail	[Не удалось записать save/builder_looks.txt]
+uiBuilderSavedConfirm	[Нажмите «Подтвердить удаление», чтобы удалить образ '%s']
+uiBuilderSavedDeleted	[Образ '%s' удалён]
+uiBuilderSavedRenamed	[Образ переименован в '%s']
+uiBuilderSavedExists	[Образ с именем '%s' уже существует]
+uiBuilderSavedNone	[В списке не выбран образ]
+uiBuilderSavedCount	[Образов: %d]
+uiBuilderSavedUsed	[Образ '%s' загружен во вкладку Look]
+uiBuilderPickTitle	[Выбор предмета]
+uiBuilderFilter	[Фильтр]
+uiBuilderClear	[Очистить]
+uiBuilderCat_all	[Все]
+uiBuilderCat_armour	[Броня]
+uiBuilderCat_weapons	[Оружие]
+uiBuilderCat_materials	[Материалы]
+uiBuilderCat_tools	[Инструменты]
+uiBuilderCat_jewels	[Украшения]
+uiBuilderCat_consumables	[Расходуемое]
+uiBuilderCat_other	[Прочее]
+uiBuilderItemsFound	[Предметов: %d]
+uiBuilderItemsCapped	[Предметов: %d, показаны первые %d]
+uiBuilderNoPreview	[Нет 3D-просмотра для этого предмета]
+uiBuilderTabObjects	[Объекты]
+uiBuilderObjTitle	[Выбор объекта]
+uiBuilderObjPlace	[Поставить здесь]
+uiBuilderObjHint	[Выберите объект, и кнопка Поставить здесь поместит его туда, где вы стоите, лицом в вашу сторону. Выделите его, чтобы двигать или поворачивать, как NPC.]
+uiBuilderObjFound	[Объектов: %d]
+uiBuilderObjNone	[Объект не выбран: щёлкните по объекту в списке]
+uiBuilderObjPlacing	[Размещение «%s» здесь]
+uiBuilderObjNoPreview	[Нет 3D-просмотра для этого объекта]
+uiBuilderObjCat_all	[Все]
+uiBuilderObjCat_signs	[Вывески]
+uiBuilderObjCat_kami	[Ками]
+uiBuilderObjCat_karavan	[Каравана]
+uiBuilderObjCat_buildings	[Здания]
+uiBuilderObjCat_props	[Реквизит]
+uiBuilderObjCat_vegetation	[Растительность]
+uiBuilderObjCat_effects	[Эффекты]
+uiBuilderObjCat_event	[События]
+uiBuilderObjCat_rites	[Ритуалы]
+uiBuilderObjCat_spires	[Шпили]
+uiBuilderObjCat_corrupted	[Порченое болото]
 
 // HASH_VALUE 61B58F8A6784D397
 // INDEX 6537
@@ -28413,65 +29356,73 @@ uiConfigSystemInfoVideoNotKnown	[Неизвестно: ни один 3D-драй
 // INDEX 6765
 uiConfigSystemInfoSoftwareRenderer	[%s (программная отрисовка)]
 
+
+uiTameKeep	[Оставить]
+
+uiTameRelease	[Отпустить]
+
+uiTameNotTameable	[&CHK&Это существо нельзя приручить.]
+uiTamedCreatureName	[Приручено: %name]
+uiCompanionTicketName	[Компаньон: %beast]
+
+mpstatTamingCalming	[Успокоение]
+
+mpstatTamingQuickHands	[Ловкие руки]
+
+uittTamingStickCalming	[Успокоение: повышает шанс приручения зверя, до +8% при значении 100.]
+
+uittTamingStickQuickHands	[Ловкие руки: сокращают время приручения, до 1,5 с при значении 100.]
+
+uittTamingStickDurability	[Прочность: каждое приручение немного изнашивает жезл; более прочный жезл выдерживает больше приручений.]
+
+uittCompanion	[Компаньон]
+
+uimRenameCompanion	[ПЕРЕИМЕНОВАТЬ]
+
+uimUnequipItem	[СНЯТЬ]
+
+uimShowTamingStick	[ДОСТАТЬ ЖЕЗЛ]
+
+uimHideTamingStick	[УБРАТЬ]
+
+uiRenameCompanionTitle	[Имя компаньона]
+
+uihelpItemCompanion	[Компаньон: %companion_species\nИмя: %companion_name%companion_rows%companion_roles\n\n%cansell\n%desc%custom_text]
+uihelpCompanionRowLoot	[Трофеи: уровень %level]
+uihelpCompanionRowHeal	[Лечение: уровень %level]
+uihelpCompanionRowCare	[Забота: уровень %level]
+uihelpCompanionBeastLevel	[Уровень %level]
+
+uihelpTamingStickStats	[@{FFF9}Звери до:@{T10}@{FFFF}уровня %maxlevel\n
+	@{FFF9}Время:@{T10}@{FFFF}-%quick с\n
+	@{FFF9}Шанс:@{T10}@{FFFF}+%steady%\n
+	@{FFF9}-%penalty% шанса за каждый уровень зверя выше качества посоха.\n]
+
+uihelpCompanionNoName	[(нет)]
+
+uihelpCompanionRoles	[Активные роли: %roles]
+
+uihelpCompanionNotCalled	[Не призван. Призвать компаньона можно действием «Призвать компаньона».]
+
+uihelpCompanionRoleNone	[нет]
+
+uihelpCompanionRoleLoot	[Трофеи]
+
+uihelpCompanionRoleHeal	[Лечение]
+
+uihelpCompanionRoleCare	[Забота]
+
+uittCompanionRoleLoot	[Роль «Трофеи»: ваш компаньон бежит к телам убитых вами существ и приносит вам их трофеи и сырье.\nС каждым уровнем он собирает быстрее (один предмет за 1,2 с, вплоть до одного за 0,4 с) и подбегает с большего расстояния (15 м, вплоть до 20 м).\nОн получает уровни, собирая трофеи. Максимальный уровень зависит от зверя.]
+
+uittCompanionRoleHeal	[Роль «Лечение»: ваш компаньон восстанавливает ваши очки здоровья, когда вы ранены.\nС каждым уровнем лечение становится сильнее, вплоть до того, что лечит целитель вашего уровня на высшем уровне. Более сильный зверь лечит чуть больше.\nОн получает уровни за восстановленные очки здоровья. Максимальный уровень зависит от зверя.]
+
+uittCompanionRoleCare	[Роль «Забота»: пока вы добываете сырье из источника, ваш компаньон ухаживает за ним, повышая его сохранность и стабильность.\nС каждым уровнем забота становится сильнее (от 3 до 9 за раз) и чаще (раз в 3 с, вплоть до раза в 2 с). Учитывается и ваш собственный навык добычи.\nОн получает уровни, ухаживая за источниками. Максимальный уровень зависит от зверя.]
+
+uittCompanionCatchUp	[Быстро учится]
+
 // HASH_VALUE 9C400C3175CBFD87
 // INDEX 6766
 msgNoCastWhileSwimming	[&CHK&Нельзя рыбачить, пока вы плывёте.]
-
-uiAch_fish_catch_1	[Поймано рыб: 1]
-uiAchDesc_fish_catch_1	[Поймайте 1 рыбу.]
-uiAch_fish_catch_25	[Поймано рыб: 25]
-uiAchDesc_fish_catch_25	[Поймайте 25 рыб.]
-uiAch_fish_catch_100	[Поймано рыб: 100]
-uiAchDesc_fish_catch_100	[Поймайте 100 рыб.]
-uiAch_fish_catch_500	[Поймано рыб: 500]
-uiAchDesc_fish_catch_500	[Поймайте 500 рыб.]
-uiAch_fish_quality_100	[Качество рыбы: 100]
-uiAchDesc_fish_quality_100	[Поймайте рыбу качества 100.]
-uiAch_fish_quality_150	[Качество рыбы: 150]
-uiAchDesc_fish_quality_150	[Поймайте рыбу качества 150.]
-uiAch_fish_quality_200	[Качество рыбы: 200]
-uiAchDesc_fish_quality_200	[Поймайте рыбу качества 200.]
-uiAch_fish_quality_250	[Качество рыбы: 250]
-uiAchDesc_fish_quality_250	[Поймайте рыбу качества 250.]
-uiAch_fish_arrowfish	[Рыба-стрела]
-uiAchDesc_fish_arrowfish	[Поймайте рыбу-стрелу.]
-uiAch_fish_stingfish	[Рыба-жало]
-uiAchDesc_fish_stingfish	[Поймайте рыбу-жало.]
-uiAch_fish_kavor	[Кавор]
-uiAchDesc_fish_kavor	[Поймайте кавора.]
-uiAch_fish_drux	[Дракс]
-uiAchDesc_fish_drux	[Поймайте дракса.]
-uiAch_fish_skirr	[Скирр]
-uiAchDesc_fish_skirr	[Поймайте скирра.]
-uiAch_fish_trik	[Трик]
-uiAchDesc_fish_trik	[Поймайте трика.]
-uiAch_fish_vornek	[Ворнек]
-uiAchDesc_fish_vornek	[Поймайте ворнека.]
-uiAch_fish_zurex	[Зюрекс]
-uiAchDesc_fish_zurex	[Поймайте зюрекса.]
-uiAch_fish_kaldr	[Калдр]
-uiAchDesc_fish_kaldr	[Поймайте калдра.]
-uiAch_fish_skorvax	[Скорвакс]
-uiAchDesc_fish_skorvax	[Поймайте скорвакса.]
-uiAch_all_fish	[Все рыбы Айтиса]
-uiAchDesc_all_fish	[Поймайте все виды рыб Айтиса.]
-uiAchievements	[Достижения]
-uiAchWindowTitle	[ДОСТИЖЕНИЯ]
-uiAchOverall	[Всего]
-uiAchUnlocked	[Получено]
-uiAchCount	[Получено: %1 из %2]
-uiAchAnnounce	[Достижение выполнено: %1]
-uiAchUnlockedBy	[Открыто: %1]
-uiAchTitleAnnounce	[Титул получен: %1]
-uiAchCompletedPopup	[Вы выполнили достижение «%1»]
-uiAchCatchUp	[Достижений за прошлые приключения: %1.]
-uiAchCat_general	[Общее]
-uiAchCat_exploration	[Исследование]
-uiAchCat_skills	[Навыки]
-uiAchCat_occupations	[Занятия]
-uiAchCat_fame	[Репутация]
-uiAchCat_hunting	[Охота]
-uiAchCat_death	[Смерть и жизнь]
 
 uiFishingFightSmallSluggish	[Борьба с рыбой: маленькая вялая рыба]
 

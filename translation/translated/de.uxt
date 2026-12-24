@@ -4,7 +4,7 @@ LanguageName	[Deutsch]
 
 // HASH_VALUE 3259CCA76B39A0A8
 // INDEX 1
-TheSagaOfRyzom	[Ryzom Core 4]
+TheSagaOfRyzom	[The Saga of Ryzom Classic]
 
 // HASH_VALUE E0CF29F71C52F868
 // INDEX 2
@@ -1379,6 +1379,9 @@ uiFreeTrial	[KOSTENLOSER TESTACCOUNT]
 // HASH_VALUE 9023144851D43C48
 // INDEX 343
 uiLoginSupport	[KUNDENSUPPORT]
+uiLoginReleaseNotes	[VERSIONSHINWEISE]
+uiRememberPassword	[Passwort merken]
+uiNoReleaseNotes	[Es sind keine Versionshinweise verfügbar.]
 
 // HASH_VALUE 46E1C43A831ECFEA
 // INDEX 344
@@ -4308,6 +4311,52 @@ uimGcmDisengage	[Verlassen]
 // INDEX 1074
 uimGcmQuitTeam	[Team verlassen]
 
+uimGcmEmotes	[Emotes]
+
+uimGcmEmoteFavAdded	[%s zu deinen Favoriten-Emotes hinzugefügt.]
+
+uimGcmEmoteFavRemoved	[%s aus deinen Favoriten-Emotes entfernt.]
+uiRepeatEmotes	[Emotes wiederholen]
+uiRepeatEmotesOn	[Emotes werden wiederholt. Bewegen oder eine andere Aktion beendet sie.]
+uiRepeatEmotesOff	[Emotes werden nicht mehr wiederholt.]
+uiMissionNextStep	[Danach:]
+uiMissionReward	[Belohnung:]
+uiMissionRewardXp	[XP]
+uiMissionRewardFame	[%amount Ruhm bei %faction]
+uiMissionType_Craft	[Herstellen]
+uiMissionType_Hunt	[Jagd]
+uiMissionType_Forage	[Sammeln]
+uiMissionType_Fight	[Kampf]
+uiMissionType_Escort	[Eskorte]
+uiMissionType_Explore	[Erkundung]
+uiMissionType_Trade	[Handel]
+uiMissionType_Training	[Training]
+uiMissionType_Delivery	[Lieferung]
+uiMissionType_Tasks	[Aufgaben]
+uiMissionType_Talk	[Gespräch]
+uiMissionRewardItem	[+%count Gegenstand]
+uiMissionRewardItems	[+%count Gegenstände]
+uiMissionAreas	[GEBIETE]
+uittMissionAreas	[Auf der Karte zeigen, wo die Kreaturen leben, die die Missionsgegenstände fallen lassen]
+uiMapMissionZone	[Mission: %s]
+uiMapForageQuality	[Sammeln bis Qualität %q]
+uiMapForageWeather	[nur bei bestimmtem Wetter]
+uiMapForageDay	[nur tagsüber]
+uiMapForageNight	[nur nachts]
+uiMissionItemInBag	[(%n im Beutel)]
+uiMissionStepsComplete	[Schritte erledigt]
+uiMissionItemQualityTip	[Qualität %q oder höher]
+uittMissionNextCompass	[Auf dem Kompass anzeigen]
+uittMissionNextMap	[Auf der Karte anzeigen]
+uihelpItemMissionHeader	[@{FD4F}Missionsgegenstand@{FFFF}\n
+	]
+uihelpItemNeededFor	[@{FD4F}Benötigt für: %title@{FFFF}\n
+	]
+uiOpenMissionInJournal	[Mission öffnen]
+uiItemUsedInHeader	[Benötigt für Missionen, die du annehmen kannst (Klick zeigt den Auftraggeber):]
+uittItemUsedIn	[Zeigt den Auftraggeber dieser Mission auf Kompass und Karte]
+
+
 // HASH_VALUE CDC2A8128D00D406
 // INDEX 1075
 uimGcmQuitGuild	[Gilde verlassen]
@@ -4327,6 +4376,9 @@ uimGcmStop	[Das Tier stoppen]
 // HASH_VALUE 6458241864582418
 // INDEX 1079
 uimGcmFree	[Das Tier freilassen]
+uimGcmRest	[Rasten]
+uimGcmStroke	[Streicheln]
+uiStrokeCompanionEmote	[streichelt %name sanft.]
 
 // HASH_VALUE 28897B5DEC77428A
 // INDEX 1080
@@ -4435,6 +4487,7 @@ uiGuildMemberRank	[Rang]
 // HASH_VALUE A866AC78E9948897
 // INDEX 1106
 uiGuildMemberOnline	[Online]
+uiGuildMemberLocation	[Ort]
 
 // HASH_VALUE 7670DC0684E11A41
 // INDEX 1107
@@ -5203,6 +5256,10 @@ uiRespawn	[WIEDERBELEBEN]
 // HASH_VALUE AB69A8A01B48A868
 // INDEX 1277
 uiRespawnPoint	[WIEDERBELEBUNGSORT]
+uiTeleporterMap	[TELEPORTER]
+uiTeleporterGo	[TELEPORTIEREN]
+uiTeleporterPrice	[%s Dapper]
+uiTeleporterHere	[Du bist hier]
 
 // HASH_VALUE 56949C48ED9B87BF
 // INDEX 1278
@@ -7002,6 +7059,7 @@ uimRemovePartyChat	[TEAMCHAT ENTFERNEN]
 // HASH_VALUE 88A3AC3CC9D28847
 // INDEX 1685
 uimInvite	[EINLADEN]
+uimAddToTeam	[ZUM TEAM HINZUFÜGEN]
 
 // HASH_VALUE C2F074F5BC31D3F8
 // INDEX 1686
@@ -8596,6 +8654,7 @@ uimStop	[Das Tier stoppen]
 // HASH_VALUE 4450241844502418
 // INDEX 2082
 uimFree	[Das Tier freilassen]
+uimRest	[RASTEN]
 
 // HASH_VALUE 4C10140C4C10140C
 // INDEX 2083
@@ -8636,6 +8695,7 @@ uittLegs	[Hose]
 // HASH_VALUE AF57509863476498
 // INDEX 2092
 uittFeet	[Stiefel]
+uittTamingStick	[Zähmstab]
 
 // HASH_VALUE DC275093EA09708E
 // INDEX 2093
@@ -9939,6 +9999,12 @@ uiFriendList	[FREUNDE]
 // HASH_VALUE C81227254C1ED00C
 // INDEX 2408
 uiIgnoreList	[IGNORE-LISTE]
+uiOnlinePlayers	[ONLINE]
+uiRoomDesert	[Pyr]
+uiRoomForest	[Yrkanis]
+uiRoomLakes	[Fairhaven]
+uiRoomJungle	[Zora]
+uiRoomRoots	[Urwurzeln]
 
 // HASH_VALUE CF114F418A60E404
 // INDEX 2409
@@ -10217,7 +10283,7 @@ uihelpItemDefaultFormat	[@{FFF9}@{HuittInfoWeight}Gewicht: @{H}@{T12}@{FFFF}%wei
 
 // HASH_VALUE 33BBBD4A8EBCBED9
 // INDEX 2467
-uihelpItemCantSell	[@{F80B}Dieser Gegenstand kann an keinen Händler verkauft werden.@{FFFF}\n
+uihelpItemCantSell	[@{F80B}Kann nicht an Händler verkauft werden.@{FFFF}\n
 	]
 
 // HASH_VALUE A203D9DB12EA02AC
@@ -10352,7 +10418,7 @@ uihelpItemMPCraft	[@{FFF9}Eignet sich im Handwerk als:\n
 
 // HASH_VALUE 14FEA68DBA9776FB
 // INDEX 2480
-uihelpItemMPNoCraft	[@{FFF9}Ist nur für Missionen relevant und kann nicht fürs Handwerk benutzt werden.\n
+uihelpItemMPNoCraft	[@{FFF9}Kann nicht fürs Handwerk benutzt werden.@{FFFF}\n
 	]
 
 // HASH_VALUE 3BFD23539F5DEDFE
@@ -10456,9 +10522,8 @@ uihelpItemTamingToolFormat	[@{FFF9}@{HuittInfoOrigin}Design: @{H}@{T12}@{FFFF}%o
 	@{FFF9}@{HuittInfoBulk}Volumen: @{H}@{T12}@{FFFF}%bulk\n
 	@{FFF9}@{HuittInfoHP}Haltbarkeit: @{H}@{T12}@{FFFF}%hp / %hpmax\n
 	@{FFF9}@{HuittInfoItemSkill}Fertigkeit: @{H}@{T12}@{FFFF}%skill\n
+	%taming
 	%cansell\n
-	@{FFF9}Reichweite Befehl: @{T12}@{FFFF}%cmdrange\n
-	@{FFF9}Packtiere Max:@ {T12}@{FFFF}%maxpacker\n
 	\n
 	@{FFFF}%desc%custom_text]
 
@@ -10732,6 +10797,8 @@ uihelpPhraseRequirementLine	[@{T4} %s@{FFF9} ab Stufe @{FFFF}%d\n
 // INDEX 2530
 uihelpPhraseRequirementNotMetLine	[@{T4}@{F80B}Fertigkeit @{F80F}%s@{F80B} ab Stufe @{F80F}%d@{F80B} benötigt! @{F80F}\n
 	]
+uittPhraseLearnFirst	[Lerne zuerst %s.]
+uittPhraseRequiredLevel	[Benötigte Stufe: %s]
 
 // HASH_VALUE C4646B55D3A3471E
 // INDEX 2531
@@ -11809,6 +11876,7 @@ fct_c_trainer	[(Handwerkslehrer)]
 // HASH_VALUE 8628A3749617D75A
 // INDEX 2789
 fct_h_trainer	[(Rohstofferntelehrer)]
+fct_t_trainer	[ (Zähmlehrer)]
 
 // HASH_VALUE 6B52890604FB88A5
 // INDEX 2790
@@ -13875,6 +13943,10 @@ uiTextHelpSelectFaberPlanSlot	[Wähle einen gelernten Handwerksplan]
 // HASH_VALUE B32B683C21D844A2
 // INDEX 3301
 uiPhraseFaberSuccessRate	[@{FFF9}Erfolgsrate:@{T16}@{FFFF}%success%]
+uiPhraseFaberXpLabel	[Erfahrung:]
+uiPhraseFaberXpGain	[%xp XP (%skill)]
+uiPhraseFaberXpLevel	[etwa %pct% einer Stufe]
+uiPhraseFaberXpNone	[Keine XP: zu leicht für dich]
 
 // HASH_VALUE 6448649464486494
 // INDEX 3302
@@ -14501,6 +14573,7 @@ uiSkillPoints2	[Handwerks]
 // HASH_VALUE 749C1420201C3494
 // INDEX 3455
 uiSkillPoints3	[Rohstoffernte ]
+uiSkillPoints4	[Zähmen ]
 
 // HASH_VALUE 7A6F23377F011333
 // INDEX 3456
@@ -14517,6 +14590,7 @@ uiSkillPointsBold2	[HANDWERKS-FERTIGKEITSPUNKTE: ]
 // HASH_VALUE 5052C436FD033505
 // INDEX 3459
 uiSkillPointsBold3	[ROHSTOFFERNTE-FERTIGKEITSPUNKTE: ]
+uiSkillPointsBold4	[ZÄHMEN-FERTIGKEITSPUNKTE:]
 
 // HASH_VALUE 0B8188367CE31F2C
 // INDEX 3460
@@ -14573,6 +14647,7 @@ uiTargetTwoPoint	[Ziel: ]
 // HASH_VALUE 1DB76F86E0E26861
 // INDEX 3473
 uittActionIcon	[Aktions-Icon]
+uittActionIconChange	[Aktions-Icon (klicken, um ein anderes Icon zu wählen)]
 
 // HASH_VALUE 9D776784A1C2585F
 // INDEX 3474
@@ -14893,6 +14968,11 @@ uiHands	[Hände]
 // HASH_VALUE 20196F9226A2C061
 // INDEX 3553
 uiPhraseBook	[Aktionen/Fertigkeiten]
+uiPhraseBookSkillPoints0	[Kampf-Fertigkeitspunkte zum Ausgeben]
+uiPhraseBookSkillPoints1	[Magie-Fertigkeitspunkte zum Ausgeben]
+uiPhraseBookSkillPoints2	[Handwerks-Fertigkeitspunkte zum Ausgeben]
+uiPhraseBookSkillPoints3	[Ernte-Fertigkeitspunkte zum Ausgeben]
+uiPhraseBookSkillPoints4	[Zähmen-Fertigkeitspunkte zum Ausgeben]
 
 // HASH_VALUE 6C58143478D82480
 // INDEX 3554
@@ -15930,6 +16010,52 @@ Master_Lacustre_Forager	[Meister-Seenlandernter]
 // HASH_VALUE 5FE3C0986464AC67
 // INDEX 3812
 Master_Prime_Roots_Forager	[Meister-Urwurzelernter]
+
+Novice_Tamer	[Zähmer-Neuling]
+
+Tamer_Apprentice	[Zähmer-Lehrling]
+
+Tamer	[Zähmerin]
+
+Desert_Tamer	[Wüstenzähmer]
+
+Forest_Tamer	[Waldzähmer]
+
+Jungle_Tamer	[Dschungelzähmer]
+
+Lacustre_Tamer	[Seenlandzähmer]
+
+Prime_Roots_Tamer	[Urwurzelzähmer]
+
+Advanced_Desert_Tamer	[Fortgeschrittener Wüstenzähmer]
+
+Advanced_Forest_Tamer	[Fortgeschrittener Waldzähmer]
+
+Advanced_Jungle_Tamer	[Fortgeschrittener Dschungelzähmer]
+
+Advanced_Lacustre_Tamer	[Fortgeschrittener Seenlandzähmer]
+
+Advanced_Prime_Roots_Tamer	[Fortgeschrittener Urwurzelzähmer]
+
+Expert_Desert_Tamer	[Erfahrener Wüstenzähmer]
+
+Expert_Forest_Tamer	[Erfahrener Waldzähmer]
+
+Expert_Jungle_Tamer	[Erfahrener Dschungelzähmer]
+
+Expert_Lacustre_Tamer	[Erfahrener Seenlandzähmer]
+
+Expert_Prime_Roots_Tamer	[Erfahrener Urwurzelzähmer]
+
+Master_Desert_Tamer	[Meister-Wüstenzähmer]
+
+Master_Forest_Tamer	[Meister-Waldzähmer]
+
+Master_Jungle_Tamer	[Meister-Dschungelzähmer]
+
+Master_Lacustre_Tamer	[Meister-Seenlandzähmer]
+
+Master_Prime_Roots_Tamer	[Meister-Urwurzelzähmer]
 
 // HASH_VALUE 33681C99F1A8509A
 // INDEX 3813
@@ -19532,6 +19658,8 @@ uiPATitleDemon3	[Dämon 3]
 // HASH_VALUE 8BB4C085A0B3F606
 // INDEX 4711
 uiPATitleDemon4	[Dämon 4]
+uiPATitleDemon5	[Begleiter]
+uiPATitlePacker5	[Begleiter]
 
 // HASH_VALUE 48D0144030082414
 // INDEX 4712
@@ -21315,54 +21443,27 @@ uiEulaDecline	[ABLEHNEN]
 
 // HASH_VALUE 4027930BDE0CCDA3
 // INDEX 5076
-uiEulaContent	[RYZOM-LIZENZVEREINBARUNG\n
+uiEulaContent	[RYZOM CLASSIC+ - NUTZUNGSBEDINGUNGEN\n
 	\n
-	INFORMATION FÜR DIE BENUTZER: DIESES DOKUMENT IST EIN VERTRAG. BEVOR SIE UNTEN AUF DEN "ICH AKZEPTIERE"-BUTTON KLICKEN UND DAMIT DIE INSTALLATION ODER REGISTRIERUNG BEENDEN, LESEN SIE DIESES DOKUMENT BITTE SORGFÄLTIG DURCH. WENN SIE "ICH AKZEPTIERE" ANKLICKEN, BESTÄTIGEN UND AKZEPTIEREN SIE DIE BEDINGUNGEN DIESES VERTRAGES UND DIE DAMIT VERBUNDENEN PFLICHTEN. WENN SIE DIESEN VERTRAG NICHT AKZEPTIEREN WOLLEN ODER MIT DEN BEDINGUNGEN NICHT EINVERSTANDEN SIND, KLICKEN SIE BITTE AUF "ABLEHNEN", INSTALLIEREN SIE DIE SOFTWARE NICHT (ODER DEINSTALLIEREN SIE SIE, FALLS SCHON INSTALLIERT) UND BENUTZEN SIE DIE SOFTWARE NICHT.\n
-	NDEM SIE DIE BEDINGUNGEN DIESER VEREINBARUNG AKZEPTIEREN, ERKLÄREN SIE SICH AUCH DAMIT EINVERSTANDEN, SICH AN DEN VERHALTENSKODEX ZU HALTEN, WELCHEN SIE HIER FINDEN: https://ryzom.com/terms-of-service. Sollten Sie Schwierigkeiten in Bezug auf diese Lizenzvereinbarung haben, kontaktieren Sie bitte den Ryzom - Kundenservice unter der folgenden E-Mail-Adresse: support@ryzom.com\n
+	Classic+ ist ein kostenloser, nicht kommerzieller Fan-Server unter ryzom.mepham.uk. Er steht in keiner Verbindung zu Winch Gate Property Limited, der Eigentümerin von Ryzom, und wird von ihr weder unterstützt noch betrieben. Mit einem Klick auf "ICH AKZEPTIERE" stimmst du diesen Bedingungen zu.\n
 	\n
-	1. GEGENSTAND DES VERTRAGES. Die Ryzom-Lizenzvereinbarung (hier im Folgenden der "Vertrag" genannt) ist ein Vertrag zwischen Ihnen und Winch Gate Property Limited ("Winch Gate" oder "Wir/Uns"). Sein Zweck ist es, die Bedingungen festzulegen, unter welchen Winch Gate die folgenden Leistungen (wie weiter unten in Paragraph 2 definiert) für die autorisierten Benutzer in Bezug auf das Massively Multiplayer Onlinegame Ryzom ("Ryzom" oder "das Spiel" genannt, was auch "Ryzom Arkitect " inkludiert) zur Verfügung stellt. Die Leistungen umfassen die Eröffnung und Erhaltung eines Accounts, der es dem Benutzer ermöglicht, das Spiel über das Internet zu spielen sowie unsere Ingame-Werkzeuge; Ryzom Arkitect, zu benutzen, um Inhalte für das Spiel zu erstellen.\n
+	1. NUR AUF EINLADUNG. Dein Konto ist persönlich. Gib es nicht weiter, ebenso wenig das Download-Passwort.\n
 	\n
-	2. AUTORISIERTE BENUTZER. Nur natürliche Personen, die die Volljährigkeit erreicht haben, sind berechtigt, einen Account zu eröffnen, entweder zur eigenen Nutzung oder für ihre minderjährigen Kinder, um diesen zu ermöglichen, Ryzom zu spielen. Sollten Sie minderjährig sein, müssen Ihre Eltern oder Erziehungsberechtigten für Ihren Account unterschreiben und die Bedingungen dieses Vertrages akzeptieren. Nach den Bestimmungen dieses Vertrages ist eine "minderjährige" Person eine, die die gesetzliche Volljährigkeit nach dem gültigen Gesetz des für sie zuständigen Landes (des Aufenthalts) noch nicht erreicht hat. Außerdem sind nur solche User autorisiert, Ryzom zu spielen, die zur Zeit einen kostenlosen oder abonnierten aktiven Zugangs-Account besitzen. Autorisierte Benutzer werden im Weiteren "Benutzer" genannt.\n
+	2. FAIR SPIELEN. Kein Schummeln, kein Ausnutzen von Fehlern, keine Belästigung anderer Spieler. Bitte melde Fehler, wenn du sie findest.\n
 	\n
-	3. REGISTRIERUNG UND ERÖFFNUNG EINES ACCOUNTS. Dieser Vertrag erlaubt Ihnen die Nutzung der Prozeduren, um Ihre Daten zu registrieren, um einen (1) Account zu erstellen, welcher Sie befähigt, Ryzom und/oder Ryzom Arkitect über das Internet zu spielen. Die Internetverbindung wird nicht durch Winch Gate zur Verfügung gestellt und Benutzer sind selbst für die Bezahlung aller Kosten verantwortlich, die sie zur Verbindung mit dem Internet und die Aufrechterhaltung dieser Verbindung befähigen. Für die Registrierung ist es nötig, dass Sie Winch Gate Informationen zusenden, inklusive persönlicher Informationen über Ihre Identität und Daten über die zu benutzenden Zahlungsweisen. Sie garantieren die Richtigkeit aller während der Registrierung gemachten Angaben, und Sie werden Winch Gate im Falle einer Änderung dieser Daten informieren, in dem Sie die Updatefunktion Ihres Accounts nutzen.\n
+	3. TESTSERVER. Der Server kann jederzeit offline gehen oder zurückgesetzt werden, und Charaktere und Gegenstände können jederzeit gelöscht werden, mit oder ohne Ankündigung.\n
 	\n
-	4. PERSÖNLICHE NUTZUNG DES ACCOUNTS. Die Nutzung des Accounts ist strikt persönlich. Jede/r Benutzer/in ist voll verantwortlich für die Zugangsnutzung seines/ihres Accounts, für die Zugangsnutzung des Accounts seiner/ihrer minderjährigen Kinder, und auch für den Fall einer Zugangsnutzung seines/ihres Accounts durch Fremde. Der Account darf nicht, auch nicht kurzzeitig, mit jemand anderem geteilt oder jemand anderem zugänglich gemacht werden (weder kostenlos noch bezahlt). Auch darf er nicht in einer unüblichen, sich von der normalen Nutzung des Spiels abweichenden Form (weder kostenlos noch bezahlt) verwendet werden.\n
+	4. DEINE DATEN. Wir speichern deinen Kontonamen, deine E-Mail-Adresse, einen Hash deines Passworts, die IP-Adressen deiner Anmeldungen und deine Spieldaten, ausschließlich für den Betrieb des Servers. Auf Wunsch löschen wir dein Konto.\n
 	\n
-	5. LOGIN UND PASSWORT. Um einen Account zu bekommen, müssen Sie ein Login und ein Passwort wählen; diese Angaben werden Ihren Zugang zum Account sicherstellen. Der Login und das Passwort sind absolut persönlich und dürfen von niemand anderem verwendet werden; auch dürfen Benutzer nicht Passwörter und Login anderer Spieler verwenden. Sie sind selbst verantwortlich für die Wahl Ihres Logins und Ihres Passwortes, für deren Geheimhaltung und für jeden Gebrauch dieser durch andere Personen. Winch Gate lehnt jede Verantwortung für einen entstandenen Schaden an Ihrem Account ab, der durch unautorisierten Gebrauch zustande gekommen ist.\n
+	5. SOFTWARE. Der Quellcode von Client und Server ist freie Software unter der GNU Affero General Public License v3.\n
 	\n
-	6. ABONNEMENT UND BEZAHLUNG. Die aktuellen Abonnementgebühren können auf der Webseite http://ryzom.com/?page=page_why_pay eingesehen werden und werden auch während der Registrierung genannt. Diese Gebühren können durch Winch Gate jederzeit verändert werden, vorausgesetzt, dass die Änderungen den Benutzern im voraus mitgeteilt werden, entweder auf der Webseite http://ryzom.com/?page=page_why_pay, oder als Information, wenn Benutzer mit ihrem Account einloggen, oder durch eine E-Mail an die Adresse der Benutzer. Änderungen der Gebühren kommen erst bei der nächsten fälligen Gebührenzahlung zur Wirkung. Die Abonnementgebühren werden im europäischen Raum in Euro ausgedrückt, in England in Pfund Sterling und in den USA in US-Dollar. Die Gebühr deckt eine exakte Abonnement-Periode ab (1 Monat, 3 Monate, 6 Monate, 1 Jahr). Abonnements können abhängig von der benutzten Zahlungsmethode automatisch für den selben Zeitraum erneuert werden, es sei denn, der Benutzer benachrichtigt Winch Gate wie weiter unten in Paragraph 18 beschrieben, oder müssen manuell vom Benutzer erneuert werden. Wenn die Bezahlung manuell vom Benutzer erneuert werden muss, ist der Benutzer selbst dafür verantwortlich, seine Abonnementzeitspanne vor deren Ende zu verlängern, andernfalls behält sich Winch Gate alle Rechte vor, den Account des Benutzers sofort zu schließen. Die Bezahlung der Abonnementgebühr berechtigt den Benutzer zum unlimitierten Zugang zu Ryzom für den Zeitraum des bezahlten Abonnements und für jede Verlängerung durch Erneuerung des Abonnements. Diese Bezahlung deckt nicht die entstehenden Kosten für die Internetverbindung ab, welche benötigt wird, um Ryzom spielen zu können. Die Abonnementgebühren und jede Erneuerung werden im voraus bezahlt und können nicht zurückgezahlt werden. Die Gebühren können per Kreditkarte, Debit-Karte oder mit jeder anderen durch Winch Gate akzeptierten Zahlungsweise unter der Berücksichtigung des auf der Winch Gate Webseite dargestellten Verfahrens bezahlt werden. Die Abonnementgebühren werden automatisch am selben Tag Ihrer ersten Bezahlung nach Ablauf des Zeitraumes für jede weitere Erneuerung von Ihrer Kreditkarte oder Debit-Karte abgebucht. Winch Gate behält sich das Recht vor, einen Benutzeraccount zu schließen, wenn sich die Bezahlung der Gebühren für die Erneuerung durch die vereinbarten Zahlungsmethoden zum Erneuerungs-Zeitpunkt als nicht möglich erweist.\n
+	6. DURCHSETZUNG. Konten, die gegen diese Regeln verstoßen, können gesperrt oder entfernt werden.\n
 	\n
-	7. SICHERHEIT DER BEZAHLUNG. Für eine sichere Bezahlung per Kredit- oder Debit-Karte sorgt die Nutzung des ausgelagerten Bezahlsystems von Firmen wie WorldPay ( http://www.worldpay.com ) oder PayPal ( www.paypal.com/ ), beides spezielle Provider für sichere Onlineabwicklungen von Bezahltransaktionen, als auch durch das Steam-Portal und -Bezahlsystem ( http://store.steampowered.com/ ). Die Detailinformationen Ihrer Kredit- oder Debit-Karte (Name, Kartentyp, Kartennummer und das Ablaufdatum) werden verschlüsselt mittels SSL-Protokoll direkt an die entsprechenden Server verschickt. Die übersendeten Bank- und Kontoinformationen, die die Abonnenten zur Verfügung stellen, werden ausschließlich für den Ablauf der Bezahlung und die Rechnungsstellung verwendet.\n
+	7. KEINE GEWÄHRLEISTUNG. Server und Software werden ohne jede Gewährleistung so bereitgestellt, wie sie sind.\n
 	\n
-	8. PRIVATSSPHÄRE UND DATENSCHUTZ. Mit der Annahme dieses Vertrages bestätigen Sie, dass Sie die Datenschutzerklärung (http://ryzom.com/?page=privacy_policy) von Winch Gate gelesen und verstanden haben. Mit der Verwendung der Produkte von Winch Gate ("Ryzom" und "www.ryzom.com") akzeptieren Sie diese Datenschutzerklärung. Winch Gate respektiert die Privatsphäre seiner Online-Besucher und erkennt die Bedeutung einer sicheren Umgebung für die gesammelten Informationen an. Winch Gate kann Daten über Ihr Spielverhalten, wie z.B. Ihre Spielzeit, für statistische Analysen sammeln. Diese Statistiken sind völlig anonym und enthalten keine personenbezogenen Daten. Sollte Winch Gate dennoch personenbezogene Daten für statistische Zwecke erheben, wird Winch Gate den Nutzer entsprechend informieren und um dessen Zustimmung bitten.\n
+	Kontakt: das Classic+-Team.\n
 	\n
-	9. LIZENZ FÜR DIE NUTZUNG VON RYZOM. Dieser Vertrag gibt Ihnen, dem Benutzer, ein limitiertes, nicht exklusives und widerrufbares Recht auf Zugang zu einem Spielserver mittels eines gültigen Accounts, um das Spiel in der dafür vorgesehenen Art und Weise entsprechend den Bedingungen dieses Vertrages zu nutzen, unter Ausschluss jeglicher anderer Berechtigungen. Dieser Vertrag autorisiert Sie zur Installation und Nutzung einer kostenlosen Kopie der Software. Insofern die Bedingungen dieses Vertrags anerkannt werden, überreicht Winch Gate Ihnen, dem Benutzer, eine nicht exklusive und widerrufliche Lizenz zur Nutzung des Spiels mit dem alleinigem Zweck, Ryzom und/oder Ryzom Arkitect Werkzeuge unter legitimen Voraussetzungen und mittels eines autorisierten kostenlosen oder voll bezahlten Accounts zu nutzen. Alle anderen Verwendungen des Accounts oder des Spieles sind verboten. Insbesondere dürfen die Programme, aus denen das Spiel besteht, unter keinen Umständen verändert, dekompiliert, rückentwickelt oder zerlegt werden. Sie dürfen weder das ganze Spiel noch Teile der Software einer anderen Person übermitteln. Sie dürfen das Spiel weder vermieten, verleihen oder verkaufen, ebenso wenig wie irgendwelche Elemente, Objekte, Designs oder sonstige Inhalte, die unter Verwendung der Ryzom Arkitect Werkzeuge oder irgendwelchen anderen Werkzeuge für Ryzom erstellt wurden. Alle dem Benutzer durch diesen Vertrag nicht ausdrücklich zugesicherten Rechte sind Winch Gate vorbehalten.\n
-	\n
-	10. GNU AGPL-LIZENZ. Der Quellcode der Ryzom-Clientsoftware (Teile des Programms auf dem Computer des Benutzers) wurden von Winch Gate unter einer speziellen "GNU Affero General Public License" veröffentlicht, deren Text unter der folgenden Adresse einsehbar ist: https://www.gnu.org/licenses/agpl-3.0.de.html. Dessen Benutzung ist ebenfalls den Bedingungen dieser Lizenz unterworfen. Dieser Client-Quellcode kann von der Webseite https://bitbucket.org/ryzom/ryzomcore/ heruntergeladen werden.\n
-	\n
-	11. SPÄTERE VERSIONSVERBESSERUNGEN. Weder dieser Vertrag noch Ihr Account verleiht Ihnen ein Recht auf spätere Versionen oder Erweiterungen von Ryzom und/oder Ryzom Arkitect Werkzeuge. Winch Gate kann das Spiel erweitern oder verbessern, ist aber nicht verpflichtet, Ihnen diese Erweiterungen oder Verbesserungen zur Verfügung zu stellen. Die kostenlose Bereitstellung eines Updates, einer Erweiterung, oder einer Verbesserung verleiht Ihnen nicht das Recht auf spätere Updates, Erweiterungen oder Verbesserungen.\n
-	\n
-	12. EIGENTUMSRECHT DES SPIELS UND SEINER BESTANDTEILE. Winch Gate ist der alleinige Eigentümer von Ryzom und der Ryzom Arkitect Werkzeuge, von allen proprietären Bestandteilen, die zur Funktion von Ryzom benötigt werden, und besitzt alle Rechte am geistigen Eigentum dieser Bestandteile. Sie erkennen an, dass Ryzom und dessen Inhalt durch das Urheberrecht und andere Rechte am geistigen Eigentum im Besitz von Winch Gate, oder deren Lieferanten geschützt sind und dass Sie keinen Anspruch über die begrenzten Lizenzrechte hinaus haben, die Ihnen unter den Bedingungen des Artikels 7 dieses Vertrages ausdrücklich gewährt werden. Winch Gate ist auch der alleinige Eigentümer des Benutzerkontos und aller Elemente, jeglichen Objekten, Entwürfen, oder Inhalten, die durch den Benutzer über dieses Konto erstellt oder verwendet werden, einschließlich, aber nicht auf diese Aufzählung beschränkt, der Charaktere, ihres Aussehens, ihrer Eigenschaften, Geschichten, erstellter oder hergestellter Objekte, Gilden, Gruppen und Titel, und aller Elemente, jeglicher Objekte, Entwürfe oder Inhalte, die mit den Ryzom Arkitect Werkzeugen erstellt wurden. Der Nutzer räumt Winch Gate auch das volle Eigentumsrecht an den Informationen ein, die über das Konto an den Server gesendet werden, sowie aller Elemente, jeglicher Objekte, jeglicher Entwürfe oder Inhalte, die mittels der Ryzom Arkitect Werkzeuge erstellt wurde, um sie zu verwenden (mit Ausnahme der persönlichen Daten und Nachrichten adressiert an andere Benutzer), wie Winch Gate es für richtig hält, einschließlich einer kommerziellen Vermarktung.\n
-	\n
-	13. DURCH DEN BENUTZER GESENDETE INFORMATIONEN UND DATEN. Die im Zuge der Nutzung von Ryzom durch den Benutzer kommunizierten oder gesandten Daten und Informationen dürfen (a) nicht gegen die Rechte irgendwelcher anderer verstoßen, inklusive deren Urheberrechte, Bildrechte und deren Recht auf Privatsphäre; (b) dürfen nicht gegen geltendes Gesetz, Verordnungen oder ähnliches verstoßen; (c) dürfen keine Inhalte verleumderischer, unsittlicher und/oder obszöner Natur beherbergen oder sonstwie generell schädlicher Natur für Minderjährige sein; (d) dürfen keine Viren, Trojaner, schädlichen Programmcodes, Würmer, logische Bomben oder andere Computerbefehle, Pogramme oder Subprogramme beinhalten, welche darauf ausgelegt sind, Schaden, Datenschaden oder unautorisierte Änderungen an der Ryzom-Software, an den Ryzom Servern und/oder an Ryzom Arkitect Werkzeugen zu verursachen. Wir behalten uns das Recht vor, im Notfall jegliche Mittel gegen Ihren Account (inklusive der Suspendierung und Auflösung) einzusetzen, deren Einsatz wir als nötig erachten, insofern wir den Eindruck bekommen, dass Sie den oben genannten Verboten zuwiderhandeln.\n
-	\n
-	14. VERHALTENSREGELN. Sie erkennen an, dass die richtige Funktion und der Erfolg eines Online-Rollenspiels wie Ryzom und/oder von Ryzom Arkitect von einer empfindlichen Balance abhängt, die Winch Gate aufrechterhalten muss. Dem Benutzer ist es daher strikt verboten: (a) irgendwelche Programme oder Methoden anzuwenden, die den Inhalt oder die Funktionsweisen des Spiels ändern; und /oder (b) den Server zu einer Überlastung führen; (c) irgendwelche Prozeduren anzuwenden, die es einfacher machen, Anweisungen schneller zu erlangen und/oder Befehle schneller auszuführen, als sie durch den normalen Spielgebrauch möglich sind; (d) das Benutzerinterface oder jede andere Komponente der Software zu verändern, um Gegenstände, Erfahrungspunkte, Ingame-Geldmittel, Charakter-Attribute, -Ränge und so weiter zu bekommen, ohne dass der Erhalt dieser Dinge auf die normale Nutzung des Spiels zurückzuführen ist; (e) Spielcharaktere zu kaufen, verkaufen oder zu übertragen, ebenso wie ihre Attribute oder sonstige Elemente, Objekte, Designs oder jegliche Inhalte, die unter Benutzung der Ryzom Arkitect Tools kreiert wurden. Darüber hinaus muss der Benutzer jederzeit die Verhaltens- und Höflichkeitsregeln sowie die Ryzom-Namensregeln einhalten, die im Forum zum Spiel auf http://app.ryzom.com/app_forum/index.php?page=topic/view/21885 einzusehen sind. Die Inhalte dieser Regeln werden hiermit als ein integraler Teil dieses Vertrages erklärt. Wir behalten uns das Recht vor, im Notfall jegliche Mittel gegen Ihren Account (inklusive der Suspendierung und Auflösung) einzusetzen, deren Einsatz wir als nötig erachten, insofern wir den Eindruck bekommen, dass Sie den oben genannten Verboten zuwiderhandeln.\n
-	\n
-	15. PERSÖNLICHES / BENUTZER-INFORMATIONEN. Winch Gates Unternehmungen betreffend personenbezogener Daten sind in der Personen-Datenschutzerklärung auf der Ryzom Webseite auf  www.ryzom.com zu finden, was hiermit zu einem integralen Bestandteil dieses Vertrages erklärt wird. Winch Gate kann nicht sicherstellen, dass persönliche Informationen, die der Benutzer einem anderen Benutzer im Verlauf des Spiels mitteilt, nicht an weitere Personen preisgegeben werden. Um Patches / Updates (Erneuerungen und Verbesserungen) für das Spiel zu ermöglichen, autorisieren Sie Winch Gate: (a) die Detailinformationen Ihres Computersystems aus Ihrem persönlichem Profil auszulesen und auszuwerten; (b) die Detailinformationen Ihres Computersystems über den Speicherort des Spiels innerhalb Ihres Dateisystems und Ihre Zugangsrechte auszulesen und auszuwerten; und (c) Spielkomponenten und für die Installation relevante Komponenten mittels Ihres Accounts auf Ihren Computer zu laden.\n
-	\n
-	16. GARANTIE / VERPFLICHTUNGSEINSCHRÄNKUNG. Das Spiel und auch die damit verbundenen Leistungen werden durch Winch Gate "wie sie sind" und mit keiner anderen Garantie als mit dem gesetzlich verpflichteten Minimum an öffentlicher Verpflichtung zur Verfügung gestellt, wie sie auf diesen Vertrag zutrifft. Jede andere Garantieverpflichtung, gesetzlich oder vertraglich, wird ausdrücklich ausgeschlossen. Winch Gate wird alles versuchen, den Benutzeraccount konstant erreichbar zu machen, behält sich aber das Recht vor, Leistungen auf Grund von technischen und Instandhaltungsaktivitäten zu unterbrechen. Winch Gate kann auf gar keinen Fall eine konstante und fehlerfreie Funktion seiner Leistungen oder des Spieles garantieren. Auch kann Winch Gate zu keiner Zeit den unterbrechungsfreien Zugang des Benutzers zu seinen Accounts garantieren. Unter keinen Umständen kann Winch Gate für Schäden an der Computerhardware oder Software durch die Benutzung des Spiels zur Verantwortung gezogen werden. Die Benutzer werden hiermit nochmals an die durch Winch Gate bekanntgegebene Empfehlung für die Mindestkonfiguration des Computers erinnert, und dass sie ihre Software regelmäßig aktualisieren und Sicherungen ihrer wichtigen Daten auf einer regulären Basis durchführen sollten. Winch Gate kann nicht für den Inhalt des Austausches zwischen Spielern oder für das Verhalten von Benutzern verantwortlich gemacht werden. Sollte Winch Gate für Schäden irgendeiner Art und aus welchen Gründen auch immer verantwortlich gemacht werden, kann eine daraus resultierende finanzielle Verpflichtung nicht größer sein als die Gesamtsumme der durch den Benutzer bezahlten Abonnementgebühren.\n
-	\n
-	17. STILLLEGUNG DES SPIELS DURCH WINCH GATE. Winch Gate übernimmt keine Garantie gegenüber den Benutzern für die dauernde Aufrechterhaltung seines Spielbetriebs. Winch Gate behält sich das Recht vor, das Spiel oder die Aufrechterhaltung der Services jederzeit nach eigenem Ermessen zu beenden, sollten die Benutzerzahlen eine erforderliche Menge nicht mehr erreichen oder beibehalten, oder aus anderen Gründen. Winch Gate wird die Benutzer in einem solchen Fall aber durch eine Nachricht beim Einloggen in das Spiel, durch eine Information auf der Webseite www.ryzom.com oder per E-Mail unterrichten. Die Benutzeraccounts würden in einem solchen Fall definitiv geschlossen.\n
-	\n
-	18. KÜNDIGUNG DURCH WINCH GATE. Winch Gate kann den Vertrag mit einem Benutzer und dessen Account sofort und ohne vorherige Warnung oder zusendung einer entsprechenden Nachricht beenden, wenn der Benutzer irgendeine der in diesem Vertrag festgelegten Pflichten oder Bedingungen, die durch Dokumente auferlegt wurden beziehungsweise die als Teil dieses Vertrages deklariert wurden, missachtet. Sollte Winch Gate einen Benutzeraccount auf Grund eines Vertragsbruches schließen, so behält sich Winch Gate das Recht vor, den Computer, die Kreditkarte (oder andere eingesetzte Zahlungswege) zu bannen und/oder die Software vom künftigem Zugriff auf das Spiel auszuschließen. Wenn der Computer für das Spiel gebannt oder die Software unwirksam gemacht wurde, wird jede andere Person, die den selben Computer oder dieselbe Software verwendet, nicht mehr in der Lage sein, sich mit dem Spiel zu verbinden. Wenn die Kreditkarte (oder ein anderer Zahlungsweg) eines Accounts gebannt ist, können auch alle anderen Accounts gebannt sein, die dieselben Daten benutzen. In einem solchen Fall wird es für den Benutzer keine Zurückzahlung der auf die restlichen Tage bis zur Beendigung des gewählten Abonnementzeitraumes umgerechneten Abonnementgebühren geben.\n
-	\n
-	19. KÜNDIGUNG DURCH DEN BENUTZER. Der Benutzer kann seinen Vertrag und seine Accounts jederzeit kündigen, indem er Winch Gate davon per E-Mail an support@ryzom.com oder auf anderem durch den Zugang zum Account angebotenen Wege informiert. Die Kündigung tritt mit der Beendigung des aktuell gewählten Abonnementzeitraumes in Kraft. Die Gebühren bis zum Ende des Abonnementzeitraumes werden nicht zurückgezahlt, selbst dann nicht, wenn der Benutzer seinen Account bis zur Beendigung des Abonnementzeitraumes nicht mehr nutzt.\n
-	\n
-	20. VERÄNDERUNGEN DER LIZENZ. Winch Gate behält sich das Recht vor, die Bedingungen des Vertrages jederzeit zu verändern. Der Benutzer wird über alle Änderungen am Vertrag beim nächsten Zugriff auf seinen Account nach der Veränderung informiert. Der Zutritt zum Spiel erfordert die Zustimmung zu diesen veränderten Bedingungen des Vertrages, welche dann sofort in Kraft treten.\n
-	\n
-	21. ZU BEACHTENDE VORKEHRUNGEN / EPILEPSIE. Winch Gate erinnert Sie daran, dass Sie das Spiel nicht im müden oder übermüdeten Zustand spielen sollten. Stellen Sie sicher, dass Sie in einem gut beleuchteten Raum mit einem nicht zu hell eingestelltem Bildschirm spielen. Videospiele, die eine Verbindung zu einem Monitor/TV benötigen, sollten in einem vernünftigen Abstand, so weit, wie die Kabelverbindungen erlauben, zu eben diesem Monitor/TV gespielt werden. Nehmen Sie sich zehn- oder fünfzehnminütige Pausen nach jeder Stunde, die Sie gespielt haben. Wir weisen Sie außerdem darauf hin, dass einige Menschen durch Videospiele epileptische Anfälle erleiden können, die den Verlust des visuellen Bewusstseins beinhalten können. Auslöser hiervon können verschiedene oder bestimmte Arten von starken Lichtreizen sein, die rasche Abfolge von Bildern oder die Wiederholung einfacher geometrischer Abbildungen oder die Simulation von Blitzen oder Explosionen. Diese Personen setzen sich dem Risiko solcher Anfälle aus, wenn sie bestimmte Videospiele spielen, die solche Reize enthalten, selbst wenn sie eine Empfindlichkeit für solche Reize in ihrer Vergangenheit nicht erlebten oder nie zuvor einen epileptischen Anfall hatten. Falls Sie selbst oder irgendein anderes Mitglied Ihrer Familie bereits Symptome irgendwelcher Art hatten, die auf die Anfälligkeit für epileptische Anfälle durch Lichtreize hindeutet (Anfälle oder Bewusstseinsverlust), sollten Sie einen Arzt konsultieren, bevor Sie Computerspiele nutzen. Eltern sollten zudem ihren Kindern beim Videospielen besondere Aufmerksamkeit zukommen lassen. Wenn Sie selbst oder Ihr Kind irgend eines der folgenden Symptome aufweisen: Schwindel, visuelle Beeinträchtigung, Augen- oder Muskelkontraktionen, Beeinträchtigung des Orientierungssinnes, unkontrollierte Bewegungen oder Zuckungen, oder zeitweiliger Bewusstseinsverlust; dann müssen Sie sofort das Spielen beenden und einen Arzt konsultieren.\n
-	\n
-	22. ANZUWENDENDES GESETZ / ZUSÄTZLICHE VORSCHRIFTEN. Dieser Vertrag unterliegt dem zyprischen Gesetz. Die UN-Konventionen für internationale Verträge für den Verkauf von Gütern werden hiermit für diesen Vertrag als nicht anwendbar deklariert. Jeder Streitfall, der sich auf diesen Vertrag bezieht, unterwirft sich der absoluten Gerichtsbarkeit des Gerichtshofes auf Zypern. Sollte irgendeine Klausel dieses Vertrages im Hinblick auf einen Benutzer nichtig oder wirkungslos  sein, beeinträchtigt eine solche Nichtigkeit nicht die Gültigkeit oder Wirksamkeit der anderen Vertragsklauseln. Dieser Vertrag kann durch den Benutzer nicht zugewiesen oder übertragen werden.]
+	Dies ist eine Übersetzung. Im Zweifel gilt die englische Fassung.]
 
 // HASH_VALUE AC59689FA8799CBD
 // INDEX 5077
@@ -22316,6 +22417,7 @@ uiMoveToNoMoreSlot	[Du hast keine freien Slots mehr in diesem Inventar.]
 // HASH_VALUE 918272974F939B3F
 // INDEX 5314
 uiItemMpCanCraft	[Handwerk: ]
+uiItemPartUsedIn	[Verwendet für: ]
 
 // HASH_VALUE EE573E78DE717BA9
 // INDEX 5315
@@ -22369,7 +22471,7 @@ uiBCFilterClass	[Güte:]
 
 // HASH_VALUE 4621C87908F5289B
 // INDEX 5327
-uiBCMPItemPart	[Klasse/Bauteil:]
+uiBCMPItemPart	[Nach Bauteil filtern]
 
 // HASH_VALUE 22D7CB47A983BF33
 // INDEX 5328
@@ -23240,35 +23342,37 @@ uiRandomBadParameter	[Die Zeichenreihefolge '%s' ist ungültig für den Random-B
 
 // HASH_VALUE 4FB51A0B1FF5D447
 // INDEX 5530
-uiTextCommand1	[]
+uiTextCommand1	[Die Schlacht um den Nexus]
 
 // HASH_VALUE 77B4182B79405F01
 // INDEX 5531
-uiTextCommand2	[]
+uiTextCommand2	[40 Jahre sind vergangen seit dem Aufgeben der Außenposten. Auf diesen Plätzen wurden einst die Nexuspunkte angezapft, die in den Tiefen von Atys schlummern.]
 
 // HASH_VALUE B1DB59BE153077DE
 // INDEX 5532
-uiTextCommand3	[]
+uiTextCommand3	[Während die neuen Tempel die Homins willkommen hießen, kündigten die Repräsentanten der Gottheiten an, dass die Zeit gekommen wäre, die Außenposten-Ressourcen zurückzufordern. Das wurde zu einem Problem in dem Krieg, den die Mächte gegeneinander ausriefen.\n
+	Die Schlacht fing gerade erst an. Und jeder wusste, dass derjenige, der den Nexus kontrollieren würde, damit auch ganz Atys unter seine Kontrolle bringen würde.]
 
 // HASH_VALUE 1CBC303E1AC4CC8A
 // INDEX 5533
-uiTextCommand4	[]
+uiTextCommand4	[Auszug aus den Chroniken von Erlan]
 
 // HASH_VALUE 4A436BCE75350F66
 // INDEX 5534
-uiTextCommandFT1	[]
+uiTextCommandFT1	[Die Schlacht um den Nexus]
 
 // HASH_VALUE 04203AA0865BD659
 // INDEX 5535
-uiTextCommandFT2	[]
+uiTextCommandFT2	[40 Jahre sind vergangen seit dem Aufgeben der Außenposten. Auf diesen Plätzen wurden einst die Nexuspunkte angezapft, die in den Tiefen von Atys schlummern.]
 
 // HASH_VALUE B3A5756B22FB421A
 // INDEX 5536
-uiTextCommandFT3	[]
+uiTextCommandFT3	[Während die neuen Tempel die Homins willkommen hießen, kündigten die Repräsentanten der Gottheiten an, dass die Zeit gekommen wäre, die Außenposten-Ressourcen zurückzufordern. Das wurde zu einem Problem in dem Krieg, den die Mächte gegeneinander ausriefen.\n
+	Die Schlacht fing gerade erst an. Und jeder wusste, dass derjenige, der den Nexus kontrollieren würde, damit auch ganz Atys unter seine Kontrolle bringen würde.]
 
 // HASH_VALUE E98B45ABCE406BF8
 // INDEX 5537
-uiTextCommandFT4	[]
+uiTextCommandFT4	[Auszug aus den Chroniken von Erlan]
 
 // HASH_VALUE 24B816A0C9599FAC
 // INDEX 5538
@@ -23787,6 +23891,7 @@ uiMk_window3	[Aktionen]
 // HASH_VALUE 70DC94347098F4A4
 // INDEX 5664
 uiMk_window4	[Missionen]
+uiMk_rites	[Riten]
 
 // HASH_VALUE 6AB8F07DE1C7F88E
 // INDEX 5665
@@ -24139,6 +24244,7 @@ uittIdentitySkillCraft	[Punkte, für die du bei einem @{6F6F}Handwerkslehrer @{F
 // HASH_VALUE FB2D95494A554AA9
 // INDEX 5746
 uittIdentitySkillHarvest	[Punkte, für die du bei einem @{6F6F}Rohstofferntelehrer @{FFFF} neue Aktionen und Stanzas lernen kannst. Bei jedem Stufenaufstieg in @{6F6F}Rohstofferntefertigkeiten@{FFFF} erhältst du 10 Punkte dazu.]
+uittIdentitySkillTaming	[Punkte, für die du bei einem @{6F6F}Zähmlehrer @{FFFF}neue Aktionen und Stanzas lernen kannst. Bei jedem Stufenaufstieg in @{6F6F}Zähmfertigkeiten@{FFFF} erhältst du Punkte dazu.]
 
 // HASH_VALUE 28E872070328510A
 // INDEX 5747
@@ -26903,6 +27009,12 @@ uiShowReticle	[Zeige Zielmarkierung]
 // HASH_VALUE DEF8FF70C06E611F
 // INDEX 6393
 uittShowReticle	[Wenn aktiviert, wird eine Zielmarkierung bei Mouse-Over und einer Zielauswahl angezeigt.]
+uiShowStanzaUnlock	[Benachrichtigung über Stanzas beim Stufenaufstieg anzeigen]
+uittShowStanzaUnlock	[Wenn aktiviert, listet eine kleine Benachrichtigung oben am Bildschirm die Stanzas auf, die ein Fertigkeitsaufstieg freigeschaltet hat. Die Liste steht immer auch im Systeminfo-Chat.]
+uiShowCompanionXp	[Gefährten-EP im Fertigkeits-Tracker anzeigen]
+uittShowCompanionXp	[Zeigt den EP-Balken deines ausgerüsteten Gefährten unter deinem eigenen EP-Balken an]
+uiAutoMemorizeBought	[Gekaufte Aktionen in die Aktionsleiste legen]
+uittAutoMemorizeBought	[Wenn aktiviert, wird eine bei einem Trainer gekaufte Aktion in den ersten freien Platz der Aktionsleisten gelegt.]
 
 // HASH_VALUE 200EB441EC195B51
 // INDEX 6394
@@ -27477,6 +27589,840 @@ uiMapSearch	[Karten suche]
 // HASH_VALUE 1627848455283B93
 // INDEX 6536
 uittMapSearch	[Karten suche]
+uittMapReal	[Echte Karte oder gezeichnete Karte]
+uittMapGivers	[Missionsgeber anzeigen oder ausblenden]
+uiCursorSize	[Cursorgröße]
+uiFriendRequestTitle	[FREUNDSCHAFTSANFRAGE]
+uiFriendRequest	[%s möchte dich als Freund hinzufügen.]
+uiFriendRequestSent	[Freundschaftsanfrage an %s gesendet.]
+uiFriendRequestOffline	[%s ist nicht online. Versuche es erneut, wenn der Spieler online ist.]
+uiFriendRequestDeclined	[%s hat deine Freundschaftsanfrage abgelehnt.]
+uiFriendRequestAccepted	[Du bist jetzt mit %s befreundet.]
+uiFriendRequestBusy	[%s hat bereits eine offene Freundschaftsanfrage. Versuche es gleich noch einmal.]
+uiFriendRequestAlready	[%s ist bereits dein Freund.]
+uiMapApartment	[Wohnung]
+uiMapGuildHall	[Gildenhalle]
+uiMapMissionGiver	[%name: %count Missionen verfügbar]
+uiMapRite	[Ritus: %title — %name]
+uiMapRiteLocked	[Ritus (noch nicht verfügbar): %title — %name]
+uiSkillTracker	[FERTIGKEITSFORTSCHRITT]
+uiSkillTrackerLevel	[Stufe %d · %p%]
+uiSkillTrackerHint	[Sammle Erfahrung in einer Fertigkeit, um sie zu verfolgen.]
+uiSkillTrackerDeathPenalty	[Sterbestrafe]
+uiSkillXpTooltip	[%x / %y XP]
+uimClearBar	[Leiste leeren]
+uimCopyBar	[Leiste kopieren]
+uimPasteBar	[Leiste einfügen]
+uiTargetWeakness	[SCHWÄCHEN DES ZIELS]
+uiStanzaUnlockTitle	[Du hast neue Stanzas freigeschaltet]
+uiStanzaUnlockMore	[und %d weitere]
+uiStanzaUnlockChat	[Du hast %d neue Stanzas freigeschaltet: %s]
+uiStanzaUnlockChat1	[Du hast eine neue Stanza freigeschaltet: %s]
+uiAchievements	[Erfolge]
+uiAchWindowTitle	[ERFOLGE]
+uittAchievements	[Erfolge]
+uiAchOverall	[Gesamt]
+uiAchUnlocked	[Freigeschaltet]
+uiAchCount	[%1 von %2 freigeschaltet]
+uiAchAnnounce	[Erfolg abgeschlossen: %1]
+uiAchUnlockedBy	[Freigeschaltet von %1]
+uiAchTitleAnnounce	[Titel freigeschaltet: %1]
+uiAchCompletedPopup	[Du hast den Erfolg „%1“ abgeschlossen]
+uiAchCatchUp	[%1 Erfolge aus deinen früheren Abenteuern freigeschaltet.]
+uiAchCat_general	[Allgemein]
+uiAchCat_exploration	[Erkundung]
+uiAchCat_skills	[Fertigkeiten]
+uiAchCat_occupations	[Tätigkeiten]
+uiAchCat_fame	[Ruf]
+uiAchCat_hunting	[Jagd]
+uiAchCat_death	[Tod und Leben]
+uiAch_wealth_1m	[Vermögen: 1.000.000 Dappers]
+uiAchDesc_wealth_1m	[Besitze 1.000.000 Dappers.]
+uiAch_wealth_10m	[Vermögen: 10.000.000 Dappers]
+uiAchDesc_wealth_10m	[Besitze 10.000.000 Dappers.]
+uiAch_wealth_50m	[Vermögen: 50.000.000 Dappers]
+uiAchDesc_wealth_50m	[Besitze 50.000.000 Dappers.]
+uiAch_wealth_100m	[Vermögen: 100.000.000 Dappers]
+uiAchDesc_wealth_100m	[Besitze 100.000.000 Dappers.]
+uiAch_wealth_500m	[Vermögen: 500.000.000 Dappers]
+uiAchDesc_wealth_500m	[Besitze 500.000.000 Dappers.]
+uiAch_wealth_1b	[Vermögen: 1.000.000.000 Dappers]
+uiAchDesc_wealth_1b	[Besitze 1.000.000.000 Dappers.]
+uiAch_played_24h	[Spielzeit: 24 Std.]
+uiAchDesc_played_24h	[Spiele 24 Stunden.]
+uiAch_played_100h	[Spielzeit: 100 Std.]
+uiAchDesc_played_100h	[Spiele 100 Stunden.]
+uiAch_played_500h	[Spielzeit: 500 Std.]
+uiAchDesc_played_500h	[Spiele 500 Stunden.]
+uiAch_played_1000h	[Spielzeit: 1.000 Std.]
+uiAchDesc_played_1000h	[Spiele 1.000 Stunden.]
+uiAch_played_3000h	[Spielzeit: 3.000 Std.]
+uiAchDesc_played_3000h	[Spiele 3.000 Stunden.]
+uiAch_homeowner_2	[Hausbesitzer (2)]
+uiAchDesc_homeowner_2	[Besitze zwei Wohnungen.]
+uiAch_missions_100	[Missionen: 100]
+uiAchDesc_missions_100	[Schließe 100 Missionen ab.]
+uiAch_missions_500	[Missionen: 500]
+uiAchDesc_missions_500	[Schließe 500 Missionen ab.]
+uiAch_missions_1000	[Missionen: 1.000]
+uiAchDesc_missions_1000	[Schließe 1.000 Missionen ab.]
+uiAch_missions_2000	[Missionen: 2.000]
+uiAchDesc_missions_2000	[Schließe 2.000 Missionen ab.]
+uiAch_explore_imperialdunes	[Imperiale Dünen]
+uiAchDesc_explore_imperialdunes	[Besuche die Region Imperiale Dünen.]
+uiAch_explore_oflovaksoasis	[Oflovaks Oase]
+uiAchDesc_explore_oflovaksoasis	[Besuche die Region Oflovaks Oase.]
+uiAch_explore_frahartowers	[Frahar-Türme]
+uiAchDesc_explore_frahartowers	[Besuche die Region Frahar-Türme.]
+uiAch_explore_sawdustmines	[Sägemehlminen]
+uiAchDesc_explore_sawdustmines	[Besuche die Region Sägemehlminen.]
+uiAch_explore_dunesofexil	[Dünen der Verbannung]
+uiAchDesc_explore_dunesofexil	[Besuche die Region Dünen der Verbannung.]
+uiAch_explore_thesavagedunes	[Wilde Dünen]
+uiAchDesc_explore_thesavagedunes	[Besuche die Region Wilde Dünen.]
+uiAch_explore_outlawcanyon	[Canyon der Gesetzlosen]
+uiAchDesc_explore_outlawcanyon	[Besuche die Region Canyon der Gesetzlosen.]
+uiAch_explore_thescorchedcorridor	[Sengende Schlucht]
+uiAchDesc_explore_thescorchedcorridor	[Besuche die Region Sengende Schlucht.]
+uiAch_explore_continent_burning_desert	[Entdecker: Brennende Wüste]
+uiAchDesc_explore_continent_burning_desert	[Besuche jede Region der Brennenden Wüste.]
+uiAch_explore_groveofconfusion	[Hain der Verwirrung]
+uiAchDesc_explore_groveofconfusion	[Besuche die Region Hain der Verwirrung.]
+uiAch_explore_hiddensource	[Versteckte Quelle]
+uiAchDesc_explore_hiddensource	[Besuche die Region Versteckte Quelle.]
+uiAch_explore_hereticshovel	[Ketzers Hütte]
+uiAchDesc_explore_hereticshovel	[Besuche die Region Ketzers Hütte.]
+uiAch_explore_upperbog	[Oberer Sumpf]
+uiAchDesc_explore_upperbog	[Besuche die Region Oberer Sumpf.]
+uiAch_explore_knollofdissent	[Hügel der Abtrünnigen]
+uiAchDesc_explore_knollofdissent	[Besuche die Region Hügel der Abtrünnigen.]
+uiAch_explore_majesticgarden	[Majestätischer Garten]
+uiAchDesc_explore_majesticgarden	[Besuche die Region Majestätischer Garten.]
+uiAch_explore_fleetinggarden	[Vergänglicher Garten]
+uiAchDesc_explore_fleetinggarden	[Besuche die Region Vergänglicher Garten.]
+uiAch_explore_continent_verdant_heights	[Entdecker: Grüne Anhöhen]
+uiAchDesc_explore_continent_verdant_heights	[Besuche jede Region der Grünen Anhöhen.]
+uiAch_explore_matis_nland	[Matisianischer Forst]
+uiAchDesc_explore_matis_nland	[Besuche die Region Matisianischer Forst.]
+uiAch_explore_continent_matis_island	[Entdecker: Matis-Startinsel]
+uiAchDesc_explore_continent_matis_island	[Besuche jede Region der Matis-Startinsel.]
+uiAch_explore_lagoonsofloria	[Lagunen von Loria]
+uiAchDesc_explore_lagoonsofloria	[Besuche die Region Lagunen von Loria.]
+uiAch_explore_windsofmuse	[Winde der Musen]
+uiAchDesc_explore_windsofmuse	[Besuche die Region Winde der Musen.]
+uiAch_explore_bountybeaches	[Strände des Überflusses]
+uiAchDesc_explore_bountybeaches	[Besuche die Region Strände des Überflusses.]
+uiAch_explore_thefount	[Ursprung]
+uiAchDesc_explore_thefount	[Besuche die Region Ursprung.]
+uiAch_explore_enchantedisle	[Verzauberte Insel]
+uiAchDesc_explore_enchantedisle	[Besuche die Region Verzauberte Insel.]
+uiAch_explore_libertylake	[See der Freiheit]
+uiAchDesc_explore_libertylake	[Besuche die Region See der Freiheit.]
+uiAch_explore_dewdrops	[Tautropfen]
+uiAchDesc_explore_dewdrops	[Besuche die Region Tautropfen.]
+uiAch_explore_restingwater	[Ruhiges Wasser]
+uiAchDesc_explore_restingwater	[Besuche die Region Ruhiges Wasser.]
+uiAch_explore_continent_aeden_aqueous	[Entdecker: Aeden Aqueous]
+uiAchDesc_explore_continent_aeden_aqueous	[Besuche jede Region von Aeden Aqueous.]
+uiAch_explore_groveofumbra	[Hain von Umbra]
+uiAchDesc_explore_groveofumbra	[Besuche die Region Hain von Umbra.]
+uiAch_explore_citiesofintuition	[Städte der Einsicht]
+uiAchDesc_explore_citiesofintuition	[Besuche die Region Städte der Einsicht.]
+uiAch_explore_maidengrove	[Jungfräuliches Wäldchen]
+uiAchDesc_explore_maidengrove	[Besuche die Region Jungfräuliches Wäldchen.]
+uiAch_explore_thevoid	[Das Nichts]
+uiAchDesc_explore_thevoid	[Besuche die Region Das Nichts.]
+uiAch_explore_havenofpurity	[Hafen der Reinheit]
+uiAchDesc_explore_havenofpurity	[Besuche die Region Hafen der Reinheit.]
+uiAch_explore_knotofdementia	[Knoten der Demenz]
+uiAchDesc_explore_knotofdementia	[Besuche die Region Knoten der Demenz.]
+uiAch_explore_continent_witherings	[Entdecker: Verdorrende Lande]
+uiAchDesc_explore_continent_witherings	[Besuche jede Region der Verdorrenden Lande.]
+uiAch_explore_the_windy_gate	[Pforte des Sturms]
+uiAchDesc_explore_the_windy_gate	[Besuche die Region Pforte des Sturms.]
+uiAch_explore_the_elusive_forest	[Unergründlicher Wald]
+uiAchDesc_explore_the_elusive_forest	[Besuche die Region Unergründlicher Wald.]
+uiAch_explore_gate_of_obscurity	[Tor der Dunkelheit]
+uiAchDesc_explore_gate_of_obscurity	[Besuche die Region Tor der Dunkelheit.]
+uiAch_explore_the_trench_of_trials	[Graben der Heimsuchung]
+uiAchDesc_explore_the_trench_of_trials	[Besuche die Region Graben der Heimsuchung.]
+uiAch_explore_continent_lands_of_umbra	[Entdecker: Länder von Umbra]
+uiAchDesc_explore_continent_lands_of_umbra	[Besuche jede Region der Länder von Umbra.]
+uiAch_explore_the_land_of_continuty	[Land der Kontinuität]
+uiAchDesc_explore_the_land_of_continuty	[Besuche die Region Land der Kontinuität.]
+uiAch_explore_the_sunken_city	[Versunkene Stadt]
+uiAchDesc_explore_the_sunken_city	[Besuche die Region Versunkene Stadt.]
+uiAch_explore_forbidden_depths	[Verbotene Tiefen]
+uiAchDesc_explore_forbidden_depths	[Besuche die Region Verbotene Tiefen.]
+uiAch_explore_continent_wastelands	[Entdecker: Niemandsland]
+uiAchDesc_explore_continent_wastelands	[Besuche jede Region des Niemandslands.]
+uiAch_explore_the_abyss_of_ichor	[Abgrund von Ichor]
+uiAchDesc_explore_the_abyss_of_ichor	[Besuche die Region Abgrund von Ichor.]
+uiAch_explore_continent_abyss_of_ichor	[Entdecker: Abgrund von Ichor]
+uiAchDesc_explore_continent_abyss_of_ichor	[Besuche jede Region des Abgrunds von Ichor.]
+uiAch_explore_the_under_spring	[Verbotene Quellen]
+uiAchDesc_explore_the_under_spring	[Besuche die Region Verbotene Quellen.]
+uiAch_explore_continent_under_spring	[Entdecker: Verbotene Quellen]
+uiAchDesc_explore_continent_under_spring	[Besuche jede Region der Verbotenen Quellen.]
+uiAch_explore_nexus	[Nexus]
+uiAchDesc_explore_nexus	[Besuche die Region Nexus.]
+uiAch_explore_continent_nexus_minor	[Entdecker: Kleiner Nexus]
+uiAchDesc_explore_continent_nexus_minor	[Besuche jede Region des Kleinen Nexus.]
+uiAch_explore_karavanexclusionzone	[Zerrissene Ebenen]
+uiAchDesc_explore_karavanexclusionzone	[Besuche die Region Zerrissene Ebenen.]
+uiAch_explore_hopeforest	[Wald der Träume]
+uiAchDesc_explore_hopeforest	[Besuche die Region Wald der Träume.]
+uiAch_explore_northspire	[Gipfel des Nordens]
+uiAchDesc_explore_northspire	[Besuche die Region Gipfel des Nordens.]
+uiAch_explore_fyreruins	[Alte Fyros-Stadt]
+uiAchDesc_explore_fyreruins	[Besuche die Region Alte Fyros-Stadt.]
+uiAch_explore_mistvalley	[Nebeltal]
+uiAchDesc_explore_mistvalley	[Besuche die Region Nebeltal.]
+uiAch_explore_continent_corrupted_moors	[Entdecker: Verseuchte Heiden]
+uiAchDesc_explore_continent_corrupted_moors	[Besuche jede Region der Verseuchten Heiden.]
+uiAch_explore_fyros_island3	[Aelius-Dünen]
+uiAchDesc_explore_fyros_island3	[Besuche die Region Aelius-Dünen.]
+uiAch_explore_tryker_island4	[Olkern-See]
+uiAchDesc_explore_tryker_island4	[Besuche die Region Olkern-See.]
+uiAch_explore_matis_island1	[Almati-Wald]
+uiAchDesc_explore_matis_island1	[Besuche die Region Almati-Wald.]
+uiAch_explore_matis_island2	[Dantes Lager]
+uiAchDesc_explore_matis_island2	[Besuche die Region Dantes Lager.]
+uiAch_explore_continent_old_lands	[Entdecker: Alte Lande]
+uiAchDesc_explore_continent_old_lands	[Besuche jede Region der Alten Lande.]
+uiAch_explorer_of_atys	[Entdecker von Atys]
+uiAchDesc_explorer_of_atys	[Besuche jede Region jedes Kontinents.]
+uiAch_skill_max_fight	[Kampf gemeistert]
+uiAchDesc_skill_max_fight	[Erreiche die Höchststufe in allen Fertigkeiten: Kampf.]
+uiAch_skill_max_magic	[Magie gemeistert]
+uiAchDesc_skill_max_magic	[Erreiche die Höchststufe in allen Fertigkeiten: Magie.]
+uiAch_skill_max_harvest	[Ernte gemeistert]
+uiAchDesc_skill_max_harvest	[Erreiche die Höchststufe in allen Fertigkeiten: Ernte.]
+uiAch_skill_max_craft	[Handwerk gemeistert]
+uiAchDesc_skill_max_craft	[Erreiche die Höchststufe in allen Fertigkeiten: Handwerk.]
+uiAch_skill_max_all	[Meister aller Fertigkeiten]
+uiAchDesc_skill_max_all	[Erreiche mit einem Charakter die Höchststufe in allen Fertigkeiten.]
+uiAch_supreme_nodes	[Höchste Vorkommen]
+uiAchDesc_supreme_nodes	[Ernte jedes Material aus jedem höchsten Vorkommen.]
+uiAch_crafts_500	[Hergestellte Gegenstände: 500]
+uiAchDesc_crafts_500	[Stelle 500 Gegenstände her.]
+uiAch_crafts_1000	[Hergestellte Gegenstände: 1.000]
+uiAchDesc_crafts_1000	[Stelle 1.000 Gegenstände her.]
+uiAch_crafts_5000	[Hergestellte Gegenstände: 5.000]
+uiAchDesc_crafts_5000	[Stelle 5.000 Gegenstände her.]
+uiAch_crafts_10000	[Hergestellte Gegenstände: 10.000]
+uiAchDesc_crafts_10000	[Stelle 10.000 Gegenstände her.]
+uiAch_digs_1000	[Extraktionen: 1.000]
+uiAchDesc_digs_1000	[Baue 1.000 Mal Material ab.]
+uiAch_digs_5000	[Extraktionen: 5.000]
+uiAchDesc_digs_5000	[Baue 5.000 Mal Material ab.]
+uiAch_digs_10000	[Extraktionen: 10.000]
+uiAchDesc_digs_10000	[Baue 10.000 Mal Material ab.]
+uiAch_fish_kavor	[Kavor]
+uiAchDesc_fish_kavor	[Fange einen Kavor.]
+uiAch_fish_drux	[Drux]
+uiAchDesc_fish_drux	[Fange einen Drux.]
+uiAch_fish_skirr	[Skirr]
+uiAchDesc_fish_skirr	[Fange einen Skirr.]
+uiAch_fish_trik	[Trik]
+uiAchDesc_fish_trik	[Fange einen Trik.]
+uiAch_fish_vornek	[Vornek]
+uiAchDesc_fish_vornek	[Fange einen Vornek.]
+uiAch_fish_zurex	[Zurex]
+uiAchDesc_fish_zurex	[Fange einen Zurex.]
+uiAch_fish_kaldr	[Kaldr]
+uiAchDesc_fish_kaldr	[Fange einen Kaldr.]
+uiAch_fish_skorvax	[Skorvax]
+uiAchDesc_fish_skorvax	[Fange einen Skorvax.]
+uiAch_fish_catch_1	[Fische gefangen: 1]
+uiAchDesc_fish_catch_1	[Fange 1 Fisch.]
+uiAch_fish_catch_25	[Fische gefangen: 25]
+uiAchDesc_fish_catch_25	[Fange 25 Fische.]
+uiAch_fish_catch_100	[Fische gefangen: 100]
+uiAchDesc_fish_catch_100	[Fange 100 Fische.]
+uiAch_fish_catch_500	[Fische gefangen: 500]
+uiAchDesc_fish_catch_500	[Fange 500 Fische.]
+uiAch_fish_quality_100	[Fischqualität: 100]
+uiAchDesc_fish_quality_100	[Fange einen Fisch mit der Qualität 100.]
+uiAch_fish_quality_150	[Fischqualität: 150]
+uiAchDesc_fish_quality_150	[Fange einen Fisch mit der Qualität 150.]
+uiAch_fish_quality_200	[Fischqualität: 200]
+uiAchDesc_fish_quality_200	[Fange einen Fisch mit der Qualität 200.]
+uiAch_fish_quality_250	[Fischqualität: 250]
+uiAchDesc_fish_quality_250	[Fange einen Fisch mit der Qualität 250.]
+uiAch_fish_arrowfish	[Pfeilfisch]
+uiAchDesc_fish_arrowfish	[Fange einen Pfeilfisch.]
+uiAch_fish_stingfish	[Stichfisch]
+uiAchDesc_fish_stingfish	[Fange einen Stichfisch.]
+uiAch_all_fish	[Alle Fische von Atys]
+uiAchDesc_all_fish	[Fange jede Fischart in Atys.]
+uiAch_fame_fyros_100	[Fyros: Ruf 100]
+uiAchDesc_fame_fyros_100	[Erreiche 100 Ruf bei den Fyros.]
+uiAch_fame_matis_100	[Matis: Ruf 100]
+uiAchDesc_fame_matis_100	[Erreiche 100 Ruf bei den Matis.]
+uiAch_fame_tryker_100	[Tryker: Ruf 100]
+uiAchDesc_fame_tryker_100	[Erreiche 100 Ruf bei den Tryker.]
+uiAch_fame_zorai_100	[Zoraï: Ruf 100]
+uiAchDesc_fame_zorai_100	[Erreiche 100 Ruf bei den Zoraï.]
+uiAch_fame_kami_100	[Kami: Ruf 100]
+uiAchDesc_fame_kami_100	[Erreiche 100 Ruf bei den Kami.]
+uiAch_fame_karavan_100	[Karavan: Ruf 100]
+uiAchDesc_fame_karavan_100	[Erreiche 100 Ruf bei der Karavan.]
+uiAch_fame_nations_100	[Verbündeter der Nationen]
+uiAchDesc_fame_nations_100	[Erreiche 100 Ruf bei den Fyros, Matis, Tryker und Zoraï.]
+uiAch_fame_all_100	[Verbündeter von Atys]
+uiAchDesc_fame_all_100	[Erreiche 100 Ruf bei den vier Nationen, den Kami und der Karavan.]
+uiAch_tribes_burning_desert	[Stämme: Brennende Wüste]
+uiAchDesc_tribes_burning_desert	[Erreiche den höchsten erlaubten Ruf bei jedem Stamm der Brennenden Wüste.]
+uiAch_tribes_verdant_heights	[Stämme: Grüne Anhöhen]
+uiAchDesc_tribes_verdant_heights	[Erreiche den höchsten erlaubten Ruf bei jedem Stamm der Grünen Anhöhen.]
+uiAch_tribes_aeden_aqueous	[Stämme: Aeden Aqueous]
+uiAchDesc_tribes_aeden_aqueous	[Erreiche den höchsten erlaubten Ruf bei jedem Stamm von Aeden Aqueous.]
+uiAch_tribes_witherings	[Stämme: Verdorrende Lande]
+uiAchDesc_tribes_witherings	[Erreiche den höchsten erlaubten Ruf bei jedem Stamm der Verdorrenden Lande.]
+uiAch_tribes_prime_roots	[Stämme: Urwurzeln]
+uiAchDesc_tribes_prime_roots	[Erreiche den höchsten erlaubten Ruf bei jedem Stamm der Urwurzeln.]
+uiAch_tribes_nexus	[Stämme: Nexus]
+uiAchDesc_tribes_nexus	[Erreiche den höchsten erlaubten Ruf bei jedem Stamm des Nexus.]
+uiAch_tribes_all	[Freund aller Stämme]
+uiAchDesc_tribes_all	[Erreiche den höchsten erlaubten Ruf bei jedem Stamm von Atys.]
+uiAch_npcboss_aen	[Aen besiegt]
+uiAchDesc_npcboss_aen	[Besiege Aen, den Boss der Fyros.]
+uiAch_npcboss_sirgio	[Sirgio besiegt]
+uiAchDesc_npcboss_sirgio	[Besiege Sirgio, den Boss der Matis.]
+uiAch_npcboss_lixie	[Lixie besiegt]
+uiAchDesc_npcboss_lixie	[Besiege Lixie, den Boss der Tryker.]
+uiAch_npcboss_pei	[Pei-Ziao besiegt]
+uiAchDesc_npcboss_pei	[Besiege Pei-Ziao, den Boss der Zoraï.]
+uiAch_named_burning_desert	[Benannte Kreaturen: Brennende Wüste]
+uiAchDesc_named_burning_desert	[Besiege jede benannte Kreatur der Brennenden Wüste.]
+uiAch_named_verdant_heights	[Benannte Kreaturen: Grüne Anhöhen]
+uiAchDesc_named_verdant_heights	[Besiege jede benannte Kreatur der Grünen Anhöhen.]
+uiAch_named_aeden_aqueous	[Benannte Kreaturen: Aeden Aqueous]
+uiAchDesc_named_aeden_aqueous	[Besiege jede benannte Kreatur von Aeden Aqueous.]
+uiAch_named_witherings	[Benannte Kreaturen: Verdorrende Lande]
+uiAchDesc_named_witherings	[Besiege jede benannte Kreatur der Verdorrenden Lande.]
+uiAch_named_prime_roots	[Benannte Kreaturen: Urwurzeln]
+uiAchDesc_named_prime_roots	[Besiege jede benannte Kreatur der Urwurzeln.]
+uiAch_named_all	[Alle benannten Kreaturen]
+uiAchDesc_named_all	[Besiege jede benannte Kreatur von Atys.]
+uiAch_bosses_burning_desert	[Bosse: Brennende Wüste]
+uiAchDesc_bosses_burning_desert	[Besiege jeden Boss der Brennenden Wüste.]
+uiAch_bosses_verdant_heights	[Bosse: Grüne Anhöhen]
+uiAchDesc_bosses_verdant_heights	[Besiege jeden Boss der Grünen Anhöhen.]
+uiAch_bosses_aeden_aqueous	[Bosse: Aeden Aqueous]
+uiAchDesc_bosses_aeden_aqueous	[Besiege jeden Boss von Aeden Aqueous.]
+uiAch_bosses_witherings	[Bosse: Verdorrende Lande]
+uiAchDesc_bosses_witherings	[Besiege jeden Boss der Verdorrenden Lande.]
+uiAch_bosses_prime_roots	[Bosse: Urwurzeln]
+uiAchDesc_bosses_prime_roots	[Besiege jeden Boss der Urwurzeln.]
+uiAch_bosses_all	[Alle Bosse]
+uiAchDesc_bosses_all	[Besiege jeden Boss von Atys.]
+uiAch_kills_100	[Besiegte Kreaturen: 100]
+uiAchDesc_kills_100	[Besiege 100 Kreaturen.]
+uiAch_kills_1000	[Besiegte Kreaturen: 1.000]
+uiAchDesc_kills_1000	[Besiege 1.000 Kreaturen.]
+uiAch_kills_5000	[Besiegte Kreaturen: 5.000]
+uiAchDesc_kills_5000	[Besiege 5.000 Kreaturen.]
+uiAch_kills_10000	[Besiegte Kreaturen: 10.000]
+uiAchDesc_kills_10000	[Besiege 10.000 Kreaturen.]
+uiAch_kills_20000	[Besiegte Kreaturen: 20.000]
+uiAchDesc_kills_20000	[Besiege 20.000 Kreaturen.]
+uiAch_goo_fodder	[Goo-Futter]
+uiAchDesc_goo_fodder	[Werde 100 Mal vom Goo getötet.]
+uiAch_node_fodder	[Knotenfutter]
+uiAchDesc_node_fodder	[Werde 100 Mal von einer Quelle getötet, aus der du gerade abbaust.]
+uiAch_back_too_soon	[Zu früh zurück]
+uiAchDesc_back_too_soon	[Stirb innerhalb von 10 Sekunden nach einer Wiederbelebung oder einem Respawn.]
+uiAch_deaths_bane	[Bezwinger des Todes]
+uiAchDesc_deaths_bane	[Erreiche die maximale Todesstrafe.]
+uiAch_frequent_flyer	[Vielflieger]
+uiAchDesc_frequent_flyer	[Werde 100 Mal von anderen Homins wiederbelebt.]
+uiAch_lifegiver	[Lebensspender]
+uiAchDesc_lifegiver	[Belebe 100 Homins wieder.]
+uiAch_lifegiver_of_atys	[Lebensspender von Atys]
+uiAchDesc_lifegiver_of_atys	[Heile andere Homins insgesamt um 25.000.000 Trefferpunkte.]
+uiAch_kitin_snack	[Kitin-Snack]
+uiAchDesc_kitin_snack	[Werde von einem Kitin getötet, ohne eine Waffe in der Hand zu halten.]
+uiAch_humbled	[Gedemütigter]
+uiAchDesc_humbled	[Werde von einer Kreatur getötet, deren Stufe mindestens 200 unter deiner besten Fertigkeit liegt.]
+uiAch_bare_brawler	[Rüstungsloser Kämpfer]
+uiAchDesc_bare_brawler	[Besiege einen Boss, ohne eine Rüstung zu tragen.]
+uiAch_duellist	[Duellant]
+uiAchDesc_duellist	[Besiege einen anderen Homin im Fraktions-PvP.]
+uiAch_warmonger	[Kriegstreiber]
+uiAchDesc_warmonger	[Besiege 100 Homins im Fraktions-PvP.]
+uiAch_kamis_displeasure	[Zorn der Kami]
+uiAchDesc_kamis_displeasure	[Erzürne die Kami eines Vorkommens, bis sie dich bestrafen.]
+uiAch_packers_bane	[Packer-Schreck]
+uiAchDesc_packers_bane	[Verliere ein Packtier durch eine explodierende oder giftige Quelle.]
+uiAch_clumsy_hands	[Ungeschickte Hände]
+uiAchDesc_clumsy_hands	[Scheitere 100 Mal beim Herstellen.]
+uiAch_supreme_gatherer	[Höchster Sammler]
+uiAchDesc_supreme_gatherer	[Ernte jedes Material aus jedem höchsten Vorkommen in Qualität 250.]
+uiAch_teleporter	[Teleporter]
+uiAchDesc_teleporter	[Teleportiere dich 1.000 Mal.]
+uiAch_daydreamer	[Tagträumer]
+uiAchDesc_daydreamer	[Verbringe 100 Stunden abwesend (AFK).]
+uiAch_stable_master	[Stallmeister]
+uiAchDesc_stable_master	[Kaufe auf jedem Kontinent mit Stall ein Mektoub.]
+uiAch_seasoned_homin	[Erprobter Homin]
+uiAchDesc_seasoned_homin	[Sei zu allen vier Jahreszeiten auf Atys.]
+uiAch_battle_scholar	[Kampfgelehrter]
+uiAchDesc_battle_scholar	[Lerne alle Kampfaktionen, die ein Lehrer vermitteln kann.]
+uiAch_sap_scholar	[Saftgelehrter]
+uiAchDesc_sap_scholar	[Lerne alle Magieaktionen, die ein Lehrer vermitteln kann.]
+uiAch_forge_scholar	[Schmiedegelehrter]
+uiAchDesc_forge_scholar	[Lerne alle Handwerksaktionen, die ein Lehrer vermitteln kann.]
+uiAch_root_scholar	[Wurzelgelehrter]
+uiAchDesc_root_scholar	[Lerne alle Ernteaktionen, die ein Lehrer vermitteln kann.]
+uiAch_sage_of_atys	[Weiser von Atys]
+uiAchDesc_sage_of_atys	[Lerne alle Aktionen, die die Lehrer von Atys vermitteln können: Kampf, Magie, Handwerk und Ernte.]
+uiAch_ironclad	[Eisenpanzer]
+uiAchDesc_ironclad	[Trage eine schwere Rüstung komplett: jedes Teil in Qualität 250, höchster Klasse, hergestellt nach einem Plan hoher Qualität.]
+uiAch_swiftguard	[Schnellwächter]
+uiAchDesc_swiftguard	[Trage eine mittelschwere Rüstung komplett: jedes Teil in Qualität 250, höchster Klasse, hergestellt nach einem Plan hoher Qualität.]
+uiAch_swiftstep	[Leichtfuß]
+uiAchDesc_swiftstep	[Trage eine leichte Rüstung komplett: jedes Teil in Qualität 250, höchster Klasse, hergestellt nach einem Plan hoher Qualität.]
+uiAch_bejewelled	[Juwelenträger]
+uiAchDesc_bejewelled	[Trage einen kompletten Schmucksatz: jedes Schmuckstück in Qualität 250 und höchster Klasse, hergestellt nach einem Plan hoher Qualität.]
+uiAch_masters_touch	[Meisterhand]
+uiAchDesc_masters_touch	[Stelle einen Gegenstand der Qualität 250 her.]
+uiAch_rite_00_01	[Ritus: Die Truhe der Weisheit: Bernsteinwürfel]
+uiAchDesc_rite_00_01	[Schließe in der Enzyklopädie den Ritus ab: Die Truhe der Weisheit: Bernsteinwürfel.]
+uiAch_rite_01_06	[Ritus: Die Geographie von Atys: Der Majestätische Garten]
+uiAchDesc_rite_01_06	[Schließe in der Enzyklopädie den Ritus ab: Die Geographie von Atys: Der Majestätische Garten.]
+uiAch_rite_01_07	[Ritus: Die Geographie von Atys: Der Vergängliche Garten]
+uiAchDesc_rite_01_07	[Schließe in der Enzyklopädie den Ritus ab: Die Geographie von Atys: Der Vergängliche Garten.]
+uiAch_rite_01_13	[Ritus: Die Geographie von Atys: Die Städte der Einsicht]
+uiAchDesc_rite_01_13	[Schließe in der Enzyklopädie den Ritus ab: Die Geographie von Atys: Die Städte der Einsicht.]
+uiAch_rite_01_19	[Ritus: Die Geographie von Atys: Die Imperialen Dünen]
+uiAchDesc_rite_01_19	[Schließe in der Enzyklopädie den Ritus ab: Die Geographie von Atys: Die Imperialen Dünen.]
+uiAch_rite_01_27	[Ritus: Die Geographie von Atys: Der See der Freiheit]
+uiAchDesc_rite_01_27	[Schließe in der Enzyklopädie den Ritus ab: Die Geographie von Atys: Der See der Freiheit.]
+uiAch_rite_01_28	[Ritus: Die Geographie von Atys: Tautropfen]
+uiAchDesc_rite_01_28	[Schließe in der Enzyklopädie den Ritus ab: Die Geographie von Atys: Tautropfen.]
+uiAch_rite_02_01	[Ritus: Das Handwerk der Homins: Nahkampfwaffen]
+uiAchDesc_rite_02_01	[Schließe in der Enzyklopädie den Ritus ab: Das Handwerk der Homins: Nahkampfwaffen.]
+uiAch_rite_02_02	[Ritus: Das Handwerk der Homins: Fernwaffen und Munition]
+uiAchDesc_rite_02_02	[Schließe in der Enzyklopädie den Ritus ab: Das Handwerk der Homins: Fernwaffen und Munition.]
+uiAch_rite_02_03	[Ritus: Das Handwerk der Homins: Rüstung und Schilde]
+uiAchDesc_rite_02_03	[Schließe in der Enzyklopädie den Ritus ab: Das Handwerk der Homins: Rüstung und Schilde.]
+uiAch_rite_02_04	[Ritus: Das Handwerk der Homins: Schmuck]
+uiAchDesc_rite_02_04	[Schließe in der Enzyklopädie den Ritus ab: Das Handwerk der Homins: Schmuck.]
+uiAch_rite_02_05	[Ritus: Das Handwerk der Homins: Dolche]
+uiAchDesc_rite_02_05	[Schließe in der Enzyklopädie den Ritus ab: Das Handwerk der Homins: Dolche.]
+uiAch_rite_02_08	[Ritus: Das Handwerk der Homins: Streitkolben]
+uiAchDesc_rite_02_08	[Schließe in der Enzyklopädie den Ritus ab: Das Handwerk der Homins: Streitkolben.]
+uiAch_rite_02_12	[Ritus: Das Handwerk der Homins: Streitäxte]
+uiAchDesc_rite_02_12	[Schließe in der Enzyklopädie den Ritus ab: Das Handwerk der Homins: Streitäxte.]
+uiAch_rite_03_02	[Ritus: Die Stämme von Atys: Die Antikamis]
+uiAchDesc_rite_03_02	[Schließe in der Enzyklopädie den Ritus ab: Die Stämme von Atys: Die Antikamis.]
+uiAch_rite_03_03	[Ritus: Die Stämme von Atys: Die Rindengräber]
+uiAchDesc_rite_03_03	[Schließe in der Enzyklopädie den Ritus ab: Die Stämme von Atys: Die Rindengräber.]
+uiAch_rite_03_09	[Ritus: Die Stämme von Atys: Die Korsaren]
+uiAchDesc_rite_03_09	[Schließe in der Enzyklopädie den Ritus ab: Die Stämme von Atys: Die Korsaren.]
+uiAch_rite_03_38	[Ritus: Die Stämme von Atys: Die Schattenschmuggler]
+uiAchDesc_rite_03_38	[Schließe in der Enzyklopädie den Ritus ab: Die Stämme von Atys: Die Schattenschmuggler.]
+uiAch_rite_04_02	[Ritus: Die Rohstoffe von Atys: Holzknoten]
+uiAchDesc_rite_04_02	[Schließe in der Enzyklopädie den Ritus ab: Die Rohstoffe von Atys: Holzknoten.]
+uiAch_rite_04_06	[Ritus: Die Rohstoffe von Atys: Harz]
+uiAchDesc_rite_04_06	[Schließe in der Enzyklopädie den Ritus ab: Die Rohstoffe von Atys: Harz.]
+uiAch_rite_04_10	[Ritus: Die Rohstoffe von Atys: Rinde]
+uiAchDesc_rite_04_10	[Schließe in der Enzyklopädie den Ritus ab: Die Rohstoffe von Atys: Rinde.]
+uiAch_rite_04_12	[Ritus: Die Rohstoffe von Atys: Essen]
+uiAchDesc_rite_04_12	[Schließe in der Enzyklopädie den Ritus ab: Die Rohstoffe von Atys: Essen.]
+uiAch_rite_04_20	[Ritus: Die Rohstoffe von Atys: Zoraï und Dschungelmaterial]
+uiAchDesc_rite_04_20	[Schließe in der Enzyklopädie den Ritus ab: Die Rohstoffe von Atys: Zoraï und Dschungelmaterial.]
+uiAch_rite_04_22	[Ritus: Die Rohstoffe von Atys: Tryker und Seenmaterial]
+uiAchDesc_rite_04_22	[Schließe in der Enzyklopädie den Ritus ab: Die Rohstoffe von Atys: Tryker und Seenmaterial.]
+uiAch_rite_05_01	[Ritus: Die Kreaturen von Atys: Arma]
+uiAchDesc_rite_05_01	[Schließe in der Enzyklopädie den Ritus ab: Die Kreaturen von Atys: Arma.]
+uiAch_rite_05_02	[Ritus: Die Kreaturen von Atys: Bodoc]
+uiAchDesc_rite_05_02	[Schließe in der Enzyklopädie den Ritus ab: Die Kreaturen von Atys: Bodoc.]
+uiAch_rite_05_12	[Ritus: Die Kreaturen von Atys: Bawaab]
+uiAchDesc_rite_05_12	[Schließe in der Enzyklopädie den Ritus ab: Die Kreaturen von Atys: Bawaab.]
+uiAch_rite_05_21	[Ritus: Die Kreaturen von Atys: Arana]
+uiAchDesc_rite_05_21	[Schließe in der Enzyklopädie den Ritus ab: Die Kreaturen von Atys: Arana.]
+uiAch_rite_05_24	[Ritus: Die Kreaturen von Atys: Izam]
+uiAchDesc_rite_05_24	[Schließe in der Enzyklopädie den Ritus ab: Die Kreaturen von Atys: Izam.]
+uiAch_rite_05_29	[Ritus: Die Kreaturen von Atys: Slaveni]
+uiAchDesc_rite_05_29	[Schließe in der Enzyklopädie den Ritus ab: Die Kreaturen von Atys: Slaveni.]
+uiAch_rite_05_33	[Ritus: Die Kreaturen von Atys: Clopper]
+uiAchDesc_rite_05_33	[Schließe in der Enzyklopädie den Ritus ab: Die Kreaturen von Atys: Clopper.]
+uiAch_rite_05_34	[Ritus: Die Kreaturen von Atys: Goari]
+uiAchDesc_rite_05_34	[Schließe in der Enzyklopädie den Ritus ab: Die Kreaturen von Atys: Goari.]
+uiAch_rite_05_36	[Ritus: Die Kreaturen von Atys: Ragus]
+uiAchDesc_rite_05_36	[Schließe in der Enzyklopädie den Ritus ab: Die Kreaturen von Atys: Ragus.]
+uiAch_rite_05_39	[Ritus: Die Kreaturen von Atys: Varinx]
+uiAchDesc_rite_05_39	[Schließe in der Enzyklopädie den Ritus ab: Die Kreaturen von Atys: Varinx.]
+uiAch_rite_05_41	[Ritus: Die Kreaturen von Atys: Javing]
+uiAchDesc_rite_05_41	[Schließe in der Enzyklopädie den Ritus ab: Die Kreaturen von Atys: Javing.]
+uiAch_rite_05_44	[Ritus: Die Kreaturen von Atys: Jugula]
+uiAchDesc_rite_05_44	[Schließe in der Enzyklopädie den Ritus ab: Die Kreaturen von Atys: Jugula.]
+uiAch_rite_06_06	[Ritus: Die Kitins: Kiban]
+uiAchDesc_rite_06_06	[Schließe in der Enzyklopädie den Ritus ab: Die Kitins: Kiban.]
+uiAch_rite_06_08	[Ritus: Die Kitins: Kincher]
+uiAchDesc_rite_06_08	[Schließe in der Enzyklopädie den Ritus ab: Die Kitins: Kincher.]
+uiAch_rite_06_09	[Ritus: Die Kitins: Kizoar]
+uiAchDesc_rite_06_09	[Schließe in der Enzyklopädie den Ritus ab: Die Kitins: Kizoar.]
+uiAch_rite_06_13	[Ritus: Die Kitins: Kitins auf dem Fyros-Kontinent]
+uiAchDesc_rite_06_13	[Schließe in der Enzyklopädie den Ritus ab: Die Kitins: Kitins auf dem Fyros-Kontinent.]
+uiAch_rite_06_14	[Ritus: Die Kitins: Kitins auf dem Tryker-Kontinent]
+uiAchDesc_rite_06_14	[Schließe in der Enzyklopädie den Ritus ab: Die Kitins: Kitins auf dem Tryker-Kontinent.]
+uiAch_rite_06_18	[Ritus: Die Kitins: Kitin-Invasionen]
+uiAchDesc_rite_06_18	[Schließe in der Enzyklopädie den Ritus ab: Die Kitins: Kitin-Invasionen.]
+uiAch_rite_07_04	[Ritus: Die Kamis: Kamis und Fyros]
+uiAchDesc_rite_07_04	[Schließe in der Enzyklopädie den Ritus ab: Die Kamis: Kamis und Fyros.]
+uiAch_rite_07_05	[Ritus: Die Kamis: Kamis und Tryker]
+uiAchDesc_rite_07_05	[Schließe in der Enzyklopädie den Ritus ab: Die Kamis: Kamis und Tryker.]
+uiAch_rite_08_04	[Ritus: Die Karavan: Die Karavan und die Fyros]
+uiAchDesc_rite_08_04	[Schließe in der Enzyklopädie den Ritus ab: Die Karavan: Die Karavan und die Fyros.]
+uiAch_rite_08_11	[Ritus: Die Karavan: Karavan und die Stämme]
+uiAchDesc_rite_08_11	[Schließe in der Enzyklopädie den Ritus ab: Die Karavan: Karavan und die Stämme.]
+uiAch_rite_08_16	[Ritus: Die Karavan: Karavan Story 1]
+uiAchDesc_rite_08_16	[Schließe in der Enzyklopädie den Ritus ab: Die Karavan: Karavan Story 1.]
+uiAch_rite_09_01	[Ritus: Die Matis: Die Matis und die Zoraï]
+uiAchDesc_rite_09_01	[Schließe in der Enzyklopädie den Ritus ab: Die Matis: Die Matis und die Zoraï.]
+uiAch_rite_09_09	[Ritus: Die Matis: Matis-Geschichte: Exil]
+uiAchDesc_rite_09_09	[Schließe in der Enzyklopädie den Ritus ab: Die Matis: Matis-Geschichte: Exil.]
+uiAch_rite_09_19	[Ritus: Die Matis: Matis Story 4]
+uiAchDesc_rite_09_19	[Schließe in der Enzyklopädie den Ritus ab: Die Matis: Matis Story 4.]
+uiAch_rite_10_10	[Ritus: Die Zoraï: Zoraï-Geschichte: der Neubeginn]
+uiAchDesc_rite_10_10	[Schließe in der Enzyklopädie den Ritus ab: Die Zoraï: Zoraï-Geschichte: der Neubeginn.]
+uiAch_rite_10_11	[Ritus: Die Zoraï: Zoraï-Kultur: Religion]
+uiAchDesc_rite_10_11	[Schließe in der Enzyklopädie den Ritus ab: Die Zoraï: Zoraï-Kultur: Religion.]
+uiAch_rite_11_10	[Ritus: Die Fyros: Fyros-Geschichte: Der Neubeginn]
+uiAchDesc_rite_11_10	[Schließe in der Enzyklopädie den Ritus ab: Die Fyros: Fyros-Geschichte: Der Neubeginn.]
+uiAch_rite_11_17	[Ritus: Die Fyros: Fyros Story 2]
+uiAchDesc_rite_11_17	[Schließe in der Enzyklopädie den Ritus ab: Die Fyros: Fyros Story 2.]
+uiAch_rite_12_04	[Ritus: Die Tryker: Tryker und Zoraï]
+uiAchDesc_rite_12_04	[Schließe in der Enzyklopädie den Ritus ab: Die Tryker: Tryker und Zoraï.]
+uiAch_rite_12_10	[Ritus: Die Tryker: Tryker-Geschichte: Der Neubeginn]
+uiAchDesc_rite_12_10	[Schließe in der Enzyklopädie den Ritus ab: Die Tryker: Tryker-Geschichte: Der Neubeginn.]
+uiAch_ritualist_of_atys	[Ritualist von Atys]
+uiAchDesc_ritualist_of_atys	[Schließe jeden Ritus der Enzyklopädie ab.]
+uiAch_peak_fyros	[Gipfel: Brennende Wüste]
+uiAchDesc_peak_fyros	[Erreiche den höchsten begehbaren Punkt: Brennende Wüste.]
+uiAch_peak_matis	[Gipfel: Grüne Anhöhen]
+uiAchDesc_peak_matis	[Erreiche den höchsten begehbaren Punkt: Grüne Anhöhen.]
+uiAch_peak_tryker	[Gipfel: Aeden Aqueous]
+uiAchDesc_peak_tryker	[Erreiche den höchsten begehbaren Punkt: Aeden Aqueous.]
+uiAch_peak_zorai	[Gipfel: Verdorrende Lande]
+uiAchDesc_peak_zorai	[Erreiche den höchsten begehbaren Punkt: Verdorrende Lande.]
+uiAch_peak_route_gouffre	[Gipfel: Länder von Umbra]
+uiAchDesc_peak_route_gouffre	[Erreiche den höchsten begehbaren Punkt: Länder von Umbra.]
+uiAch_peak_terre	[Gipfel: Niemandsland]
+uiAchDesc_peak_terre	[Erreiche den höchsten begehbaren Punkt: Niemandsland.]
+uiAch_peak_bagne	[Gipfel: Abgrund von Ichor]
+uiAchDesc_peak_bagne	[Erreiche den höchsten begehbaren Punkt: Abgrund von Ichor.]
+uiAch_peak_sources	[Gipfel: Verbotene Quellen]
+uiAchDesc_peak_sources	[Erreiche den höchsten begehbaren Punkt: Verbotene Quellen.]
+uiAch_peak_nexus	[Gipfel: Kleiner Nexus]
+uiAchDesc_peak_nexus	[Erreiche den höchsten begehbaren Punkt: Kleiner Nexus.]
+uiAch_peak_corrupted_moor	[Gipfel: Verseuchte Heiden]
+uiAchDesc_peak_corrupted_moor	[Erreiche den höchsten begehbaren Punkt: Verseuchte Heiden.]
+uiAch_peak_old_lands	[Gipfel: Alte Lande]
+uiAchDesc_peak_old_lands	[Erreiche den höchsten begehbaren Punkt: Alte Lande.]
+uiAch_peaker	[Gipfelstürmer]
+uiAchDesc_peaker	[Erreiche den höchsten Punkt jedes Kontinents und jubel dort (/cheer).]
+uiAch_hovel_end_01	[Ketzers Hütte: Sackgasse 1]
+uiAchDesc_hovel_end_01	[Erreiche Sackgasse 1 von Ketzers Hütte.]
+uiAch_hovel_end_02	[Ketzers Hütte: Sackgasse 2]
+uiAchDesc_hovel_end_02	[Erreiche Sackgasse 2 von Ketzers Hütte.]
+uiAch_hovel_end_03	[Ketzers Hütte: Sackgasse 3]
+uiAchDesc_hovel_end_03	[Erreiche Sackgasse 3 von Ketzers Hütte.]
+uiAch_hovel_end_04	[Ketzers Hütte: Sackgasse 4]
+uiAchDesc_hovel_end_04	[Erreiche Sackgasse 4 von Ketzers Hütte.]
+uiAch_hovel_end_05	[Ketzers Hütte: Sackgasse 5]
+uiAchDesc_hovel_end_05	[Erreiche Sackgasse 5 von Ketzers Hütte.]
+uiAch_hovel_end_06	[Ketzers Hütte: Sackgasse 6]
+uiAchDesc_hovel_end_06	[Erreiche Sackgasse 6 von Ketzers Hütte.]
+uiAch_hovel_end_07	[Ketzers Hütte: Sackgasse 7]
+uiAchDesc_hovel_end_07	[Erreiche Sackgasse 7 von Ketzers Hütte.]
+uiAch_hovel_end_08	[Ketzers Hütte: Sackgasse 8]
+uiAchDesc_hovel_end_08	[Erreiche Sackgasse 8 von Ketzers Hütte.]
+uiAch_hovel_end_09	[Ketzers Hütte: Sackgasse 9]
+uiAchDesc_hovel_end_09	[Erreiche Sackgasse 9 von Ketzers Hütte.]
+uiAch_hovel_end_10	[Ketzers Hütte: Sackgasse 10]
+uiAchDesc_hovel_end_10	[Erreiche Sackgasse 10 von Ketzers Hütte.]
+uiAch_hovel_end_11	[Ketzers Hütte: Sackgasse 11]
+uiAchDesc_hovel_end_11	[Erreiche Sackgasse 11 von Ketzers Hütte.]
+uiAch_hovel_end_12	[Ketzers Hütte: Sackgasse 12]
+uiAchDesc_hovel_end_12	[Erreiche Sackgasse 12 von Ketzers Hütte.]
+uiAch_hovel_end_13	[Ketzers Hütte: Sackgasse 13]
+uiAchDesc_hovel_end_13	[Erreiche Sackgasse 13 von Ketzers Hütte.]
+uiAch_hovel_end_14	[Ketzers Hütte: Sackgasse 14]
+uiAchDesc_hovel_end_14	[Erreiche Sackgasse 14 von Ketzers Hütte.]
+uiAch_hovel_end_15	[Ketzers Hütte: Sackgasse 15]
+uiAchDesc_hovel_end_15	[Erreiche Sackgasse 15 von Ketzers Hütte.]
+uiAch_hovel_end_16	[Ketzers Hütte: Sackgasse 16]
+uiAchDesc_hovel_end_16	[Erreiche Sackgasse 16 von Ketzers Hütte.]
+uiAch_hovel_end_17	[Ketzers Hütte: Sackgasse 17]
+uiAchDesc_hovel_end_17	[Erreiche Sackgasse 17 von Ketzers Hütte.]
+uiAch_hovel_end_18	[Ketzers Hütte: Sackgasse 18]
+uiAchDesc_hovel_end_18	[Erreiche Sackgasse 18 von Ketzers Hütte.]
+uiAch_hovel_end_19	[Ketzers Hütte: Sackgasse 19]
+uiAchDesc_hovel_end_19	[Erreiche Sackgasse 19 von Ketzers Hütte.]
+uiAch_hovel_end_20	[Ketzers Hütte: Sackgasse 20]
+uiAchDesc_hovel_end_20	[Erreiche Sackgasse 20 von Ketzers Hütte.]
+uiAch_heretics_cartographer	[Kartograf von Ketzers Hütte]
+uiAchDesc_heretics_cartographer	[Erreiche jede Sackgasse von Ketzers Hütte.]
+uiAch_lair_walker	[Bauwanderer]
+uiAchDesc_lair_walker	[Bleibe 20 Minuten in der Kitinhöhle, ohne sie zu verlassen oder zu sterben.]
+uiAch_long_hauler	[Fernfahrer]
+uiAchDesc_long_hauler	[Reite von Fairhaven nach Pyr, ohne abzusteigen, zu sterben oder dich zu teleportieren.]
+uiAch_pilgrim_pyr	[Pilger: Pyr]
+uiAchDesc_pilgrim_pyr	[Besuche Pyr, solange keine deiner Fertigkeiten über Stufe 1 liegt.]
+uiAch_pilgrim_yrkanis	[Pilger: Yrkanis]
+uiAchDesc_pilgrim_yrkanis	[Besuche Yrkanis, solange keine deiner Fertigkeiten über Stufe 1 liegt.]
+uiAch_pilgrim_fairhaven	[Pilger: Fairhaven]
+uiAchDesc_pilgrim_fairhaven	[Besuche Fairhaven, solange keine deiner Fertigkeiten über Stufe 1 liegt.]
+uiAch_pilgrim_zora	[Pilger: Zora]
+uiAchDesc_pilgrim_zora	[Besuche Zora, solange keine deiner Fertigkeiten über Stufe 1 liegt.]
+uiAch_nimble_pilgrim	[Flinker Pilger]
+uiAchDesc_nimble_pilgrim	[Besuche Pyr, Yrkanis, Fairhaven und Zora, solange keine deiner Fertigkeiten über Stufe 1 liegt.]
+uiBuilderTitle	[Baumeister]
+uiBuilderTabNpc	[NPCs]
+uiBuilderTabItems	[Gegenstände]
+uiBuilderTabShop	[Laden und Optionen]
+uiBuilderNearby	[NPCs in der Nähe]
+uiBuilderRefresh	[Aktualisieren]
+uiBuilderSelected	[Gewählter NPC]
+uiBuilderName	[Name]
+uiBuilderRename	[Umbenennen]
+uiBuilderSheet	[Vorlage]
+uiBuilderChange	[Ändern]
+uiBuilderMove	[Verschieben]
+uiBuilderDelete	[Löschen]
+uiBuilderConfirmDelete	[Löschen bestätigen]
+uiBuilderInfo	[Info]
+uiBuilderPlaceNew	[Neuen NPC platzieren]
+uiBuilderPlace	[Platzieren]
+uiBuilderItems	[Gegenstände im Angebot]
+uiBuilderColSheet	[Vorlage]
+uiBuilderColQuality	[Qualität]
+uiBuilderColPrice	[Preis]
+uiBuilderColFaction	[Fraktion]
+uiBuilderColPoints	[Punkte]
+uiBuilderSet	[Setzen]
+uiBuilderRemove	[X]
+uiBuilderAddItem	[Gegenstand hinzufügen]
+uiBuilderAdd	[Hinzufügen]
+uiBuilderAltar	[Teleport-Altar]
+uiBuilderNone	[keine]
+uiBuilderNoSelection	[Kein NPC gewählt]
+uiBuilderEmptyField	[Ein Pflichtfeld ist leer]
+uiBuilderBadNumber	[Eine Zahl wird erwartet]
+uiBuilderConfirmDeleteMsg	[Klicke auf Löschen bestätigen, um %s zu löschen]
+uiBuilderMoreHidden	[(%d weitere nicht angezeigt)]
+uiBuilderSelectTarget	[Ziel wählen]
+uiBuilderTabLook	[Aussehen]
+uiBuilderLookFyros	[Fyros]
+uiBuilderLookMatis	[Matis]
+uiBuilderLookTryker	[Tryker]
+uiBuilderLookZorai	[Zorai]
+uiBuilderLookMale	[Männlich]
+uiBuilderLookFemale	[Weiblich]
+uiBuilderLookRandom	[Zufall]
+uiBuilderLookBody	[Körper]
+uiBuilderLookFaceView	[Gesicht]
+uiBuilderLookHeading	[Richtung]
+uiBuilderLookSetHeading	[Richtung setzen]
+uiBuilderLookPlaceNew	[Neuen NPC platzieren]
+uiBuilderLookApply	[Auf gewählten NPC anwenden]
+uiBuilderLookLoad	[Vom NPC neu laden]
+uiBuilderLookPosture	[Haltung]
+uiBuilderLookStand	[Stehend]
+uiBuilderLookSit	[Sitzend]
+uiBuilderLookRest	[Ruhend]
+uiBuilderLookSlot_hair	[Haare]
+uiBuilderLookSlot_hat	[Hut]
+uiBuilderLookSlot_chest	[Brust]
+uiBuilderLookSlot_arms	[Arme]
+uiBuilderLookSlot_hands	[Hände]
+uiBuilderLookSlot_legs	[Beine]
+uiBuilderLookSlot_feet	[Füße]
+uiBuilderLookSlot_right	[Rechte Hand]
+uiBuilderLookSlot_left	[Linke Hand]
+uiBuilderLookAllRaces	[Alle Völker]
+uiBuilderLookFyros	[Fyros]
+uiBuilderLookMatis	[Matis]
+uiBuilderLookTryker	[Tryker]
+uiBuilderLookZorai	[Zorai]
+uiBuilderLookCommon	[Allgemein / andere]
+uiBuilderLookAllTypes	[Alle Arten]
+uiBuilderLookLight	[Leicht]
+uiBuilderLookMedium	[Mittel]
+uiBuilderLookHeavy	[Schwer]
+uiBuilderLookAllQualities	[Alle Qualitäten]
+uiBuilderLookLow	[Niedrige Qualität]
+uiBuilderLookMediumQ	[Mittlere Qualität]
+uiBuilderLookHigh	[Hohe Qualität]
+uiBuilderDragRotate	[Drehen (ziehen zum Drehen)]
+uiBuilderDragMove	[Bewegen (ziehen zum Bewegen)]
+uiBuilderDragRotateOn	[Ziehmodus: drehen. Zieh den NPC, um ihn zu drehen (Umschalt: bewegen).]
+uiBuilderDragMoveOn	[Ziehmodus: bewegen. Zieh den NPC, um ihn zu bewegen (Umschalt: drehen).]
+uiBuilderEdit	[Ändern]
+uiBuilderFormItem	[Gegenstand]
+uiBuilderFormPaidWith	[Bezahlt mit]
+uiBuilderFormAmount	[Betrag]
+uiBuilderSaveChanges	[Änderungen speichern]
+uiBuilderFormNew	[Neuer Gegenstand]
+uiBuilderChangeItem	[Gegenstand ändern]
+uiBuilderItemHint	[Wähle rechts einen Gegenstand (oder gib sein Sheet ein), seine Qualität und die Bezahlung, dann Hinzufügen. Ändern in einer Zeile lädt den Gegenstand hierher. Ein Gegenstand kostet Dapper oder Fraktionspunkte.]
+uiBuilderPayStandard	[Dapper, Standardpreis]
+uiBuilderPayDappers	[Dapper, fester Preis]
+uiBuilderPayKami	[Kami-Fraktionspunkte]
+uiBuilderPayKaravan	[Karavan-Fraktionspunkte]
+uiBuilderPayFyros	[Fyros-Fraktionspunkte]
+uiBuilderPayMatis	[Matis-Fraktionspunkte]
+uiBuilderPayTryker	[Tryker-Fraktionspunkte]
+uiBuilderPayZorai	[Zorai-Fraktionspunkte]
+uiBuilderPayStandardShort	[Standardpreis]
+uiBuilderPriceDappers	[%s Dapper]
+uiBuilderPricePoints	[%s %s]
+uiBuilderNeedItem	[Wähle zuerst einen Gegenstand]
+uiBuilderNeedQuality	[Gib eine Qualität an (eine Zahl)]
+uiBuilderNeedAmount	[Gib den Betrag an (eine Zahl)]
+uiBuilderNotMerchant	[Kein Händler: füge unten einen Gegenstand hinzu, dann verkauft er ihn]
+uiBuilderMerchant	[Händler: verkauft %d Gegenstände (Handeln in seinem Menü)]
+uiBuilderFactionMerchant	[Fraktionshändler: verkauft %d Gegenstände für Fraktionspunkte]
+uiBuilderMerchantMixed	[Gegenstände für Fraktionspunkte verbergen die anderen: nur eine Preisart pro NPC]
+uiBuilderDoes	[Was dieser NPC tut]
+uiBuilderNothingYet	[Noch nichts: unten einen Dienst hinzufügen]
+uiBuilderAddService	[Dienst hinzufügen]
+uiBuilderSells	[Verkauft ein Standardsortiment]
+uiBuilderGuildCreator	[Spieler können eine Gilde gründen]
+uiBuilderMinFame	[Mindestruf %]
+uiBuilderPriceFactor	[Preisfaktor]
+uiBuilderBuys	[Kauft von Spielern]
+uiBuilderBuyFactor	[Faktor]
+uiBuilderAdvanced	[Erweitert]
+uiBuilderAdvancedHint	[Ein Chat-Parameter wie im World Editor, z. B. welcome:...]
+uiBuilderShopHint	[Dienste erscheinen im Menü des NPCs, sobald sie hinzugefügt sind. Die einzeln verkauften Gegenstände stehen auf dem Reiter Gegenstände. Ein Teleport-Altar braucht außerdem genau ein Teleport-Ticket unter seinen Verkaufsgegenständen (Reiter Gegenstände).]
+uiBuilderRaceAny	[Jede Rasse]
+uiBuilderGoods_larmor	[Leichte Rüstung]
+uiBuilderGoods_marmor	[Mittlere Rüstung]
+uiBuilderGoods_harmor	[Schwere Rüstung]
+uiBuilderGoods_shields	[Schilde]
+uiBuilderGoods_melee1h	[Einhändige Nahkampfwaffen]
+uiBuilderGoods_melee2h	[Zweihändige Nahkampfwaffen]
+uiBuilderGoods_melee	[Alle Nahkampfwaffen]
+uiBuilderGoods_bow	[Bögen]
+uiBuilderGoods_pistol	[Pistolen und Gewehre]
+uiBuilderGoods_range	[Alle Fernkampfwaffen]
+uiBuilderGoods_ammo	[Munition]
+uiBuilderGoods_jewel	[Schmuck]
+uiBuilderGoods_tool	[Werkzeuge]
+uiBuilderGoods_ctool	[Handwerkswerkzeuge]
+uiBuilderGoods_htool	[Erntewerkzeuge]
+uiBuilderGoods_hairm	[Friseur (männlich)]
+uiBuilderGoods_hairf	[Friseur (weiblich)]
+uiBuilderGoods_tattm	[Tätowierungen (männlich)]
+uiBuilderGoods_tattf	[Tätowierungen (weiblich)]
+uiBuilderGoods_stable	[Reittiere und Packtiere (Stall)]
+uiBuilderGoods_fight	[Kampfaktionen]
+uiBuilderGoods_magic	[Magieaktionen]
+uiBuilderGoods_craft	[Handwerksaktionen]
+uiBuilderGoods_harvest	[Ernteaktionen]
+uiBuilderLevel50	[Bis Stufe 50]
+uiBuilderLevel100	[Bis Stufe 100]
+uiBuilderLevel150	[Bis Stufe 150]
+uiBuilderLevel200	[Bis Stufe 200]
+uiBuilderLevel300	[Bis Stufe 300]
+uiBuilderLevel1	[Nur Stufe 1]
+uiBuilderLevelNone	[Keine Grenze]
+uiBuilderLineGuild	[Spieler können eine Gilde gründen]
+uiBuilderLineSells	[Verkauft: %s]
+uiBuilderLineAltar	[Teleport-Altar: %s]
+uiBuilderLineFame	[, Ruf %s%% oder mehr]
+uiBuilderLinePrice	[Preise x %s]
+uiBuilderLineBuys	[Kauft %s zu x %s]
+uiBuilderLineAdvanced	[Erweitert: %s]
+uiBuilderWho_kami	[Kami-Anhänger]
+uiBuilderWho_karavan	[Karavan-Anhänger]
+uiBuilderWho_kamiN	[Kami-Anhänger und Neutrale]
+uiBuilderWho_karavanN	[Karavan-Anhänger und Neutrale]
+uiBuilderWho_neutral	[Neutrale]
+uiBuilderFactionKami	[Kami]
+uiBuilderFactionKaravan	[Karavan]
+uiBuilderNeutralsNo	[Auch Neutrale: nein]
+uiBuilderNeutralsYes	[Auch Neutrale: ja]
+uiBuilderShopNeedRace	[Wähle eine Rasse für dieses Sortiment (Jede Rasse hat diesen Laden nicht)]
+uiBuilderShopAnyRaceOnly	[Dieses Sortiment gibt es nicht nach Rasse: wähle Jede Rasse]
+uiBuilderAlreadyThere	[Dieser NPC tut das schon]
+uiBuilderBadFame	[Der Mindestruf ist eine Zahl von 0 bis 100]
+uiBuilderLookNoItem	[Keiner]
+uiBuilderLookColour	[Farbe]
+uiBuilderLookModel	[Modell %d]
+uiBuilderLookPage	[Seite %d/%d]
+uiBuilderLookFace	[Gesichtszug %d]
+uiBuilderLookHeight	[Größe]
+uiBuilderLookTorso	[Oberkörper]
+uiBuilderLookArmsW	[Arme]
+uiBuilderLookLegsW	[Beine]
+uiBuilderLookBreast	[Brustgröße]
+uiBuilderLookEyes	[Augenfarbe]
+uiBuilderLookTattoo	[Tattoo]
+uiBuilderLookNoNames	[Keine Namensliste für dieses Volk]
+uiBuilderLookNoLook	[Aussehen beim Server angefragt, erneut klicken]
+uiBuilderLookLoadedSheet	[Aussehen der Sheet %s geladen; Anwenden macht daraus ein eigenes Aussehen]
+uiBuilderLookLoadedSheetNote	[Aussehen der Sheet %s geladen (kein Modell für:%s); Anwenden macht daraus ein eigenes Aussehen]
+uiBuilderLookSheetUnknown	[Sheet %s ist kein Kreatur-Sheet des Clients: die Vorschau zeigt ein Standardaussehen]
+uiBuilderLookFaceS	[Gesicht %d]
+uiBuilderLookTorsoS	[Torso]
+uiBuilderLookArmsWS	[Arme]
+uiBuilderLookLegsWS	[Beine]
+uiBuilderLookBreastS	[Brust]
+uiBuilderLookEyesS	[Augen]
+uiBuilderTabSaved	[Gespeicherte Looks]
+uiBuilderLookSave	[Look speichern]
+uiBuilderSavedUse	[Im Look-Tab verwenden]
+uiBuilderSavedSaved	[Look '%s' gespeichert]
+uiBuilderSavedReplaced	[Look '%s' gespeichert (hat den Look dieses Namens ersetzt)]
+uiBuilderSavedFail	[save/builder_looks.txt konnte nicht geschrieben werden]
+uiBuilderSavedConfirm	[Auf Löschen bestätigen klicken, um den Look '%s' zu löschen]
+uiBuilderSavedDeleted	[Look '%s' gelöscht]
+uiBuilderSavedRenamed	[Look in '%s' umbenannt]
+uiBuilderSavedExists	[Ein Look namens '%s' existiert bereits]
+uiBuilderSavedNone	[Kein Look in der Liste gewählt]
+uiBuilderSavedCount	[%d Looks]
+uiBuilderSavedUsed	[Look '%s' in den Look-Tab geladen]
+uiBuilderPickTitle	[Gegenstand wählen]
+uiBuilderFilter	[Filter]
+uiBuilderClear	[Leeren]
+uiBuilderCat_all	[Alle]
+uiBuilderCat_armour	[Rüstung]
+uiBuilderCat_weapons	[Waffen]
+uiBuilderCat_materials	[Materialien]
+uiBuilderCat_tools	[Werkzeuge]
+uiBuilderCat_jewels	[Schmuck]
+uiBuilderCat_consumables	[Verbrauchsgüter]
+uiBuilderCat_other	[Sonstiges]
+uiBuilderItemsFound	[%d Gegenstände]
+uiBuilderItemsCapped	[%d Gegenstände, die ersten %d werden gelistet]
+uiBuilderNoPreview	[Keine 3D-Vorschau für diesen Gegenstand]
+uiBuilderTabObjects	[Objekte]
+uiBuilderObjTitle	[Objekt wählen]
+uiBuilderObjPlace	[Hier platzieren]
+uiBuilderObjHint	[Wähle ein Objekt, dann setzt Hier platzieren es an deine Position, in deine Blickrichtung. Wähle es aus, um es wie einen NPC zu verschieben oder zu drehen.]
+uiBuilderObjFound	[%d Objekte]
+uiBuilderObjNone	[Kein Objekt gewählt: klicke eines in der Liste an]
+uiBuilderObjPlacing	['%s' wird hier platziert]
+uiBuilderObjNoPreview	[Keine 3D-Vorschau für dieses Objekt]
+uiBuilderObjCat_all	[Alle]
+uiBuilderObjCat_signs	[Schilder]
+uiBuilderObjCat_kami	[Kami]
+uiBuilderObjCat_karavan	[Karavan]
+uiBuilderObjCat_buildings	[Gebäude]
+uiBuilderObjCat_props	[Requisiten]
+uiBuilderObjCat_vegetation	[Vegetation]
+uiBuilderObjCat_effects	[Effekte]
+uiBuilderObjCat_event	[Ereignis]
+uiBuilderObjCat_rites	[Riten]
+uiBuilderObjCat_spires	[Spitzen]
+uiBuilderObjCat_corrupted	[Verderbtes Moor]
 
 // HASH_VALUE 61B58F8A6784D397
 // INDEX 6537
@@ -28397,65 +29343,73 @@ uiConfigSystemInfoVideoNotKnown	[Unbekannt: kein 3D-Treiber gestartet]
 // INDEX 6765
 uiConfigSystemInfoSoftwareRenderer	[%s (Software-Renderer)]
 
+
+uiTameKeep	[Behalten]
+
+uiTameRelease	[Freilassen]
+
+uiTameNotTameable	[&CHK&Diese Kreatur kann nicht gezähmt werden.]
+uiTamedCreatureName	[Gezähmter %name]
+uiCompanionTicketName	[%beast-Begleiter]
+
+mpstatTamingCalming	[Beruhigung]
+
+mpstatTamingQuickHands	[Flinke Hände]
+
+uittTamingStickCalming	[Beruhigung: erhöht die Chance, ein Tier zu zähmen, bei 100 um bis zu +8%.]
+
+uittTamingStickQuickHands	[Flinke Hände: verkürzt das Zähmen, bei 100 um bis zu 1,5 s.]
+
+uittTamingStickDurability	[Haltbarkeit: Jedes Zähmen nutzt den Stab ein wenig ab; ein robusterer Stab hält mehr Zähmversuche aus.]
+
+uittCompanion	[Begleiter]
+
+uimRenameCompanion	[Umbenennen]
+
+uimUnequipItem	[Ablegen]
+
+uimShowTamingStick	[STAB ZEIGEN]
+
+uimHideTamingStick	[WEGSTECKEN]
+
+uiRenameCompanionTitle	[Name des Begleiters]
+
+uihelpItemCompanion	[Begleiter: %companion_species\nName: %companion_name%companion_rows%companion_roles\n\n%cansell\n%desc%custom_text]
+uihelpCompanionRowLoot	[Beute: Stufe %level]
+uihelpCompanionRowHeal	[Heilung: Stufe %level]
+uihelpCompanionRowCare	[Pflege: Stufe %level]
+uihelpCompanionBeastLevel	[Stufe %level]
+
+uihelpTamingStickStats	[@{FFF9}Tiere bis:@{T10}@{FFFF}Stufe %maxlevel\n
+	@{FFF9}Wirkzeit:@{T10}@{FFFF}-%quick s\n
+	@{FFF9}Chance:@{T10}@{FFFF}+%steady%\n
+	@{FFF9}-%penalty% Chance für jede Stufe des Tieres über der Qualität des Stabs.\n]
+
+uihelpCompanionNoName	[(keiner)]
+
+uihelpCompanionRoles	[Aktive Rollen: %roles]
+
+uihelpCompanionNotCalled	[Nicht gerufen. Eine Stanza „Begleiter rufen“ ruft ihn herbei.]
+
+uihelpCompanionRoleNone	[keine]
+
+uihelpCompanionRoleLoot	[Beute]
+
+uihelpCompanionRoleHeal	[Heilung]
+
+uihelpCompanionRoleCare	[Pflege]
+
+uittCompanionRoleLoot	[Rolle Beute: Dein Begleiter läuft zu den Kadavern deiner Opfer und bringt dir deren Beute und Rohmaterialien.\nMit jeder Stufe sammelt er schneller (ein Gegenstand alle 1,2 s, bis hinunter zu einem alle 0,4 s) und holt auch aus größerer Entfernung (15 m, bis zu 20 m).\nEr steigt beim Plündern in Stufen auf. Die höchste Stufe hängt vom Tier ab.]
+
+uittCompanionRoleHeal	[Rolle Heilung: Dein Begleiter heilt deine Trefferpunkte, wenn du verletzt bist.\nMit jeder Stufe heilt er stärker, bis zu dem, was ein Heiler deiner Stufe auf seiner höchsten Stufe heilt. Ein stärkeres Tier heilt etwas mehr.\nEr steigt mit den Trefferpunkten, die er heilt, in Stufen auf. Die höchste Stufe hängt vom Tier ab.]
+
+uittCompanionRoleCare	[Rolle Pflege: Während du an einer Sammelquelle extrahierst, kümmert sich dein Begleiter um sie und erhöht ihre Haltbarkeit und Stabilität.\nMit jeder Stufe wird seine Pflege stärker (3, bis zu 9 pro Pflege) und häufiger (alle 3 s, bis hinunter zu alle 2 s). Auch deine eigene Sammelfertigkeit zählt.\nEr steigt mit jeder Pflege in Stufen auf. Die höchste Stufe hängt vom Tier ab.]
+
+uittCompanionCatchUp	[Lernt schnell]
+
 // HASH_VALUE 9C400C3175CBFD87
 // INDEX 6766
 msgNoCastWhileSwimming	[&CHK&Du kannst nicht angeln, während du schwimmst.]
-
-uiAch_fish_catch_1	[Fische gefangen: 1]
-uiAchDesc_fish_catch_1	[Fange 1 Fisch.]
-uiAch_fish_catch_25	[Fische gefangen: 25]
-uiAchDesc_fish_catch_25	[Fange 25 Fische.]
-uiAch_fish_catch_100	[Fische gefangen: 100]
-uiAchDesc_fish_catch_100	[Fange 100 Fische.]
-uiAch_fish_catch_500	[Fische gefangen: 500]
-uiAchDesc_fish_catch_500	[Fange 500 Fische.]
-uiAch_fish_quality_100	[Fischqualität: 100]
-uiAchDesc_fish_quality_100	[Fange einen Fisch mit der Qualität 100.]
-uiAch_fish_quality_150	[Fischqualität: 150]
-uiAchDesc_fish_quality_150	[Fange einen Fisch mit der Qualität 150.]
-uiAch_fish_quality_200	[Fischqualität: 200]
-uiAchDesc_fish_quality_200	[Fange einen Fisch mit der Qualität 200.]
-uiAch_fish_quality_250	[Fischqualität: 250]
-uiAchDesc_fish_quality_250	[Fange einen Fisch mit der Qualität 250.]
-uiAch_fish_arrowfish	[Pfeilfisch]
-uiAchDesc_fish_arrowfish	[Fange einen Pfeilfisch.]
-uiAch_fish_stingfish	[Stichfisch]
-uiAchDesc_fish_stingfish	[Fange einen Stichfisch.]
-uiAch_fish_kavor	[Kavor]
-uiAchDesc_fish_kavor	[Fange einen Kavor.]
-uiAch_fish_drux	[Drux]
-uiAchDesc_fish_drux	[Fange einen Drux.]
-uiAch_fish_skirr	[Skirr]
-uiAchDesc_fish_skirr	[Fange einen Skirr.]
-uiAch_fish_trik	[Trik]
-uiAchDesc_fish_trik	[Fange einen Trik.]
-uiAch_fish_vornek	[Vornek]
-uiAchDesc_fish_vornek	[Fange einen Vornek.]
-uiAch_fish_zurex	[Zurex]
-uiAchDesc_fish_zurex	[Fange einen Zurex.]
-uiAch_fish_kaldr	[Kaldr]
-uiAchDesc_fish_kaldr	[Fange einen Kaldr.]
-uiAch_fish_skorvax	[Skorvax]
-uiAchDesc_fish_skorvax	[Fange einen Skorvax.]
-uiAch_all_fish	[Alle Fische von Atys]
-uiAchDesc_all_fish	[Fange jede Fischart in Atys.]
-uiAchievements	[Erfolge]
-uiAchWindowTitle	[ERFOLGE]
-uiAchOverall	[Gesamt]
-uiAchUnlocked	[Freigeschaltet]
-uiAchCount	[%1 von %2 freigeschaltet]
-uiAchAnnounce	[Erfolg abgeschlossen: %1]
-uiAchUnlockedBy	[Freigeschaltet von %1]
-uiAchTitleAnnounce	[Titel freigeschaltet: %1]
-uiAchCompletedPopup	[Du hast den Erfolg „%1“ abgeschlossen]
-uiAchCatchUp	[%1 Erfolge aus deinen früheren Abenteuern freigeschaltet.]
-uiAchCat_general	[Allgemein]
-uiAchCat_exploration	[Erkundung]
-uiAchCat_skills	[Fertigkeiten]
-uiAchCat_occupations	[Tätigkeiten]
-uiAchCat_fame	[Ruf]
-uiAchCat_hunting	[Jagd]
-uiAchCat_death	[Tod und Leben]
 
 uiFishingFightSmallSluggish	[Fischkampf: kleiner traeger Fisch]
 
