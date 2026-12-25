@@ -21,6 +21,7 @@
     <STRUCT Name="3d">
       <ATOM Name="icon" Value="it_fishing_skirr.png"/>
       <ATOM Name="icon background" Value="bk_fyros.png"/>
+      <ATOM Name="text overlay" Value="SKIRR"/>
     </STRUCT>
   </STRUCT>
   <STRUCT/>
