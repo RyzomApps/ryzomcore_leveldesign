@@ -29214,41 +29214,23 @@ uittCompanionCatchUp	[Learns quickly]
 // INDEX 6766
 msgNoCastWhileSwimming	[&CHK&Impossible de pêcher lorsque vous nagez.]
 
-uiFishingFightSmallSluggish	[Fishing fight: small sluggish fish]
+uiFishingFightSmallSluggish	[Small, sluggish fish]
 
-uiFishingFightSmallNormal	[Fishing fight: small normal fish]
+uiFishingFightSmallNormal	[Small, normal fish]
 
-uiFishingFightSmallAgile	[Fishing fight: small agile fish]
+uiFishingFightSmallAgile	[Small, agile fish]
 
-uiFishingFightMediumSluggish	[Fishing fight: medium sluggish fish]
+uiFishingFightMediumSluggish	[Medium, sluggish fish]
 
-uiFishingFightMediumNormal	[Fishing fight: medium normal fish]
+uiFishingFightMediumNormal	[Medium, normal fish]
 
-uiFishingFightMediumAgile	[Fishing fight: medium agile fish]
+uiFishingFightMediumAgile	[Medium, agile fish]
 
-uiFishingFightBigSluggish	[Fishing fight: big sluggish fish]
+uiFishingFightBigSluggish	[Big, sluggish fish]
 
-uiFishingFightBigNormal	[Fishing fight: big normal fish]
+uiFishingFightBigNormal	[Big, normal fish]
 
-uiFishingFightBigAgile	[Fishing fight: big agile fish]
-
-uiFishingCueTired	[The fish is tired: reel in to land]
-
-uiFishingCueSnap	[The line is about to snap - give line!]
-
-uiFishingCueGive	[The fish pulls left: give line]
-
-uiFishingCueReel	[Reel in]
-
-uiFishingCueHold	[Hold the fish in the green]
-
-uiFishingLabelTension	[Line tension]
-
-uiFishingLabelTiredness	[Fish tiredness]
-
-uiFishingLabelShore	[SHORE]
-
-uiFishingLabelSea	[SEA]
+uiFishingFightBigAgile	[Big, agile fish]
 
 uiFishingLandedQuality	[Fish landed - quality]
 

@@ -27246,41 +27246,23 @@ uittCompanionCatchUp	[Learns quickly]
 // INDEX 6766
 msgNoCastWhileSwimming	[&CHK&泳ぎながら釣りはできません。]
 
-uiFishingFightSmallSluggish	[魚との戦い: 小さな鈍い魚]
+uiFishingFightSmallSluggish	[小さな鈍い魚]
 
-uiFishingFightSmallNormal	[魚との戦い: 小さな普通の魚]
+uiFishingFightSmallNormal	[小さな普通の魚]
 
-uiFishingFightSmallAgile	[魚との戦い: 小さな素早い魚]
+uiFishingFightSmallAgile	[小さな素早い魚]
 
-uiFishingFightMediumSluggish	[魚との戦い: 中くらいの鈍い魚]
+uiFishingFightMediumSluggish	[中くらいの鈍い魚]
 
-uiFishingFightMediumNormal	[魚との戦い: 中くらいの普通の魚]
+uiFishingFightMediumNormal	[中くらいの普通の魚]
 
-uiFishingFightMediumAgile	[魚との戦い: 中くらいの素早い魚]
+uiFishingFightMediumAgile	[中くらいの素早い魚]
 
-uiFishingFightBigSluggish	[魚との戦い: 大きな鈍い魚]
+uiFishingFightBigSluggish	[大きな鈍い魚]
 
-uiFishingFightBigNormal	[魚との戦い: 大きな普通の魚]
+uiFishingFightBigNormal	[大きな普通の魚]
 
-uiFishingFightBigAgile	[魚との戦い: 大きな素早い魚]
-
-uiFishingCueTired	[魚は疲れている: 巻き上げて捕まえよう]
-
-uiFishingCueSnap	[糸が切れそうだ - 糸を出せ!]
-
-uiFishingCueGive	[魚が左へ引いている: 糸を出せ]
-
-uiFishingCueReel	[巻き上げる]
-
-uiFishingCueHold	[魚を緑の範囲に保て]
-
-uiFishingLabelTension	[糸の張力]
-
-uiFishingLabelTiredness	[魚の疲労]
-
-uiFishingLabelShore	[岸]
-
-uiFishingLabelSea	[海]
+uiFishingFightBigAgile	[大きな素早い魚]
 
 uiFishingLandedQuality	[魚を捕まえた - 品質]
 
