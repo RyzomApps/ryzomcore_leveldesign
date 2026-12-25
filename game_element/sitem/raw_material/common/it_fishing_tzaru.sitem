@@ -15,6 +15,7 @@
     <STRUCT Name="3d">
       <ATOM Name="icon" Value="it_fishing_tzaru.png"/>
       <ATOM Name="icon background" Value="bk_zorai.png"/>
+      <ATOM Name="text overlay" Value="TZARU"/>
     </STRUCT>
   </STRUCT>
   <STRUCT/>

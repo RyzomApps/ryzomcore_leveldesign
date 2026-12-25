@@ -21,6 +21,7 @@
     <STRUCT Name="3d">
       <ATOM Name="icon" Value="it_fishing_silli.png"/>
       <ATOM Name="icon background" Value="bk_tryker.png"/>
+      <ATOM Name="text overlay" Value="SILLI"/>
     </STRUCT>
   </STRUCT>
   <STRUCT/>

@@ -15,6 +15,7 @@
     <STRUCT Name="3d">
       <ATOM Name="icon" Value="it_fishing_ulma.png"/>
       <ATOM Name="icon background" Value="bk_primes.png"/>
+      <ATOM Name="text overlay" Value="ULMA"/>
     </STRUCT>
   </STRUCT>
   <STRUCT/>

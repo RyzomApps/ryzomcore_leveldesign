@@ -15,6 +15,7 @@
     <STRUCT Name="3d">
       <ATOM Name="icon" Value="it_fishing_rynel.png"/>
       <ATOM Name="icon background" Value="bk_matis.png"/>
+      <ATOM Name="text overlay" Value="RYNEL"/>
     </STRUCT>
   </STRUCT>
   <STRUCT/>
