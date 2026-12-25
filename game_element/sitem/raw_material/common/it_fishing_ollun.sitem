@@ -4,6 +4,7 @@
   <PARENT Filename="_m0205.sitem"/>
   <STRUCT>
     <STRUCT Name="basics">
+      <ATOM Name="Drop or Sell" Value="true"/>
       <ATOM Name="name" Value="Ollun"/>
       <ATOM Name="Time to Equip In Ticks" Value="10"/>
     </STRUCT>
