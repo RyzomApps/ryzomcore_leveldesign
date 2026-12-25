@@ -7,6 +7,11 @@
       <ATOM Name="name" Value="Mokai"/>
       <ATOM Name="Time to Equip In Ticks" Value="10"/>
       <ATOM Name="Property 0" Value="fishing_bait"/>
+      <STRUCT Name="EquipmentInfo">
+        <ARRAY Name="EquipmentSlots">
+          <ATOM Name="left_hand" Value="Left Hand"/>
+        </ARRAY>
+      </STRUCT>
     </STRUCT>
     <STRUCT Name="mp">
       <ATOM Name="MpColor" Value="Violet"/>
