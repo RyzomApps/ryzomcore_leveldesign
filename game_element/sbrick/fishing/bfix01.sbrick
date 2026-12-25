@@ -12,7 +12,7 @@
     </STRUCT>
     <STRUCT Name="Client">
       <ATOM Name="Icon" Value="ico_fish_strike.png"/>
-      <ATOM Name="IconBack" Value="cp_back.png"/>
+      <ATOM Name="IconBack" Value="ef_back.png"/>
     </STRUCT>
     <STRUCT Name="Mandatory">
       <ATOM Name="f0" Value="BFISQ"/>
