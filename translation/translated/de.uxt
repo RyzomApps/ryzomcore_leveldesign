@@ -29411,41 +29411,23 @@ uittCompanionCatchUp	[Lernt schnell]
 // INDEX 6766
 msgNoCastWhileSwimming	[&CHK&Du kannst nicht angeln, während du schwimmst.]
 
-uiFishingFightSmallSluggish	[Fischkampf: kleiner traeger Fisch]
+uiFishingFightSmallSluggish	[Kleiner traeger Fisch]
 
-uiFishingFightSmallNormal	[Fischkampf: kleiner normaler Fisch]
+uiFishingFightSmallNormal	[Kleiner normaler Fisch]
 
-uiFishingFightSmallAgile	[Fischkampf: kleiner flinker Fisch]
+uiFishingFightSmallAgile	[Kleiner flinker Fisch]
 
-uiFishingFightMediumSluggish	[Fischkampf: mittlerer traeger Fisch]
+uiFishingFightMediumSluggish	[Mittlerer traeger Fisch]
 
-uiFishingFightMediumNormal	[Fischkampf: mittlerer normaler Fisch]
+uiFishingFightMediumNormal	[Mittlerer normaler Fisch]
 
-uiFishingFightMediumAgile	[Fischkampf: mittlerer flinker Fisch]
+uiFishingFightMediumAgile	[Mittlerer flinker Fisch]
 
-uiFishingFightBigSluggish	[Fischkampf: grosser traeger Fisch]
+uiFishingFightBigSluggish	[Grosser traeger Fisch]
 
-uiFishingFightBigNormal	[Fischkampf: grosser normaler Fisch]
+uiFishingFightBigNormal	[Grosser normaler Fisch]
 
-uiFishingFightBigAgile	[Fischkampf: grosser flinker Fisch]
-
-uiFishingCueTired	[Der Fisch ist muede: jetzt einholen und landen]
-
-uiFishingCueSnap	[Die Schnur reisst gleich - gib Schnur!]
-
-uiFishingCueGive	[Der Fisch zieht nach links: gib Schnur]
-
-uiFishingCueReel	[Einholen]
-
-uiFishingCueHold	[Halte den Fisch im gruenen Bereich]
-
-uiFishingLabelTension	[Schnurspannung]
-
-uiFishingLabelTiredness	[Muedigkeit des Fisches]
-
-uiFishingLabelShore	[UFER]
-
-uiFishingLabelSea	[SEE]
+uiFishingFightBigAgile	[Grosser flinker Fisch]
 
 uiFishingLandedQuality	[Fisch gelandet - Qualitaet]
 

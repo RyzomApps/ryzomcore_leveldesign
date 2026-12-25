@@ -29430,41 +29430,23 @@ uittCompanionCatchUp	[Aprende rápido]
 // INDEX 6766
 msgNoCastWhileSwimming	[&CHK&No puedes pescar mientras nadas.]
 
-uiFishingFightSmallSluggish	[Combate de pesca: pez pequeno lento]
+uiFishingFightSmallSluggish	[Pez pequeno, lento]
 
-uiFishingFightSmallNormal	[Combate de pesca: pez pequeno normal]
+uiFishingFightSmallNormal	[Pez pequeno, normal]
 
-uiFishingFightSmallAgile	[Combate de pesca: pez pequeno agil]
+uiFishingFightSmallAgile	[Pez pequeno, agil]
 
-uiFishingFightMediumSluggish	[Combate de pesca: pez mediano lento]
+uiFishingFightMediumSluggish	[Pez mediano, lento]
 
-uiFishingFightMediumNormal	[Combate de pesca: pez mediano normal]
+uiFishingFightMediumNormal	[Pez mediano, normal]
 
-uiFishingFightMediumAgile	[Combate de pesca: pez mediano agil]
+uiFishingFightMediumAgile	[Pez mediano, agil]
 
-uiFishingFightBigSluggish	[Combate de pesca: pez grande lento]
+uiFishingFightBigSluggish	[Pez grande, lento]
 
-uiFishingFightBigNormal	[Combate de pesca: pez grande normal]
+uiFishingFightBigNormal	[Pez grande, normal]
 
-uiFishingFightBigAgile	[Combate de pesca: pez grande agil]
-
-uiFishingCueTired	[El pez esta agotado: recoge para pescarlo]
-
-uiFishingCueSnap	[La linea esta a punto de romperse - da cuerda!]
-
-uiFishingCueGive	[El pez tira a la izquierda: da cuerda]
-
-uiFishingCueReel	[Recoge]
-
-uiFishingCueHold	[Manten el pez en el verde]
-
-uiFishingLabelTension	[Tension de la linea]
-
-uiFishingLabelTiredness	[Agotamiento del pez]
-
-uiFishingLabelShore	[ORILLA]
-
-uiFishingLabelSea	[MAR]
+uiFishingFightBigAgile	[Pez grande, agil]
 
 uiFishingLandedQuality	[Pez pescado - calidad]
 

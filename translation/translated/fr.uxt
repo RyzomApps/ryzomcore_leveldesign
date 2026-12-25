@@ -29419,41 +29419,23 @@ uittCompanionCatchUp	[Apprend vite]
 // INDEX 6766
 msgNoCastWhileSwimming	[&CHK&Impossible de pêcher lorsque vous nagez.]
 
-uiFishingFightSmallSluggish	[Combat de peche : petit poisson lent]
+uiFishingFightSmallSluggish	[Petit poisson lent]
 
-uiFishingFightSmallNormal	[Combat de peche : petit poisson normal]
+uiFishingFightSmallNormal	[Petit poisson normal]
 
-uiFishingFightSmallAgile	[Combat de peche : petit poisson agile]
+uiFishingFightSmallAgile	[Petit poisson agile]
 
-uiFishingFightMediumSluggish	[Combat de peche : poisson moyen lent]
+uiFishingFightMediumSluggish	[Poisson moyen lent]
 
-uiFishingFightMediumNormal	[Combat de peche : poisson moyen normal]
+uiFishingFightMediumNormal	[Poisson moyen normal]
 
-uiFishingFightMediumAgile	[Combat de peche : poisson moyen agile]
+uiFishingFightMediumAgile	[Poisson moyen agile]
 
-uiFishingFightBigSluggish	[Combat de peche : gros poisson lent]
+uiFishingFightBigSluggish	[Gros poisson lent]
 
-uiFishingFightBigNormal	[Combat de peche : gros poisson normal]
+uiFishingFightBigNormal	[Gros poisson normal]
 
-uiFishingFightBigAgile	[Combat de peche : gros poisson agile]
-
-uiFishingCueTired	[Le poisson est fatigue : moulinez pour le sortir de l'eau]
-
-uiFishingCueSnap	[La ligne va casser - donnez du fil !]
-
-uiFishingCueGive	[Le poisson tire a gauche : donnez du fil]
-
-uiFishingCueReel	[Moulinez]
-
-uiFishingCueHold	[Gardez le poisson dans le vert]
-
-uiFishingLabelTension	[Tension de la ligne]
-
-uiFishingLabelTiredness	[Fatigue du poisson]
-
-uiFishingLabelShore	[RIVE]
-
-uiFishingLabelSea	[MER]
+uiFishingFightBigAgile	[Gros poisson agile]
 
 uiFishingLandedQuality	[Poisson capture - qualite]
 

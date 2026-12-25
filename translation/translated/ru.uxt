@@ -29424,41 +29424,23 @@ uittCompanionCatchUp	[Быстро учится]
 // INDEX 6766
 msgNoCastWhileSwimming	[&CHK&Нельзя рыбачить, пока вы плывёте.]
 
-uiFishingFightSmallSluggish	[Борьба с рыбой: маленькая вялая рыба]
+uiFishingFightSmallSluggish	[Маленькая вялая рыба]
 
-uiFishingFightSmallNormal	[Борьба с рыбой: маленькая обычная рыба]
+uiFishingFightSmallNormal	[Маленькая обычная рыба]
 
-uiFishingFightSmallAgile	[Борьба с рыбой: маленькая быстрая рыба]
+uiFishingFightSmallAgile	[Маленькая быстрая рыба]
 
-uiFishingFightMediumSluggish	[Борьба с рыбой: средняя вялая рыба]
+uiFishingFightMediumSluggish	[Средняя вялая рыба]
 
-uiFishingFightMediumNormal	[Борьба с рыбой: средняя обычная рыба]
+uiFishingFightMediumNormal	[Средняя обычная рыба]
 
-uiFishingFightMediumAgile	[Борьба с рыбой: средняя быстрая рыба]
+uiFishingFightMediumAgile	[Средняя быстрая рыба]
 
-uiFishingFightBigSluggish	[Борьба с рыбой: большая вялая рыба]
+uiFishingFightBigSluggish	[Большая вялая рыба]
 
-uiFishingFightBigNormal	[Борьба с рыбой: большая обычная рыба]
+uiFishingFightBigNormal	[Большая обычная рыба]
 
-uiFishingFightBigAgile	[Борьба с рыбой: большая быстрая рыба]
-
-uiFishingCueTired	[Рыба устала: подтаскивайте, чтобы вытащить]
-
-uiFishingCueSnap	[Леска вот-вот порвётся - дайте леску!]
-
-uiFishingCueGive	[Рыба тянет влево: дайте леску]
-
-uiFishingCueReel	[Подтаскивайте]
-
-uiFishingCueHold	[Держите рыбу в зелёной зоне]
-
-uiFishingLabelTension	[Натяжение лески]
-
-uiFishingLabelTiredness	[Усталость рыбы]
-
-uiFishingLabelShore	[БЕРЕГ]
-
-uiFishingLabelSea	[МОРЕ]
+uiFishingFightBigAgile	[Большая быстрая рыба]
 
 uiFishingLandedQuality	[Рыба поймана - качество]
 
