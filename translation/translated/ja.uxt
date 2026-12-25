@@ -27246,24 +27246,6 @@ uittCompanionCatchUp	[Learns quickly]
 // INDEX 6766
 msgNoCastWhileSwimming	[&CHK&泳ぎながら釣りはできません。]
 
-uiFishingFightSmallSluggish	[小さな鈍い魚]
-
-uiFishingFightSmallNormal	[小さな普通の魚]
-
-uiFishingFightSmallAgile	[小さな素早い魚]
-
-uiFishingFightMediumSluggish	[中くらいの鈍い魚]
-
-uiFishingFightMediumNormal	[中くらいの普通の魚]
-
-uiFishingFightMediumAgile	[中くらいの素早い魚]
-
-uiFishingFightBigSluggish	[大きな鈍い魚]
-
-uiFishingFightBigNormal	[大きな普通の魚]
-
-uiFishingFightBigAgile	[大きな素早い魚]
-
 uiFishingLandedQuality	[魚を捕まえた - 品質]
 
 uiFishingCueStrike	[魚が食いついた - いま刺せ!]
