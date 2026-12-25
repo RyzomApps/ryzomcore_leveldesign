@@ -4,43 +4,43 @@
     <ARRAY Name="Items">
       <STRUCT Name="faelin">
         <ATOM Name="LootSet" Value="fishing_faelin.loot_set"/>
-        <ATOM Name="Probability" Value="22"/>
+        <ATOM Name="Probability" Value="18"/>
       </STRUCT>
       <STRUCT Name="norel">
         <ATOM Name="LootSet" Value="fishing_norel.loot_set"/>
-        <ATOM Name="Probability" Value="18"/>
+        <ATOM Name="Probability" Value="14"/>
       </STRUCT>
       <STRUCT Name="mirae">
         <ATOM Name="LootSet" Value="fishing_mirae.loot_set"/>
-        <ATOM Name="Probability" Value="15"/>
+        <ATOM Name="Probability" Value="12"/>
       </STRUCT>
       <STRUCT Name="darae">
         <ATOM Name="LootSet" Value="fishing_darae.loot_set"/>
-        <ATOM Name="Probability" Value="10"/>
+        <ATOM Name="Probability" Value="8"/>
       </STRUCT>
       <STRUCT Name="sylvi">
         <ATOM Name="LootSet" Value="fishing_sylvi.loot_set"/>
-        <ATOM Name="Probability" Value="15"/>
+        <ATOM Name="Probability" Value="9"/>
       </STRUCT>
       <STRUCT Name="ylma">
         <ATOM Name="LootSet" Value="fishing_ylma.loot_set"/>
-        <ATOM Name="Probability" Value="10"/>
+        <ATOM Name="Probability" Value="7"/>
       </STRUCT>
       <STRUCT Name="aelith">
         <ATOM Name="LootSet" Value="fishing_aelith.loot_set"/>
-        <ATOM Name="Probability" Value="4"/>
+        <ATOM Name="Probability" Value="11"/>
       </STRUCT>
       <STRUCT Name="vaelor">
         <ATOM Name="LootSet" Value="fishing_vaelor.loot_set"/>
-        <ATOM Name="Probability" Value="3"/>
+        <ATOM Name="Probability" Value="8"/>
       </STRUCT>
       <STRUCT Name="rynel">
         <ATOM Name="LootSet" Value="fishing_rynel.loot_set"/>
-        <ATOM Name="Probability" Value="2"/>
+        <ATOM Name="Probability" Value="7"/>
       </STRUCT>
       <STRUCT Name="thalor">
         <ATOM Name="LootSet" Value="fishing_thalor.loot_set"/>
-        <ATOM Name="Probability" Value="1"/>
+        <ATOM Name="Probability" Value="6"/>
       </STRUCT>
     </ARRAY>
   </STRUCT>

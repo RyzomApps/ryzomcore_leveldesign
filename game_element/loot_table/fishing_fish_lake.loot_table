@@ -4,43 +4,43 @@
     <ARRAY Name="Items">
       <STRUCT Name="lirra">
         <ATOM Name="LootSet" Value="fishing_lirra.loot_set"/>
-        <ATOM Name="Probability" Value="22"/>
+        <ATOM Name="Probability" Value="18"/>
       </STRUCT>
       <STRUCT Name="mibbo">
         <ATOM Name="LootSet" Value="fishing_mibbo.loot_set"/>
-        <ATOM Name="Probability" Value="18"/>
+        <ATOM Name="Probability" Value="14"/>
       </STRUCT>
       <STRUCT Name="dunni">
         <ATOM Name="LootSet" Value="fishing_dunni.loot_set"/>
-        <ATOM Name="Probability" Value="15"/>
+        <ATOM Name="Probability" Value="12"/>
       </STRUCT>
       <STRUCT Name="vessa">
         <ATOM Name="LootSet" Value="fishing_vessa.loot_set"/>
-        <ATOM Name="Probability" Value="10"/>
+        <ATOM Name="Probability" Value="8"/>
       </STRUCT>
       <STRUCT Name="vippa">
         <ATOM Name="LootSet" Value="fishing_vippa.loot_set"/>
-        <ATOM Name="Probability" Value="15"/>
+        <ATOM Name="Probability" Value="9"/>
       </STRUCT>
       <STRUCT Name="silli">
         <ATOM Name="LootSet" Value="fishing_silli.loot_set"/>
-        <ATOM Name="Probability" Value="10"/>
+        <ATOM Name="Probability" Value="7"/>
       </STRUCT>
       <STRUCT Name="ollun">
         <ATOM Name="LootSet" Value="fishing_ollun.loot_set"/>
-        <ATOM Name="Probability" Value="4"/>
+        <ATOM Name="Probability" Value="11"/>
       </STRUCT>
       <STRUCT Name="mirra">
         <ATOM Name="LootSet" Value="fishing_mirra.loot_set"/>
-        <ATOM Name="Probability" Value="3"/>
+        <ATOM Name="Probability" Value="8"/>
       </STRUCT>
       <STRUCT Name="rellin">
         <ATOM Name="LootSet" Value="fishing_rellin.loot_set"/>
-        <ATOM Name="Probability" Value="2"/>
+        <ATOM Name="Probability" Value="7"/>
       </STRUCT>
       <STRUCT Name="marro">
         <ATOM Name="LootSet" Value="fishing_marro.loot_set"/>
-        <ATOM Name="Probability" Value="1"/>
+        <ATOM Name="Probability" Value="6"/>
       </STRUCT>
     </ARRAY>
   </STRUCT>
