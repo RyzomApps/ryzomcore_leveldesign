@@ -9,13 +9,13 @@
       <ATOM Name="Time to Equip In Ticks" Value="10"/>
     </STRUCT>
     <STRUCT Name="mp">
+      <ATOM Name="Family" Value="Basic Fish"/>
       <ATOM Name="MpColor" Value="Beige"/>
       <ATOM Name="MaxQuality" Value="250"/>
       <ATOM Name="StatEnergy" Value="20"/>
     </STRUCT>
     <STRUCT Name="3d">
       <ATOM Name="icon" Value="it_fishing_mibbo.png"/>
-      <ATOM Name="icon background" Value="bk_tryker.png"/>
       <ATOM Name="text overlay" Value="MIBBO"/>
     </STRUCT>
   </STRUCT>
