@@ -4,6 +4,7 @@
     <STRUCT Name="basics">
       <ATOM Name="Drop or Sell" Value="false"/>
       <ATOM Name="Bulk" Value="0.5"/>
+      <ATOM Name="Property 0" Value="fishing_chum"/>
     </STRUCT>
     <STRUCT Name="mp">
       <ATOM Name="Family" Value="Timari Blood"/>
