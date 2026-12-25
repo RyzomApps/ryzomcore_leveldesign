@@ -8431,8 +8431,6 @@ ittamingstick	Taming Stick	a	the	Taming Sticks		the	A stick used to command the 
 
 it_fishing_rod	Fishing Rod	a	the	Fishing Rods		the	A simple rod for fishing in standing water.
 it_fishing_bait	Fishing Bait	a	the	Fishing Baits		the	A juicy larva used as fishing bait.
-it_fishing_arrowfish	Arrowfish	an	the	Arrowfish		the	A slender arrowfish, quick as the arrow it is named for.
-it_fishing_stingfish	Stingfish	a	the	Stingfish		the	A stingfish with sharp fins; handle it carefully.
 it_fishing_kavor	Kavor	a	the	Kavors		the	A hardy kavor of the deepest of the desert pools.
 it_fishing_drux	Drux	a	the	Druxes		the	A blunt-snouted drux that feeds on the bottom under shaded banks.
 it_fishing_skirr	Skirr	a	the	Skirrs		the	A tiny silver bait fish of the shallow desert water.

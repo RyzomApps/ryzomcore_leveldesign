@@ -8442,8 +8442,6 @@ _492D7196940D8206	iczts_2	Feiner Zoraï-Zähmstab	Feiner Zoraï-Zähmstab	Feiner
 _8AE969051BD8E1F2	iczts_3	Überlegener Zoraï-Zähmstab	Überlegener Zoraï-Zähmstab	Überlegener Zoraï-Zähmstab	Überlegene Zoraï-Zähmstäbe	Überlegene Zoraï-Zähmstäben	einige	die	ein	der	Ein Stab, um die Tiere von Atys zu beruhigen, nach Zoraï-Art gefertigt (hohe Qualität). Je näher seine Qualität an der Stufe des Tieres liegt, desto besser seine Chance; er lehnt Tiere ab, die mehr als 20 Stufen über seiner Qualität liegen.
 _A201B711B40C352E	it_fishing_rod	Angelrute	Angelrute	Angelrute	Angelruten	Angelruten	eine	die	eine	die	Eine einfache Angelrute zum Angeln an Angelstellen.
 _803EA12C9662CA51	it_fishing_bait	Angelköder	Angelköder	Angelköder	Angelköder	Angelködern	eine	dem	ein	der	Eine saftige Made als Angelköder.
-_38CBABC60CC96779	it_fishing_arrowfish	Pfeilfisch	Pfeilfisch	Pfeilfisch	Pfeilfische	Pfeilfischen	eine	die	ein	der	Ein schlanker Pfeilfisch, so schnell wie der Pfeil, der ihm den Namen gab.
-_585BDF32E0F202E9	it_fishing_stingfish	Stichfisch	Stichfisch	Stichfisch	Stichfische	Stichfischen	eine	die	ein	der	Ein Stichfisch mit scharfen Flossen; geh behutsam mit ihm um.
 _F88A45817688DDE9	it_fishing_kavor	Kavor	Kavor	Kavor	Kavore	Kavoren	eine	die	ein	der	Ein zäher Kavor aus den tiefsten Wassertümpeln der Wüste.
 _EA434A1CB05833D9	it_fishing_drux	Drux	Drux	Drux	Druxe	Druxen	eine	die	ein	der	Ein plumpnasiger Drux, der unter schattigen Ufern am Boden frisst.
 _D18FB298AD919625	it_fishing_skirr	Skirr	Skirr	Skirr	Skirre	Skirren	eine	die	ein	der	Ein winziger silbriger Köderfisch aus flachem Wüstenwasser.
