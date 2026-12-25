@@ -8427,8 +8427,6 @@ _0000000000000000	iczauwp	Zorai Light Panties	a	the	Zorai Light Panties		the
 _0000000000000000	iczauwv	Zorai Light Bra	a	the	Zorai Light Bras		the	
 _A201B711B40C352E	it_fishing_rod	Caña de pesca	una	la	Cañas de pesca		las	Una caña sencilla para pescar en aguas tranquilas.
 _803EA12C9662CA51	it_fishing_bait	Cebo de pesca	un	el	Cebos de pesca		los	Una larva jugosa usada como cebo de pesca.
-_38CBABC60CC96779	it_fishing_arrowfish	Pez flecha	un	el	Peces flecha		los	Un pez flecha esbelto, tan rápido como la flecha que le da nombre.
-_585BDF32E0F202E9	it_fishing_stingfish	Pez aguja	un	el	Peces aguja		los	Un pez aguja de aletas afiladas; mánupúlalo con cuidado.
 _F88A45817688DDE9	it_fishing_kavor	Kavor	un	el	Kavors		los	Un kavor resistente de las pozas más profundas del desierto.
 _EA434A1CB05833D9	it_fishing_drux	Drux	un	el	Druxes		los	Un drux de hocico romo que se alimenta en el fondo bajo las orillas sombreadas.
 _D18FB298AD919625	it_fishing_skirr	Skirr	un	el	Skirrs		los	Un pez cebo plateado y diminuto de las aguas someras del desierto.

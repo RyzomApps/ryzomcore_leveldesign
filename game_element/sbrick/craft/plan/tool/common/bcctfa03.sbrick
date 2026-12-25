@@ -13,11 +13,11 @@
       <STRUCT Name="Create">
         <ATOM Name="Crafted Item" Value="it_fishing_dish_desert.sitem"/>
         <ATOM Name="Nb built items" Value="1"/>
-        <ATOM Name="MP formula 1" Value="it_fishing_arrowfish.sitem"/>
+        <ATOM Name="MP formula 1" Value="it_fishing_kavor.sitem"/>
         <ATOM Name="Quantity formula 1" Value="2"/>
-        <ATOM Name="MP formula 2" Value="it_fishing_stingfish.sitem"/>
+        <ATOM Name="MP formula 2" Value="it_fishing_drux.sitem"/>
         <ATOM Name="Quantity formula 2" Value="2"/>
-        <ATOM Name="MP formula 3" Value="it_fishing_kavor.sitem"/>
+        <ATOM Name="MP formula 3" Value="it_fishing_skirr.sitem"/>
         <ATOM Name="Quantity formula 3" Value="1"/>
       </STRUCT>
     </STRUCT>

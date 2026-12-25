@@ -8427,8 +8427,6 @@ _9CF6CAFE1795D218	iczauwp	Zorai Light Panties	a	the	Zorai Light Panties		the
 _51212E5530CD9852	iczauwv	Zorai Light Bra	a	the	Zorai Light Bras		the	
 _A201B711B40C352E	it_fishing_rod	Fishing Rod	a	the	Fishing Rods		the	A simple rod for fishing in standing water.
 _803EA12C9662CA51	it_fishing_bait	Fishing Bait	a	the	Fishing Baits		the	A juicy larva used as fishing bait.
-_38CBABC60CC96779	it_fishing_arrowfish	Arrowfish	an	the	Arrowfish		the	A slender arrowfish, quick as the arrow it is named for.
-_585BDF32E0F202E9	it_fishing_stingfish	Stingfish	a	the	Stingfish		the	A stingfish with sharp fins; handle it carefully.
 _F88A45817688DDE9	it_fishing_kavor	Kavor	a	the	Kavors		the	A hardy kavor of the deepest of the desert pools.
 _EA434A1CB05833D9	it_fishing_drux	Drux	a	the	Druxes		the	A blunt-snouted drux that feeds on the bottom under shaded banks.
 _D18FB298AD919625	it_fishing_skirr	Skirr	a	the	Skirrs		the	A tiny silver bait fish of the shallow desert water.

@@ -8427,8 +8427,6 @@ _0000000000000000	iczauwp	Zorai Light Panties	a	the	Zorai Light Panties		the
 _0000000000000000	iczauwv	Zorai Light Bra	a	the	Zorai Light Bras		the	
 _A201B711B40C352E	it_fishing_rod	Canne à pêche	un	l'	Cannes à pêche	des	les	Une canne simple pour pêcher en eau calme.
 _803EA12C9662CA51	it_fishing_bait	Appât de pêche	un	l'	Appâts de pêche	des	les	Une larve juteuse utilisée comme appât de pêche.
-_38CBABC60CC96779	it_fishing_arrowfish	Poisson-flèche	un	le	Poissons-flèche	des	les	Un poisson-flèche élancé, aussi vif que la flèche dont il porte le nom.
-_585BDF32E0F202E9	it_fishing_stingfish	Poisson-vive	un	le	Poissons-vive	des	les	Un poisson-vive aux nageoires coupantes ; il faut le manipuler avec précaution.
 _F88A45817688DDE9	it_fishing_kavor	Kavor	un	le	Kavors	des	les	Un kavor robuste des fosses les plus profondes du désert.
 _EA434A1CB05833D9	it_fishing_drux	Drux	un	le	Druxes	des	les	Un drux au museau arrondi qui se nourrit au fond sous les rives ombragées.
 _D18FB298AD919625	it_fishing_skirr	Skirr	un	le	Skirrs	des	les	Un petit poisson-appât argenté des eaux peu profondes du désert.

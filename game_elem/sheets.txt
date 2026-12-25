@@ -10096,7 +10096,6 @@
  id: 101773 file: zerx_combat__.animation_set
  id: 101779 file: almati_resin_724.mp
  id: 101784 file: melee_slow_magic_damage_mdm_d.aiaction
- id: 101886 file: fishing_arrowfish.loot_set
  id: 101889 file: mfacgc21q5r5c5.item
  id: 101906 file: mercenaries_antimelee_11_15_tryker.outpost_squad
  id: 101918 file: tryker_shopkeeper_career_lvl_13.carrier_phrases
@@ -10115,7 +10114,6 @@
  id: 102029 file: zerx_death__.animation_set
  id: 102035 file: almati_shell_723.mp
  id: 102040 file: melee_slow_magic_damage_mdm_e.aiaction
- id: 102142 file: fishing_stingfish.loot_set
  id: 102145 file: mfacgc21q5r5g4.item
  id: 102162 file: mercenaries_antimelee_11_15_zorai.outpost_squad
  id: 102174 file: tryker_shopkeeper_career_lvl_15.carrier_phrases
@@ -129362,9 +129360,7 @@
  id: 9013801 file: tcm_karavan_rookie_f.creature
  id: 9013806 file: it_fishing_bait.sitem
  id: 9014057 file: tcm_karavan_rookie_m.creature
- id: 9014062 file: it_fishing_arrowfish.sitem
  id: 9014313 file: tcm_karavan_squadleader_f.creature
- id: 9014318 file: it_fishing_stingfish.sitem
  id: 9014569 file: tcm_karavan_squadleader_m.creature
  id: 9014574 file: it_fishing_kavor.sitem
  id: 9014825 file: tcm_keepers_civilian_f.creature
