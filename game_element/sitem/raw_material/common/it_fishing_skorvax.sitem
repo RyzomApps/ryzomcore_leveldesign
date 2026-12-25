@@ -9,6 +9,7 @@
       <ATOM Name="Time to Equip In Ticks" Value="10"/>
     </STRUCT>
     <STRUCT Name="mp">
+      <ATOM Name="Family" Value="Fine Fish"/>
       <ATOM Name="MpColor" Value="Blue"/>
       <ATOM Name="MaxQuality" Value="250"/>
       <ATOM Name="StatEnergy" Value="60"/>

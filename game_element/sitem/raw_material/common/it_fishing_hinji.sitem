@@ -9,13 +9,13 @@
       <ATOM Name="Time to Equip In Ticks" Value="10"/>
     </STRUCT>
     <STRUCT Name="mp">
+      <ATOM Name="Family" Value="Basic Fish"/>
       <ATOM Name="MpColor" Value="Blue"/>
       <ATOM Name="MaxQuality" Value="250"/>
       <ATOM Name="StatEnergy" Value="20"/>
     </STRUCT>
     <STRUCT Name="3d">
       <ATOM Name="icon" Value="it_fishing_hinji.png"/>
-      <ATOM Name="icon background" Value="bk_zorai.png"/>
       <ATOM Name="text overlay" Value="HINJI"/>
     </STRUCT>
   </STRUCT>

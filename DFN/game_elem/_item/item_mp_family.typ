@@ -790,5 +790,7 @@
   <DEFINITION Label="soie robuste de la reine" Value="812"/>
   <DEFINITION Label="carapace la reine" Value="813"/>
   <DEFINITION Label="cristal des maraudeurs" Value="815"/>
+  <DEFINITION Label="Basic Fish" Value="820"/>
+  <DEFINITION Label="Fine Fish" Value="821"/>
 <LOG></LOG>
 </TYPE>

@@ -11,11 +11,13 @@
       <ATOM Name="CraftPlan" Value="bcctfa04.sbrick"/>
     </STRUCT>
     <STRUCT Name="mp">
+      <ATOM Name="Family" Value="Fine Fish"/>
       <ATOM Name="MpColor" Value="Black"/>
       <ATOM Name="MaxQuality" Value="250"/>
       <ATOM Name="StatEnergy" Value="90"/>
     </STRUCT>
     <STRUCT Name="3d">
+      <ATOM Name="icon background" Value="bk_fyros.png"/>
       <ATOM Name="text overlay" Value="COOKED"/>
     </STRUCT>
   </STRUCT>

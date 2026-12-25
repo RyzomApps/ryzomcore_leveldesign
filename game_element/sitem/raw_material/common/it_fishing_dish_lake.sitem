@@ -11,6 +11,7 @@
       <ATOM Name="CraftPlan" Value="bcctfa01.sbrick"/>
     </STRUCT>
     <STRUCT Name="mp">
+      <ATOM Name="Family" Value="Basic Fish"/>
       <ATOM Name="MpColor" Value="Green"/>
       <ATOM Name="MaxQuality" Value="250"/>
       <ATOM Name="StatEnergy" Value="60"/>

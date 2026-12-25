@@ -11,11 +11,13 @@
       <ATOM Name="CraftPlan" Value="bcctfa02.sbrick"/>
     </STRUCT>
     <STRUCT Name="mp">
+      <ATOM Name="Family" Value="Fine Fish"/>
       <ATOM Name="MpColor" Value="Blue"/>
       <ATOM Name="MaxQuality" Value="250"/>
       <ATOM Name="StatEnergy" Value="80"/>
     </STRUCT>
     <STRUCT Name="3d">
+      <ATOM Name="icon background" Value="bk_tryker.png"/>
       <ATOM Name="text overlay" Value="COOKED"/>
     </STRUCT>
   </STRUCT>
