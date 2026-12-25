@@ -32,6 +32,10 @@
   <ELEMENT Name="RequiredCharacQualityOffset" Type="Type" Filename="int.typ" Default="0"/>
   <ELEMENT Name="Type 1" Type="Type" Filename="_classification_types.typ" Default="Unknown"/>
   <ELEMENT Name="VS Type skill modifier 1" Type="Type" Filename="int.typ" Default="0"/>
+  <ELEMENT Name="Property 0" Type="Type" Filename="string.typ"/>
+  <ELEMENT Name="Property 1" Type="Type" Filename="string.typ"/>
+  <ELEMENT Name="Property 2" Type="Type" Filename="string.typ"/>
+  <ELEMENT Name="Property 3" Type="Type" Filename="string.typ"/>
   <COMMENTS>Converted from old format</COMMENTS>
   <LOG>Fri May 17 15:24:19 2002 (corvazier) File converted from old format
 Thu Aug 28 17:50:51 2003 (saffray) Dfn Structure = 

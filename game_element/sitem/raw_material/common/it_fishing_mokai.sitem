@@ -6,6 +6,7 @@
     <STRUCT Name="basics">
       <ATOM Name="name" Value="Mokai"/>
       <ATOM Name="Time to Equip In Ticks" Value="10"/>
+      <ATOM Name="Property 0" Value="fishing_bait"/>
     </STRUCT>
     <STRUCT Name="mp">
       <ATOM Name="MpColor" Value="Violet"/>
