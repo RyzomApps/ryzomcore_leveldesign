@@ -29411,24 +29411,6 @@ uittCompanionCatchUp	[Lernt schnell]
 // INDEX 6766
 msgNoCastWhileSwimming	[&CHK&Du kannst nicht angeln, während du schwimmst.]
 
-uiFishingFightSmallSluggish	[Kleiner traeger Fisch]
-
-uiFishingFightSmallNormal	[Kleiner normaler Fisch]
-
-uiFishingFightSmallAgile	[Kleiner flinker Fisch]
-
-uiFishingFightMediumSluggish	[Mittlerer traeger Fisch]
-
-uiFishingFightMediumNormal	[Mittlerer normaler Fisch]
-
-uiFishingFightMediumAgile	[Mittlerer flinker Fisch]
-
-uiFishingFightBigSluggish	[Grosser traeger Fisch]
-
-uiFishingFightBigNormal	[Grosser normaler Fisch]
-
-uiFishingFightBigAgile	[Grosser flinker Fisch]
-
 uiFishingLandedQuality	[Fisch gelandet - Qualitaet]
 
 uiFishingCueStrike	[Der Fisch hat angebissen - jetzt zuschlagen!]

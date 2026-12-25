@@ -29214,24 +29214,6 @@ uittCompanionCatchUp	[Learns quickly]
 // INDEX 6766
 msgNoCastWhileSwimming	[&CHK&Impossible de pêcher lorsque vous nagez.]
 
-uiFishingFightSmallSluggish	[Small, sluggish fish]
-
-uiFishingFightSmallNormal	[Small, normal fish]
-
-uiFishingFightSmallAgile	[Small, agile fish]
-
-uiFishingFightMediumSluggish	[Medium, sluggish fish]
-
-uiFishingFightMediumNormal	[Medium, normal fish]
-
-uiFishingFightMediumAgile	[Medium, agile fish]
-
-uiFishingFightBigSluggish	[Big, sluggish fish]
-
-uiFishingFightBigNormal	[Big, normal fish]
-
-uiFishingFightBigAgile	[Big, agile fish]
-
 uiFishingLandedQuality	[Fish landed - quality]
 
 uiFishingCueStrike	[Fish took the bait - strike now!]

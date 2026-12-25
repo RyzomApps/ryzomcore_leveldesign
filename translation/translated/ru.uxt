@@ -29424,24 +29424,6 @@ uittCompanionCatchUp	[Быстро учится]
 // INDEX 6766
 msgNoCastWhileSwimming	[&CHK&Нельзя рыбачить, пока вы плывёте.]
 
-uiFishingFightSmallSluggish	[Маленькая вялая рыба]
-
-uiFishingFightSmallNormal	[Маленькая обычная рыба]
-
-uiFishingFightSmallAgile	[Маленькая быстрая рыба]
-
-uiFishingFightMediumSluggish	[Средняя вялая рыба]
-
-uiFishingFightMediumNormal	[Средняя обычная рыба]
-
-uiFishingFightMediumAgile	[Средняя быстрая рыба]
-
-uiFishingFightBigSluggish	[Большая вялая рыба]
-
-uiFishingFightBigNormal	[Большая обычная рыба]
-
-uiFishingFightBigAgile	[Большая быстрая рыба]
-
 uiFishingLandedQuality	[Рыба поймана - качество]
 
 uiFishingCueStrike	[Рыба клюнула - бей сейчас!]
